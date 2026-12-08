@@ -88,6 +88,77 @@ export function findLocalWord(raw: string, allWords: Word[]): Word | undefined {
   return undefined
 }
 
+interface FreeDictInfo {
+  resolvedWord: string
+  pos: string
+  ipa: string
+  definition_en: string
+  synonyms: string[]
+  extraPos: string[]
+  example_en: string
+  audio_url?: string
+}
+
+const freeDictCache = new Map<string, FreeDictInfo | null>()
+
+async function fetchFreeDict(word: string): Promise<FreeDictInfo | null> {
+  const k = word.toLowerCase()
+  if (freeDictCache.has(k)) return freeDictCache.get(k) ?? null
+  try {
+    const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(k)}`)
+    if (!res.ok) {
+      freeDictCache.set(k, null)
+      return null
+    }
+    const data = (await res.json()) as Array<{
+      word?: string
+      phonetic?: string
+      phonetics?: Array<{ text?: string; audio?: string }>
+      meanings?: Array<{
+        partOfSpeech?: string
+        synonyms?: string[]
+        definitions?: Array<{ definition?: string; example?: string; synonyms?: string[] }>
+      }>
+    }>
+    const entry = data[0]
+    if (!entry) {
+      freeDictCache.set(k, null)
+      return null
+    }
+    const resolvedWord = entry.word || k
+    const ipa = entry.phonetic || entry.phonetics?.find((p) => p.text)?.text || ''
+    const audio_url = entry.phonetics?.find((p) => p.audio)?.audio || undefined
+    const firstM = entry.meanings?.[0]
+    const pos = firstM?.partOfSpeech || 'noun'
+    const firstD = firstM?.definitions?.[0]
+    const definition_en = firstD?.definition || ''
+    const example_en = firstD?.example || ''
+    const synSet = new Set<string>()
+    const extraPos: string[] = []
+    for (const m of entry.meanings ?? []) {
+      if (m.partOfSpeech && m.partOfSpeech !== pos) extraPos.push(`${resolvedWord} (${m.partOfSpeech})`)
+      for (const s of m.synonyms ?? []) synSet.add(s)
+      for (const d of m.definitions ?? []) {
+        for (const s of d.synonyms ?? []) synSet.add(s)
+      }
+    }
+    const info: FreeDictInfo = {
+      resolvedWord,
+      pos,
+      ipa,
+      definition_en,
+      synonyms: [...synSet].slice(0, 6),
+      extraPos,
+      example_en,
+      audio_url,
+    }
+    freeDictCache.set(k, info)
+    return info
+  } catch {
+    return null
+  }
+}
+
 export async function lookupWord(rawWord: string, allWords: Word[], sentence = ''): Promise<LookupResult> {
   const clean = normalizeToken(rawWord)
   if (!clean) {
@@ -106,16 +177,17 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
 
   const local = findLocalWord(clean, allWords)
   if (local) {
+    const fd = await fetchFreeDict(local.word)
     return {
       word: local.word,
       pos: local.pos,
-      ipa: local.ipa,
+      ipa: local.ipa || fd?.ipa || '',
       meaning_vi: local.meaning_vi,
-      definition_en: local.definition_en,
-      synonyms: [],
+      definition_en: local.definition_en || fd?.definition_en || '',
+      synonyms: fd?.synonyms ?? [],
       word_family: local.word_family,
-      example_en: sentence || local.examples[0]?.en || '',
-      audio_url: local.audio?.word_f ?? local.audio?.word_m,
+      example_en: sentence || local.examples[0]?.en || fd?.example_en || '',
+      audio_url: local.audio?.word_f ?? local.audio?.word_m ?? fd?.audio_url,
       source: 'local',
       existingWord: local,
     }
@@ -124,52 +196,15 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
   const cached = apiCache.get(clean)
   if (cached) return { ...cached, example_en: sentence || cached.example_en }
 
-  let pos = 'noun'
-  let ipa = ''
-  let definition_en = ''
-  let synonyms: string[] = []
-  let example_en = sentence
-  let audio_url: string | undefined
-  let resolvedWord = clean
-  const familySet = new Set<string>(findStemFamily(clean, allWords))
-
-  try {
-    const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(clean)}`)
-    if (res.ok) {
-      const data = (await res.json()) as Array<{
-        word?: string
-        phonetic?: string
-        phonetics?: Array<{ text?: string; audio?: string }>
-        meanings?: Array<{
-          partOfSpeech?: string
-          synonyms?: string[]
-          definitions?: Array<{ definition?: string; example?: string; synonyms?: string[] }>
-        }>
-      }>
-      const entry = data[0]
-      if (entry) {
-        if (entry.word) resolvedWord = entry.word
-        ipa = entry.phonetic || entry.phonetics?.find((p) => p.text)?.text || ''
-        audio_url = entry.phonetics?.find((p) => p.audio)?.audio || undefined
-        const firstM = entry.meanings?.[0]
-        if (firstM?.partOfSpeech) pos = firstM.partOfSpeech
-        const firstD = firstM?.definitions?.[0]
-        if (firstD?.definition) definition_en = firstD.definition
-        if (!example_en && firstD?.example) example_en = firstD.example
-        const synSet = new Set<string>()
-        for (const m of entry.meanings ?? []) {
-          if (m.partOfSpeech && m.partOfSpeech !== pos) familySet.add(`${resolvedWord} (${m.partOfSpeech})`)
-          for (const s of m.synonyms ?? []) synSet.add(s)
-          for (const d of m.definitions ?? []) {
-            for (const s of d.synonyms ?? []) synSet.add(s)
-          }
-        }
-        synonyms = [...synSet].slice(0, 6)
-      }
-    }
-  } catch {
-    // Offline or network error -> continue gracefully
-  }
+  const fd = await fetchFreeDict(clean)
+  const pos = fd?.pos || 'noun'
+  const ipa = fd?.ipa || ''
+  const definition_en = fd?.definition_en || ''
+  const synonyms = fd?.synonyms || []
+  const example_en = sentence || fd?.example_en || ''
+  const audio_url = fd?.audio_url
+  const resolvedWord = fd?.resolvedWord || clean
+  const familySet = new Set<string>([...findStemFamily(clean, allWords), ...(fd?.extraPos ?? [])])
 
   let meaning_vi = ''
   try {

@@ -156,3 +156,25 @@ h3 { font-size: 1rem; margin: 0 0 4px; }
 .reader-word:hover { background: var(--primary-soft); color: var(--primary); }
 .reader-word.unlearned { border-bottom: 2px dotted #93c5fd; }
 .reader-word.selected { background: var(--primary); color: #fff; }
+
+.pdf-page-wrap {
+  position: relative;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+.pdf-page-wrap img { display: block; width: 100%; height: auto; user-select: none; }
+.pdf-word-box {
+  position: absolute;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+.pdf-word-box:hover { background: rgba(37, 99, 235, 0.22); outline: 1px solid rgba(37, 99, 235, 0.55); }
+.pdf-word-box.selected { background: rgba(37, 99, 235, 0.32); outline: 2px solid var(--primary); }

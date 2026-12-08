@@ -13,7 +13,7 @@ import {
   type LookupResult,
 } from '../lib/dictionary'
 import { playAudio } from '../lib/media'
-import { recognizeImage } from '../lib/ocr'
+import { recognizeImage, type WordBox } from '../lib/ocr'
 import { useAllWords } from '../lib/useAllWords'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl
@@ -22,12 +22,64 @@ const SAMPLE_TEXT = `Subject: Quarterly Budget Revision and Compliance Notice
 
 Please be advised that all department heads must submit their revised budget proposals by Friday. We must strictly abide by the updated procurement guidelines to avoid any unnecessary discrepancies during the upcoming audit. Employees who wish to request reimbursement for travel expenses should attach all original receipts and obtain prior approval from their supervisor.`
 
+interface PdfTextItem {
+  str?: string
+  hasEOL?: boolean
+  transform: number[]
+  width: number
+  height: number
+}
+
+function extractPdfWordBoxes(items: PdfTextItem[], viewport: pdfjsLib.PageViewport): WordBox[] {
+  const boxes: WordBox[] = []
+  const vw = viewport.width
+  const vh = viewport.height
+  if (vw <= 0 || vh <= 0) return boxes
+
+  for (let idx = 0; idx < items.length; idx++) {
+    const it = items[idx]
+    if (!it.str || !/[A-Za-z]{2,}/.test(it.str) || it.width <= 0) continue
+    const tx = pdfjsLib.Util.transform(viewport.transform, it.transform)
+    const fontHeight = Math.hypot(tx[2], tx[3]) || it.height * viewport.scale || 14
+    const itemLeft = tx[4]
+    const itemTop = tx[5] - fontHeight * 0.9
+    const itemWidth = it.width * viewport.scale
+    const itemHeight = fontHeight * 1.25
+
+    const lineCtx = items
+      .slice(Math.max(0, idx - 6), Math.min(items.length, idx + 8))
+      .map((x) => x.str || '')
+      .join(' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+
+    const totalLen = it.str.length || 1
+    const re = /[A-Za-z]+(?:[-'][A-Za-z]+)*/g
+    let m: RegExpExecArray | null
+    while ((m = re.exec(it.str)) !== null) {
+      if (m[0].length < 2) continue
+      const leftPx = itemLeft + (m.index / totalLen) * itemWidth
+      const widthPx = (m[0].length / totalLen) * itemWidth
+      boxes.push({
+        text: m[0],
+        leftPct: (leftPx / vw) * 100,
+        topPct: (itemTop / vh) * 100,
+        widthPct: (widthPx / vw) * 100,
+        heightPct: (itemHeight / vh) * 100,
+        context: lineCtx,
+      })
+    }
+  }
+  return boxes
+}
+
 export default function Reader() {
   const { allWords } = useAllWords()
   const cards = useLiveQuery(() => db.cards.toArray(), []) ?? []
   const [searchParams, setSearchParams] = useSearchParams()
 
   const [text, setText] = useState(SAMPLE_TEXT)
+  const [viewMode, setViewMode] = useState<'page' | 'text'>('text')
   const [editingText, setEditingText] = useState(false)
   const [quickQuery, setQuickQuery] = useState('')
 
@@ -40,7 +92,9 @@ export default function Reader() {
   const [pdfLoading, setPdfLoading] = useState(false)
   const [ocrProgress, setOcrProgress] = useState<number | null>(null)
   const [pageImageUrl, setPageImageUrl] = useState<string | null>(null)
-  const [showOriginal, setShowOriginal] = useState(false)
+  const [pageSize, setPageSize] = useState<{ w: number; h: number }>({ w: 0, h: 0 })
+  const [wordBoxes, setWordBoxes] = useState<WordBox[]>([])
+  const [selectedBoxIdx, setSelectedBoxIdx] = useState<number | null>(null)
 
   // Lookup state
   const [lookup, setLookup] = useState<LookupResult | null>(null)
@@ -71,12 +125,13 @@ export default function Reader() {
     setLookupLoading(false)
   }
 
-  async function runOcrOnUrl(imageUrl: string) {
+  async function runOcrOnImage(imageUrl: string, w: number, h: number) {
     setOcrProgress(0)
     try {
-      const ocrText = await recognizeImage(imageUrl, (pct) => setOcrProgress(pct))
-      setText(ocrText || '(Không nhận diện được chữ nào trên trang này.)')
-      setEditingText(false)
+      const ocr = await recognizeImage(imageUrl, w, h, (pct) => setOcrProgress(pct))
+      setText(ocr.text || '(Không nhận diện được chữ nào trên trang này.)')
+      setWordBoxes(ocr.boxes)
+      setSelectedBoxIdx(null)
     } finally {
       setOcrProgress(null)
     }
@@ -86,10 +141,12 @@ export default function Reader() {
     const target = Math.max(1, Math.min(pageNum, doc.numPages))
     setPdfLoading(true)
     setOcrProgress(null)
+    setSelectedBoxIdx(null)
     try {
       const page = await doc.getPage(target)
+      const viewport = page.getViewport({ scale: 2.0 })
       const content = await page.getTextContent()
-      const items = content.items as Array<{ str?: string; hasEOL?: boolean }>
+      const items = content.items as PdfTextItem[]
       let extracted = ''
       for (const it of items) {
         if (!it.str) continue
@@ -97,24 +154,28 @@ export default function Reader() {
       }
       extracted = extracted.replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim()
 
-      // Render high-res page image for viewing original layout & OCR
-      const viewport = page.getViewport({ scale: 2.0 })
       const canvas = document.createElement('canvas')
       canvas.width = viewport.width
       canvas.height = viewport.height
       const ctx = canvas.getContext('2d')!
       await page.render({ canvasContext: ctx, viewport, canvas }).promise
       const dataUrl = canvas.toDataURL('image/png')
+
       setPageImageUrl(dataUrl)
+      setPageSize({ w: viewport.width, h: viewport.height })
       setPdfPage(target)
       setPageInput(String(target))
+      setViewMode('page')
       setEditingText(false)
 
-      if (forceOcr || extracted.length < 40) {
-        setPdfLoading(false)
-        await runOcrOnUrl(dataUrl)
-      } else {
+      const pdfBoxes = extractPdfWordBoxes(items, viewport)
+      if (!forceOcr && pdfBoxes.length >= 10) {
+        setWordBoxes(pdfBoxes)
         setText(extracted)
+      } else {
+        setWordBoxes([])
+        setPdfLoading(false)
+        await runOcrOnImage(dataUrl, viewport.width, viewport.height)
       }
     } finally {
       setPdfLoading(false)
@@ -131,10 +192,9 @@ export default function Reader() {
       pdfDocRef.current = doc
       setPdfName(file.name)
       setPdfPages(doc.numPages)
-      setShowOriginal(false)
       await renderPdfPage(doc, 1)
     } catch {
-      alert('Không đọc được file PDF này. Hãy thử copy văn bản hoặc chụp ảnh trang đề rồi bấm "Mở ảnh đề (OCR)".')
+      alert('Không đọc được file PDF này. Hãy thử chụp ảnh trang đề rồi bấm "Mở ảnh đề (OCR)".')
       setPdfLoading(false)
     }
   }
@@ -143,16 +203,20 @@ export default function Reader() {
     const file = e.target.files?.[0]
     if (!file) return
     const url = URL.createObjectURL(file)
-    setPdfDocRefUrl(url)
+    pdfDocRef.current = null
     setPdfName(file.name)
     setPdfPages(0)
     setPageImageUrl(url)
-    setShowOriginal(false)
-    await runOcrOnUrl(url)
-  }
+    setViewMode('page')
+    setEditingText(false)
+    setWordBoxes([])
 
-  function setPdfDocRefUrl(_url: string) {
-    pdfDocRef.current = null
+    const img = new Image()
+    img.onload = () => {
+      setPageSize({ w: img.naturalWidth, h: img.naturalHeight })
+      void runOcrOnImage(url, img.naturalWidth, img.naturalHeight)
+    }
+    img.src = url
   }
 
   async function handleSaveToReview() {
@@ -206,7 +270,14 @@ export default function Reader() {
               🖼️ Mở ảnh đề (OCR)
               <input type="file" accept="image/*" style={{ display: 'none' }} onChange={handleImageUpload} />
             </label>
-            <button type="button" className="btn btn-sm" onClick={() => setEditingText((v) => !v)}>
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() => {
+                setViewMode('text')
+                setEditingText((v) => !v)
+              }}
+            >
               {editingText ? '✓ Xong (bấm để tra từ)' : '✏️ Dán văn bản'}
             </button>
           </div>
@@ -259,23 +330,40 @@ export default function Reader() {
               )}
               {pdfLoading && <span className="muted">(đang tải trang...)</span>}
               {ocrProgress !== null && (
-                <span className="chip active">🔍 Đang nhận diện chữ (OCR)... {ocrProgress}%</span>
+                <span className="chip active">🔍 Đang nhận diện chữ trên trang (OCR)... {ocrProgress}%</span>
               )}
             </div>
 
             <div className="row">
               {pageImageUrl && (
                 <>
-                  <button type="button" className="btn btn-sm" onClick={() => setShowOriginal((v) => !v)}>
-                    {showOriginal ? '📝 Ẩn ảnh gốc' : '👁️ Xem trang gốc'}
+                  <button
+                    type="button"
+                    className={`chip ${viewMode === 'page' ? 'active' : ''}`}
+                    onClick={() => {
+                      setViewMode('page')
+                      setEditingText(false)
+                    }}
+                  >
+                    📄 Xem trang PDF
+                  </button>
+                  <button
+                    type="button"
+                    className={`chip ${viewMode === 'text' ? 'active' : ''}`}
+                    onClick={() => {
+                      setViewMode('text')
+                      setEditingText(false)
+                    }}
+                  >
+                    📝 Dạng chữ
                   </button>
                   <button
                     type="button"
                     className="btn btn-sm"
                     disabled={ocrProgress !== null || pdfLoading}
-                    onClick={() => void runOcrOnUrl(pageImageUrl)}
+                    onClick={() => void runOcrOnImage(pageImageUrl, pageSize.w, pageSize.h)}
                   >
-                    🔍 Quét OCR trang này
+                    🔍 Quét lại OCR
                   </button>
                 </>
               )}
@@ -304,19 +392,40 @@ export default function Reader() {
         )}
       </div>
 
-      {showOriginal && pageImageUrl && (
-        <div className="card">
-          <img
-            src={pageImageUrl}
-            alt="Trang đề gốc"
-            style={{ width: '100%', maxHeight: 520, objectFit: 'contain', borderRadius: 8 }}
-          />
-        </div>
-      )}
-
       <div className="reader-grid">
         <div className="card">
-          {editingText ? (
+          {viewMode === 'page' && pageImageUrl ? (
+            <div className="stack">
+              <div className="muted small">
+                {wordBoxes.length > 0
+                  ? `Bấm trực tiếp lên bất kỳ chữ nào trên trang đề (${wordBoxes.length} từ đã sẵn sàng tra):`
+                  : ocrProgress !== null
+                    ? 'Đang định vị từng từ trên trang để bạn bấm trực tiếp...'
+                    : 'Chưa phát hiện chữ — thử bấm "Quét lại OCR".'}
+              </div>
+              <div className="pdf-page-wrap">
+                <img src={pageImageUrl} alt="Trang PDF" />
+                {wordBoxes.map((b, i) => (
+                  <button
+                    key={i}
+                    type="button"
+                    title={b.text}
+                    className={`pdf-word-box ${selectedBoxIdx === i ? 'selected' : ''}`}
+                    style={{
+                      left: `${b.leftPct}%`,
+                      top: `${b.topPct}%`,
+                      width: `${b.widthPct}%`,
+                      height: `${b.heightPct}%`,
+                    }}
+                    onClick={() => {
+                      setSelectedBoxIdx(i)
+                      void openLookup(b.text, b.context)
+                    }}
+                  />
+                ))}
+              </div>
+            </div>
+          ) : editingText ? (
             <textarea
               className="input"
               rows={14}
@@ -354,7 +463,8 @@ export default function Reader() {
 
           {!lookupLoading && !lookup && (
             <div className="muted">
-              Bấm vào một từ bên cạnh (hoặc nhập vào ô &quot;Tra nhanh 1 từ&quot;) để xem nghĩa, từ đồng nghĩa và word family.
+              Bấm trực tiếp vào một từ trên trang PDF / văn bản (hoặc nhập vào ô &quot;Tra nhanh 1 từ&quot;) để xem nghĩa,
+              từ đồng nghĩa (Free Dictionary API) và word family.
             </div>
           )}
 
@@ -397,7 +507,7 @@ export default function Reader() {
               {lookup.synonyms.length > 0 && (
                 <div className="stack" style={{ gap: 4 }}>
                   <span className="small">
-                    <strong>Từ đồng nghĩa (Synonyms):</strong>
+                    <strong>Từ đồng nghĩa (Free Dictionary):</strong>
                   </span>
                   <div className="row">
                     {lookup.synonyms.map((s) => (
