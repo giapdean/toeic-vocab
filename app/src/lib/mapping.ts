@@ -1,4 +1,4 @@
-import type { Band } from './types'
+import type { Band, PlacementBand } from './types'
 
 /**
  * Vocab size -> TOEIC mapping (heuristic, editable).
@@ -26,7 +26,7 @@ export const BRACKETS: { vocabMin: number; vocabMax: number; toeicMin: number; t
   { vocabMin: 3800, vocabMax: 4042, toeicMin: 850, toeicMax: 990 },
 ]
 
-export const BAND_SIZES: Record<Band, number> = { B1: 1000, B2: 1000, B3: 809, B4: 411, B5: 411, B6: 411 }
+export const BAND_SIZES: Record<PlacementBand, number> = { B1: 1000, B2: 1000, B3: 809, B4: 411, B5: 411, B6: 411 }
 export const MAX_VOCAB = Object.values(BAND_SIZES).reduce((a, b) => a + b, 0)
 
 export const BAND_LABELS: Record<Band, string> = {
@@ -36,6 +36,7 @@ export const BAND_LABELS: Record<Band, string> = {
   B4: 'TOEIC cốt lõi',
   B5: 'TOEIC trung cấp',
   B6: 'TOEIC nâng cao',
+  B7: 'TOEIC 800+ · Kinh doanh nâng cao',
 }
 
 function interp(x: number, pts: [number, number][]): number {

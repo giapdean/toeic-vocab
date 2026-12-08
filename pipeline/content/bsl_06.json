@@ -1,0 +1,1317 @@
+[
+ {
+  "collocations": [
+   "market capitalization",
+   "capitalization rate",
+   "capitalization requirement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The total market value of a company's shares or funding.",
+  "examples": [
+   {
+    "en": "The company's market capitalization grew quickly after the new product launch.",
+    "target": "capitalization",
+    "vi": "Giá trị vốn hóa thị trường của công ty tăng nhanh sau khi ra mắt sản phẩm mới."
+   },
+   {
+    "en": "Investors reviewed the firm's capitalization structure before approving the expansion loan.",
+    "target": "capitalization",
+    "vi": "Các nhà đầu tư đã xem xét cơ cấu vốn hóa của doanh nghiệp trước khi duyệt khoản vay mở rộng."
+   }
+  ],
+  "id": "bsl-capitalization",
+  "image_query": "stock market chart financial screen",
+  "ipa": "/ˌkæpɪtələˈzeɪʃən/",
+  "meaning_vi": "vốn hóa",
+  "meaning_vi_extra": "viết hoa",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "capitalization",
+  "word_family": [
+   "capitalize (v)",
+   "capital (n)",
+   "capitalist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "industry pioneer",
+   "early pioneer",
+   "pioneer in technology"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person or company that first develops a new method or technology.",
+  "examples": [
+   {
+    "en": "Our founder was a pioneer in online retail twenty years ago.",
+    "target": "pioneer",
+    "vi": "Người sáng lập của chúng tôi là người tiên phong trong lĩnh vực bán lẻ trực tuyến hai mươi năm trước."
+   },
+   {
+    "en": "The laboratory became an industry pioneer by introducing clean solar battery manufacturing.",
+    "target": "pioneer",
+    "vi": "Phòng thí nghiệm đã trở thành đơn vị tiên phong trong ngành nhờ đưa vào sản xuất pin mặt trời sạch."
+   }
+  ],
+  "id": "bsl-pioneer",
+  "image_query": "scientist working innovative laboratory technology",
+  "ipa": "/ˌpaɪəˈnɪr/",
+  "meaning_vi": "người tiên phong",
+  "meaning_vi_extra": "đi đầu; mở đường",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "pioneer",
+  "word_family": [
+   "pioneering (adj)",
+   "pioneer (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "senior diplomat",
+   "trade diplomat",
+   "foreign diplomat"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "An official who represents their country abroad in foreign relations.",
+  "examples": [
+   {
+    "en": "The senior diplomat arrived at the airport early this morning.",
+    "target": "diplomat",
+    "vi": "Nhà ngoại giao cấp cao đã đến sân bay vào sáng sớm nay."
+   },
+   {
+    "en": "Trade diplomats from both nations met to finalize the new tariff agreement.",
+    "target": "diplomats",
+    "vi": "Các nhà ngoại giao thương mại từ hai quốc gia đã gặp nhau để hoàn tất thỏa thuận thuế quan mới."
+   }
+  ],
+  "id": "bsl-diplomat",
+  "image_query": "government official suit international meeting",
+  "ipa": "/ˈdɪpləmæt/",
+  "meaning_vi": "nhà ngoại giao",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "diplomat",
+  "word_family": [
+   "diplomacy (n)",
+   "diplomatic (adj)",
+   "diplomatically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "endorse a proposal",
+   "endorse a check",
+   "officially endorse"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To publicly support, approve, or sign the back of a check.",
+  "examples": [
+   {
+    "en": "Several board members agreed to endorse the new safety proposal.",
+    "target": "endorse",
+    "vi": "Một số thành viên hội đồng quản trị đã đồng ý ủng hộ đề xuất an toàn mới."
+   },
+   {
+    "en": "Please endorse the check on the back before depositing it at the counter.",
+    "target": "endorse",
+    "vi": "Vui lòng ký xác nhận ở mặt sau tờ séc trước khi gửi tại quầy."
+   }
+  ],
+  "id": "bsl-endorse",
+  "image_query": "person signing check on desk",
+  "ipa": "/ɪnˈdɔrs/",
+  "meaning_vi": "ủng hộ, chứng thực",
+  "meaning_vi_extra": "ký hậu (séc)",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "endorse",
+  "word_family": [
+   "endorsement (n)",
+   "endorsed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "issue a cheque",
+   "pay by cheque",
+   "blank cheque"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A printed bank form used as payment instead of cash.",
+  "examples": [
+   {
+    "en": "You can pay for the hotel room by card or cheque.",
+    "target": "cheque",
+    "vi": "Bạn có thể thanh toán tiền phòng khách sạn bằng thẻ hoặc séc."
+   },
+   {
+    "en": "The accounting department issued a cheque to cover the supplier's monthly invoice.",
+    "target": "cheque",
+    "vi": "Phòng kế toán đã phát hành một tờ séc để thanh toán hóa đơn hàng tháng của nhà cung cấp."
+   }
+  ],
+  "id": "bsl-cheque",
+  "image_query": "hand writing bank check pen",
+  "ipa": "/tʃɛk/",
+  "meaning_vi": "tờ séc",
+  "meaning_vi_extra": "chi phiếu",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "cheque",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "letter of intent",
+   "with the intent",
+   "clear intent"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A plan, aim, or purpose to do something.",
+  "examples": [
+   {
+    "en": "She opened the branch office with the intent to grow local sales.",
+    "target": "intent",
+    "vi": "Cô ấy mở văn phòng chi nhánh với mục đích tăng doanh số tại địa phương."
+   },
+   {
+    "en": "Both firms signed a letter of intent before drafting the final merger contract.",
+    "target": "intent",
+    "vi": "Cả hai công ty đã ký thư bày tỏ ý định trước khi soạn thảo hợp đồng sáp nhập cuối cùng."
+   }
+  ],
+  "id": "bsl-intent",
+  "image_query": "business people signing agreement document",
+  "ipa": "/ɪnˈtɛnt/",
+  "meaning_vi": "ý định, mục đích",
+  "meaning_vi_extra": "chú tâm; quyết tâm",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "intent",
+  "word_family": [
+   "intention (n)",
+   "intentional (adj)",
+   "intentionally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "commercial lessor",
+   "property lessor",
+   "lessor and lessee"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person or company that rents property or equipment to another.",
+  "examples": [
+   {
+    "en": "The lessor agreed to repair the broken air conditioner this week.",
+    "target": "lessor",
+    "vi": "Bên cho thuê đã đồng ý sửa chiếc điều hòa bị hỏng trong tuần này."
+   },
+   {
+    "en": "Under the commercial lease, the lessor remains responsible for major building maintenance.",
+    "target": "lessor",
+    "vi": "Theo hợp đồng thuê thương mại, bên cho thuê vẫn chịu trách nhiệm bảo trì chính cho tòa nhà."
+   }
+  ],
+  "id": "bsl-lessor",
+  "image_query": "landlord handing keys to tenant",
+  "ipa": "/ˈlɛsɔr/",
+  "meaning_vi": "bên cho thuê",
+  "meaning_vi_extra": "chủ cho thuê",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "lessor",
+  "word_family": [
+   "lease (n)",
+   "lease (v)",
+   "lessee (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "Japanese yen",
+   "exchange into yen",
+   "stronger yen"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The official unit of money used in Japan.",
+  "examples": [
+   {
+    "en": "I exchanged two hundred dollars for Japanese yen at the airport.",
+    "target": "yen",
+    "vi": "Tôi đã đổi hai trăm đô la sang đồng yên Nhật tại sân bay."
+   },
+   {
+    "en": "The stronger yen affected export profit margins for Tokyo electronics manufacturers.",
+    "target": "yen",
+    "vi": "Đồng yên tăng giá đã ảnh hưởng đến biên lợi nhuận xuất khẩu của các nhà sản xuất điện tử ở Tokyo."
+   }
+  ],
+  "id": "bsl-yen",
+  "image_query": "japanese yen banknotes coins money",
+  "ipa": "/jɛn/",
+  "meaning_vi": "đồng yên",
+  "meaning_vi_extra": "tiền Nhật Bản; khao khát",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "yen",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "regional affiliate",
+   "corporate affiliate",
+   "affiliate network"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A company or organization officially connected to a larger parent group.",
+  "examples": [
+   {
+    "en": "Our Singapore affiliate handles all customer support inquiries in Southeast Asia.",
+    "target": "affiliate",
+    "vi": "Chi nhánh Singapore của chúng tôi xử lý mọi yêu cầu hỗ trợ khách hàng tại Đông Nam Á."
+   },
+   {
+    "en": "Several regional affiliates will attend the annual strategy summit in Seoul.",
+    "target": "affiliates",
+    "vi": "Một số công ty liên kết trong khu vực sẽ tham dự hội nghị chiến lược thường niên tại Seoul."
+   }
+  ],
+  "id": "bsl-affiliate",
+  "image_query": "modern corporate office buildings network",
+  "ipa": "/əˈfɪliət/",
+  "meaning_vi": "công ty liên kết",
+  "meaning_vi_extra": "chi nhánh; liên kết",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "affiliate",
+  "word_family": [
+   "affiliated (adj)",
+   "affiliation (n)",
+   "affiliate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "statutory requirement",
+   "statutory holiday",
+   "statutory audit"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Required, permitted, or established by a written law or regulation.",
+  "examples": [
+   {
+    "en": "All full-time workers receive twenty days of statutory paid leave yearly.",
+    "target": "statutory",
+    "vi": "Tất cả nhân viên toàn thời gian được hưởng hai mươi ngày nghỉ phép có lương theo luật định mỗi năm."
+   },
+   {
+    "en": "The accounting team completed the statutory financial audit ahead of the deadline.",
+    "target": "statutory",
+    "vi": "Đội ngũ kế toán đã hoàn thành cuộc kiểm toán tài chính theo luật định trước thời hạn."
+   }
+  ],
+  "id": "bsl-statutory",
+  "image_query": "legal law books gavel office",
+  "ipa": "/ˈstætʃəˌtɔri/",
+  "meaning_vi": "theo luật định",
+  "meaning_vi_extra": "do luật quy định",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "statutory",
+  "word_family": [
+   "statute (n)",
+   "statutorily (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "leading exporter",
+   "major exporter",
+   "agricultural exporter"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person, company, or country that sells goods to foreign markets.",
+  "examples": [
+   {
+    "en": "Vietnam is a leading exporter of coffee and electronic components.",
+    "target": "exporter",
+    "vi": "Việt Nam là nước xuất khẩu hàng đầu về cà phê và linh kiện điện tử."
+   },
+   {
+    "en": "The seafood exporter hired a customs broker to speed up port clearance.",
+    "target": "exporter",
+    "vi": "Công ty xuất khẩu hải sản đã thuê đại lý hải quan để đẩy nhanh thủ tục thông quan tại cảng."
+   }
+  ],
+  "id": "bsl-exporter",
+  "image_query": "cargo ship containers shipping port",
+  "ipa": "/ɛkˈspɔrtər/",
+  "meaning_vi": "nhà xuất khẩu",
+  "meaning_vi_extra": "công ty xuất khẩu",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "exporter",
+  "word_family": [
+   "export (v)",
+   "export (n)",
+   "exportation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "public prosecutor",
+   "federal prosecutor",
+   "chief prosecutor"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A government lawyer who brings criminal charges against someone in court.",
+  "examples": [
+   {
+    "en": "The prosecutor presented clear financial records during the morning court hearing.",
+    "target": "prosecutor",
+    "vi": "Công tố viên đã trình bày hồ sơ tài chính rõ ràng trong phiên tòa buổi sáng."
+   },
+   {
+    "en": "Federal prosecutors investigated the former executive for insider trading and fraud.",
+    "target": "prosecutors",
+    "vi": "Các công tố viên liên bang đã điều tra cựu giám đốc điều hành về tội giao dịch nội gián và gian lận."
+   }
+  ],
+  "id": "bsl-prosecutor",
+  "image_query": "lawyer speaking in courtroom suit",
+  "ipa": "/ˈprɑsɪˌkjutər/",
+  "meaning_vi": "công tố viên",
+  "meaning_vi_extra": "kiểm sát viên",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "prosecutor",
+  "word_family": [
+   "prosecute (v)",
+   "prosecution (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "economic slump",
+   "sales slump",
+   "sharp slump"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A sudden and severe drop in sales, prices, or business activity.",
+  "examples": [
+   {
+    "en": "Retail stores faced a sharp slump in winter clothing sales.",
+    "target": "slump",
+    "vi": "Các cửa hàng bán lẻ đã đối mặt với sự sụt giảm mạnh doanh số quần áo mùa đông."
+   },
+   {
+    "en": "Management cut operating costs to survive the prolonged global housing slump.",
+    "target": "slump",
+    "vi": "Ban giám đốc đã cắt giảm chi phí vận hành để vượt qua đợt suy thoái bất động sản toàn cầu kéo dài."
+   }
+  ],
+  "id": "bsl-slump",
+  "image_query": "downward red stock chart graph",
+  "ipa": "/slʌmp/",
+  "meaning_vi": "sự sụt giảm mạnh",
+  "meaning_vi_extra": "suy thoái; giảm mạnh",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "slump",
+  "word_family": [
+   "slump (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "lag behind",
+   "time lag",
+   "lag far behind"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To move, develop, or perform more slowly than others.",
+  "examples": [
+   {
+    "en": "Our shipping times still lag behind those of our main competitor.",
+    "target": "lag",
+    "vi": "Thời gian giao hàng của chúng tôi vẫn chậm hơn so với đối thủ chính."
+   },
+   {
+    "en": "Third-quarter regional revenue lagged slightly due to unexpected factory supply delays.",
+    "target": "lagged",
+    "vi": "Doanh thu khu vực quý ba bị tụt lại đôi chút do sự chậm trễ nguồn cung nhà máy ngoài dự kiến."
+   }
+  ],
+  "id": "bsl-lag",
+  "image_query": "runner trailing behind in race",
+  "ipa": "/læɡ/",
+  "meaning_vi": "tụt lại phía sau",
+  "meaning_vi_extra": "chậm trễ; độ trễ",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "lag",
+  "word_family": [
+   "lag (n)",
+   "lagging (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "volatile market",
+   "highly volatile",
+   "volatile prices"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Likely to change rapidly and unpredictably, especially in price or mood.",
+  "examples": [
+   {
+    "en": "Fuel prices have remained highly volatile over the past six months.",
+    "target": "volatile",
+    "vi": "Giá nhiên liệu vẫn biến động rất mạnh trong suốt sáu tháng qua."
+   },
+   {
+    "en": "Financial advisors recommend diversified portfolios during volatile stock market conditions.",
+    "target": "volatile",
+    "vi": "Các cố vấn tài chính khuyên nên đa dạng hóa danh mục đầu tư trong điều kiện thị trường chứng khoán biến động."
+   }
+  ],
+  "id": "bsl-volatile",
+  "image_query": "fluctuating stock market line chart",
+  "ipa": "/ˈvɑlətəl/",
+  "meaning_vi": "biến động mạnh",
+  "meaning_vi_extra": "dễ thay đổi; bất ổn",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "volatile",
+  "word_family": [
+   "volatility (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "law enforcement",
+   "strict enforcement",
+   "policy enforcement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The act of making sure people obey a law or rule.",
+  "examples": [
+   {
+    "en": "Strict enforcement of safety rules reduced workplace accidents by half.",
+    "target": "enforcement",
+    "vi": "Việc thực thi nghiêm ngặt các quy tắc an toàn đã giảm một nửa số tai nạn lao động."
+   },
+   {
+    "en": "Local law enforcement agencies cooperated with customs officers to stop counterfeit goods.",
+    "target": "enforcement",
+    "vi": "Các cơ quan thực thi pháp luật địa phương đã phối hợp với hải quan để ngăn chặn hàng giả."
+   }
+  ],
+  "id": "bsl-enforcement",
+  "image_query": "safety inspector checking factory equipment",
+  "ipa": "/ɪnˈfɔrsmənt/",
+  "meaning_vi": "sự thực thi",
+  "meaning_vi_extra": "sự thi hành; áp dụng bắt buộc",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "enforcement",
+  "word_family": [
+   "enforce (v)",
+   "enforceable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "a sack of",
+   "burlap sack",
+   "heavy sack"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A large strong bag used for storing or carrying heavy goods.",
+  "examples": [
+   {
+    "en": "Workers loaded fifty heavy sacks of rice onto the delivery truck.",
+    "target": "sacks",
+    "vi": "Công nhân đã chất năm mươi bao gạo nặng lên xe tải giao hàng."
+   },
+   {
+    "en": "The warehouse stores each flour sack on wooden pallets away from moisture.",
+    "target": "sack",
+    "vi": "Nhà kho bảo quản từng bao bột mì trên các kệ gỗ để tránh ẩm ướt."
+   }
+  ],
+  "id": "bsl-sack",
+  "image_query": "burlap coffee sacks warehouse stacked",
+  "ipa": "/sæk/",
+  "meaning_vi": "bao tải",
+  "meaning_vi_extra": "sa thải (nhân viên)",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "sack",
+  "word_family": [
+   "sack (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "initiate a project",
+   "initiate talks",
+   "initiate proceedings"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To cause a process, project, or action to begin.",
+  "examples": [
+   {
+    "en": "The manager will initiate a weekly training session for new staff.",
+    "target": "initiate",
+    "vi": "Người quản lý sẽ bắt đầu buổi đào tạo hàng tuần cho nhân viên mới."
+   },
+   {
+    "en": "Our legal team initiated formal negotiations to renew the vendor licensing agreement.",
+    "target": "initiated",
+    "vi": "Đội ngũ pháp lý của chúng tôi đã khởi động các cuộc đàm phán chính thức để gia hạn hợp đồng cấp phép nhà cung cấp."
+   }
+  ],
+  "id": "bsl-initiate",
+  "image_query": "team starting project meeting whiteboard",
+  "ipa": "/ɪˈnɪʃiˌeɪt/",
+  "meaning_vi": "khởi xướng, bắt đầu",
+  "meaning_vi_extra": "đề xướng",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "initiate",
+  "word_family": [
+   "initiation (n)",
+   "initiative (n)",
+   "initiator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "major obstacle",
+   "overcome an obstacle",
+   "pose an obstacle"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Something that blocks progress or makes it harder to achieve a goal.",
+  "examples": [
+   {
+    "en": "Heavy traffic was the main obstacle on our way to the airport.",
+    "target": "obstacle",
+    "vi": "Giao thông đông đúc là trở ngại chính trên đường chúng tôi ra sân bay."
+   },
+   {
+    "en": "High shipping costs remain a major obstacle to expanding overseas online sales.",
+    "target": "obstacle",
+    "vi": "Chi phí vận chuyển cao vẫn là một trở ngại lớn đối với việc mở rộng doanh số trực tuyến ra nước ngoài."
+   }
+  ],
+  "id": "bsl-obstacle",
+  "image_query": "roadblock barrier blocking empty road",
+  "ipa": "/ˈɑbstəkəl/",
+  "meaning_vi": "trở ngại",
+  "meaning_vi_extra": "chướng ngại vật; rào cản",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "obstacle",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "render a service",
+   "render assistance",
+   "render unusable"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To provide a service or cause someone or something to be in a state.",
+  "examples": [
+   {
+    "en": "The clinic staff always render prompt medical assistance to visiting guests.",
+    "target": "render",
+    "vi": "Nhân viên phòng khám luôn cung cấp sự hỗ trợ y tế kịp thời cho khách đến thăm."
+   },
+   {
+    "en": "A sudden power outage rendered the warehouse inventory software temporarily unusable.",
+    "target": "rendered",
+    "vi": "Sự cố mất điện đột ngột đã khiến phần mềm kiểm kê kho tạm thời không thể sử dụng được."
+   }
+  ],
+  "id": "bsl-render",
+  "image_query": "customer service representative helping client",
+  "ipa": "/ˈrɛndər/",
+  "meaning_vi": "cung cấp; làm cho",
+  "meaning_vi_extra": "trình bày; kết xuất đồ họa",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "render",
+  "word_family": [
+   "rendering (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "military coup",
+   "major coup",
+   "business coup"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A sudden illegal takeover of a government, or a brilliant business success.",
+  "examples": [
+   {
+    "en": "Foreign tourists canceled their flights after news of a military coup.",
+    "target": "coup",
+    "vi": "Du khách nước ngoài đã hủy chuyến bay sau tin tức về một cuộc đảo chính quân sự."
+   },
+   {
+    "en": "Signing that exclusive distribution contract was a major coup for our sales team.",
+    "target": "coup",
+    "vi": "Việc ký kết hợp đồng phân phối độc quyền đó là một thắng lợi lớn bất ngờ đối với đội ngũ kinh doanh của chúng tôi."
+   }
+  ],
+  "id": "bsl-coup",
+  "image_query": "business team celebrating big success",
+  "ipa": "/ku/",
+  "meaning_vi": "cuộc đảo chính",
+  "meaning_vi_extra": "thắng lợi bất ngờ",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "coup",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "service bundle",
+   "software bundle",
+   "discounted bundle"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A group of items or services tied or packaged together for sale.",
+  "examples": [
+   {
+    "en": "I bought a special holiday bundle containing tea and two ceramic mugs.",
+    "target": "bundle",
+    "vi": "Tôi đã mua một gói quà dịp lễ đặc biệt gồm trà và hai chiếc cốc sứ."
+   },
+   {
+    "en": "The telecommunications provider offers a discounted bundle of internet and mobile services.",
+    "target": "bundle",
+    "vi": "Nhà cung cấp viễn thông đưa ra gói dịch vụ gộp internet và di động được giảm giá."
+   }
+  ],
+  "id": "bsl-bundle",
+  "image_query": "wrapped gift package boxes ribbon",
+  "ipa": "/ˈbʌndəl/",
+  "meaning_vi": "gói hàng gộp, bó",
+  "meaning_vi_extra": "đóng gói gộp; bó lại",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "bundle",
+  "word_family": [
+   "bundle (v)",
+   "bundled (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "bond issuance",
+   "visa issuance",
+   "issuance date"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The official act of supplying, distributing, or making something available.",
+  "examples": [
+   {
+    "en": "Passport issuance usually takes ten business days after you apply.",
+    "target": "issuance",
+    "vi": "Việc cấp hộ chiếu thường mất mười ngày làm việc sau khi bạn nộp đơn."
+   },
+   {
+    "en": "The corporation announced a new bond issuance to fund factory upgrades.",
+    "target": "issuance",
+    "vi": "Tập đoàn đã công bố đợt phát hành trái phiếu mới để tài trợ cho việc nâng cấp nhà máy."
+   }
+  ],
+  "id": "bsl-issuance",
+  "image_query": "official certificate stamped on desk",
+  "ipa": "/ˈɪʃuəns/",
+  "meaning_vi": "việc phát hành",
+  "meaning_vi_extra": "sự cấp phát",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "issuance",
+  "word_family": [
+   "issue (v)",
+   "issue (n)",
+   "issuer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "venture capitalist",
+   "private capitalist",
+   "capitalist economy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A wealthy person who invests money in businesses for profit.",
+  "examples": [
+   {
+    "en": "Several private capitalists funded the construction of the new railway line.",
+    "target": "capitalists",
+    "vi": "Một số nhà tư bản tư nhân đã tài trợ cho việc xây dựng tuyến đường sắt mới."
+   },
+   {
+    "en": "A well-known venture capitalist joined the tech company's advisory board last month.",
+    "target": "capitalist",
+    "vi": "Một nhà đầu tư mạo hiểm nổi tiếng đã tham gia hội đồng cố vấn của công ty công nghệ vào tháng trước."
+   }
+  ],
+  "id": "bsl-capitalist",
+  "image_query": "business investor executive meeting room",
+  "ipa": "/ˈkæpɪtəlɪst/",
+  "meaning_vi": "nhà tư bản",
+  "meaning_vi_extra": "thuộc chủ nghĩa tư bản",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "capitalist",
+  "word_family": [
+   "capitalism (n)",
+   "capital (n)",
+   "capitalize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "capitalize on",
+   "capitalize a business",
+   "capitalize on demand"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To take advantage of an opportunity, or supply capital to a business.",
+  "examples": [
+   {
+    "en": "Please remember to capitalize the first letter of every company name.",
+    "target": "capitalize",
+    "vi": "Xin hãy nhớ viết hoa chữ cái đầu tiên của mỗi tên công ty."
+   },
+   {
+    "en": "Our marketing department plans to capitalize on rising summer demand for cold drinks.",
+    "target": "capitalize",
+    "vi": "Phòng tiếp thị của chúng tôi dự định tận dụng nhu cầu đồ uống lạnh tăng cao vào mùa hè."
+   }
+  ],
+  "id": "bsl-capitalize",
+  "image_query": "business team planning growth strategy",
+  "ipa": "/ˈkæpɪtəˌlaɪz/",
+  "meaning_vi": "tận dụng; vốn hóa",
+  "meaning_vi_extra": "viết hoa",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "capitalize",
+  "word_family": [
+   "capitalization (n)",
+   "capital (n)",
+   "capitalist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "contractual obligation",
+   "contractual agreement",
+   "contractual dispute"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Agreed to or required by a formal written legal contract.",
+  "examples": [
+   {
+    "en": "We have a contractual duty to deliver the furniture on Friday.",
+    "target": "contractual",
+    "vi": "Chúng tôi có nghĩa vụ theo hợp đồng là phải giao đồ nội thất vào thứ Sáu."
+   },
+   {
+    "en": "Failure to meet delivery deadlines constitutes a breach of our contractual agreement.",
+    "target": "contractual",
+    "vi": "Việc không đáp ứng thời hạn giao hàng cấu thành hành vi vi phạm thỏa thuận hợp đồng của chúng tôi."
+   }
+  ],
+  "id": "bsl-contractual",
+  "image_query": "signing legal contract document pen",
+  "ipa": "/kənˈtræktʃuəl/",
+  "meaning_vi": "thuộc về hợp đồng",
+  "meaning_vi_extra": "theo hợp đồng",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "contractual",
+  "word_family": [
+   "contract (n)",
+   "contract (v)",
+   "contractor (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "wage differential",
+   "price differential",
+   "interest rate differential"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A difference in amount, rate, or price between two similar things.",
+  "examples": [
+   {
+    "en": "There is a small price differential between the two laptop models.",
+    "target": "differential",
+    "vi": "Có một sự chênh lệch giá nhỏ giữa hai mẫu máy tính xách tay."
+   },
+   {
+    "en": "Human resources reviewed the wage differential between day-shift and night-shift technicians.",
+    "target": "differential",
+    "vi": "Bộ phận nhân sự đã xem xét mức chênh lệch tiền lương giữa kỹ thuật viên ca ngày và ca đêm."
+   }
+  ],
+  "id": "bsl-differential",
+  "image_query": "comparing two price tags store",
+  "ipa": "/ˌdɪfəˈrɛnʃəl/",
+  "meaning_vi": "sự chênh lệch",
+  "meaning_vi_extra": "khác biệt, phân biệt",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "differential",
+  "word_family": [
+   "differ (v)",
+   "difference (n)",
+   "different (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "amortization schedule",
+   "loan amortization",
+   "depreciation and amortization"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The gradual repayment of a loan or spreading of an asset's cost.",
+  "examples": [
+   {
+    "en": "The bank sent us a clear schedule for our loan amortization.",
+    "target": "amortization",
+    "vi": "Ngân hàng đã gửi cho chúng tôi một lịch trình rõ ràng về việc trả dần khoản vay."
+   },
+   {
+    "en": "Quarterly earnings improved after accounting adjustments for software patent amortization.",
+    "target": "amortization",
+    "vi": "Lợi nhuận hàng quý đã cải thiện sau các điều chỉnh kế toán cho việc khấu hao bằng sáng chế phần mềm."
+   }
+  ],
+  "id": "bsl-amortization",
+  "image_query": "financial calculator loan payment schedule",
+  "ipa": "/ˌæmərtəˈzeɪʃən/",
+  "meaning_vi": "khấu hao, trả dần nợ",
+  "meaning_vi_extra": "phân bổ chi phí",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "amortization",
+  "word_family": [
+   "amortize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "unfair competition",
+   "unfair advantage",
+   "unfair treatment"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Not treating people equally or not following the rules of justice.",
+  "examples": [
+   {
+    "en": "Many customers complained about the store's unfair refund policy yesterday.",
+    "target": "unfair",
+    "vi": "Nhiều khách hàng đã phàn nàn về chính sách hoàn tiền không công bằng của cửa hàng ngày hôm qua."
+   },
+   {
+    "en": "The trade commission fined the manufacturer for engaging in unfair pricing practices.",
+    "target": "unfair",
+    "vi": "Ủy ban thương mại đã phạt nhà sản xuất vì thực hiện các hành vi định giá không công bằng."
+   }
+  ],
+  "id": "bsl-unfair",
+  "image_query": "unbalanced scale justice office desk",
+  "ipa": "/ˌʌnˈfɛr/",
+  "meaning_vi": "không công bằng",
+  "meaning_vi_extra": "bất công; gian lận",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "unfair",
+  "word_family": [
+   "fair (adj)",
+   "unfairly (adv)",
+   "unfairness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "inter a body",
+   "inter in a cemetery"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To place a dead body in a grave or tomb.",
+  "examples": [
+   {
+    "en": "Family members gathered quietly to inter their grandfather in the city cemetery.",
+    "target": "inter",
+    "vi": "Các thành viên trong gia đình tụ họp lặng lẽ để mai táng ông nội tại nghĩa trang thành phố."
+   },
+   {
+    "en": "Historians discovered that ancient builders interred valuable pottery beneath the temple foundation.",
+    "target": "interred",
+    "vi": "Các nhà sử học phát hiện rằng những người thợ cổ đại đã chôn cất đồ gốm quý giá bên dưới nền ngôi đền."
+   }
+  ],
+  "id": "bsl-inter",
+  "image_query": "quiet green cemetery memorial stones",
+  "ipa": "/ɪnˈtɜr/",
+  "meaning_vi": "chôn cất, mai táng",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Everyday Life",
+  "word": "inter",
+  "word_family": [
+   "interment (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "induce someone to",
+   "induce demand",
+   "induce spending"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To persuade someone to do something or cause something to happen.",
+  "examples": [
+   {
+    "en": "Free shipping offers often induce shoppers to buy more items online.",
+    "target": "induce",
+    "vi": "Ưu đãi miễn phí vận chuyển thường thúc đẩy người mua sắm đặt nhiều món hàng trực tuyến hơn."
+   },
+   {
+    "en": "Tax incentives were introduced to induce foreign manufacturers to build local factories.",
+    "target": "induce",
+    "vi": "Các ưu đãi thuế đã được đưa ra nhằm thu hút các nhà sản xuất nước ngoài xây dựng nhà máy tại địa phương."
+   }
+  ],
+  "id": "bsl-induce",
+  "image_query": "shopper holding bags smiling retail",
+  "ipa": "/ɪnˈdus/",
+  "meaning_vi": "gây ra; thuyết phục",
+  "meaning_vi_extra": "xui khiến; kích thích",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "induce",
+  "word_family": [
+   "inducement (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "elite group",
+   "elite team",
+   "business elite"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Belonging to the most skilled, successful, or powerful group.",
+  "examples": [
+   {
+    "en": "Only elite engineers were selected to join the advanced robotics team.",
+    "target": "elite",
+    "vi": "Chỉ những kỹ sư ưu tú mới được chọn tham gia nhóm chế tạo rô-bốt tiên tiến."
+   },
+   {
+    "en": "The executive retreat hosted elite industry leaders from twenty different countries.",
+    "target": "elite",
+    "vi": "Kỳ nghỉ dưỡng điều hành đã đón tiếp các nhà lãnh đạo ngành tinh hoa từ hai mươi quốc gia khác nhau."
+   }
+  ],
+  "id": "bsl-elite",
+  "image_query": "executive conference meeting luxury hotel",
+  "ipa": "/ɪˈlit/",
+  "meaning_vi": "ưu tú, tinh hoa",
+  "meaning_vi_extra": "giới thượng lưu (n)",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "elite",
+  "word_family": [
+   "elitism (n)",
+   "elitist (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "nationalist movement",
+   "nationalist sentiment",
+   "nationalist policy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Strongly supporting the interests and independence of one's own nation.",
+  "examples": [
+   {
+    "en": "The local newspaper published an article about rising nationalist sentiment abroad.",
+    "target": "nationalist",
+    "vi": "Tờ báo địa phương đã đăng một bài viết về tinh thần dân tộc gia tăng ở nước ngoài."
+   },
+   {
+    "en": "Strong nationalist trade policies can make cross-border importing more expensive for retailers.",
+    "target": "nationalist",
+    "vi": "Các chính sách thương mại theo chủ nghĩa dân tộc mạnh mẽ có thể khiến việc nhập khẩu xuyên biên giới đắt đỏ hơn đối với nhà bán lẻ."
+   }
+  ],
+  "id": "bsl-nationalist",
+  "image_query": "country flags waving outside building",
+  "ipa": "/ˈnæʃənəlɪst/",
+  "meaning_vi": "theo chủ nghĩa dân tộc",
+  "meaning_vi_extra": "người theo chủ nghĩa dân tộc",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "nationalist",
+  "word_family": [
+   "nation (n)",
+   "nationalism (n)",
+   "national (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "occur simultaneously",
+   "operate simultaneously",
+   "launch simultaneously"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "At the exact same time as another event or action.",
+  "examples": [
+   {
+    "en": "Two receptionists can answer incoming phone calls simultaneously at the front desk.",
+    "target": "simultaneously",
+    "vi": "Hai lễ tân có thể trả lời các cuộc gọi đến cùng lúc tại quầy tiếp tân."
+   },
+   {
+    "en": "The software update will roll out simultaneously across all regional branch servers.",
+    "target": "simultaneously",
+    "vi": "Bản cập nhật phần mềm sẽ được triển khai đồng thời trên tất cả các máy chủ chi nhánh khu vực."
+   }
+  ],
+  "id": "bsl-simultaneously",
+  "image_query": "two office workers on phone",
+  "ipa": "/ˌsaɪməlˈteɪniəsli/",
+  "meaning_vi": "đồng thời, cùng lúc",
+  "meaning_vi_extra": "",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "simultaneously",
+  "word_family": [
+   "simultaneous (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "broadly speaking",
+   "broadly agree",
+   "broadly similar"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a general way without going into small details, or widely.",
+  "examples": [
+   {
+    "en": "The team broadly agreed with the new flexible work schedule.",
+    "target": "broadly",
+    "vi": "Nhóm nhìn chung đã đồng ý với lịch làm việc linh hoạt mới."
+   },
+   {
+    "en": "Broadly speaking, consumer spending tends to rise significantly during the fourth quarter.",
+    "target": "Broadly",
+    "vi": "Nói chung, chi tiêu của người tiêu dùng có xu hướng tăng đáng kể trong quý bốn."
+   }
+  ],
+  "id": "bsl-broadly",
+  "image_query": "business team nodding in meeting",
+  "ipa": "/ˈbrɔdli/",
+  "meaning_vi": "nói chung, rộng rãi",
+  "meaning_vi_extra": "một cách tổng quát",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "broadly",
+  "word_family": [
+   "broad (adj)",
+   "broaden (v)",
+   "breadth (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "demographic data",
+   "demographic shift",
+   "target demographic"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the statistical study of human populations and customer groups.",
+  "examples": [
+   {
+    "en": "Our new ad campaign targets a younger demographic in major cities.",
+    "target": "demographic",
+    "vi": "Chiến dịch quảng cáo mới của chúng tôi nhắm đến nhóm nhân khẩu trẻ hơn tại các thành phố lớn."
+   },
+   {
+    "en": "Marketing analysts studied recent demographic shifts before launching the retirement savings plan.",
+    "target": "demographic",
+    "vi": "Các nhà phân tích tiếp thị đã nghiên cứu những thay đổi nhân khẩu học gần đây trước khi ra mắt gói tiết kiệm hưu trí."
+   }
+  ],
+  "id": "bsl-demographic",
+  "image_query": "diverse crowd walking city street",
+  "ipa": "/ˌdɛməˈɡræfɪk/",
+  "meaning_vi": "thuộc nhân khẩu học",
+  "meaning_vi_extra": "nhóm khách hàng mục tiêu",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "demographic",
+  "word_family": [
+   "demographics (n)",
+   "demography (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "media conglomerate",
+   "industrial conglomerate",
+   "multinational conglomerate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A large corporation formed by combining several different businesses together.",
+  "examples": [
+   {
+    "en": "She works for a major media conglomerate based in New York.",
+    "target": "conglomerate",
+    "vi": "Cô ấy làm việc cho một tập đoàn truyền thông lớn có trụ sở tại New York."
+   },
+   {
+    "en": "The industrial conglomerate acquired two logistics companies to strengthen its supply chain.",
+    "target": "conglomerate",
+    "vi": "Tập đoàn công nghiệp đa ngành này đã mua lại hai công ty hậu cần để củng cố chuỗi cung ứng."
+   }
+  ],
+  "id": "bsl-conglomerate",
+  "image_query": "modern glass skyscrapers corporate district",
+  "ipa": "/kənˈɡlɑmərət/",
+  "meaning_vi": "tập đoàn đa ngành",
+  "meaning_vi_extra": "khối kết tụ",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "conglomerate",
+  "word_family": [
+   "conglomeration (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "sustainable growth",
+   "sustainable development",
+   "sustainable packaging"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Able to continue over time without harming the environment or resources.",
+  "examples": [
+   {
+    "en": "The cafe switched to sustainable paper cups to reduce plastic waste.",
+    "target": "sustainable",
+    "vi": "Quán cà phê đã chuyển sang dùng cốc giấy bền vững để giảm rác thải nhựa."
+   },
+   {
+    "en": "Our board is committed to achieving sustainable revenue growth over the next decade.",
+    "target": "sustainable",
+    "vi": "Hội đồng quản trị của chúng tôi cam kết đạt được tăng trưởng doanh thu bền vững trong thập kỷ tới."
+   }
+  ],
+  "id": "bsl-sustainable",
+  "image_query": "solar panels wind turbines green field",
+  "ipa": "/səˈsteɪnəbəl/",
+  "meaning_vi": "bền vững",
+  "meaning_vi_extra": "duy trì được lâu dài",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "sustainable",
+  "word_family": [
+   "sustain (v)",
+   "sustainability (n)",
+   "sustainably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "build credibility",
+   "lose credibility",
+   "brand credibility"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The quality of being trusted and believed in by others.",
+  "examples": [
+   {
+    "en": "Verified customer reviews help build credibility for a new online store.",
+    "target": "credibility",
+    "vi": "Các đánh giá khách hàng đã xác thực giúp xây dựng uy tín cho một cửa hàng trực tuyến mới."
+   },
+   {
+    "en": "Frequent product recalls seriously damaged the automaker's credibility among safety regulators.",
+    "target": "credibility",
+    "vi": "Việc thu hồi sản phẩm thường xuyên đã làm tổn hại nghiêm trọng uy tín của hãng xe đối với các cơ quan quản lý an toàn."
+   }
+  ],
+  "id": "bsl-credibility",
+  "image_query": "two business people shaking hands office",
+  "ipa": "/ˌkrɛdəˈbɪləti/",
+  "meaning_vi": "độ tin cậy, uy tín",
+  "meaning_vi_extra": "tính xác thực",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "credibility",
+  "word_family": [
+   "credible (adj)",
+   "credibly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "computer simulation",
+   "flight simulation",
+   "run a simulation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A model or realistic imitation of a real situation for testing or training.",
+  "examples": [
+   {
+    "en": "New pilots practice emergency landings inside a realistic flight simulation room.",
+    "target": "simulation",
+    "vi": "Các phi công mới luyện tập hạ cánh khẩn cấp bên trong phòng mô phỏng bay thực tế."
+   },
+   {
+    "en": "Engineers ran a computer simulation to test how the bridge handles strong winds.",
+    "target": "simulation",
+    "vi": "Các kỹ sư đã chạy một mô phỏng máy tính để kiểm tra cách cây cầu chịu đựng gió mạnh."
+   }
+  ],
+  "id": "bsl-simulation",
+  "image_query": "engineer viewing 3d model computer screen",
+  "ipa": "/ˌsɪmjəˈleɪʃən/",
+  "meaning_vi": "sự mô phỏng",
+  "meaning_vi_extra": "bài tập giả lập",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "simulation",
+  "word_family": [
+   "simulate (v)",
+   "simulated (adj)",
+   "simulator (n)"
+  ]
+ }
+]

@@ -54,6 +54,7 @@ export default function Library() {
             <option value="B4">B4 — TOEIC cốt lõi</option>
             <option value="B5">B5 — TOEIC trung cấp</option>
             <option value="B6">B6 — TOEIC nâng cao</option>
+            <option value="B7">B7 — TOEIC 800+ Kinh doanh</option>
           </select>
           <select className="input" value={topic} onChange={(e) => setTopic(e.target.value)}>
             <option value="ALL">Tất cả chủ đề</option>

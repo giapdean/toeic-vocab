@@ -1,0 +1,398 @@
+[
+ {
+  "collocations": [
+   "policy reversal",
+   "dramatic reversal",
+   "reversal of fortune"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a change of a decision, trend, or situation to the opposite direction",
+  "examples": [
+   {
+    "en": "The unexpected reversal in weather forced us to cancel the outdoor event.",
+    "target": "reversal",
+    "vi": "Sự thay đổi thời tiết bất ngờ buộc chúng tôi phải hủy sự kiện ngoài trời."
+   },
+   {
+    "en": "The board announced a policy reversal regarding remote work starting next quarter.",
+    "target": "reversal",
+    "vi": "Ban giám đốc đã thông báo đảo ngược chính sách về làm việc từ xa bắt đầu từ quý tới."
+   }
+  ],
+  "id": "bsl-reversal",
+  "image_query": "u turn road sign arrow",
+  "ipa": "/rɪˈvɜːrsəl/",
+  "meaning_vi": "sự đảo ngược",
+  "meaning_vi_extra": "sự hủy bỏ quyết định; sự đổi chiều",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "reversal",
+  "word_family": [
+   "reverse (v)",
+   "reverse (adj)",
+   "reversible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "high tide",
+   "low tide",
+   "turn the tide"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "the regular rise and fall of sea levels, or a general trend",
+  "examples": [
+   {
+    "en": "Tourists should check the tide schedule before walking along the rocky beach.",
+    "target": "tide",
+    "vi": "Du khách nên kiểm tra lịch thủy triều trước khi đi bộ dọc bãi biển đá."
+   },
+   {
+    "en": "New marketing strategies helped turn the tide for our struggling retail division.",
+    "target": "tide",
+    "vi": "Các chiến lược tiếp thị mới đã giúp xoay chuyển tình thế cho bộ phận bán lẻ đang gặp khó khăn của chúng tôi."
+   }
+  ],
+  "id": "bsl-tide",
+  "image_query": "ocean waves beach shoreline",
+  "ipa": "/taɪd/",
+  "meaning_vi": "thủy triều",
+  "meaning_vi_extra": "xu hướng; làn sóng",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "tide",
+  "word_family": [
+   "tidal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "time saver",
+   "money saver",
+   "screen saver"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person who saves money, or something that saves time or energy",
+  "examples": [
+   {
+    "en": "Using a reusable bottle is a great money saver for daily commuters.",
+    "target": "saver",
+    "vi": "Sử dụng chai tái sử dụng là một cách tiết kiệm tiền tuyệt vời cho người đi làm hằng ngày."
+   },
+   {
+    "en": "The bank offers higher interest rates to attract long-term savers this year.",
+    "target": "savers",
+    "vi": "Ngân hàng đưa ra mức lãi suất cao hơn để thu hút những người gửi tiết kiệm dài hạn trong năm nay."
+   }
+  ],
+  "id": "bsl-saver",
+  "image_query": "person putting coins piggy bank",
+  "ipa": "/ˈseɪvər/",
+  "meaning_vi": "người tiết kiệm",
+  "meaning_vi_extra": "công cụ tiết kiệm",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "saver",
+  "word_family": [
+   "save (v)",
+   "savings (n)",
+   "saving (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "tick a box",
+   "tick off items",
+   "tick away"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to mark an item with a check mark or make a clicking sound",
+  "examples": [
+   {
+    "en": "Please tick the boxes next to the services you want to order.",
+    "target": "tick",
+    "vi": "Vui lòng đánh dấu chọn vào các ô bên cạnh những dịch vụ bạn muốn đặt."
+   },
+   {
+    "en": "The project manager ticked off each completed task on the schedule.",
+    "target": "ticked",
+    "vi": "Quản lý dự án đã đánh dấu hoàn thành từng nhiệm vụ trên lịch trình."
+   }
+  ],
+  "id": "bsl-tick",
+  "image_query": "person checking boxes paper checklist",
+  "ipa": "/tɪk/",
+  "meaning_vi": "đánh dấu chọn",
+  "meaning_vi_extra": "kêu tích tắc; dấu kiểm",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "tick",
+  "word_family": [
+   "tick (n)",
+   "ticking (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "intensify efforts",
+   "intensify competition",
+   "intensify significantly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to become stronger or more extreme, or to make something stronger",
+  "examples": [
+   {
+    "en": "Heavy rains are expected to intensify across the coastal region tonight.",
+    "target": "intensify",
+    "vi": "Mưa lớn được dự báo sẽ tăng cường trên khắp vùng ven biển tối nay."
+   },
+   {
+    "en": "The company plans to intensify its marketing efforts before the holiday season.",
+    "target": "intensify",
+    "vi": "Công ty dự định đẩy mạnh các nỗ lực tiếp thị trước mùa lễ hội."
+   }
+  ],
+  "id": "bsl-intensify",
+  "image_query": "business team brainstorming meeting whiteboard",
+  "ipa": "/ɪnˈtensɪfaɪ/",
+  "meaning_vi": "tăng cường",
+  "meaning_vi_extra": "làm dữ dội hơn; đẩy mạnh",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "intensify",
+  "word_family": [
+   "intense (adj)",
+   "intensity (n)",
+   "intensification (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "initial reluctance",
+   "show reluctance",
+   "with reluctance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "an unwillingness or hesitation to do something",
+  "examples": [
+   {
+    "en": "She agreed to speak at the conference despite her initial reluctance.",
+    "target": "reluctance",
+    "vi": "Cô ấy đồng ý phát biểu tại hội nghị bất chấp sự ngần ngại ban đầu."
+   },
+   {
+    "en": "Some employees showed reluctance to adopt the new accounting software.",
+    "target": "reluctance",
+    "vi": "Một số nhân viên tỏ ra miễn cưỡng khi áp dụng phần mềm kế toán mới."
+   }
+  ],
+  "id": "bsl-reluctance",
+  "image_query": "hesitant office worker looking laptop",
+  "ipa": "/rɪˈlʌktəns/",
+  "meaning_vi": "sự miễn cưỡng",
+  "meaning_vi_extra": "sự ngần ngại; sự do dự",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "reluctance",
+  "word_family": [
+   "reluctant (adj)",
+   "reluctantly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "aviation industry",
+   "commercial aviation",
+   "aviation safety"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the design, production, and operation of aircraft",
+  "examples": [
+   {
+    "en": "He has worked in the aviation industry for over fifteen years.",
+    "target": "aviation",
+    "vi": "Ông ấy đã làm việc trong ngành hàng không hơn mười lăm năm."
+   },
+   {
+    "en": "New safety regulations will affect all commercial aviation companies starting next month.",
+    "target": "aviation",
+    "vi": "Các quy định an toàn mới sẽ ảnh hưởng đến tất cả các công ty hàng không thương mại từ tháng tới."
+   }
+  ],
+  "id": "bsl-aviation",
+  "image_query": "commercial airplane flying airport runway",
+  "ipa": "/ˌeɪviˈeɪʃən/",
+  "meaning_vi": "ngành hàng không",
+  "meaning_vi_extra": "hàng không",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "aviation",
+  "word_family": [
+   "aviator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "defy expectations",
+   "defy regulations",
+   "defy logic"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to refuse to obey a rule, or to resist something strongly",
+  "examples": [
+   {
+    "en": "The hiker decided to defy the warning signs and climb the trail.",
+    "target": "defy",
+    "vi": "Người đi bộ đường dài quyết định bất chấp biển cảnh báo và leo lên đường mòn."
+   },
+   {
+    "en": "Our quarterly sales defied expectations by growing twenty percent despite the slowdown.",
+    "target": "defied",
+    "vi": "Doanh số hằng quý của chúng tôi đã vượt ngoài kỳ vọng khi tăng hai mươi phần trăm bất chấp suy thoái."
+   }
+  ],
+  "id": "bsl-defy",
+  "image_query": "person walking past warning sign",
+  "ipa": "/dɪˈfaɪ/",
+  "meaning_vi": "bất chấp",
+  "meaning_vi_extra": "chống lại; thách thức",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "defy",
+  "word_family": [
+   "defiance (n)",
+   "defiant (adj)",
+   "defiantly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "confer with",
+   "confer a degree",
+   "confer privately"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to discuss something with others to make a decision, or grant an honor",
+  "examples": [
+   {
+    "en": "Please wait while the manager confers with her assistant about the schedule.",
+    "target": "confers",
+    "vi": "Vui lòng đợi trong khi người quản lý hội ý với trợ lý về lịch trình."
+   },
+   {
+    "en": "The legal team will confer with external advisors before signing the merger contract.",
+    "target": "confer",
+    "vi": "Đội ngũ pháp lý sẽ bàn bạc với các cố vấn bên ngoài trước khi ký hợp đồng sáp nhập."
+   }
+  ],
+  "id": "bsl-confer",
+  "image_query": "two colleagues discussing meeting office",
+  "ipa": "/kənˈfɜːr/",
+  "meaning_vi": "hội ý",
+  "meaning_vi_extra": "bàn bạc; trao tặng",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "confer",
+  "word_family": [
+   "conference (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "surveillance camera",
+   "video surveillance",
+   "under surveillance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the careful watching of a person or place, especially by cameras or police",
+  "examples": [
+   {
+    "en": "The store installed new surveillance cameras near the main entrance.",
+    "target": "surveillance",
+    "vi": "Cửa hàng đã lắp đặt các camera giám sát mới gần lối vào chính."
+   },
+   {
+    "en": "Warehouse security relies on twenty-four-hour video surveillance to prevent theft.",
+    "target": "surveillance",
+    "vi": "An ninh nhà kho dựa vào hệ thống giám sát video hai mươi bốn giờ để ngăn ngừa trộm cắp."
+   }
+  ],
+  "id": "bsl-surveillance",
+  "image_query": "security surveillance camera building wall",
+  "ipa": "/sərˈveɪləns/",
+  "meaning_vi": "sự giám sát",
+  "meaning_vi_extra": "sự theo dõi",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "surveillance",
+  "word_family": [
+   "surveil (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "decimal point",
+   "decimal place",
+   "decimal system"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to a number system based on the number ten",
+  "examples": [
+   {
+    "en": "Please write the price accurately using a decimal point for the cents.",
+    "target": "decimal",
+    "vi": "Vui lòng viết giá chính xác bằng dấu thập phân cho phần xu."
+   },
+   {
+    "en": "All currency exchange rates in this report are rounded to two decimal places.",
+    "target": "decimal",
+    "vi": "Tất cả tỷ giá hối đoái trong báo cáo này được làm tròn đến hai chữ số thập phân."
+   }
+  ],
+  "id": "bsl-decimal",
+  "image_query": "calculator screen numbers finance desk",
+  "ipa": "/ˈdesɪməl/",
+  "meaning_vi": "thập phân",
+  "meaning_vi_extra": "số thập phân",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "decimal",
+  "word_family": [
+   "decimal (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "realizable goal",
+   "realizable target",
+   "net realizable value"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "able to be achieved, completed, or converted into cash",
+  "examples": [
+   {
+    "en": "Setting small weekly goals makes a big project feel more realizable.",
+    "target": "realizable",
+    "vi": "Đặt ra các mục tiêu nhỏ hằng tuần khiến một dự án lớn có cảm giác khả thi hơn."
+   },
+   {
+    "en": "The committee approved the expansion plan after confirming the sales targets were realizable.",
+    "target": "realizable",
+    "vi": "Ủy ban đã phê duyệt kế hoạch mở rộng sau khi xác nhận các mục tiêu doanh số có thể đạt được."
+   }
+  ],
+  "id": "bsl-realizable",
+  "image_query": "business team setting achievable targets",
+  "ipa": "/ˈriːəlaɪzəbəl/",
+  "meaning_vi": "có thể thực hiện",
+  "meaning_vi_extra": "có thể đạt được; có thể chuyển thành tiền",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "realizable",
+  "word_family": [
+   "realize (v)",
+   "realization (n)",
+   "realistic (adj)"
+  ]
+ }
+]

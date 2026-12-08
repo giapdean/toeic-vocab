@@ -1,0 +1,1309 @@
+[
+ {
+  "collocations": [
+   "financial regulator",
+   "market regulator",
+   "government regulator"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An official organization or person that makes rules and checks compliance.",
+  "examples": [
+   {
+    "en": "The financial regulator asked the bank to submit a clear report.",
+    "target": "regulator",
+    "vi": "Cơ quan quản lý tài chính đã yêu cầu ngân hàng nộp báo cáo rõ ràng."
+   },
+   {
+    "en": "Industry regulators imposed strict fines on companies violating data privacy laws.",
+    "target": "regulators",
+    "vi": "Các cơ quan quản lý ngành đã phạt nặng những công ty vi phạm luật bảo mật dữ liệu."
+   }
+  ],
+  "id": "bsl-regulator",
+  "image_query": "government building official inspection meeting",
+  "ipa": "/ˈrɛɡjəˌleɪtər/",
+  "meaning_vi": "cơ quan quản lý",
+  "meaning_vi_extra": "bộ điều chỉnh",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "regulator",
+  "word_family": [
+   "regulate (v)",
+   "regulation (n)",
+   "regulatory (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "at par",
+   "par value",
+   "on par with"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The face value of a stock or bond, or a normal standard level.",
+  "examples": [
+   {
+    "en": "Our quarterly sales performance was finally on par with last year.",
+    "target": "par",
+    "vi": "Doanh số quý của chúng tôi cuối cùng đã ngang bằng với năm ngoái."
+   },
+   {
+    "en": "The corporate bonds were issued at par and mature in five years.",
+    "target": "par",
+    "vi": "Trái phiếu doanh nghiệp được phát hành theo mệnh giá và đáo hạn sau năm năm."
+   }
+  ],
+  "id": "bsl-par",
+  "image_query": "balance scale equal weight finance",
+  "ipa": "/pɑːr/",
+  "meaning_vi": "mệnh giá",
+  "meaning_vi_extra": "mức ngang bằng; mức tiêu chuẩn",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "par",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "swap shifts",
+   "currency swap",
+   "interest rate swap"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To exchange one thing, role, or financial asset for another.",
+  "examples": [
+   {
+    "en": "Can we swap shifts this Friday so I can attend a seminar?",
+    "target": "swap",
+    "vi": "Chúng ta có thể đổi ca vào thứ Sáu này để tôi đi hội thảo không?"
+   },
+   {
+    "en": "The two banks agreed to swap fixed and floating interest rate payments.",
+    "target": "swap",
+    "vi": "Hai ngân hàng đã đồng ý hoán đổi các khoản thanh toán lãi suất cố định và thả nổi."
+   }
+  ],
+  "id": "bsl-swap",
+  "image_query": "two people exchanging documents office",
+  "ipa": "/swɑːp/",
+  "meaning_vi": "trao đổi, hoán đổi",
+  "meaning_vi_extra": "hợp đồng hoán đổi",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "swap",
+  "word_family": [
+   "swap (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "regression analysis",
+   "regression testing",
+   "linear regression"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A statistical method estimating relationships between variables, or a return to an earlier state.",
+  "examples": [
+   {
+    "en": "The analyst ran a simple regression to forecast monthly product sales.",
+    "target": "regression",
+    "vi": "Nhà phân tích đã chạy một phép hồi quy đơn giản để dự báo doanh số hàng tháng."
+   },
+   {
+    "en": "Our engineering team performs automated regression testing before every software release.",
+    "target": "regression",
+    "vi": "Đội ngũ kỹ thuật của chúng tôi thực hiện kiểm thử hồi quy tự động trước mỗi lần phát hành phần mềm."
+   }
+  ],
+  "id": "bsl-regression",
+  "image_query": "data chart trend line computer screen",
+  "ipa": "/rɪˈɡrɛʃən/",
+  "meaning_vi": "phép hồi quy",
+  "meaning_vi_extra": "sự thụt lùi",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "regression",
+  "word_family": [
+   "regress (v)",
+   "regressive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "amend the constitution",
+   "written constitution",
+   "corporate constitution"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The basic laws and principles governing a country or an organization.",
+  "examples": [
+   {
+    "en": "Every member of the association should read the official constitution carefully.",
+    "target": "constitution",
+    "vi": "Mỗi thành viên của hiệp hội nên đọc kỹ bản điều lệ chính thức."
+   },
+   {
+    "en": "The board voted to amend the company's constitution at the annual meeting.",
+    "target": "constitution",
+    "vi": "Hội đồng quản trị đã biểu quyết sửa đổi điều lệ công ty tại cuộc họp thường niên."
+   }
+  ],
+  "id": "bsl-constitution",
+  "image_query": "official legal document gavel desk",
+  "ipa": "/ˌkɑːnstəˈtuːʃən/",
+  "meaning_vi": "hiến pháp, điều lệ",
+  "meaning_vi_extra": "cấu tạo; thể trạng",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "constitution",
+  "word_family": [
+   "constitutional (adj)",
+   "constitute (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "stock trader",
+   "currency trader",
+   "day trader"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person who buys and sells stocks, currencies, or goods for profit.",
+  "examples": [
+   {
+    "en": "The young trader watched the stock prices change on his screen.",
+    "target": "trader",
+    "vi": "Nhà giao dịch trẻ theo dõi giá cổ phiếu thay đổi trên màn hình của mình."
+   },
+   {
+    "en": "Experienced currency traders reacted quickly to the central bank's unexpected rate announcement.",
+    "target": "traders",
+    "vi": "Các nhà giao dịch tiền tệ giàu kinh nghiệm đã phản ứng nhanh với thông báo lãi suất bất ngờ của ngân hàng trung ương."
+   }
+  ],
+  "id": "bsl-trader",
+  "image_query": "financial trader multiple computer monitors",
+  "ipa": "/ˈtreɪdər/",
+  "meaning_vi": "nhà giao dịch",
+  "meaning_vi_extra": "thương nhân",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "trader",
+  "word_family": [
+   "trade (v)",
+   "trade (n)",
+   "trading (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "hold a monopoly",
+   "state monopoly",
+   "natural monopoly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Complete control of the supply of a product or service in a market.",
+  "examples": [
+   {
+    "en": "That utility company has a monopoly on electricity in this city.",
+    "target": "monopoly",
+    "vi": "Công ty điện lực đó nắm độc quyền cung cấp điện tại thành phố này."
+   },
+   {
+    "en": "Government antitrust laws are designed to prevent any single firm from forming a monopoly.",
+    "target": "monopoly",
+    "vi": "Luật chống độc quyền của chính phủ được thiết kế để ngăn một doanh nghiệp đơn lẻ tạo ra thế độc quyền."
+   }
+  ],
+  "id": "bsl-monopoly",
+  "image_query": "chess king standing alone board",
+  "ipa": "/məˈnɑːpəli/",
+  "meaning_vi": "sự độc quyền",
+  "meaning_vi_extra": "công ty độc quyền",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "monopoly",
+  "word_family": [
+   "monopolize (v)",
+   "monopolistic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "strong correlation",
+   "positive correlation",
+   "correlation between"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A connection or relationship between two or more things that change together.",
+  "examples": [
+   {
+    "en": "There is a clear correlation between good training and higher worker safety.",
+    "target": "correlation",
+    "vi": "Có một mối tương quan rõ ràng giữa việc đào tạo tốt và sự an toàn cao hơn cho công nhân."
+   },
+   {
+    "en": "Market researchers found a strong positive correlation between online ads and retail sales.",
+    "target": "correlation",
+    "vi": "Các nhà nghiên cứu thị trường nhận thấy mối tương quan thuận mạnh mẽ giữa quảng cáo trực tuyến và doanh số bán lẻ."
+   }
+  ],
+  "id": "bsl-correlation",
+  "image_query": "business analysts comparing data charts",
+  "ipa": "/ˌkɔːrəˈleɪʃən/",
+  "meaning_vi": "mối tương quan",
+  "meaning_vi_extra": "sự liên quan lẫn nhau",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "correlation",
+  "word_family": [
+   "correlate (v)",
+   "correlated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "stockmarket crash",
+   "stockmarket index",
+   "invest in the stockmarket"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The system or place where shares of public companies are bought and sold.",
+  "examples": [
+   {
+    "en": "Many employees invest part of their savings in the stockmarket each month.",
+    "target": "stockmarket",
+    "vi": "Nhiều nhân viên đầu tư một phần tiền tiết kiệm của họ vào thị trường chứng khoán mỗi tháng."
+   },
+   {
+    "en": "The global stockmarket rose sharply after the technology sector reported strong quarterly earnings.",
+    "target": "stockmarket",
+    "vi": "Thị trường chứng khoán toàn cầu tăng mạnh sau khi lĩnh vực công nghệ công bố lợi nhuận quý khả quan."
+   }
+  ],
+  "id": "bsl-stockmarket",
+  "image_query": "stock exchange trading floor screens",
+  "ipa": "/ˈstɑːkˌmɑːrkɪt/",
+  "meaning_vi": "thị trường chứng khoán",
+  "meaning_vi_extra": "sàn giao dịch cổ phiếu",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "stockmarket",
+  "word_family": [
+   "stock (n)",
+   "market (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "ex works",
+   "ex dividend",
+   "ex factory"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Without or excluding something specified, often used in shipping and stock trading.",
+  "examples": [
+   {
+    "en": "The supplier quoted a price ex factory, so we pay for shipping.",
+    "target": "ex",
+    "vi": "Nhà cung cấp báo giá giao tại xưởng, vì vậy chúng tôi tự trả phí vận chuyển."
+   },
+   {
+    "en": "Company shares will trade ex dividend starting on the first Monday of next month.",
+    "target": "ex",
+    "vi": "Cổ phiếu công ty sẽ giao dịch không hưởng cổ tức kể từ thứ Hai đầu tiên của tháng tới."
+   }
+  ],
+  "id": "bsl-ex",
+  "image_query": "shipping containers warehouse loading dock",
+  "ipa": "/ɛks/",
+  "meaning_vi": "không bao gồm",
+  "meaning_vi_extra": "giao tại (kho, xưởng); cựu, nguyên",
+  "pos": "preposition",
+  "topic": "Finance & Banking",
+  "word": "ex",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "breach of contract",
+   "data breach",
+   "security breach"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An act of breaking a law, rule, agreement, or security system.",
+  "examples": [
+   {
+    "en": "Sharing customer passwords outside the office is a serious breach of policy.",
+    "target": "breach",
+    "vi": "Việc chia sẻ mật khẩu khách hàng ra ngoài văn phòng là hành vi vi phạm nghiêm trọng chính sách."
+   },
+   {
+    "en": "The vendor was sued for breach of contract after missing three delivery deadlines.",
+    "target": "breach",
+    "vi": "Nhà cung cấp đã bị kiện vì vi phạm hợp đồng sau khi trễ ba hạn giao hàng."
+   }
+  ],
+  "id": "bsl-breach",
+  "image_query": "broken padlock laptop data security",
+  "ipa": "/briːtʃ/",
+  "meaning_vi": "sự vi phạm",
+  "meaning_vi_extra": "lỗ hổng bảo mật; vi phạm",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "breach",
+  "word_family": [
+   "breach (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "government subsidy",
+   "agricultural subsidy",
+   "receive a subsidy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Money paid by a government to help an industry or keep prices low.",
+  "examples": [
+   {
+    "en": "Local farmers received a government subsidy to buy modern irrigation equipment.",
+    "target": "subsidy",
+    "vi": "Nông dân địa phương đã nhận được tiền trợ cấp của chính phủ để mua thiết bị tưới tiêu hiện đại."
+   },
+   {
+    "en": "The energy ministry announced new subsidies to encourage companies to install solar panels.",
+    "target": "subsidies",
+    "vi": "Bộ Năng lượng đã công bố các khoản trợ cấp mới nhằm khuyến khích doanh nghiệp lắp đặt pin mặt trời."
+   }
+  ],
+  "id": "bsl-subsidy",
+  "image_query": "solar panels farm government support",
+  "ipa": "/ˈsʌbsədi/",
+  "meaning_vi": "tiền trợ cấp",
+  "meaning_vi_extra": "khoản trợ giá",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "subsidy",
+  "word_family": [
+   "subsidize (v)",
+   "subsidized (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "fight corruption",
+   "anti-corruption policy",
+   "bribery and corruption"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Dishonest or illegal behavior by people in power, especially taking bribes.",
+  "examples": [
+   {
+    "en": "The new compliance program aims to prevent bribery and corruption at work.",
+    "target": "corruption",
+    "vi": "Chương trình tuân thủ mới nhằm ngăn chặn hối lộ và tham nhũng tại nơi làm việc."
+   },
+   {
+    "en": "Independent auditors were hired to investigate allegations of corruption within the procurement department.",
+    "target": "corruption",
+    "vi": "Các kiểm toán viên độc lập đã được thuê để điều tra cáo buộc tham nhũng trong phòng thu mua."
+   }
+  ],
+  "id": "bsl-corruption",
+  "image_query": "envelope cash under office table",
+  "ipa": "/kəˈrʌpʃən/",
+  "meaning_vi": "sự tham nhũng",
+  "meaning_vi_extra": "sự hư hỏng dữ liệu",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "corruption",
+  "word_family": [
+   "corrupt (adj)",
+   "corrupt (v)",
+   "corruptly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "card issuer",
+   "bond issuer",
+   "credit issuer"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A company, bank, or government that officially creates and offers cards or securities.",
+  "examples": [
+   {
+    "en": "Please call your credit card issuer immediately if your card is lost.",
+    "target": "issuer",
+    "vi": "Vui lòng gọi ngay cho tổ chức phát hành thẻ tín dụng nếu bạn làm mất thẻ."
+   },
+   {
+    "en": "The bond issuer must publish audited financial statements before raising new capital.",
+    "target": "issuer",
+    "vi": "Tổ chức phát hành trái phiếu phải công bố báo cáo tài chính đã kiểm toán trước khi huy động vốn mới."
+   }
+  ],
+  "id": "bsl-issuer",
+  "image_query": "credit card bank finance desk",
+  "ipa": "/ˈɪʃuːər/",
+  "meaning_vi": "tổ chức phát hành",
+  "meaning_vi_extra": "bên cấp phát",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "issuer",
+  "word_family": [
+   "issue (v)",
+   "issue (n)",
+   "issuance (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "eligible borrower",
+   "commercial borrower",
+   "borrower credit score"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person or organization that takes money from a bank and repays it later.",
+  "examples": [
+   {
+    "en": "Each borrower must sign the loan agreement before receiving the funds.",
+    "target": "borrower",
+    "vi": "Mỗi người đi vay phải ký hợp đồng vay trước khi nhận tiền."
+   },
+   {
+    "en": "Low interest rates allow commercial borrowers to refinance their business loans easily.",
+    "target": "borrowers",
+    "vi": "Lãi suất thấp cho phép các bên vay thương mại tái cấp vốn cho khoản vay kinh doanh một cách dễ dàng."
+   }
+  ],
+  "id": "bsl-borrower",
+  "image_query": "person signing bank loan contract",
+  "ipa": "/ˈbɑːroʊər/",
+  "meaning_vi": "người đi vay",
+  "meaning_vi_extra": "bên vay",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "borrower",
+  "word_family": [
+   "borrow (v)",
+   "borrowing (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "health insurer",
+   "auto insurer",
+   "major insurer"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A company or person that provides insurance coverage against loss or damage.",
+  "examples": [
+   {
+    "en": "Contact your health insurer to confirm whether this clinic is covered.",
+    "target": "insurer",
+    "vi": "Hãy liên hệ với công ty bảo hiểm y tế của bạn để xác nhận phòng khám này có được chi trả không."
+   },
+   {
+    "en": "Major insurers raised property premiums after severe storms damaged several coastal warehouses.",
+    "target": "insurers",
+    "vi": "Các công ty bảo hiểm lớn đã tăng phí bảo hiểm tài sản sau khi bão lớn làm hư hại nhiều nhà kho ven biển."
+   }
+  ],
+  "id": "bsl-insurer",
+  "image_query": "umbrella protecting miniature house desk",
+  "ipa": "/ɪnˈʃʊrər/",
+  "meaning_vi": "công ty bảo hiểm",
+  "meaning_vi_extra": "bên bảo hiểm",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "insurer",
+  "word_family": [
+   "insure (v)",
+   "insurance (n)",
+   "insured (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "improve profitability",
+   "long-term profitability",
+   "profitability ratio"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The ability of a business or activity to earn a financial profit.",
+  "examples": [
+   {
+    "en": "Cutting waste in production helped improve the factory's overall profitability.",
+    "target": "profitability",
+    "vi": "Việc cắt giảm lãng phí trong sản xuất đã giúp cải thiện khả năng sinh lời chung của nhà máy."
+   },
+   {
+    "en": "The board reviewed each product line's profitability before approving the annual budget.",
+    "target": "profitability",
+    "vi": "Hội đồng quản trị đã xem xét khả năng sinh lời của từng dòng sản phẩm trước khi phê duyệt ngân sách năm."
+   }
+  ],
+  "id": "bsl-profitability",
+  "image_query": "upward financial growth chart desk",
+  "ipa": "/ˌprɑːfɪtəˈbɪləti/",
+  "meaning_vi": "khả năng sinh lời",
+  "meaning_vi_extra": "tính sinh lợi",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "profitability",
+  "word_family": [
+   "profit (n)",
+   "profitable (adj)",
+   "profitably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "worst-case scenario",
+   "best-case scenario",
+   "likely scenario"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A description of possible events or situations that could happen in the future.",
+  "examples": [
+   {
+    "en": "In the worst-case scenario, the flight delay will last three hours.",
+    "target": "scenario",
+    "vi": "Trong kịch bản xấu nhất, chuyến bay sẽ bị hoãn ba tiếng."
+   },
+   {
+    "en": "Our finance team prepared three budget scenarios based on different sales forecasts.",
+    "target": "scenarios",
+    "vi": "Đội ngũ tài chính của chúng tôi đã chuẩn bị ba kịch bản ngân sách dựa trên các dự báo doanh số khác nhau."
+   }
+  ],
+  "id": "bsl-scenario",
+  "image_query": "business team brainstorming whiteboard plans",
+  "ipa": "/səˈnɛrioʊ/",
+  "meaning_vi": "kịch bản, viễn cảnh",
+  "meaning_vi_extra": "tình huống giả định",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "scenario",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "counter-terrorism",
+   "acts of terrorism",
+   "prevent terrorism"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The unlawful use of violence or threats to create fear for political goals.",
+  "examples": [
+   {
+    "en": "Airport security checks were tightened to protect travelers against potential terrorism.",
+    "target": "terrorism",
+    "vi": "Việc kiểm tra an ninh sân bay được thắt chặt để bảo vệ hành khách trước nguy cơ khủng bố."
+   },
+   {
+    "en": "International banks follow strict regulations designed to stop funding linked to terrorism.",
+    "target": "terrorism",
+    "vi": "Các ngân hàng quốc tế tuân thủ quy định nghiêm ngặt nhằm ngăn chặn nguồn tài trợ liên quan đến khủng bố."
+   }
+  ],
+  "id": "bsl-terrorism",
+  "image_query": "airport security scanner checkpoint",
+  "ipa": "/ˈtɛrərˌɪzəm/",
+  "meaning_vi": "chủ nghĩa khủng bố",
+  "meaning_vi_extra": "hành vi khủng bố",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "terrorism",
+  "word_family": [
+   "terrorist (n)",
+   "terrorize (v)",
+   "terror (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "regulatory approval",
+   "regulatory body",
+   "regulatory compliance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to official rules, laws, or authorities that control an activity.",
+  "examples": [
+   {
+    "en": "The new medicine still needs regulatory approval before hospitals can use it.",
+    "target": "regulatory",
+    "vi": "Loại thuốc mới vẫn cần sự phê duyệt theo quy định trước khi các bệnh viện có thể sử dụng."
+   },
+   {
+    "en": "Expanding into foreign markets requires careful planning to meet local regulatory standards.",
+    "target": "regulatory",
+    "vi": "Mở rộng sang thị trường nước ngoài đòi hỏi lập kế hoạch cẩn thận để đáp ứng các tiêu chuẩn quản lý địa phương."
+   }
+  ],
+  "id": "bsl-regulatory",
+  "image_query": "official stamp legal compliance document",
+  "ipa": "/ˈrɛɡjələˌtɔːri/",
+  "meaning_vi": "thuộc về quy định",
+  "meaning_vi_extra": "mang tính quản lý",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "regulatory",
+  "word_family": [
+   "regulate (v)",
+   "regulation (n)",
+   "regulator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "correlation coefficient",
+   "friction coefficient",
+   "risk coefficient"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A number or factor that measures a specific property or multiplies a variable.",
+  "examples": [
+   {
+    "en": "The engineer checked the friction coefficient of the new brake material.",
+    "target": "coefficient",
+    "vi": "Kỹ sư đã kiểm tra hệ số ma sát của vật liệu phanh mới."
+   },
+   {
+    "en": "Our quarterly report includes the correlation coefficient between ad spending and store visits.",
+    "target": "coefficient",
+    "vi": "Báo cáo quý của chúng tôi bao gồm hệ số tương quan giữa chi tiêu quảng cáo và lượt khách đến cửa hàng."
+   }
+  ],
+  "id": "bsl-coefficient",
+  "image_query": "spreadsheet formula data analysis screen",
+  "ipa": "/ˌkoʊəˈfɪʃənt/",
+  "meaning_vi": "hệ số",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "coefficient",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "optimal solution",
+   "optimal performance",
+   "optimal conditions"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Best or most effective possible under the given conditions.",
+  "examples": [
+   {
+    "en": "The delivery app chooses the optimal route to save fuel and time.",
+    "target": "optimal",
+    "vi": "Ứng dụng giao hàng chọn tuyến đường tối ưu để tiết kiệm nhiên liệu và thời gian."
+   },
+   {
+    "en": "Plant managers adjusted machine speeds to maintain optimal output throughout the shift.",
+    "target": "optimal",
+    "vi": "Các quản lý nhà máy đã điều chỉnh tốc độ máy để duy trì sản lượng tối ưu trong suốt ca làm việc."
+   }
+  ],
+  "id": "bsl-optimal",
+  "image_query": "target bullseye arrow business strategy",
+  "ipa": "/ˈɑːptəməl/",
+  "meaning_vi": "tối ưu",
+  "meaning_vi_extra": "tốt nhất có thể",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "optimal",
+  "word_family": [
+   "optimize (v)",
+   "optimization (n)",
+   "optimally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "nominal fee",
+   "nominal value",
+   "nominal interest rate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Existing in name only, or very small compared to the real value.",
+  "examples": [
+   {
+    "en": "Hotel guests can use the fitness center for a nominal daily fee.",
+    "target": "nominal",
+    "vi": "Khách lưu trú tại khách sạn có thể sử dụng phòng tập thể dục với mức phí tượng trưng hàng ngày."
+   },
+   {
+    "en": "Economists distinguish between nominal interest rates and real rates adjusted for inflation.",
+    "target": "nominal",
+    "vi": "Các nhà kinh tế phân biệt giữa lãi suất danh nghĩa và lãi suất thực đã điều chỉnh theo lạm phát."
+   }
+  ],
+  "id": "bsl-nominal",
+  "image_query": "small coins calculator finance desk",
+  "ipa": "/ˈnɑːmənəl/",
+  "meaning_vi": "danh nghĩa",
+  "meaning_vi_extra": "tượng trưng (rất nhỏ)",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "nominal",
+  "word_family": [
+   "nominally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "public infrastructure",
+   "IT infrastructure",
+   "invest in infrastructure"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Basic physical systems and facilities needed for a country or company to run.",
+  "examples": [
+   {
+    "en": "Good road infrastructure helps trucks deliver fresh goods much faster.",
+    "target": "infrastructure",
+    "vi": "Cơ sở hạ tầng đường bộ tốt giúp xe tải giao hàng tươi sống nhanh hơn nhiều."
+   },
+   {
+    "en": "The firm invested heavily in cloud infrastructure to support remote staff worldwide.",
+    "target": "infrastructure",
+    "vi": "Công ty đã đầu tư mạnh vào hạ tầng đám mây để hỗ trợ nhân viên làm việc từ xa trên toàn cầu."
+   }
+  ],
+  "id": "bsl-infrastructure",
+  "image_query": "highway bridge modern city transport",
+  "ipa": "/ˈɪnfrəˌstrʌktʃər/",
+  "meaning_vi": "cơ sở hạ tầng",
+  "meaning_vi_extra": "hạ tầng kỹ thuật",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "infrastructure",
+  "word_family": [
+   "infrastructural (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "disclose information",
+   "disclose financial results",
+   "fail to disclose"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make previously private or secret information known to the public.",
+  "examples": [
+   {
+    "en": "Employees must not disclose confidential client details to outside parties.",
+    "target": "disclose",
+    "vi": "Nhân viên không được tiết lộ thông tin bảo mật của khách hàng cho các bên bên ngoài."
+   },
+   {
+    "en": "Listed corporations are legally required to disclose major financial risks to shareholders.",
+    "target": "disclose",
+    "vi": "Các tập đoàn niêm yết bắt buộc theo luật phải công bố các rủi ro tài chính lớn cho cổ đông."
+   }
+  ],
+  "id": "bsl-disclose",
+  "image_query": "opening folder confidential business document",
+  "ipa": "/dɪsˈkloʊz/",
+  "meaning_vi": "tiết lộ, công bố",
+  "meaning_vi_extra": "công khai thông tin",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "disclose",
+  "word_family": [
+   "disclosure (n)",
+   "disclosed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "offset costs",
+   "offset losses",
+   "offset carbon emissions"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To reduce or balance the bad effect of something with an equal opposite effect.",
+  "examples": [
+   {
+    "en": "Strong weekend dining sales helped offset a slow Tuesday evening.",
+    "target": "offset",
+    "vi": "Doanh thu ăn uống tốt vào cuối tuần đã giúp bù đắp cho buổi tối thứ Ba vắng khách."
+   },
+   {
+    "en": "The company planted thousands of trees to offset carbon emissions from its fleet.",
+    "target": "offset",
+    "vi": "Công ty đã trồng hàng nghìn cây xanh để bù đắp lượng khí thải carbon từ đội xe của mình."
+   }
+  ],
+  "id": "bsl-offset",
+  "image_query": "balanced scale finance office desk",
+  "ipa": "/ˌɔːfˈsɛt/",
+  "meaning_vi": "bù đắp",
+  "meaning_vi_extra": "cân bằng lại",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "offset",
+  "word_family": [
+   "offset (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "conversion rate",
+   "currency conversion",
+   "data conversion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The process of changing something from one form, currency, or state into another.",
+  "examples": [
+   {
+    "en": "The airport kiosk offers quick currency conversion for international travelers.",
+    "target": "conversion",
+    "vi": "Quầy ở sân bay cung cấp dịch vụ chuyển đổi tiền tệ nhanh chóng cho du khách quốc tế."
+   },
+   {
+    "en": "Redesigning the checkout page significantly increased our website's sales conversion rate.",
+    "target": "conversion",
+    "vi": "Việc thiết kế lại trang thanh toán đã làm tăng đáng kể tỷ lệ chuyển đổi đơn hàng trên trang web của chúng tôi."
+   }
+  ],
+  "id": "bsl-conversion",
+  "image_query": "currency exchange counter airport terminal",
+  "ipa": "/kənˈvɜːrʒən/",
+  "meaning_vi": "sự chuyển đổi",
+  "meaning_vi_extra": "tỷ lệ chuyển đổi",
+  "pos": "noun",
+  "topic": "Marketing & Sales",
+  "word": "conversion",
+  "word_family": [
+   "convert (v)",
+   "convertible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "key stakeholder",
+   "stakeholder engagement",
+   "internal stakeholders"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person or group affected by or having an interest in a business.",
+  "examples": [
+   {
+    "en": "The project manager invited every key stakeholder to Friday's review meeting.",
+    "target": "stakeholder",
+    "vi": "Quản lý dự án đã mời mọi bên liên quan chủ chốt đến cuộc họp đánh giá vào thứ Sáu."
+   },
+   {
+    "en": "Transparent communication builds long-term trust among employees, customers, and other corporate stakeholders.",
+    "target": "stakeholders",
+    "vi": "Giao tiếp minh bạch xây dựng niềm tin lâu dài giữa nhân viên, khách hàng và các bên liên quan khác của doanh nghiệp."
+   }
+  ],
+  "id": "bsl-stakeholder",
+  "image_query": "diverse business people conference table",
+  "ipa": "/ˈsteɪkˌhoʊldər/",
+  "meaning_vi": "bên liên quan",
+  "meaning_vi_extra": "người có quyền lợi liên quan",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "stakeholder",
+  "word_family": [
+   "stake (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "corporate taxpayer",
+   "taxpayer money",
+   "individual taxpayer"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person or business that pays taxes to the government.",
+  "examples": [
+   {
+    "en": "Every taxpayer must file an annual income return before April fifteenth.",
+    "target": "taxpayer",
+    "vi": "Mỗi người nộp thuế phải nộp tờ khai thu nhập hàng năm trước ngày mười lăm tháng Tư."
+   },
+   {
+    "en": "The online portal helps corporate taxpayers calculate deductions and submit payments securely.",
+    "target": "taxpayers",
+    "vi": "Cổng thông tin trực tuyến giúp các doanh nghiệp nộp thuế tính toán khoản khấu trừ và thanh toán an toàn."
+   }
+  ],
+  "id": "bsl-taxpayer",
+  "image_query": "person filling tax form calculator",
+  "ipa": "/ˈtæksˌpeɪər/",
+  "meaning_vi": "người nộp thuế",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "taxpayer",
+  "word_family": [
+   "tax (n)",
+   "tax (v)",
+   "taxation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "strategic alliance",
+   "form an alliance",
+   "business alliance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A formal agreement between companies, groups, or countries to work together.",
+  "examples": [
+   {
+    "en": "Two regional airlines formed an alliance to offer more connecting flights.",
+    "target": "alliance",
+    "vi": "Hai hãng hàng không khu vực đã lập liên minh để cung cấp thêm nhiều chuyến bay nối chuyến."
+   },
+   {
+    "en": "Our strategic alliance with a European distributor opened access to twelve new markets.",
+    "target": "alliance",
+    "vi": "Liên minh chiến lược của chúng tôi với một nhà phân phối châu Âu đã mở đường tiếp cận mười hai thị trường mới."
+   }
+  ],
+  "id": "bsl-alliance",
+  "image_query": "business executives shaking hands office",
+  "ipa": "/əˈlaɪəns/",
+  "meaning_vi": "liên minh",
+  "meaning_vi_extra": "sự liên kết",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "alliance",
+  "word_family": [
+   "ally (n)",
+   "ally (v)",
+   "allied (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "overdue debtor",
+   "debtor nation",
+   "debtor and creditor"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person or company that owes money to another party.",
+  "examples": [
+   {
+    "en": "The accounting clerk sent a polite reminder to each overdue debtor.",
+    "target": "debtor",
+    "vi": "Nhân viên kế toán đã gửi thư nhắc nhở lịch sự cho từng bên nợ quá hạn."
+   },
+   {
+    "en": "Under the restructuring plan, the debtor agreed to repay creditors over three years.",
+    "target": "debtor",
+    "vi": "Theo kế hoạch tái cơ cấu, bên nợ đồng ý trả tiền cho các chủ nợ trong vòng ba năm."
+   }
+  ],
+  "id": "bsl-debtor",
+  "image_query": "overdue invoice stamp office desk",
+  "ipa": "/ˈdɛtər/",
+  "meaning_vi": "con nợ, bên nợ",
+  "meaning_vi_extra": "người mắc nợ",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "debtor",
+  "word_family": [
+   "debt (n)",
+   "indebted (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "held liable",
+   "liable for damages",
+   "legally liable"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Legally responsible for paying for damage, debt, or harm.",
+  "examples": [
+   {
+    "en": "The shipping company is liable for any packages damaged during transit.",
+    "target": "liable",
+    "vi": "Công ty vận chuyển chịu trách nhiệm pháp lý đối với bất kỳ kiện hàng nào bị hư hỏng khi vận chuyển."
+   },
+   {
+    "en": "Without proper insurance, business owners can be held personally liable for workplace injuries.",
+    "target": "liable",
+    "vi": "Nếu không có bảo hiểm phù hợp, chủ doanh nghiệp có thể phải chịu trách nhiệm cá nhân về tai nạn lao động."
+   }
+  ],
+  "id": "bsl-liable",
+  "image_query": "damaged delivery package warehouse inspection",
+  "ipa": "/ˈlaɪəbəl/",
+  "meaning_vi": "chịu trách nhiệm pháp lý",
+  "meaning_vi_extra": "có khả năng xảy ra",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "liable",
+  "word_family": [
+   "liability (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "set parameters",
+   "within parameters",
+   "search parameter"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A fixed limit, rule, or measurable value that controls how something works.",
+  "examples": [
+   {
+    "en": "Technicians set each machine parameter carefully before starting the print job.",
+    "target": "parameter",
+    "vi": "Các kỹ thuật viên cài đặt cẩn thận từng thông số máy trước khi bắt đầu in."
+   },
+   {
+    "en": "All marketing proposals must stay within the budget parameters approved by management.",
+    "target": "parameters",
+    "vi": "Tất cả đề xuất tiếp thị phải nằm trong giới hạn ngân sách đã được ban quản lý phê duyệt."
+   }
+  ],
+  "id": "bsl-parameter",
+  "image_query": "engineer adjusting control panel settings",
+  "ipa": "/pəˈræmɪtər/",
+  "meaning_vi": "tham số, thông số",
+  "meaning_vi_extra": "giới hạn, khuôn khổ",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "parameter",
+  "word_family": [
+   "parametric (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "system integration",
+   "seamless integration",
+   "economic integration"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The process of combining two or more systems, teams, or parts smoothly.",
+  "examples": [
+   {
+    "en": "Software integration allows our sales and billing apps to share data.",
+    "target": "integration",
+    "vi": "Việc tích hợp phần mềm cho phép ứng dụng bán hàng và thanh toán của chúng tôi chia sẻ dữ liệu."
+   },
+   {
+    "en": "Following the merger, smooth integration of both regional teams remained our top priority.",
+    "target": "integration",
+    "vi": "Sau vụ sáp nhập, việc hội nhập suôn sẻ giữa hai đội ngũ khu vực vẫn là ưu tiên hàng đầu của chúng tôi."
+   }
+  ],
+  "id": "bsl-integration",
+  "image_query": "puzzle pieces connecting wooden table",
+  "ipa": "/ˌɪntəˈɡreɪʃən/",
+  "meaning_vi": "sự tích hợp",
+  "meaning_vi_extra": "sự hội nhập",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "integration",
+  "word_family": [
+   "integrate (v)",
+   "integrated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "accounting scandal",
+   "corruption scandal",
+   "spark a scandal"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A public situation causing shock and anger because of dishonest or illegal actions.",
+  "examples": [
+   {
+    "en": "The accounting scandal caused the company's share price to drop sharply.",
+    "target": "scandal",
+    "vi": "Vụ bê bối kế toán đã khiến giá cổ phiếu của công ty giảm mạnh."
+   },
+   {
+    "en": "After a major product safety scandal, the chief executive resigned immediately.",
+    "target": "scandal",
+    "vi": "Sau một vụ bê bối lớn về an toàn sản phẩm, giám đốc điều hành đã từ chức ngay lập tức."
+   }
+  ],
+  "id": "bsl-scandal",
+  "image_query": "newspaper headline breaking news desk",
+  "ipa": "/ˈskændəl/",
+  "meaning_vi": "vụ bê bối",
+  "meaning_vi_extra": "tai tiếng",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "scandal",
+  "word_family": [
+   "scandalous (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "at regular intervals",
+   "time interval",
+   "brief interval"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A period of time between two events, or a short break.",
+  "examples": [
+   {
+    "en": "Shuttle buses leave the hotel at regular fifteen-minute intervals all day.",
+    "target": "intervals",
+    "vi": "Xe buýt đưa đón rời khách sạn đều đặn mỗi mười lăm phút một chuyến suốt cả ngày."
+   },
+   {
+    "en": "Technicians inspect factory elevators at fixed intervals to ensure complete passenger safety.",
+    "target": "intervals",
+    "vi": "Kỹ thuật viên kiểm tra thang máy nhà máy theo định kỳ cố định để đảm bảo an toàn tuyệt đối cho người dùng."
+   }
+  ],
+  "id": "bsl-interval",
+  "image_query": "analog clock stopwatch office desk",
+  "ipa": "/ˈɪntərvəl/",
+  "meaning_vi": "khoảng thời gian",
+  "meaning_vi_extra": "giờ giải lao; khoảng cách",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "interval",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "defer payment",
+   "defer a decision",
+   "tax-deferred"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To delay an action, payment, or decision until a later time.",
+  "examples": [
+   {
+    "en": "The manager decided to defer the office renovation until next spring.",
+    "target": "defer",
+    "vi": "Quản lý quyết định hoãn việc sửa sang văn phòng cho đến mùa xuân tới."
+   },
+   {
+    "en": "Eligible customers may defer their loan payments for three months without penalty.",
+    "target": "defer",
+    "vi": "Khách hàng đủ điều kiện có thể hoãn thanh toán khoản vay trong ba tháng mà không bị phạt."
+   }
+  ],
+  "id": "bsl-defer",
+  "image_query": "calendar page flipping schedule desk",
+  "ipa": "/dɪˈfɜːr/",
+  "meaning_vi": "hoãn lại, trì hoãn",
+  "meaning_vi_extra": "tôn trọng làm theo",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "defer",
+  "word_family": [
+   "deferral (n)",
+   "deferred (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "financial payoff",
+   "big payoff",
+   "payoff period"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A positive result or financial reward gained from an effort or investment.",
+  "examples": [
+   {
+    "en": "The training program required hard work, but the career payoff was huge.",
+    "target": "payoff",
+    "vi": "Chương trình đào tạo đòi hỏi nhiều nỗ lực, nhưng lợi ích nghề nghiệp thu được rất lớn."
+   },
+   {
+    "en": "Long-term investors expect a steady payoff from upgrading the plant's energy equipment.",
+    "target": "payoff",
+    "vi": "Các nhà đầu tư dài hạn kỳ vọng khoản lợi nhuận ổn định từ việc nâng cấp thiết bị năng lượng của nhà máy."
+   }
+  ],
+  "id": "bsl-payoff",
+  "image_query": "coins stacked growing plant desk",
+  "ipa": "/ˈpeɪˌɔːf/",
+  "meaning_vi": "lợi ích thu được",
+  "meaning_vi_extra": "khoản thanh toán hết nợ; tiền hối lộ",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "payoff",
+  "word_family": [
+   "pay off (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "ethical standards",
+   "ethical business",
+   "ethical sourcing"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Following accepted moral rules about what is right, fair, and honest.",
+  "examples": [
+   {
+    "en": "Our coffee shop only buys beans from certified ethical suppliers.",
+    "target": "ethical",
+    "vi": "Quán cà phê của chúng tôi chỉ mua hạt cà phê từ các nhà cung cấp có đạo đức đã được chứng nhận."
+   },
+   {
+    "en": "Every new employee attends a workshop on ethical standards in client communications.",
+    "target": "ethical",
+    "vi": "Mỗi nhân viên mới đều tham gia buổi tập huấn về các chuẩn mực đạo đức trong giao tiếp với khách hàng."
+   }
+  ],
+  "id": "bsl-ethical",
+  "image_query": "fair trade coffee beans wooden table",
+  "ipa": "/ˈɛθɪkəl/",
+  "meaning_vi": "có đạo đức",
+  "meaning_vi_extra": "thuộc về đạo đức nghề nghiệp",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "ethical",
+  "word_family": [
+   "ethics (n)",
+   "ethically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "publicly traded",
+   "publicly announce",
+   "publicly available"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that everyone can see, hear, or know about.",
+  "examples": [
+   {
+    "en": "The director publicly thanked the whole staff for finishing the project early.",
+    "target": "publicly",
+    "vi": "Giám đốc đã công khai cảm ơn toàn thể nhân viên vì đã hoàn thành dự án sớm."
+   },
+   {
+    "en": "As a publicly traded company, it releases quarterly earnings reports to all investors.",
+    "target": "publicly",
+    "vi": "Là một công ty niêm yết công khai, công ty phát hành báo cáo lợi nhuận hàng quý cho tất cả nhà đầu tư."
+   }
+  ],
+  "id": "bsl-publicly",
+  "image_query": "speaker microphone press conference stage",
+  "ipa": "/ˈpʌblɪkli/",
+  "meaning_vi": "một cách công khai",
+  "meaning_vi_extra": "trước công chúng",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "publicly",
+  "word_family": [
+   "public (adj)",
+   "public (n)",
+   "publicity (n)"
+  ]
+ }
+]

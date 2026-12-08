@@ -1,6 +1,7 @@
 // Core domain types shared across the app.
 
-export type Band = 'B1' | 'B2' | 'B3' | 'B4' | 'B5' | 'B6'
+export type PlacementBand = 'B1' | 'B2' | 'B3' | 'B4' | 'B5' | 'B6'
+export type Band = PlacementBand | 'B7'
 
 export interface Example {
   en: string
@@ -82,8 +83,8 @@ export interface LogRow {
 
 export interface PlacementResult {
   ts: number
-  bandRates: Record<Band, number>
-  bandCounts: Record<Band, { correct: number; wrong: number; unknown: number; total: number }>
+  bandRates: Record<PlacementBand, number>
+  bandCounts: Record<PlacementBand, { correct: number; wrong: number; unknown: number; total: number }>
   vocabEstimate: number
   knownWordIds: string[]
 }

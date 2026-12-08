@@ -1,0 +1,1311 @@
+[
+ {
+  "collocations": [
+   "corrective action",
+   "corrective measures",
+   "take corrective steps"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "intended to fix a problem or make something right again",
+  "examples": [
+   {
+    "en": "The mechanic took corrective steps to stop the loud noise.",
+    "target": "corrective",
+    "vi": "Người thợ máy đã thực hiện các bước khắc phục để chấm dứt tiếng ồn lớn."
+   },
+   {
+    "en": "Management implemented corrective measures after reviewing the quarterly safety inspection report.",
+    "target": "corrective",
+    "vi": "Ban quản lý đã triển khai các biện pháp khắc phục sau khi xem xét báo cáo kiểm tra an toàn hàng quý."
+   }
+  ],
+  "id": "bsl-corrective",
+  "image_query": "engineer fixing machine factory",
+  "ipa": "/kəˈrɛktɪv/",
+  "meaning_vi": "mang tính khắc phục",
+  "meaning_vi_extra": "để sửa chữa",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "corrective",
+  "word_family": [
+   "correct (v)",
+   "correction (n)",
+   "correctly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "prevent genocide",
+   "acts of genocide",
+   "condemn genocide"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the deliberate killing of a large group of people from one nation",
+  "examples": [
+   {
+    "en": "The history museum opened a special exhibit about preventing genocide worldwide.",
+    "target": "genocide",
+    "vi": "Bảo tàng lịch sử đã mở một triển lãm đặc biệt về việc ngăn chặn nạn diệt chủng trên toàn cầu."
+   },
+   {
+    "en": "The international organization released a formal report condemning acts of genocide.",
+    "target": "genocide",
+    "vi": "Tổ chức quốc tế đã công bố một báo cáo chính thức lên án các hành vi diệt chủng."
+   }
+  ],
+  "id": "bsl-genocide",
+  "image_query": "history museum memorial exhibit",
+  "ipa": "/ˈdʒɛnəˌsaɪd/",
+  "meaning_vi": "nạn diệt chủng",
+  "meaning_vi_extra": "tội diệt chủng",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "genocide",
+  "word_family": [
+   "genocidal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "question the legitimacy",
+   "confirm the legitimacy",
+   "verify legitimacy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the quality of being legal, valid, or accepted as fair",
+  "examples": [
+   {
+    "en": "Customers often check reviews to confirm the legitimacy of a website.",
+    "target": "legitimacy",
+    "vi": "Khách hàng thường kiểm tra đánh giá để xác nhận tính hợp pháp của một trang web."
+   },
+   {
+    "en": "The independent audit verified the legitimacy of the company's financial statements.",
+    "target": "legitimacy",
+    "vi": "Cuộc kiểm toán độc lập đã xác minh tính hợp pháp của các báo cáo tài chính của công ty."
+   }
+  ],
+  "id": "bsl-legitimacy",
+  "image_query": "lawyer stamping official legal document",
+  "ipa": "/ləˈdʒɪtəməsi/",
+  "meaning_vi": "tính hợp pháp",
+  "meaning_vi_extra": "tính chính đáng",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "legitimacy",
+  "word_family": [
+   "legitimate (adj)",
+   "legitimately (adv)",
+   "legitimize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "currency speculator",
+   "property speculator",
+   "stock speculator"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person who buys and sells assets hoping to make quick profits",
+  "examples": [
+   {
+    "en": "A property speculator bought three empty houses near the new station.",
+    "target": "speculator",
+    "vi": "Một nhà đầu cơ bất động sản đã mua ba căn nhà trống gần nhà ga mới."
+   },
+   {
+    "en": "Currency speculators reacted quickly to the central bank's unexpected interest rate decision.",
+    "target": "speculators",
+    "vi": "Các nhà đầu cơ tiền tệ đã phản ứng nhanh chóng trước quyết định lãi suất bất ngờ của ngân hàng trung ương."
+   }
+  ],
+  "id": "bsl-speculator",
+  "image_query": "stock trader looking at charts",
+  "ipa": "/ˈspɛkjəˌleɪtər/",
+  "meaning_vi": "nhà đầu cơ",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "speculator",
+  "word_family": [
+   "speculate (v)",
+   "speculation (n)",
+   "speculative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "inconsistent results",
+   "inconsistent with",
+   "inconsistent performance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "not staying the same in behavior, quality, or standards over time",
+  "examples": [
+   {
+    "en": "The restaurant received complaints because its food quality was very inconsistent.",
+    "target": "inconsistent",
+    "vi": "Nhà hàng đã nhận được nhiều phàn nàn vì chất lượng đồ ăn rất thất thường."
+   },
+   {
+    "en": "Our regional branches are currently using inconsistent formatting in their monthly sales reports.",
+    "target": "inconsistent",
+    "vi": "Các chi nhánh khu vực của chúng tôi hiện đang sử dụng định dạng không nhất quán trong các báo cáo bán hàng hàng tháng."
+   }
+  ],
+  "id": "bsl-inconsistent",
+  "image_query": "chart with uneven fluctuating bars",
+  "ipa": "/ˌɪnkənˈsɪstənt/",
+  "meaning_vi": "không nhất quán",
+  "meaning_vi_extra": "mâu thuẫn; thất thường",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "inconsistent",
+  "word_family": [
+   "inconsistency (n)",
+   "consistent (adj)",
+   "inconsistently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "state plainly",
+   "speak plainly",
+   "plainly visible"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a clear, simple, and easy-to-understand way",
+  "examples": [
+   {
+    "en": "The speaker explained the safety rules plainly so everyone could understand.",
+    "target": "plainly",
+    "vi": "Diễn giả đã giải thích các quy tắc an toàn một cách rõ ràng để mọi người đều có thể hiểu."
+   },
+   {
+    "en": "The terms of the warranty are stated plainly on the back of the receipt.",
+    "target": "plainly",
+    "vi": "Các điều khoản bảo hành được nêu rõ ràng ở mặt sau của hóa đơn."
+   }
+  ],
+  "id": "bsl-plainly",
+  "image_query": "businesswoman explaining presentation clearly",
+  "ipa": "/ˈpleɪnli/",
+  "meaning_vi": "một cách rõ ràng",
+  "meaning_vi_extra": "thẳng thắn; giản dị",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "plainly",
+  "word_family": [
+   "plain (adj)",
+   "plainness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "equate price with quality",
+   "equate success with",
+   "tend to equate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to consider one thing to be the same as or equal to another",
+  "examples": [
+   {
+    "en": "Many shoppers equate a higher price with better product quality.",
+    "target": "equate",
+    "vi": "Nhiều người mua sắm thường đánh đồng mức giá cao hơn với chất lượng sản phẩm tốt hơn."
+   },
+   {
+    "en": "Investors should not equate short-term revenue growth with long-term business success.",
+    "target": "equate",
+    "vi": "Các nhà đầu tư không nên đánh đồng sự tăng trưởng doanh thu ngắn hạn với thành công kinh doanh dài hạn."
+   }
+  ],
+  "id": "bsl-equate",
+  "image_query": "balanced scale comparing two items",
+  "ipa": "/ɪˈkweɪt/",
+  "meaning_vi": "đánh đồng",
+  "meaning_vi_extra": "coi ngang bằng; làm cho bằng nhau",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "equate",
+  "word_family": [
+   "equation (n)",
+   "equal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "rise unexpectedly",
+   "close unexpectedly",
+   "resign unexpectedly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a way that surprises people because it was not predicted",
+  "examples": [
+   {
+    "en": "Our flight to Chicago was unexpectedly delayed due to heavy fog.",
+    "target": "unexpectedly",
+    "vi": "Chuyến bay của chúng tôi đến Chicago đã bị hoãn đột ngột do sương mù dày đặc."
+   },
+   {
+    "en": "Raw material costs rose unexpectedly during the final quarter of the year.",
+    "target": "unexpectedly",
+    "vi": "Chi phí nguyên vật liệu thô đã tăng bất ngờ trong quý cuối cùng của năm."
+   }
+  ],
+  "id": "bsl-unexpectedly",
+  "image_query": "surprised office worker looking at laptop",
+  "ipa": "/ˌʌnɪkˈspɛktɪdli/",
+  "meaning_vi": "một cách bất ngờ",
+  "meaning_vi_extra": "đột ngột",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "unexpectedly",
+  "word_family": [
+   "unexpected (adj)",
+   "expect (v)",
+   "expectation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "timber industry",
+   "timber supply",
+   "imported timber"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "wood prepared for use in building, furniture, or construction",
+  "examples": [
+   {
+    "en": "The truck delivered fresh timber to the local furniture workshop today.",
+    "target": "timber",
+    "vi": "Chiếc xe tải đã giao gỗ xây dựng mới đến xưởng nội thất địa phương hôm nay."
+   },
+   {
+    "en": "Rising global demand for timber has increased construction costs across the region.",
+    "target": "timber",
+    "vi": "Nhu cầu toàn cầu ngày càng tăng đối với gỗ xây dựng đã làm tăng chi phí xây dựng trên toàn khu vực."
+   }
+  ],
+  "id": "bsl-timber",
+  "image_query": "stacked wooden timber logs yard",
+  "ipa": "/ˈtɪmbər/",
+  "meaning_vi": "gỗ xây dựng",
+  "meaning_vi_extra": "gỗ xẻ",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "timber",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "academic credentials",
+   "professional credentials",
+   "verify credentials"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a qualification, certificate, or document proving someone's identity or ability",
+  "examples": [
+   {
+    "en": "Please show your security credential at the front reception desk.",
+    "target": "credential",
+    "vi": "Vui lòng xuất trình thẻ xác thực an ninh của bạn tại quầy lễ tân phía trước."
+   },
+   {
+    "en": "All job applicants must submit their academic credentials before the final interview.",
+    "target": "credentials",
+    "vi": "Tất cả ứng viên xin việc phải nộp bằng cấp học thuật trước buổi phỏng vấn cuối cùng."
+   }
+  ],
+  "id": "bsl-credential",
+  "image_query": "diploma certificate and resume desk",
+  "ipa": "/krɪˈdɛnʃəl/",
+  "meaning_vi": "chứng chỉ, bằng cấp",
+  "meaning_vi_extra": "thông tin xác thực; giấy ủy nhiệm",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "credential",
+  "word_family": [
+   "credentialed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "randomly selected",
+   "randomly chosen",
+   "randomly assign"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "by chance, without a specific pattern, plan, or order",
+  "examples": [
+   {
+    "en": "The website randomly selected five customers to win free gift cards.",
+    "target": "randomly",
+    "vi": "Trang web đã chọn ngẫu nhiên năm khách hàng để trúng thẻ quà tặng miễn phí."
+   },
+   {
+    "en": "Quality inspectors randomly test twenty finished products from every factory shipment.",
+    "target": "randomly",
+    "vi": "Thanh tra viên chất lượng kiểm tra ngẫu nhiên hai mươi sản phẩm hoàn thiện từ mỗi lô hàng xuất xưởng."
+   }
+  ],
+  "id": "bsl-randomly",
+  "image_query": "hand picking colored ball lottery",
+  "ipa": "/ˈrændəmli/",
+  "meaning_vi": "một cách ngẫu nhiên",
+  "meaning_vi_extra": "tình cờ",
+  "pos": "adverb",
+  "topic": "Manufacturing & Logistics",
+  "word": "randomly",
+  "word_family": [
+   "random (adj)",
+   "randomness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "colonial architecture",
+   "colonial building",
+   "colonial history"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to a colony or the historical period of foreign rule",
+  "examples": [
+   {
+    "en": "Tourists love walking past the colorful colonial buildings in the old town.",
+    "target": "colonial",
+    "vi": "Du khách rất thích đi dạo qua những tòa nhà thuộc địa đầy màu sắc ở khu phố cổ."
+   },
+   {
+    "en": "The boutique hotel occupies a restored colonial mansion near the central harbor.",
+    "target": "colonial",
+    "vi": "Khách sạn sang trọng này tọa lạc trong một dinh thự kiểu thuộc địa đã được phục chế gần bến cảng trung tâm."
+   }
+  ],
+  "id": "bsl-colonial",
+  "image_query": "historic colonial building street architecture",
+  "ipa": "/kəˈloʊniəl/",
+  "meaning_vi": "thuộc thời thuộc địa",
+  "meaning_vi_extra": "kiểu thực dân",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "colonial",
+  "word_family": [
+   "colony (n)",
+   "colonize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "underpin growth",
+   "underpin a strategy",
+   "underpin the economy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to support, strengthen, or form the basis of an idea or system",
+  "examples": [
+   {
+    "en": "Strong customer service principles underpin our entire retail training program.",
+    "target": "underpin",
+    "vi": "Các nguyên tắc dịch vụ khách hàng vững chắc làm nền tảng cho toàn bộ chương trình đào tạo bán lẻ của chúng tôi."
+   },
+   {
+    "en": "Recent market research data underpins the company's decision to expand into Asia.",
+    "target": "underpins",
+    "vi": "Dữ liệu nghiên cứu thị trường gần đây là nền tảng cho quyết định mở rộng sang châu Á của công ty."
+   }
+  ],
+  "id": "bsl-underpin",
+  "image_query": "concrete bridge pillars supporting structure",
+  "ipa": "/ˌʌndərˈpɪn/",
+  "meaning_vi": "làm nền tảng cho",
+  "meaning_vi_extra": "củng cố, hỗ trợ",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "underpin",
+  "word_family": [
+   "underpinning (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "keep a diary",
+   "appointment diary",
+   "desk diary"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a book or digital record for writing daily events and appointments",
+  "examples": [
+   {
+    "en": "She writes down her daily thoughts in a small leather diary.",
+    "target": "diary",
+    "vi": "Cô ấy viết lại những suy nghĩ hằng ngày của mình vào một cuốn nhật ký da nhỏ."
+   },
+   {
+    "en": "Please check your appointment diary before confirming next week's client meeting.",
+    "target": "diary",
+    "vi": "Vui lòng kiểm tra sổ lịch hẹn của bạn trước khi xác nhận cuộc họp khách hàng vào tuần tới."
+   }
+  ],
+  "id": "bsl-diary",
+  "image_query": "open notebook diary and pen",
+  "ipa": "/ˈdaɪəri/",
+  "meaning_vi": "nhật ký",
+  "meaning_vi_extra": "sổ ghi chép hằng ngày",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "diary",
+  "word_family": [
+   "diarist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "legal heir",
+   "sole heir",
+   "heir to the company"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person legally entitled to receive property, money, or a title",
+  "examples": [
+   {
+    "en": "The company founder named his eldest daughter as his sole heir.",
+    "target": "heir",
+    "vi": "Người sáng lập công ty đã chỉ định con gái cả là người thừa kế duy nhất của mình."
+   },
+   {
+    "en": "Legal advisors met with the family heirs to finalize the estate transfer.",
+    "target": "heirs",
+    "vi": "Các cố vấn pháp lý đã gặp gỡ những người thừa kế trong gia đình để hoàn tất việc chuyển giao tài sản."
+   }
+  ],
+  "id": "bsl-heir",
+  "image_query": "senior executive handing keys successor",
+  "ipa": "/ɛr/",
+  "meaning_vi": "người thừa kế",
+  "meaning_vi_extra": "người kế nhiệm",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "heir",
+  "word_family": [
+   "heiress (n)",
+   "inherit (v)",
+   "inheritance (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "genuinely interested",
+   "genuinely sorry",
+   "genuinely committed"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a sincere, honest, and real way without pretending",
+  "examples": [
+   {
+    "en": "The hotel staff seemed genuinely happy to help us with luggage.",
+    "target": "genuinely",
+    "vi": "Nhân viên khách sạn có vẻ thực sự vui lòng giúp đỡ chúng tôi mang hành lý."
+   },
+   {
+    "en": "Our regional director is genuinely committed to improving workplace safety standards.",
+    "target": "genuinely",
+    "vi": "Giám đốc khu vực của chúng tôi thực sự cam kết cải thiện các tiêu chuẩn an toàn tại nơi làm việc."
+   }
+  ],
+  "id": "bsl-genuinely",
+  "image_query": "smiling colleagues shaking hands office",
+  "ipa": "/ˈdʒɛnjuɪnli/",
+  "meaning_vi": "một cách chân thành",
+  "meaning_vi_extra": "thực sự, thành thật",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "genuinely",
+  "word_family": [
+   "genuine (adj)",
+   "genuineness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "severely affected",
+   "severely damaged",
+   "severely limited"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to a very great, serious, or harmful degree",
+  "examples": [
+   {
+    "en": "Heavy snowstorms severely disrupted train service across the northern region.",
+    "target": "severely",
+    "vi": "Những cơn bão tuyết lớn đã làm gián đoạn nghiêm trọng dịch vụ tàu hỏa trên khắp khu vực phía bắc."
+   },
+   {
+    "en": "Supply chain delays have severely affected our delivery schedule this quarter.",
+    "target": "severely",
+    "vi": "Sự chậm trễ trong chuỗi cung ứng đã ảnh hưởng nghiêm trọng đến lịch trình giao hàng của chúng tôi trong quý này."
+   }
+  ],
+  "id": "bsl-severely",
+  "image_query": "flooded street damaged warehouse storm",
+  "ipa": "/səˈvɪrli/",
+  "meaning_vi": "một cách nghiêm trọng",
+  "meaning_vi_extra": "khắc nghiệt; nặng nề",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "severely",
+  "word_family": [
+   "severe (adj)",
+   "severity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "grim outlook",
+   "grim forecast",
+   "grim reality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "looking very serious, depressing, or lacking hope for the future",
+  "examples": [
+   {
+    "en": "The weather forecast looked grim, so we canceled the outdoor picnic.",
+    "target": "grim",
+    "vi": "Dự báo thời tiết trông khá ảm đạm, vì vậy chúng tôi đã hủy buổi dã ngoại ngoài trời."
+   },
+   {
+    "en": "Economists presented a grim outlook for retail sales during the winter season.",
+    "target": "grim",
+    "vi": "Các nhà kinh tế đã đưa ra triển vọng ảm đạm cho doanh số bán lẻ trong mùa đông."
+   }
+  ],
+  "id": "bsl-grim",
+  "image_query": "worried businessman looking at rain",
+  "ipa": "/ɡrɪm/",
+  "meaning_vi": "ảm đạm",
+  "meaning_vi_extra": "u ám; đáng lo ngại",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "grim",
+  "word_family": [
+   "grimly (adv)",
+   "grimness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "relational database",
+   "relational model",
+   "relational skills"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "connected with how things or data records are related to each other",
+  "examples": [
+   {
+    "en": "The software developer built a relational database for the local library.",
+    "target": "relational",
+    "vi": "Nhà phát triển phần mềm đã xây dựng một cơ sở dữ liệu quan hệ cho thư viện địa phương."
+   },
+   {
+    "en": "Our IT department migrated customer billing records into a secure relational database.",
+    "target": "relational",
+    "vi": "Bộ phận CNTT của chúng tôi đã chuyển hồ sơ thanh toán của khách hàng sang một cơ sở dữ liệu quan hệ bảo mật."
+   }
+  ],
+  "id": "bsl-relational",
+  "image_query": "software engineer coding database server",
+  "ipa": "/rɪˈleɪʃənəl/",
+  "meaning_vi": "thuộc về quan hệ",
+  "meaning_vi_extra": "liên quan đến mối quan hệ",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "relational",
+  "word_family": [
+   "relate (v)",
+   "relation (n)",
+   "relationship (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "brutal competition",
+   "brutal honesty",
+   "brutal winter"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "extremely harsh, cruel, or difficult to endure",
+  "examples": [
+   {
+    "en": "Workers faced brutal summer heat while repairing the highway last week.",
+    "target": "brutal",
+    "vi": "Công nhân đã phải đối mặt với cái nắng hè khắc nghiệt khi sửa chữa đường cao tốc vào tuần trước."
+   },
+   {
+    "en": "Small retailers struggle to survive against brutal price competition from online giants.",
+    "target": "brutal",
+    "vi": "Các nhà bán lẻ nhỏ gặp khó khăn để tồn tại trước sự cạnh tranh giá khốc liệt từ các ông lớn trực tuyến."
+   }
+  ],
+  "id": "bsl-brutal",
+  "image_query": "person walking through harsh snowstorm",
+  "ipa": "/ˈbrutəl/",
+  "meaning_vi": "khắc nghiệt, tàn nhẫn",
+  "meaning_vi_extra": "dữ dội; khốc liệt",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "brutal",
+  "word_family": [
+   "brutally (adv)",
+   "brutality (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "quasi-public agency",
+   "quasi-governmental body",
+   "quasi-judicial"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "seeming to be something, or partly like something, without fully being it",
+  "examples": [
+   {
+    "en": "The local museum operates as a quasi-public organization funded by donations.",
+    "target": "quasi",
+    "vi": "Bảo tàng địa phương hoạt động như một tổ chức bán công được tài trợ bởi các khoản quyên góp."
+   },
+   {
+    "en": "The committee exercises quasi-judicial authority when resolving commercial contract disputes.",
+    "target": "quasi",
+    "vi": "Ủy ban thực thi thẩm quyền bán tư pháp khi giải quyết các tranh chấp hợp đồng thương mại."
+   }
+  ],
+  "id": "bsl-quasi",
+  "image_query": "government courthouse building exterior pillars",
+  "ipa": "/ˈkweɪzaɪ/",
+  "meaning_vi": "gần như, bán",
+  "meaning_vi_extra": "tương tự; mang tính nửa",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "quasi",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "market monopolist",
+   "telecom monopolist",
+   "state monopolist"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person or company that has complete control over a market",
+  "examples": [
+   {
+    "en": "The town's sole water supplier acted like a typical monopolist.",
+    "target": "monopolist",
+    "vi": "Nhà cung cấp nước duy nhất của thị trấn hành xử giống như một nhà độc quyền điển hình."
+   },
+   {
+    "en": "Government regulators fined the telecom monopolist for charging customers excessive service fees.",
+    "target": "monopolist",
+    "vi": "Các cơ quan quản lý chính phủ đã phạt công ty độc quyền viễn thông vì thu phí dịch vụ quá cao của khách hàng."
+   }
+  ],
+  "id": "bsl-monopolist",
+  "image_query": "chess king dominating other pieces",
+  "ipa": "/məˈnɑpəlɪst/",
+  "meaning_vi": "nhà độc quyền",
+  "meaning_vi_extra": "công ty độc quyền",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "monopolist",
+  "word_family": [
+   "monopoly (n)",
+   "monopolize (v)",
+   "monopolistic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "physically present",
+   "physically demanding",
+   "physically active"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a way that relates to the body or real material objects",
+  "examples": [
+   {
+    "en": "Moving heavy boxes all day at the warehouse is physically tiring.",
+    "target": "physically",
+    "vi": "Việc khuân vác các thùng hàng nặng cả ngày tại nhà kho gây mệt mỏi về mặt thể chất."
+   },
+   {
+    "en": "Remote employees do not need to be physically present at the headquarters.",
+    "target": "physically",
+    "vi": "Nhân viên làm việc từ xa không cần phải có mặt trực tiếp tại trụ sở chính."
+   }
+  ],
+  "id": "bsl-physically",
+  "image_query": "warehouse worker lifting heavy boxes",
+  "ipa": "/ˈfɪzɪkli/",
+  "meaning_vi": "về mặt thể chất",
+  "meaning_vi_extra": "trực tiếp; về mặt vật lý",
+  "pos": "adverb",
+  "topic": "Health & Fitness",
+  "word": "physically",
+  "word_family": [
+   "physical (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "cheerful disposition",
+   "friendly disposition",
+   "disposition of assets"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person's natural qualities of character, or a tendency to act a certain way",
+  "examples": [
+   {
+    "en": "Her calm and friendly disposition makes her a great hotel receptionist.",
+    "target": "disposition",
+    "vi": "Tính tình điềm tĩnh và thân thiện giúp cô ấy trở thành một lễ tân khách sạn tuyệt vời."
+   },
+   {
+    "en": "The board approved the disposition of unused office equipment before relocating.",
+    "target": "disposition",
+    "vi": "Hội đồng quản trị đã phê duyệt việc thanh lý thiết bị văn phòng không sử dụng trước khi chuyển địa điểm."
+   }
+  ],
+  "id": "bsl-disposition",
+  "image_query": "friendly hotel receptionist smiling desk",
+  "ipa": "/ˌdɪspəˈzɪʃən/",
+  "meaning_vi": "tính tình, khuynh hướng",
+  "meaning_vi_extra": "sự định đoạt; sự sắp xếp",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "disposition",
+  "word_family": [
+   "dispose (v)",
+   "disposal (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "create a histogram",
+   "frequency histogram",
+   "histogram chart"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a bar graph showing how often data values occur within ranges",
+  "examples": [
+   {
+    "en": "The teacher drew a simple histogram to show students' test scores.",
+    "target": "histogram",
+    "vi": "Giáo viên đã vẽ một biểu đồ tần suất đơn giản để hiển thị điểm kiểm tra của học sinh."
+   },
+   {
+    "en": "Our data analyst generated a histogram displaying customer wait times at checkout.",
+    "target": "histogram",
+    "vi": "Chuyên viên phân tích dữ liệu của chúng tôi đã tạo một biểu đồ tần suất hiển thị thời gian chờ của khách hàng tại quầy thanh toán."
+   }
+  ],
+  "id": "bsl-histogram",
+  "image_query": "bar chart graph on screen",
+  "ipa": "/ˈhɪstəˌɡræm/",
+  "meaning_vi": "biểu đồ tần suất",
+  "meaning_vi_extra": "biểu đồ cột phân bố",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "histogram",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "completely misunderstand",
+   "easily misunderstand",
+   "misunderstand instructions"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to fail to understand something or someone correctly",
+  "examples": [
+   {
+    "en": "Please speak slowly so our international guests do not misunderstand you.",
+    "target": "misunderstand",
+    "vi": "Xin hãy nói chậm lại để các vị khách quốc tế của chúng tôi không hiểu lầm bạn."
+   },
+   {
+    "en": "Some clients misunderstood the revised billing terms in our email announcement.",
+    "target": "misunderstood",
+    "vi": "Một số khách hàng đã hiểu nhầm các điều khoản thanh toán sửa đổi trong thông báo qua email của chúng tôi."
+   }
+  ],
+  "id": "bsl-misunderstand",
+  "image_query": "two confused coworkers talking office",
+  "ipa": "/ˌmɪsʌndərˈstænd/",
+  "meaning_vi": "hiểu lầm",
+  "meaning_vi_extra": "hiểu sai",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "misunderstand",
+  "word_family": [
+   "misunderstanding (n)",
+   "understand (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "outgoing personality",
+   "outgoing mail",
+   "outgoing president"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "friendly and eager to meet people, or leaving a job position",
+  "examples": [
+   {
+    "en": "We need an outgoing salesperson who enjoys talking with new customers.",
+    "target": "outgoing",
+    "vi": "Chúng tôi cần một nhân viên bán hàng cởi mở, thích trò chuyện với khách hàng mới."
+   },
+   {
+    "en": "The outgoing chief financial officer trained her successor for three full weeks.",
+    "target": "outgoing",
+    "vi": "Giám đốc tài chính sắp mãn nhiệm đã đào tạo người kế nhiệm của bà trong trọn ba tuần."
+   }
+  ],
+  "id": "bsl-outgoing",
+  "image_query": "friendly salesperson greeting smiling customer",
+  "ipa": "/ˈaʊtˌɡoʊɪŋ/",
+  "meaning_vi": "hòa đồng, cởi mở",
+  "meaning_vi_extra": "sắp mãn nhiệm; gửi đi",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "outgoing",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "budget worksheet",
+   "spreadsheet worksheet",
+   "complete a worksheet"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a paper sheet or digital spreadsheet table used for recording and calculating data",
+  "examples": [
+   {
+    "en": "The trainer handed out a printed worksheet during the morning workshop.",
+    "target": "worksheet",
+    "vi": "Người hướng dẫn đã phát một tờ phiếu bài tập in sẵn trong buổi hội thảo buổi sáng."
+   },
+   {
+    "en": "Please enter your travel expenses into the shared budget worksheet by Friday.",
+    "target": "worksheet",
+    "vi": "Vui lòng nhập chi phí đi công tác của bạn vào bảng tính ngân sách dùng chung trước thứ Sáu."
+   }
+  ],
+  "id": "bsl-worksheet",
+  "image_query": "spreadsheet worksheet on laptop screen",
+  "ipa": "/ˈwɜrkˌʃit/",
+  "meaning_vi": "bảng tính",
+  "meaning_vi_extra": "trang tính; phiếu bài tập",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "worksheet",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "intercept a message",
+   "intercept a shipment",
+   "intercept data"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to stop or catch someone or something moving from one place to another",
+  "examples": [
+   {
+    "en": "Airport security officers intercepted the suspicious package before it reached the plane.",
+    "target": "intercepted",
+    "vi": "Nhân viên an ninh sân bay đã chặn gói hàng khả nghi trước khi nó lên máy bay."
+   },
+   {
+    "en": "New encryption tools prevent hackers from intercepting confidential company emails.",
+    "target": "intercepting",
+    "vi": "Các công cụ mã hóa mới ngăn chặn tin tặc đánh chặn các email bảo mật của công ty."
+   }
+  ],
+  "id": "bsl-intercept",
+  "image_query": "security guard checking package airport",
+  "ipa": "/ˌɪntərˈsɛpt/",
+  "meaning_vi": "chặn lại, đón chặn",
+  "meaning_vi_extra": "nghe lén; đánh chặn",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "intercept",
+  "word_family": [
+   "interception (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "small dent",
+   "repair a dent",
+   "make a dent in"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a hollow mark on a surface caused by hitting or pressing it",
+  "examples": [
+   {
+    "en": "I noticed a small dent on the door of my rental car.",
+    "target": "dent",
+    "vi": "Tôi nhận thấy một vết móp nhỏ trên cửa chiếc xe thuê của mình."
+   },
+   {
+    "en": "Customers may request a full refund if delivery boxes arrive with major dents.",
+    "target": "dents",
+    "vi": "Khách hàng có thể yêu cầu hoàn tiền đầy đủ nếu thùng hàng giao đến có các vết móp lớn."
+   }
+  ],
+  "id": "bsl-dent",
+  "image_query": "dented car door metal surface",
+  "ipa": "/dɛnt/",
+  "meaning_vi": "vết lõm",
+  "meaning_vi_extra": "vết móp; sự sụt giảm",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "dent",
+  "word_family": [
+   "dent (v)",
+   "dented (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "water absorption",
+   "cost absorption",
+   "absorption rate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the process of taking in liquid, energy, or information, or merging companies",
+  "examples": [
+   {
+    "en": "This special sponge allows quick absorption of spilled water in the kitchen.",
+    "target": "absorption",
+    "vi": "Miếng bọt biển đặc biệt này giúp thấm hút nhanh nước bị đổ trong nhà bếp."
+   },
+   {
+    "en": "The absorption of rising shipping fees reduced the distributor's net profit margin.",
+    "target": "absorption",
+    "vi": "Việc tự gánh chịu phí vận chuyển tăng cao đã làm giảm biên lợi nhuận ròng của nhà phân phối."
+   }
+  ],
+  "id": "bsl-absorption",
+  "image_query": "sponge absorbing water kitchen counter",
+  "ipa": "/əbˈzɔrpʃən/",
+  "meaning_vi": "sự hấp thụ",
+  "meaning_vi_extra": "sự sáp nhập; sự gánh chịu",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "absorption",
+  "word_family": [
+   "absorb (v)",
+   "absorbent (adj)",
+   "absorbed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "major importer",
+   "food importer",
+   "licensed importer"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person or company that brings goods from abroad to sell locally",
+  "examples": [
+   {
+    "en": "Our local grocery store buys fresh cheese from an Italian food importer.",
+    "target": "importer",
+    "vi": "Cửa hàng tạp hóa địa phương của chúng tôi mua phô mai tươi từ một nhà nhập khẩu thực phẩm Ý."
+   },
+   {
+    "en": "The electronics importer announced delays due to new customs inspection procedures.",
+    "target": "importer",
+    "vi": "Nhà nhập khẩu thiết bị điện tử đã thông báo sự chậm trễ do các thủ tục kiểm tra hải quan mới."
+   }
+  ],
+  "id": "bsl-importer",
+  "image_query": "cargo ship containers unloading port",
+  "ipa": "/ɪmˈpɔrtər/",
+  "meaning_vi": "nhà nhập khẩu",
+  "meaning_vi_extra": "công ty nhập khẩu",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "importer",
+  "word_family": [
+   "import (v)",
+   "import (n)",
+   "importation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "peacekeeping mission",
+   "peacekeeping forces",
+   "peacekeeping operations"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the work of keeping peace and order between groups or countries",
+  "examples": [
+   {
+    "en": "The international organization received an award for its global peacekeeping work.",
+    "target": "peacekeeping",
+    "vi": "Tổ chức quốc tế đã nhận được giải thưởng cho công tác gìn giữ hòa bình toàn cầu."
+   },
+   {
+    "en": "Several member nations contributed medical supplies to support regional peacekeeping operations.",
+    "target": "peacekeeping",
+    "vi": "Một số quốc gia thành viên đã đóng góp vật tư y tế để hỗ trợ các hoạt động gìn giữ hòa bình khu vực."
+   }
+  ],
+  "id": "bsl-peacekeeping",
+  "image_query": "international flags conference hall unity",
+  "ipa": "/ˈpisˌkipɪŋ/",
+  "meaning_vi": "sự gìn giữ hòa bình",
+  "meaning_vi_extra": "hoạt động giữ gìn hòa bình",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "peacekeeping",
+  "word_family": [
+   "peacekeeper (n)",
+   "peaceful (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "business continuity",
+   "continuity plan",
+   "ensure continuity"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the state of continuing smoothly over time without stopping or changing",
+  "examples": [
+   {
+    "en": "Keeping the same project manager ensured good continuity for the team.",
+    "target": "continuity",
+    "vi": "Việc giữ nguyên người quản lý dự án đã đảm bảo tính liên tục tốt cho cả nhóm."
+   },
+   {
+    "en": "Our disaster recovery plan guarantees business continuity during unexpected power outages.",
+    "target": "continuity",
+    "vi": "Kế hoạch khắc phục thảm họa của chúng tôi đảm bảo tính liên tục trong kinh doanh khi mất điện đột xuất."
+   }
+  ],
+  "id": "bsl-continuity",
+  "image_query": "teamwork relay passing baton smoothly",
+  "ipa": "/ˌkɑntəˈnuəti/",
+  "meaning_vi": "tính liên tục",
+  "meaning_vi_extra": "sự nối tiếp không gián đoạn",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "continuity",
+  "word_family": [
+   "continue (v)",
+   "continuous (adj)",
+   "continual (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "local geography",
+   "study geography",
+   "physical geography"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the study of the earth's surface, countries, climate, and natural features",
+  "examples": [
+   {
+    "en": "The travel guide includes a helpful map explaining the island's geography.",
+    "target": "geography",
+    "vi": "Sách hướng dẫn du lịch bao gồm một bản đồ hữu ích giải thích địa lý của hòn đảo."
+   },
+   {
+    "en": "Delivery routes depend heavily on local geography and seasonal weather conditions.",
+    "target": "geography",
+    "vi": "Các tuyến đường giao hàng phụ thuộc nhiều vào địa lý địa phương và điều kiện thời tiết theo mùa."
+   }
+  ],
+  "id": "bsl-geography",
+  "image_query": "world map globe and compass",
+  "ipa": "/dʒiˈɑɡrəfi/",
+  "meaning_vi": "địa lý",
+  "meaning_vi_extra": "địa hình khu vực",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "geography",
+  "word_family": [
+   "geographic (adj)",
+   "geographical (adj)",
+   "geographer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "dismal performance",
+   "dismal results",
+   "dismal weather"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "very poor, disappointing, or causing a feeling of sadness and gloom",
+  "examples": [
+   {
+    "en": "Attendance at the outdoor concert was low due to dismal weather.",
+    "target": "dismal",
+    "vi": "Số người tham dự buổi hòa nhạc ngoài trời rất thấp do thời tiết ảm đạm."
+   },
+   {
+    "en": "Following dismal third-quarter earnings, the retail chain closed five underperforming stores.",
+    "target": "dismal",
+    "vi": "Sau kết quả thu nhập quý ba tồi tệ, chuỗi bán lẻ đã đóng cửa năm cửa hàng hoạt động kém."
+   }
+  ],
+  "id": "bsl-dismal",
+  "image_query": "empty retail store rainy day",
+  "ipa": "/ˈdɪzməl/",
+  "meaning_vi": "ảm đạm, tồi tệ",
+  "meaning_vi_extra": "u buồn; kém cỏi",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "dismal",
+  "word_family": [
+   "dismally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "magnetic strip",
+   "magnetic field",
+   "magnetic board"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "having the power to attract iron or other metals using magnetism",
+  "examples": [
+   {
+    "en": "Please stick the weekly schedule onto the magnetic whiteboard with clips.",
+    "target": "magnetic",
+    "vi": "Vui lòng đính lịch trình hàng tuần lên bảng trắng có từ tính bằng kẹp."
+   },
+   {
+    "en": "Guests must protect their hotel keycards because magnetic strips can demagnetize easily.",
+    "target": "magnetic",
+    "vi": "Khách lưu trú phải bảo quản thẻ phòng khách sạn vì dải từ tính có thể dễ bị mất từ."
+   }
+  ],
+  "id": "bsl-magnetic",
+  "image_query": "magnet attracting metal paper clips",
+  "ipa": "/mæɡˈnɛtɪk/",
+  "meaning_vi": "có từ tính",
+  "meaning_vi_extra": "thu hút, lôi cuốn",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "magnetic",
+  "word_family": [
+   "magnet (n)",
+   "magnetism (n)",
+   "magnetize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "generalize from",
+   "generalize about",
+   "broadly generalize"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to make a broad statement based on only a few examples",
+  "examples": [
+   {
+    "en": "It is unfair to generalize about all customers from one complaint.",
+    "target": "generalize",
+    "vi": "Thật không công bằng khi khái quát hóa về tất cả khách hàng chỉ từ một lời phàn nàn."
+   },
+   {
+    "en": "Market analysts warned against generalizing regional survey findings to the entire country.",
+    "target": "generalizing",
+    "vi": "Các nhà phân tích thị trường cảnh báo không nên khái quát hóa kết quả khảo sát khu vực cho cả nước."
+   }
+  ],
+  "id": "bsl-generalize",
+  "image_query": "business analyst presenting survey charts",
+  "ipa": "/ˈdʒɛnrəˌlaɪz/",
+  "meaning_vi": "khái quát hóa",
+  "meaning_vi_extra": "nói chung chung; tổng quát hóa",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "generalize",
+  "word_family": [
+   "general (adj)",
+   "generalization (n)",
+   "generally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "avoid confrontation",
+   "direct confrontation",
+   "lead to confrontation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "an angry disagreement or direct conflict between two opposing people or groups",
+  "examples": [
+   {
+    "en": "The store manager remained calm to avoid a confrontation with the customer.",
+    "target": "confrontation",
+    "vi": "Quản lý cửa hàng giữ bình tĩnh để tránh một cuộc đối đầu với vị khách hàng."
+   },
+   {
+    "en": "Human resources held mediation sessions to prevent confrontation between the two departments.",
+    "target": "confrontation",
+    "vi": "Bộ phận nhân sự đã tổ chức các buổi hòa giải nhằm ngăn ngừa xung đột giữa hai phòng ban."
+   }
+  ],
+  "id": "bsl-confrontation",
+  "image_query": "two businesspeople arguing across table",
+  "ipa": "/ˌkɑnfrənˈteɪʃən/",
+  "meaning_vi": "cuộc đối đầu",
+  "meaning_vi_extra": "sự xung đột, chạm trán",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "confrontation",
+  "word_family": [
+   "confront (v)",
+   "confrontational (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "sudden demise",
+   "cause the demise of",
+   "lead to the demise"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the end, failure, or death of a person, company, or system",
+  "examples": [
+   {
+    "en": "Online streaming services led to the rapid demise of DVD rental shops.",
+    "target": "demise",
+    "vi": "Các dịch vụ phát trực tuyến đã dẫn đến sự sụp đổ nhanh chóng của các cửa hàng cho thuê đĩa DVD."
+   },
+   {
+    "en": "Poor cost management and outdated technology caused the sudden demise of the firm.",
+    "target": "demise",
+    "vi": "Việc quản lý chi phí kém và công nghệ lỗi thời đã gây ra sự sụp đổ đột ngột của công ty."
+   }
+  ],
+  "id": "bsl-demise",
+  "image_query": "closed storefront empty retail shop",
+  "ipa": "/dɪˈmaɪz/",
+  "meaning_vi": "sự sụp đổ",
+  "meaning_vi_extra": "sự chấm dứt; sự qua đời",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "demise",
+  "word_family": []
+ }
+]

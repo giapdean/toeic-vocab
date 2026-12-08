@@ -1,8 +1,8 @@
-import type { Band, PlacementResult, PoolWord } from './types'
+import type { PlacementBand, PlacementResult, PoolWord } from './types'
 import { BAND_SIZES } from './mapping'
 
-export const BANDS: Band[] = ['B1', 'B2', 'B3', 'B4', 'B5', 'B6']
-export const QUESTIONS_PER_BAND: Record<Band, number> = { B1: 6, B2: 9, B3: 9, B4: 9, B5: 9, B6: 8 }
+export const BANDS: PlacementBand[] = ['B1', 'B2', 'B3', 'B4', 'B5', 'B6']
+export const QUESTIONS_PER_BAND: Record<PlacementBand, number> = { B1: 6, B2: 9, B3: 9, B4: 9, B5: 9, B6: 8 }
 
 export interface PlacementQuestion {
   word: PoolWord
@@ -68,12 +68,14 @@ export function scorePlacement(questions: PlacementQuestion[], answers: Placemen
   const knownWordIds: string[] = []
   questions.forEach((q, i) => {
     const a = answers[i] ?? 'unknown'
-    const c = bandCounts[q.word.band]
-    c.total++
-    c[a]++
+    const c = bandCounts[q.word.band as PlacementBand]
+    if (c) {
+      c.total++
+      c[a]++
+    }
     if (a === 'correct' && q.word.id) knownWordIds.push(q.word.id)
   })
-  const bandRates = {} as Record<Band, number>
+  const bandRates = {} as Record<PlacementBand, number>
   let vocab = 0
   for (const b of BANDS) {
     const c = bandCounts[b]

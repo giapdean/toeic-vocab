@@ -21,13 +21,13 @@ def load_json(path, default=None):
 
 
 def main():
-    tsl_meta = {x["id"]: x for x in load_json(DATA / "tsl_list.json", [])}
+    tsl_meta = {x["id"]: x for x in load_json(DATA / "tsl_list.json", []) + load_json(DATA / "bsl_list.json", [])}
     images_manifest = load_json(DATA / "images_manifest.json", {})
     audio_manifest = load_json(DATA / "audio_manifest.json", {})
 
     words = []
     seen = set()
-    for p in sorted(CONTENT.glob("tsl_*.json")):
+    for p in sorted(CONTENT.glob("tsl_*.json")) + sorted(CONTENT.glob("bsl_*.json")):
         for entry in load_json(p, []):
             wid = entry["id"]
             if wid in seen or wid not in tsl_meta:

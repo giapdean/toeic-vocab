@@ -1,0 +1,1305 @@
+[
+ {
+  "collocations": [
+   "private equity",
+   "shareholder equity",
+   "equity investment"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The value of a company owned by its shareholders after debts.",
+  "examples": [
+   {
+    "en": "The startup offered employees some equity in the company.",
+    "target": "equity",
+    "vi": "Công ty khởi nghiệp đã cấp cho nhân viên một ít cổ phần trong công ty."
+   },
+   {
+    "en": "Our firm raised new equity capital to fund the overseas factory expansion.",
+    "target": "equity",
+    "vi": "Công ty chúng tôi đã huy động vốn chủ sở hữu mới để tài trợ cho việc mở rộng nhà máy ở nước ngoài."
+   }
+  ],
+  "id": "bsl-equity",
+  "image_query": "business partners reviewing stock market chart",
+  "ipa": "/ˈɛkwəti/",
+  "meaning_vi": "vốn chủ sở hữu",
+  "meaning_vi_extra": "cổ phần; sự công bằng",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "equity",
+  "word_family": [
+   "equitable (adj)",
+   "equitably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "corporate sponsorship",
+   "sponsorship agreement",
+   "seek sponsorship"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Financial support given to an event or organization in exchange for advertising.",
+  "examples": [
+   {
+    "en": "The local bakery received sponsorship for the community charity run.",
+    "target": "sponsorship",
+    "vi": "Tiệm bánh địa phương đã nhận được tài trợ cho giải chạy từ thiện cộng đồng."
+   },
+   {
+    "en": "Our marketing director signed a three-year sponsorship deal with the stadium.",
+    "target": "sponsorship",
+    "vi": "Giám đốc tiếp thị của chúng tôi đã ký hợp đồng tài trợ ba năm với sân vận động."
+   }
+  ],
+  "id": "bsl-sponsorship",
+  "image_query": "sports event banner brand logo stadium",
+  "ipa": "/ˈspɑnsərʃɪp/",
+  "meaning_vi": "sự tài trợ",
+  "meaning_vi_extra": "tiền tài trợ",
+  "pos": "noun",
+  "topic": "Marketing & Sales",
+  "word": "sponsorship",
+  "word_family": [
+   "sponsor (v)",
+   "sponsor (n)",
+   "sponsored (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "non-refundable deposit",
+   "non-profit organization",
+   "non-disclosure agreement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Used before words to show the opposite or absence of something.",
+  "examples": [
+   {
+    "en": "All guests must stay in the non-smoking section of the restaurant.",
+    "target": "non",
+    "vi": "Tất cả khách hàng phải ngồi ở khu vực không hút thuốc của nhà hàng."
+   },
+   {
+    "en": "Please note that the hotel reservation requires a non-refundable deposit today.",
+    "target": "non",
+    "vi": "Xin lưu ý rằng việc đặt phòng khách sạn yêu cầu đặt cọc không hoàn lại ngay hôm nay."
+   }
+  ],
+  "id": "bsl-non",
+  "image_query": "no smoking sign hotel lobby",
+  "ipa": "/ˈnɑn/",
+  "meaning_vi": "không, phi",
+  "meaning_vi_extra": "",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "non",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "hedge fund",
+   "hedge against risk",
+   "currency hedge"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To protect against financial loss by making an offsetting investment.",
+  "examples": [
+   {
+    "en": "Travelers often buy insurance to hedge against unexpected trip delays.",
+    "target": "hedge",
+    "vi": "Du khách thường mua bảo hiểm để phòng ngừa rủi ro trễ chuyến bất ngờ."
+   },
+   {
+    "en": "The airline hedged its fuel costs by locking in fixed prices.",
+    "target": "hedged",
+    "vi": "Hãng hàng không đã phòng ngừa rủi ro chi phí nhiên liệu bằng cách chốt giá cố định."
+   }
+  ],
+  "id": "bsl-hedge",
+  "image_query": "person holding umbrella in rain protection",
+  "ipa": "/ˈhɛdʒ/",
+  "meaning_vi": "phòng ngừa rủi ro",
+  "meaning_vi_extra": "hàng rào cây; quỹ phòng hộ",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "hedge",
+  "word_family": [
+   "hedge (n)",
+   "hedging (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "maturity date",
+   "reach maturity",
+   "long-term maturity"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The date when a loan, bond, or investment must be paid back.",
+  "examples": [
+   {
+    "en": "This five-year savings bond will reach maturity next December.",
+    "target": "maturity",
+    "vi": "Trái phiếu tiết kiệm kỳ hạn năm năm này sẽ đến ngày đáo hạn vào tháng Mười Hai tới."
+   },
+   {
+    "en": "Investors receive the full principal amount upon the bond's maturity date.",
+    "target": "maturity",
+    "vi": "Các nhà đầu tư sẽ nhận được toàn bộ số tiền gốc vào ngày đáo hạn của trái phiếu."
+   }
+  ],
+  "id": "bsl-maturity",
+  "image_query": "calendar date circled financial contract",
+  "ipa": "/məˈtʃʊrəti/",
+  "meaning_vi": "ngày đáo hạn",
+  "meaning_vi_extra": "sự trưởng thành; sự chín chắn",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "maturity",
+  "word_family": [
+   "mature (adj)",
+   "mature (v)",
+   "maturely (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "marginal cost",
+   "marginal increase",
+   "marginal profit"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very small and not important, or relating to one extra unit.",
+  "examples": [
+   {
+    "en": "The new coffee machine made only a marginal difference in speed.",
+    "target": "marginal",
+    "vi": "Chiếc máy pha cà phê mới chỉ tạo ra sự khác biệt không đáng kể về tốc độ."
+   },
+   {
+    "en": "Despite higher advertising spending, the company saw only marginal profit growth.",
+    "target": "marginal",
+    "vi": "Mặc dù chi tiêu quảng cáo cao hơn, công ty chỉ ghi nhận mức tăng trưởng lợi nhuận không đáng kể."
+   }
+  ],
+  "id": "bsl-marginal",
+  "image_query": "bar chart showing tiny upward step",
+  "ipa": "/ˈmɑrdʒənəl/",
+  "meaning_vi": "không đáng kể",
+  "meaning_vi_extra": "cận biên; ở rìa",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "marginal",
+  "word_family": [
+   "margin (n)",
+   "marginally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "budget variance",
+   "price variance",
+   "variance analysis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The difference between an expected or budgeted amount and the actual amount.",
+  "examples": [
+   {
+    "en": "There was a slight variance between the two shipping weight estimates.",
+    "target": "variance",
+    "vi": "Có một sự chênh lệch nhẹ giữa hai ước tính trọng lượng vận chuyển."
+   },
+   {
+    "en": "The accounting team investigated the large variance in this quarter's travel budget.",
+    "target": "variance",
+    "vi": "Nhóm kế toán đã điều tra sự chênh lệch lớn trong ngân sách công tác quý này."
+   }
+  ],
+  "id": "bsl-variance",
+  "image_query": "accountant comparing two financial spreadsheets",
+  "ipa": "/ˈvɛriəns/",
+  "meaning_vi": "sự chênh lệch",
+  "meaning_vi_extra": "phương sai; sự khác biệt",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "variance",
+  "word_family": [
+   "vary (v)",
+   "variable (adj)",
+   "variation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "annual depreciation",
+   "currency depreciation",
+   "depreciation expense"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A decrease in the value of an asset or currency over time.",
+  "examples": [
+   {
+    "en": "New cars lose value quickly because of rapid depreciation.",
+    "target": "depreciation",
+    "vi": "Xe ô tô mới mất giá nhanh chóng do sự khấu hao nhanh."
+   },
+   {
+    "en": "The accountant calculated annual depreciation for all factory machinery on the balance sheet.",
+    "target": "depreciation",
+    "vi": "Kế toán viên đã tính toán khấu hao hàng năm cho toàn bộ máy móc nhà máy trên bảng cân đối kế toán."
+   }
+  ],
+  "id": "bsl-depreciation",
+  "image_query": "old factory machinery calculator financial report",
+  "ipa": "/dɪˌpriʃiˈeɪʃən/",
+  "meaning_vi": "sự khấu hao",
+  "meaning_vi_extra": "sự mất giá",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "depreciation",
+  "word_family": [
+   "depreciate (v)",
+   "depreciated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "anti-fraud policy",
+   "anti-virus software",
+   "anti-corruption law"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Opposed to or designed to prevent something harmful or unwanted.",
+  "examples": [
+   {
+    "en": "Every office computer needs updated anti-virus software to stay safe.",
+    "target": "anti",
+    "vi": "Mỗi máy tính văn phòng đều cần phần mềm chống vi-rút cập nhật để giữ an toàn."
+   },
+   {
+    "en": "The bank introduced strict anti-fraud rules for all online wire transfers.",
+    "target": "anti",
+    "vi": "Ngân hàng đã áp dụng các quy định chống gian lận nghiêm ngặt cho mọi giao dịch chuyển khoản trực tuyến."
+   }
+  ],
+  "id": "bsl-anti",
+  "image_query": "cybersecurity shield lock laptop screen",
+  "ipa": "/ˈænti/",
+  "meaning_vi": "chống lại",
+  "meaning_vi_extra": "phản đối",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "anti",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "legal entity",
+   "business entity",
+   "separate entity"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An organization or business that exists as a separate legal unit.",
+  "examples": [
+   {
+    "en": "Each branch operates as an independent business entity in its country.",
+    "target": "entity",
+    "vi": "Mỗi chi nhánh hoạt động như một pháp nhân kinh doanh độc lập tại quốc gia của mình."
+   },
+   {
+    "en": "The merger will combine both firms into a single corporate entity.",
+    "target": "entity",
+    "vi": "Thương vụ sáp nhập sẽ hợp nhất cả hai công ty thành một pháp nhân doanh nghiệp duy nhất."
+   }
+  ],
+  "id": "bsl-entity",
+  "image_query": "modern glass corporate office building",
+  "ipa": "/ˈɛntəti/",
+  "meaning_vi": "pháp nhân, tổ chức",
+  "meaning_vi_extra": "thực thể",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "entity",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "euro zone",
+   "pay in euros",
+   "euro exchange rate"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The official currency used by many countries in the European Union.",
+  "examples": [
+   {
+    "en": "You can exchange dollars for euros at the airport counter.",
+    "target": "euros",
+    "vi": "Bạn có thể đổi đô la sang đồng euro tại quầy ở sân bay."
+   },
+   {
+    "en": "All invoices from our Paris supplier are billed in euros.",
+    "target": "euros",
+    "vi": "Tất cả hóa đơn từ nhà cung cấp ở Paris của chúng tôi đều được tính bằng đồng euro."
+   }
+  ],
+  "id": "bsl-euro",
+  "image_query": "euro banknotes and coins closeup",
+  "ipa": "/ˈjʊroʊ/",
+  "meaning_vi": "đồng euro",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "euro",
+  "word_family": [
+   "European (adj)",
+   "European (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "commodity prices",
+   "commodity market",
+   "agricultural commodity"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A raw material or basic product that can be bought and sold.",
+  "examples": [
+   {
+    "en": "Coffee is an important agricultural commodity in international trade.",
+    "target": "commodity",
+    "vi": "Cà phê là một mặt hàng nông sản quan trọng trong thương mại quốc tế."
+   },
+   {
+    "en": "Rising commodity prices have increased production costs for food manufacturers.",
+    "target": "commodity",
+    "vi": "Giá hàng hóa cơ bản tăng đã làm tăng chi phí sản xuất cho các nhà sản xuất thực phẩm."
+   }
+  ],
+  "id": "bsl-commodity",
+  "image_query": "cargo ship containers grain coffee sacks",
+  "ipa": "/kəˈmɑdəti/",
+  "meaning_vi": "hàng hóa cơ bản",
+  "meaning_vi_extra": "mặt hàng; nguyên liệu thô",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "commodity",
+  "word_family": [
+   "commodities (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "monetary policy",
+   "monetary value",
+   "monetary compensation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to money, currency, or a country's financial system.",
+  "examples": [
+   {
+    "en": "The winner will receive a small monetary prize and a certificate.",
+    "target": "monetary",
+    "vi": "Người chiến thắng sẽ nhận được một giải thưởng bằng tiền nhỏ và giấy chứng nhận."
+   },
+   {
+    "en": "The central bank adjusted its monetary policy to control inflation.",
+    "target": "monetary",
+    "vi": "Ngân hàng trung ương đã điều chỉnh chính sách tiền tệ của mình để kiểm soát lạm phát."
+   }
+  ],
+  "id": "bsl-monetary",
+  "image_query": "central bank building coins banknotes",
+  "ipa": "/ˈmɑnəˌtɛri/",
+  "meaning_vi": "thuộc về tiền tệ",
+  "meaning_vi_extra": "bằng tiền",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "monetary",
+  "word_family": [
+   "money (n)",
+   "monetarily (adv)",
+   "monetize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "aggregate demand",
+   "aggregate value",
+   "in the aggregate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Formed by adding several separate amounts or items together.",
+  "examples": [
+   {
+    "en": "The aggregate cost of the repairs was lower than expected.",
+    "target": "aggregate",
+    "vi": "Tổng chi phí sửa chữa thấp hơn dự kiến."
+   },
+   {
+    "en": "Aggregate demand for electric vehicles grew sharply across all regions.",
+    "target": "Aggregate",
+    "vi": "Tổng nhu cầu đối với xe điện đã tăng mạnh trên tất cả các khu vực."
+   }
+  ],
+  "id": "bsl-aggregate",
+  "image_query": "calculator adding multiple receipts papers",
+  "ipa": "/ˈæɡrɪɡət/",
+  "meaning_vi": "tổng cộng, gộp",
+  "meaning_vi_extra": "tổng hợp; tập hợp lại",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "aggregate",
+  "word_family": [
+   "aggregate (n)",
+   "aggregate (v)",
+   "aggregation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "property valuation",
+   "market valuation",
+   "company valuation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A formal estimate of how much a business or property is worth.",
+  "examples": [
+   {
+    "en": "We asked a real estate agent for a house valuation.",
+    "target": "valuation",
+    "vi": "Chúng tôi đã nhờ một nhân viên bất động sản định giá ngôi nhà."
+   },
+   {
+    "en": "Independent analysts gave the tech startup a one-billion-dollar valuation.",
+    "target": "valuation",
+    "vi": "Các nhà phân tích độc lập đã định giá công ty khởi nghiệp công nghệ này ở mức một tỷ đô la."
+   }
+  ],
+  "id": "bsl-valuation",
+  "image_query": "appraiser inspecting house clipboard pen",
+  "ipa": "/ˌvæljuˈeɪʃən/",
+  "meaning_vi": "sự định giá",
+  "meaning_vi_extra": "giá trị ước tính",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "valuation",
+  "word_family": [
+   "value (n)",
+   "value (v)",
+   "valuable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "default on a loan",
+   "default setting",
+   "credit default"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Failure to pay a loan on time, or a standard pre-set option.",
+  "examples": [
+   {
+    "en": "The printer uses black and white as its default setting.",
+    "target": "default",
+    "vi": "Máy in sử dụng chế độ đen trắng làm cài đặt mặc định."
+   },
+   {
+    "en": "A high rate of loan default hurt the bank's quarterly earnings.",
+    "target": "default",
+    "vi": "Tỷ lệ vỡ nợ vay cao đã ảnh hưởng đến lợi nhuận hàng quý của ngân hàng."
+   }
+  ],
+  "id": "bsl-default",
+  "image_query": "person stressed over unpaid bills laptop",
+  "ipa": "/dɪˈfɔlt/",
+  "meaning_vi": "vỡ nợ, mặc định",
+  "meaning_vi_extra": "không trả nợ đúng hạn",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "default",
+  "word_family": [
+   "default (v)",
+   "defaulted (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "wholly owned subsidiary",
+   "foreign subsidiary",
+   "subsidiary company"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A company that is owned and controlled by a larger parent company.",
+  "examples": [
+   {
+    "en": "My sister works at a small subsidiary of a global bank.",
+    "target": "subsidiary",
+    "vi": "Chị gái tôi làm việc tại một công ty con nhỏ của một ngân hàng toàn cầu."
+   },
+   {
+    "en": "The Tokyo subsidiary will handle all customer support for East Asia.",
+    "target": "subsidiary",
+    "vi": "Công ty con tại Tokyo sẽ phụ trách toàn bộ việc hỗ trợ khách hàng cho khu vực Đông Á."
+   }
+  ],
+  "id": "bsl-subsidiary",
+  "image_query": "small office building next to skyscraper",
+  "ipa": "/səbˈsɪdiˌɛri/",
+  "meaning_vi": "công ty con",
+  "meaning_vi_extra": "phụ, bổ trợ",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "subsidiary",
+  "word_family": [
+   "subsidize (v)",
+   "subsidy (n)",
+   "subsidiary (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "mid-level manager",
+   "mid-year review",
+   "mid-afternoon break"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Located in or happening during the middle part of something.",
+  "examples": [
+   {
+    "en": "The renovation of the lobby will finish by mid-June.",
+    "target": "mid",
+    "vi": "Việc cải tạo sảnh sẽ hoàn thành vào giữa tháng Sáu."
+   },
+   {
+    "en": "Our firm is hiring several mid-level managers for the regional office.",
+    "target": "mid",
+    "vi": "Công ty chúng tôi đang tuyển dụng một số quản lý cấp trung cho văn phòng khu vực."
+   }
+  ],
+  "id": "bsl-mid",
+  "image_query": "calendar month middle week highlighted",
+  "ipa": "/ˈmɪd/",
+  "meaning_vi": "giữa, trung",
+  "meaning_vi_extra": "",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "mid",
+  "word_family": [
+   "middle (n)",
+   "middle (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "budget allocation",
+   "resource allocation",
+   "asset allocation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The process of sharing money, time, or resources for a purpose.",
+  "examples": [
+   {
+    "en": "Each department receives an annual allocation of office supplies.",
+    "target": "allocation",
+    "vi": "Mỗi phòng ban nhận được một khoản phân bổ văn phòng phẩm hàng năm."
+   },
+   {
+    "en": "Smart budget allocation helped the team finish the software launch early.",
+    "target": "allocation",
+    "vi": "Việc phân bổ ngân sách thông minh đã giúp nhóm hoàn thành việc ra mắt phần mềm sớm."
+   }
+  ],
+  "id": "bsl-allocation",
+  "image_query": "pie chart dividing budget sections desk",
+  "ipa": "/ˌæləˈkeɪʃən/",
+  "meaning_vi": "sự phân bổ",
+  "meaning_vi_extra": "khoản được cấp",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "allocation",
+  "word_family": [
+   "allocate (v)",
+   "allocated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "market volatility",
+   "price volatility",
+   "high volatility"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Sudden and unpredictable changes in prices or market conditions.",
+  "examples": [
+   {
+    "en": "Oil price volatility makes travel budgeting difficult for families.",
+    "target": "volatility",
+    "vi": "Sự biến động mạnh của giá dầu khiến việc lập ngân sách du lịch trở nên khó khăn cho các gia đình."
+   },
+   {
+    "en": "Stock market volatility increased sharply before the quarterly earnings report.",
+    "target": "volatility",
+    "vi": "Sự biến động mạnh trên thị trường chứng khoán đã tăng vọt trước báo cáo lợi nhuận hàng quý."
+   }
+  ],
+  "id": "bsl-volatility",
+  "image_query": "zigzag stock market graph screen",
+  "ipa": "/ˌvɑləˈtɪləti/",
+  "meaning_vi": "sự biến động mạnh",
+  "meaning_vi_extra": "tính dễ thay đổi",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "volatility",
+  "word_family": [
+   "volatile (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "standard deviation",
+   "deviation from the plan",
+   "slight deviation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A difference from what is normal, expected, or planned.",
+  "examples": [
+   {
+    "en": "Any deviation from the safety checklist must be reported immediately.",
+    "target": "deviation",
+    "vi": "Bất kỳ sự sai lệch nào so với danh sách kiểm tra an toàn phải được báo cáo ngay lập tức."
+   },
+   {
+    "en": "Quality inspectors measured the standard deviation across every batch of parts.",
+    "target": "deviation",
+    "vi": "Thanh tra chất lượng đã đo độ lệch chuẩn trên từng lô linh kiện."
+   }
+  ],
+  "id": "bsl-deviation",
+  "image_query": "engineer measuring factory part caliper",
+  "ipa": "/ˌdiviˈeɪʃən/",
+  "meaning_vi": "sự sai lệch",
+  "meaning_vi_extra": "độ lệch; sự đi chệch hướng",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "deviation",
+  "word_family": [
+   "deviate (v)",
+   "deviating (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "accounts receivable",
+   "receivable balance",
+   "notes receivable"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Owed to a company by customers and waiting to be paid.",
+  "examples": [
+   {
+    "en": "The clerk checks all receivable invoices every Friday afternoon.",
+    "target": "receivable",
+    "vi": "Nhân viên văn phòng kiểm tra tất cả các hóa đơn phải thu vào mỗi chiều thứ Sáu."
+   },
+   {
+    "en": "Reducing overdue accounts receivable improved the firm's cash flow significantly.",
+    "target": "receivable",
+    "vi": "Việc giảm các khoản phải thu quá hạn đã cải thiện đáng kể dòng tiền của công ty."
+   }
+  ],
+  "id": "bsl-receivable",
+  "image_query": "accountant checking unpaid customer invoices",
+  "ipa": "/rɪˈsivəbəl/",
+  "meaning_vi": "phải thu",
+  "meaning_vi_extra": "khoản phải thu",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "receivable",
+  "word_family": [
+   "receive (v)",
+   "receipt (n)",
+   "receivables (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "market equilibrium",
+   "reach equilibrium",
+   "equilibrium price"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A balanced state where opposing forces or supply and demand match.",
+  "examples": [
+   {
+    "en": "Regular exercise helps maintain a healthy physical equilibrium.",
+    "target": "equilibrium",
+    "vi": "Tập thể dục thường xuyên giúp duy trì trạng thái cân bằng thể chất lành mạnh."
+   },
+   {
+    "en": "Market prices eventually reached equilibrium when supply matched customer demand.",
+    "target": "equilibrium",
+    "vi": "Giá cả thị trường cuối cùng đã đạt trạng thái cân bằng khi nguồn cung khớp với nhu cầu của khách hàng."
+   }
+  ],
+  "id": "bsl-equilibrium",
+  "image_query": "balanced wooden scale on desk",
+  "ipa": "/ˌikwəˈlɪbriəm/",
+  "meaning_vi": "trạng thái cân bằng",
+  "meaning_vi_extra": "sự cân bằng",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "equilibrium",
+  "word_family": [
+   "equilibrate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "pre-tax income",
+   "pre-approved loan",
+   "pre-order online"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Happening or arranged before a particular event, time, or action.",
+  "examples": [
+   {
+    "en": "Customers can pre-order the new smartphone online starting tomorrow.",
+    "target": "pre",
+    "vi": "Khách hàng có thể đặt trước điện thoại thông minh mới trực tuyến bắt đầu từ ngày mai."
+   },
+   {
+    "en": "The bank offered pre-approved business loans to qualified retail clients.",
+    "target": "pre",
+    "vi": "Ngân hàng đã cung cấp các khoản vay kinh doanh được duyệt trước cho các khách hàng bán lẻ đủ điều kiện."
+   }
+  ],
+  "id": "bsl-pre",
+  "image_query": "person booking flight online laptop",
+  "ipa": "/ˈpri/",
+  "meaning_vi": "trước, tiền",
+  "meaning_vi_extra": "làm trước",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "pre",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "major creditor",
+   "pay off creditors",
+   "secured creditor"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A person, bank, or company that is owed money by someone.",
+  "examples": [
+   {
+    "en": "The shop owner paid back every creditor before closing the store.",
+    "target": "creditor",
+    "vi": "Chủ cửa hàng đã trả nợ cho tất cả các chủ nợ trước khi đóng cửa tiệm."
+   },
+   {
+    "en": "Our creditors agreed to extend the loan repayment deadline by six months.",
+    "target": "creditors",
+    "vi": "Các chủ nợ của chúng tôi đã đồng ý gia hạn thời hạn trả nợ vay thêm sáu tháng."
+   }
+  ],
+  "id": "bsl-creditor",
+  "image_query": "banker signing loan agreement office",
+  "ipa": "/ˈkrɛdɪtər/",
+  "meaning_vi": "chủ nợ",
+  "meaning_vi_extra": "bên cho vay",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "creditor",
+  "word_family": [
+   "credit (n)",
+   "credit (v)",
+   "creditable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "financial derivative",
+   "derivative contract",
+   "derivative market"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A financial contract whose value comes from another underlying asset.",
+  "examples": [
+   {
+    "en": "This cleaning product is a safe derivative of natural plant oils.",
+    "target": "derivative",
+    "vi": "Sản phẩm tẩy rửa này là một dẫn xuất an toàn từ tinh dầu thực vật tự nhiên."
+   },
+   {
+    "en": "Investment banks trade financial derivatives to manage interest rate risks.",
+    "target": "derivatives",
+    "vi": "Các ngân hàng đầu tư giao dịch các công cụ tài chính phái sinh để quản lý rủi ro lãi suất."
+   }
+  ],
+  "id": "bsl-derivative",
+  "image_query": "financial analyst looking at stock charts",
+  "ipa": "/dɪˈrɪvətɪv/",
+  "meaning_vi": "công cụ phái sinh",
+  "meaning_vi_extra": "chất dẫn xuất; bắt nguồn từ",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "derivative",
+  "word_family": [
+   "derive (v)",
+   "derivative (adj)",
+   "derivation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "sub-zero temperature",
+   "sub-branch office",
+   "sub-prime loan"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Below a standard level, smaller, or forming part of a larger whole.",
+  "examples": [
+   {
+    "en": "Workers wear warm coats when cleaning the sub-zero storage room.",
+    "target": "sub",
+    "vi": "Công nhân mặc áo khoác ấm khi dọn dẹp phòng kho dưới không độ."
+   },
+   {
+    "en": "The bank opened a new sub-branch inside the busy shopping mall.",
+    "target": "sub",
+    "vi": "Ngân hàng đã mở một chi nhánh phụ mới bên trong trung tâm mua sắm sầm uất."
+   }
+  ],
+  "id": "bsl-sub",
+  "image_query": "small bank kiosk in shopping mall",
+  "ipa": "/ˈsʌb/",
+  "meaning_vi": "phụ, dưới mức",
+  "meaning_vi_extra": "chi nhánh phụ; người thay thế",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "sub",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "trade surplus",
+   "budget surplus",
+   "surplus inventory"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An amount that is more than what is needed or used.",
+  "examples": [
+   {
+    "en": "The farm donated its surplus vegetables to a neighborhood food bank.",
+    "target": "surplus",
+    "vi": "Trang trại đã quyên góp số rau củ dư thừa cho ngân hàng thực phẩm khu phố."
+   },
+   {
+    "en": "Strong export sales created a large trade surplus for the country.",
+    "target": "surplus",
+    "vi": "Doanh số xuất khẩu mạnh đã tạo ra thặng dư thương mại lớn cho đất nước."
+   }
+  ],
+  "id": "bsl-surplus",
+  "image_query": "warehouse stacked full of cardboard boxes",
+  "ipa": "/ˈsɜrpləs/",
+  "meaning_vi": "thặng dư, dư thừa",
+  "meaning_vi_extra": "lượng dư",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "surplus",
+  "word_family": [
+   "surplus (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "retirement annuity",
+   "fixed annuity",
+   "annuity payment"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A fixed amount of money paid to someone regularly each year.",
+  "examples": [
+   {
+    "en": "My uncle receives a monthly annuity payment after retiring last year.",
+    "target": "annuity",
+    "vi": "Chú tôi nhận được khoản tiền niên kim hàng tháng sau khi nghỉ hưu năm ngoái."
+   },
+   {
+    "en": "Many employees purchase a retirement annuity to guarantee steady future income.",
+    "target": "annuity",
+    "vi": "Nhiều nhân viên mua hợp đồng niên kim hưu trí để đảm bảo thu nhập ổn định trong tương lai."
+   }
+  ],
+  "id": "bsl-annuity",
+  "image_query": "happy retired couple reviewing financial plan",
+  "ipa": "/əˈnuəti/",
+  "meaning_vi": "niên kim",
+  "meaning_vi_extra": "tiền trả định kỳ hàng năm",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "annuity",
+  "word_family": [
+   "annual (adj)",
+   "annually (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "full disclosure",
+   "financial disclosure",
+   "non-disclosure agreement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The act of making private or official financial facts publicly known.",
+  "examples": [
+   {
+    "en": "All job candidates must sign a standard non-disclosure form.",
+    "target": "disclosure",
+    "vi": "Tất cả ứng viên xin việc phải ký mẫu cam kết bảo mật thông tin tiêu chuẩn."
+   },
+   {
+    "en": "Public companies must follow strict financial disclosure rules every quarter.",
+    "target": "disclosure",
+    "vi": "Các công ty đại chúng phải tuân thủ các quy định công bố thông tin tài chính nghiêm ngặt mỗi quý."
+   }
+  ],
+  "id": "bsl-disclosure",
+  "image_query": "businessperson signing confidential legal document",
+  "ipa": "/dɪsˈkloʊʒər/",
+  "meaning_vi": "sự công bố thông tin",
+  "meaning_vi_extra": "sự tiết lộ",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "disclosure",
+  "word_family": [
+   "disclose (v)",
+   "disclosed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "tax regime",
+   "regulatory regime",
+   "strict regime"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A system of rules, government, or organized way of doing things.",
+  "examples": [
+   {
+    "en": "She follows a strict morning workout regime before going to work.",
+    "target": "regime",
+    "vi": "Cô ấy tuân theo một chế độ tập luyện buổi sáng nghiêm ngặt trước khi đi làm."
+   },
+   {
+    "en": "Importers must adapt quickly to the country's new tax regime.",
+    "target": "regime",
+    "vi": "Các nhà nhập khẩu phải thích nghi nhanh chóng với chế độ thuế mới của quốc gia."
+   }
+  ],
+  "id": "bsl-regime",
+  "image_query": "government courthouse columns official building",
+  "ipa": "/rəˈʒim/",
+  "meaning_vi": "chế độ, hệ thống",
+  "meaning_vi_extra": "hệ thống quy định; chính quyền",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "regime",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "risky investment",
+   "risky venture",
+   "financially risky"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Involving a high chance of danger, failure, or losing money.",
+  "examples": [
+   {
+    "en": "Driving fast on wet roads during a storm is very risky.",
+    "target": "risky",
+    "vi": "Lái xe nhanh trên đường ướt trong cơn bão là rất rủi ro."
+   },
+   {
+    "en": "Our advisor warned that putting all savings into one stock is risky.",
+    "target": "risky",
+    "vi": "Cố vấn của chúng tôi cảnh báo rằng đầu tư toàn bộ tiền tiết kiệm vào một cổ phiếu là đầy rủi ro."
+   }
+  ],
+  "id": "bsl-risky",
+  "image_query": "person walking on narrow mountain ridge",
+  "ipa": "/ˈrɪski/",
+  "meaning_vi": "đầy rủi ro",
+  "meaning_vi_extra": "mạo hiểm",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "risky",
+  "word_family": [
+   "risk (n)",
+   "risk (v)",
+   "riskily (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "financial leverage",
+   "high leverage",
+   "bargaining leverage"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Using borrowed money to invest, or power to influence an outcome.",
+  "examples": [
+   {
+    "en": "Having multiple job offers gave him strong leverage during salary talks.",
+    "target": "leverage",
+    "vi": "Có nhiều lời mời làm việc đã mang lại cho anh ấy lợi thế lớn khi thương lượng lương."
+   },
+   {
+    "en": "The real estate firm used high financial leverage to buy three hotels.",
+    "target": "leverage",
+    "vi": "Công ty bất động sản đã sử dụng đòn bẩy tài chính cao để mua ba khách sạn."
+   }
+  ],
+  "id": "bsl-leverage",
+  "image_query": "wooden seesaw lifting heavy stone",
+  "ipa": "/ˈlɛvərɪdʒ/",
+  "meaning_vi": "đòn bẩy tài chính",
+  "meaning_vi_extra": "lợi thế; tận dụng",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "leverage",
+  "word_family": [
+   "leverage (v)",
+   "leveraged (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "member of parliament",
+   "parliament building",
+   "pass through parliament"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The group of elected lawmakers who make laws for a country.",
+  "examples": [
+   {
+    "en": "Tourists often take photos outside the historic parliament building.",
+    "target": "parliament",
+    "vi": "Khách du lịch thường chụp ảnh bên ngoài tòa nhà quốc hội lịch sử."
+   },
+   {
+    "en": "Parliament passed a new bill supporting small business tax cuts today.",
+    "target": "Parliament",
+    "vi": "Quốc hội hôm nay đã thông qua một dự luật mới hỗ trợ giảm thuế cho doanh nghiệp nhỏ."
+   }
+  ],
+  "id": "bsl-parliament",
+  "image_query": "parliament building architecture government hall",
+  "ipa": "/ˈpɑrləmənt/",
+  "meaning_vi": "quốc hội, nghị viện",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "parliament",
+  "word_family": [
+   "parliamentary (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "form a coalition",
+   "business coalition",
+   "coalition government"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A temporary alliance of different groups or parties working together.",
+  "examples": [
+   {
+    "en": "Local shops formed a coalition to promote the downtown weekend market.",
+    "target": "coalition",
+    "vi": "Các cửa hàng địa phương đã lập một liên minh để quảng bá chợ cuối tuần khu trung tâm."
+   },
+   {
+    "en": "A coalition of retail associations urged lawmakers to lower import tariffs.",
+    "target": "coalition",
+    "vi": "Một liên minh các hiệp hội bán lẻ đã kêu gọi các nhà lập pháp giảm thuế nhập khẩu."
+   }
+  ],
+  "id": "bsl-coalition",
+  "image_query": "diverse business people joining hands together",
+  "ipa": "/ˌkoʊəˈlɪʃən/",
+  "meaning_vi": "liên minh",
+  "meaning_vi_extra": "sự liên kết",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "coalition",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "beta version",
+   "beta testing",
+   "high beta"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A test version of software, or a measure of stock risk.",
+  "examples": [
+   {
+    "en": "Volunteers can download the beta version of the mobile app today.",
+    "target": "beta",
+    "vi": "Tình nguyện viên có thể tải xuống phiên bản thử nghiệm của ứng dụng di động ngay hôm nay."
+   },
+   {
+    "en": "Analysts reviewed the stock's beta to measure its market risk level.",
+    "target": "beta",
+    "vi": "Các nhà phân tích đã xem xét hệ số beta của cổ phiếu để đo lường mức độ rủi ro thị trường."
+   }
+  ],
+  "id": "bsl-beta",
+  "image_query": "software developer testing app on laptop",
+  "ipa": "/ˈbeɪtə/",
+  "meaning_vi": "bản thử nghiệm",
+  "meaning_vi_extra": "hệ số beta; chữ cái beta",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "beta",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "mortgage lender",
+   "commercial lender",
+   "primary lender"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A bank, company, or person that lends money to borrowers.",
+  "examples": [
+   {
+    "en": "Compare interest rates from more than one lender before borrowing.",
+    "target": "lender",
+    "vi": "Hãy so sánh lãi suất từ nhiều bên cho vay trước khi vay tiền."
+   },
+   {
+    "en": "The commercial lender approved a five-year mortgage for our new warehouse.",
+    "target": "lender",
+    "vi": "Tổ chức cho vay thương mại đã phê duyệt khoản thế chấp năm năm cho nhà kho mới của chúng tôi."
+   }
+  ],
+  "id": "bsl-lender",
+  "image_query": "bank loan officer shaking hands client",
+  "ipa": "/ˈlɛndər/",
+  "meaning_vi": "bên cho vay",
+  "meaning_vi_extra": "tổ chức cho vay",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "lender",
+  "word_family": [
+   "lend (v)",
+   "lending (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "gross profit",
+   "gross income",
+   "gross domestic product"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Total amount before taxes or expenses are subtracted.",
+  "examples": [
+   {
+    "en": "Your paycheck shows both your gross salary and your take-home pay.",
+    "target": "gross",
+    "vi": "Phiếu lương của bạn hiển thị cả lương gộp và lương thực nhận."
+   },
+   {
+    "en": "The electronics chain reported a ten percent increase in gross profit.",
+    "target": "gross",
+    "vi": "Chuỗi cửa hàng điện tử báo cáo mức tăng mười phần trăm trong lợi nhuận gộp."
+   }
+  ],
+  "id": "bsl-gross",
+  "image_query": "employee reviewing monthly salary payslip",
+  "ipa": "/ˈɡroʊs/",
+  "meaning_vi": "tổng, gộp",
+  "meaning_vi_extra": "chưa trừ chi phí; thô lỗ",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "gross",
+  "word_family": [
+   "grossly (adv)",
+   "gross (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "cash liquidity",
+   "market liquidity",
+   "liquidity crisis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "How easily an asset can be converted into cash without losing value.",
+  "examples": [
+   {
+    "en": "Keeping cash in a savings account provides quick financial liquidity.",
+    "target": "liquidity",
+    "vi": "Giữ tiền mặt trong tài khoản tiết kiệm mang lại tính thanh khoản tài chính nhanh chóng."
+   },
+   {
+    "en": "The company sold unused equipment to improve its short-term cash liquidity.",
+    "target": "liquidity",
+    "vi": "Công ty đã bán thiết bị không sử dụng để cải thiện tính thanh khoản tiền mặt ngắn hạn."
+   }
+  ],
+  "id": "bsl-liquidity",
+  "image_query": "cash bills flowing out of wallet",
+  "ipa": "/lɪˈkwɪdəti/",
+  "meaning_vi": "tính thanh khoản",
+  "meaning_vi_extra": "khả năng chuyển thành tiền mặt",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "liquidity",
+  "word_family": [
+   "liquid (adj)",
+   "liquidate (v)",
+   "liquidation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "credit card fraud",
+   "commit fraud",
+   "fraud detection"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The crime of cheating someone dishonestly to gain money or property.",
+  "examples": [
+   {
+    "en": "Call your bank right away if you notice credit card fraud.",
+    "target": "fraud",
+    "vi": "Hãy gọi ngay cho ngân hàng nếu bạn phát hiện gian lận thẻ tín dụng."
+   },
+   {
+    "en": "The audit uncovered accounting fraud that had lasted for three years.",
+    "target": "fraud",
+    "vi": "Cuộc kiểm toán đã phát hiện vụ gian lận kế toán kéo dài suốt ba năm."
+   }
+  ],
+  "id": "bsl-fraud",
+  "image_query": "credit card warning lock laptop screen",
+  "ipa": "/ˈfrɔd/",
+  "meaning_vi": "sự gian lận",
+  "meaning_vi_extra": "lừa đảo; kẻ lừa đảo",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "fraud",
+  "word_family": [
+   "fraudulent (adj)",
+   "fraudulently (adv)"
+  ]
+ }
+]

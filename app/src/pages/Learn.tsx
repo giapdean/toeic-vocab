@@ -6,6 +6,9 @@ import { db, DEFAULT_SETTINGS, getGoal, getPlacement, getSettings, getTodayNewCo
 import { learnSet, type Exercise } from '../lib/exercises'
 import { createMediaCtx, playAudio } from '../lib/media'
 import { computeRoadmap } from '../lib/roadmap'
+import { recommendedBand, selectUnseen, type LearnMode } from '../lib/deckOrder'
+import { BAND_LABELS } from '../lib/mapping'
+import type { Band } from '../lib/types'
 import { gradeFromLearn, newCard, schedule } from '../lib/srs'
 import { ExerciseRunner } from '../components/ExerciseRunner'
 import { WordDetailCard } from '../components/WordHelpers'
@@ -21,6 +24,7 @@ export default function Learn() {
   const todayNew = useLiveQuery(() => getTodayNewCount(), []) ?? 0
 
   const [phase, setPhase] = useState<Phase>('idle')
+  const [learnMode, setLearnMode] = useState<LearnMode>('auto')
   const [queue, setQueue] = useState<typeof ORDERED_DECK>([])
   const [qIdx, setQIdx] = useState(0)
   const [exs, setExs] = useState<Exercise[]>([])
@@ -35,7 +39,15 @@ export default function Learn() {
   const media = useMemo(() => createMediaCtx(overrides, settings), [overrides, settings])
 
   const cardSet = useMemo(() => new Set((cards ?? []).map((c) => c.wordId)), [cards])
-  const unseen = useMemo(() => ORDERED_DECK.filter((w) => !cardSet.has(w.id)), [cardSet])
+  const allUnseen = useMemo(() => ORDERED_DECK.filter((w) => !cardSet.has(w.id)), [cardSet])
+  const unseen = useMemo(
+    () => selectUnseen(ORDERED_DECK, cardSet, learnMode, placement),
+    [cardSet, learnMode, placement],
+  )
+  const autoBand = useMemo(
+    () => recommendedBand(placement, new Set(allUnseen.map((w) => w.band))),
+    [placement, allUnseen],
+  )
 
   const dailyTarget = useMemo(() => {
     if (!goal) return 10
@@ -202,6 +214,28 @@ export default function Learn() {
   }
 
   const remainingToday = Math.max(1, dailyTarget - todayNew)
+  const activeBand: Band | null =
+    learnMode === 'B4' || learnMode === 'B5' || learnMode === 'B6' || learnMode === 'B7' ? learnMode : null
+
+  async function markBandKnown(b: Band) {
+    const targets = allUnseen.filter((w) => w.band === b)
+    if (targets.length === 0) return
+    if (!window.confirm(`Đánh dấu toàn bộ ${targets.length} từ chưa học trong band ${b} là "Đã biết"?`)) return
+    const now = Date.now()
+    await db.cards.bulkPut(
+      targets.map((w) => ({
+        wordId: w.id,
+        status: 'known' as const,
+        fsrs: null,
+        due: Number.MAX_SAFE_INTEGER,
+        firstLearnedAt: now,
+        lastReviewedAt: now,
+        correct: 0,
+        wrong: 0,
+        source: 'skip' as const,
+      })),
+    )
+  }
 
   return (
     <div className="stack">
@@ -209,15 +243,56 @@ export default function Learn() {
       <div className="card stack">
         <div className="between">
           <div>
-            <span className="muted small">Còn lại trong kho TOEIC</span>
+            <span className="muted small">
+              {activeBand ? `Chưa học trong band ${activeBand}` : 'Còn lại trong kho TOEIC'}
+            </span>
             <div className="big-num">{unseen.length} từ</div>
           </div>
           <span className="chip active">
             Hôm nay đã học: {todayNew} / {dailyTarget} từ
           </span>
         </div>
+
+        <div>
+          <div className="small muted" style={{ marginBottom: 6 }}>
+            Chọn trình độ / thứ tự học:
+          </div>
+          <div className="row">
+            {(
+              [
+                ['auto', '🎯 Tự động theo test'],
+                ['B4', 'B4 Cốt lõi'],
+                ['B5', 'B5 Trung cấp'],
+                ['B6', 'B6 Nâng cao'],
+                ['B7', 'B7 Chuyên sâu 800+'],
+                ['hardest', '🔥 Khó → dễ'],
+              ] as const
+            ).map(([m, label]) => (
+              <button
+                key={m}
+                type="button"
+                className={`chip ${learnMode === m ? 'active' : ''}`}
+                onClick={() => setLearnMode(m)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {learnMode === 'auto' && placement && (
+          <div className="alert alert-info small">
+            Dựa trên bài test đầu vào, hệ thống ưu tiên bắt đầu từ band <strong>{autoBand} ({BAND_LABELS[autoBand]})</strong>
+            {unseen[0] ? ` — từ tiếp theo: "${unseen[0].word}"` : ''}.
+          </div>
+        )}
+
         {unseen.length === 0 ? (
-          <div className="alert alert-success">Bạn đã học hoặc biết toàn bộ {ORDERED_DECK.length} từ hiện có!</div>
+          <div className="alert alert-success">
+            {activeBand
+              ? `Bạn đã học hoặc biết toàn bộ từ trong band ${activeBand}! Hãy chọn band khác hoặc chế độ Tự động.`
+              : `Bạn đã học hoặc biết toàn bộ ${ORDERED_DECK.length} từ hiện có!`}
+          </div>
         ) : (
           <div className="row">
             <button
@@ -230,6 +305,11 @@ export default function Learn() {
             <button type="button" className="btn" onClick={() => startSession(Math.min(5, unseen.length))}>
               Học nhanh 5 từ
             </button>
+            {activeBand && (
+              <button type="button" className="btn" onClick={() => void markBandKnown(activeBand)}>
+                Đánh dấu đã biết cả band {activeBand}
+              </button>
+            )}
           </div>
         )}
       </div>

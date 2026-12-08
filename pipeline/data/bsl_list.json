@@ -1,0 +1,8206 @@
+[
+ {
+  "id": "bsl-equity",
+  "word": "equity",
+  "rank": 3,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sponsorship",
+  "word": "sponsorship",
+  "rank": 6,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-non",
+  "word": "non",
+  "rank": 9,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hedge",
+  "word": "hedge",
+  "rank": 11,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-maturity",
+  "word": "maturity",
+  "rank": 18,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-marginal",
+  "word": "marginal",
+  "rank": 23,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-variance",
+  "word": "variance",
+  "rank": 29,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-depreciation",
+  "word": "depreciation",
+  "rank": 30,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-anti",
+  "word": "anti",
+  "rank": 32,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-entity",
+  "word": "entity",
+  "rank": 34,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-euro",
+  "word": "euro",
+  "rank": 37,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-commodity",
+  "word": "commodity",
+  "rank": 40,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-monetary",
+  "word": "monetary",
+  "rank": 41,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-aggregate",
+  "word": "aggregate",
+  "rank": 42,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-valuation",
+  "word": "valuation",
+  "rank": 43,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-default",
+  "word": "default",
+  "rank": 46,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subsidiary",
+  "word": "subsidiary",
+  "rank": 49,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mid",
+  "word": "mid",
+  "rank": 50,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-allocation",
+  "word": "allocation",
+  "rank": 51,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-volatility",
+  "word": "volatility",
+  "rank": 53,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deviation",
+  "word": "deviation",
+  "rank": 55,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-receivable",
+  "word": "receivable",
+  "rank": 56,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-equilibrium",
+  "word": "equilibrium",
+  "rank": 57,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pre",
+  "word": "pre",
+  "rank": 58,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-creditor",
+  "word": "creditor",
+  "rank": 59,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-derivative",
+  "word": "derivative",
+  "rank": 60,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sub",
+  "word": "sub",
+  "rank": 61,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-surplus",
+  "word": "surplus",
+  "rank": 63,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-annuity",
+  "word": "annuity",
+  "rank": 64,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disclosure",
+  "word": "disclosure",
+  "rank": 65,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-regime",
+  "word": "regime",
+  "rank": 66,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-risky",
+  "word": "risky",
+  "rank": 67,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-leverage",
+  "word": "leverage",
+  "rank": 68,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-parliament",
+  "word": "parliament",
+  "rank": 72,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-coalition",
+  "word": "coalition",
+  "rank": 73,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-beta",
+  "word": "beta",
+  "rank": 75,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lender",
+  "word": "lender",
+  "rank": 76,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-gross",
+  "word": "gross",
+  "rank": 77,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liquidity",
+  "word": "liquidity",
+  "rank": 78,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fraud",
+  "word": "fraud",
+  "rank": 81,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-regulator",
+  "word": "regulator",
+  "rank": 83,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-par",
+  "word": "par",
+  "rank": 84,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-swap",
+  "word": "swap",
+  "rank": 85,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-regression",
+  "word": "regression",
+  "rank": 88,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-constitution",
+  "word": "constitution",
+  "rank": 91,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-trader",
+  "word": "trader",
+  "rank": 92,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-monopoly",
+  "word": "monopoly",
+  "rank": 93,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-correlation",
+  "word": "correlation",
+  "rank": 94,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-stockmarket",
+  "word": "stockmarket",
+  "rank": 95,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ex",
+  "word": "ex",
+  "rank": 96,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-breach",
+  "word": "breach",
+  "rank": 98,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subsidy",
+  "word": "subsidy",
+  "rank": 99,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-corruption",
+  "word": "corruption",
+  "rank": 102,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-issuer",
+  "word": "issuer",
+  "rank": 103,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-borrower",
+  "word": "borrower",
+  "rank": 104,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-insurer",
+  "word": "insurer",
+  "rank": 105,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-profitability",
+  "word": "profitability",
+  "rank": 107,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scenario",
+  "word": "scenario",
+  "rank": 110,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-terrorism",
+  "word": "terrorism",
+  "rank": 111,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-regulatory",
+  "word": "regulatory",
+  "rank": 113,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-coefficient",
+  "word": "coefficient",
+  "rank": 115,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-optimal",
+  "word": "optimal",
+  "rank": 119,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-nominal",
+  "word": "nominal",
+  "rank": 120,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-infrastructure",
+  "word": "infrastructure",
+  "rank": 121,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disclose",
+  "word": "disclose",
+  "rank": 122,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-offset",
+  "word": "offset",
+  "rank": 123,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conversion",
+  "word": "conversion",
+  "rank": 128,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-stakeholder",
+  "word": "stakeholder",
+  "rank": 130,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-taxpayer",
+  "word": "taxpayer",
+  "rank": 132,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-alliance",
+  "word": "alliance",
+  "rank": 133,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-debtor",
+  "word": "debtor",
+  "rank": 136,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liable",
+  "word": "liable",
+  "rank": 137,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-parameter",
+  "word": "parameter",
+  "rank": 139,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-integration",
+  "word": "integration",
+  "rank": 140,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scandal",
+  "word": "scandal",
+  "rank": 141,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-interval",
+  "word": "interval",
+  "rank": 142,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-defer",
+  "word": "defer",
+  "rank": 143,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-payoff",
+  "word": "payoff",
+  "rank": 146,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ethical",
+  "word": "ethical",
+  "rank": 147,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-publicly",
+  "word": "publicly",
+  "rank": 148,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-governance",
+  "word": "governance",
+  "rank": 150,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-marketer",
+  "word": "marketer",
+  "rank": 152,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-benchmark",
+  "word": "benchmark",
+  "rank": 153,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rebel",
+  "word": "rebel",
+  "rank": 154,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-statute",
+  "word": "statute",
+  "rank": 155,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-restructure",
+  "word": "restructure",
+  "rank": 156,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-residual",
+  "word": "residual",
+  "rank": 157,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bubble",
+  "word": "bubble",
+  "rank": 158,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-arbitrage",
+  "word": "arbitrage",
+  "rank": 159,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-execute",
+  "word": "execute",
+  "rank": 162,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deem",
+  "word": "deem",
+  "rank": 166,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-defendant",
+  "word": "defendant",
+  "rank": 168,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-statistical",
+  "word": "statistical",
+  "rank": 169,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-matrix",
+  "word": "matrix",
+  "rank": 170,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-allowance",
+  "word": "allowance",
+  "rank": 172,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enforce",
+  "word": "enforce",
+  "rank": 175,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-emission",
+  "word": "emission",
+  "rank": 176,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-warrant",
+  "word": "warrant",
+  "rank": 180,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-telecom",
+  "word": "telecom",
+  "rank": 182,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diversify",
+  "word": "diversify",
+  "rank": 184,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exploit",
+  "word": "exploit",
+  "rank": 187,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-referendum",
+  "word": "referendum",
+  "rank": 189,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-treaty",
+  "word": "treaty",
+  "rank": 191,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sophisticate",
+  "word": "sophisticate",
+  "rank": 193,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-multi",
+  "word": "multi",
+  "rank": 194,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-taxation",
+  "word": "taxation",
+  "rank": 200,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-technological",
+  "word": "technological",
+  "rank": 203,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-multinational",
+  "word": "multinational",
+  "rank": 204,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-plaintiff",
+  "word": "plaintiff",
+  "rank": 205,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tariff",
+  "word": "tariff",
+  "rank": 209,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-shrink",
+  "word": "shrink",
+  "rank": 211,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-foreigner",
+  "word": "foreigner",
+  "rank": 213,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-consolidate",
+  "word": "consolidate",
+  "rank": 217,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-taxable",
+  "word": "taxable",
+  "rank": 218,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disadvantage",
+  "word": "disadvantage",
+  "rank": 220,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subordinate",
+  "word": "subordinate",
+  "rank": 223,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inflow",
+  "word": "inflow",
+  "rank": 225,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pledge",
+  "word": "pledge",
+  "rank": 226,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-collateral",
+  "word": "collateral",
+  "rank": 229,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-modest",
+  "word": "modest",
+  "rank": 230,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-convertible",
+  "word": "convertible",
+  "rank": 231,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-thereby",
+  "word": "thereby",
+  "rank": 232,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ledger",
+  "word": "ledger",
+  "rank": 233,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-linear",
+  "word": "linear",
+  "rank": 234,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-summit",
+  "word": "summit",
+  "rank": 235,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-repay",
+  "word": "repay",
+  "rank": 236,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ministry",
+  "word": "ministry",
+  "rank": 238,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-multiply",
+  "word": "multiply",
+  "rank": 239,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-consensus",
+  "word": "consensus",
+  "rank": 246,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-essentially",
+  "word": "essentially",
+  "rank": 247,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-presidency",
+  "word": "presidency",
+  "rank": 248,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rational",
+  "word": "rational",
+  "rank": 249,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-con",
+  "word": "con",
+  "rank": 250,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-undermine",
+  "word": "undermine",
+  "rank": 252,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-identical",
+  "word": "identical",
+  "rank": 256,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-surge",
+  "word": "surge",
+  "rank": 260,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-predecessor",
+  "word": "predecessor",
+  "rank": 265,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deputy",
+  "word": "deputy",
+  "rank": 267,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sole",
+  "word": "sole",
+  "rank": 270,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outsource",
+  "word": "outsource",
+  "rank": 271,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-chancellor",
+  "word": "chancellor",
+  "rank": 273,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lawsuit",
+  "word": "lawsuit",
+  "rank": 274,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-notably",
+  "word": "notably",
+  "rank": 275,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fluctuation",
+  "word": "fluctuation",
+  "rank": 276,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discrimination",
+  "word": "discrimination",
+  "rank": 277,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-widespread",
+  "word": "widespread",
+  "rank": 279,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-goodwill",
+  "word": "goodwill",
+  "rank": 281,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diversification",
+  "word": "diversification",
+  "rank": 282,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-likelihood",
+  "word": "likelihood",
+  "rank": 283,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-orient",
+  "word": "orient",
+  "rank": 285,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-metric",
+  "word": "metric",
+  "rank": 287,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-insider",
+  "word": "insider",
+  "rank": 288,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-minus",
+  "word": "minus",
+  "rank": 290,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-constitutional",
+  "word": "constitutional",
+  "rank": 291,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-privatization",
+  "word": "privatization",
+  "rank": 292,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-missile",
+  "word": "missile",
+  "rank": 294,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-remedy",
+  "word": "remedy",
+  "rank": 296,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accordance",
+  "word": "accordance",
+  "rank": 298,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-parliamentary",
+  "word": "parliamentary",
+  "rank": 299,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vertical",
+  "word": "vertical",
+  "rank": 300,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-activist",
+  "word": "activist",
+  "rank": 304,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-node",
+  "word": "node",
+  "rank": 305,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-consultancy",
+  "word": "consultancy",
+  "rank": 306,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-classification",
+  "word": "classification",
+  "rank": 307,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-utilize",
+  "word": "utilize",
+  "rank": 308,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-methodology",
+  "word": "methodology",
+  "rank": 309,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-upward",
+  "word": "upward",
+  "rank": 311,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-charter",
+  "word": "charter",
+  "rank": 312,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vulnerable",
+  "word": "vulnerable",
+  "rank": 314,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dominant",
+  "word": "dominant",
+  "rank": 315,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-citation",
+  "word": "citation",
+  "rank": 316,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lessee",
+  "word": "lessee",
+  "rank": 318,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-communist",
+  "word": "communist",
+  "rank": 320,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bust",
+  "word": "bust",
+  "rank": 321,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-execution",
+  "word": "execution",
+  "rank": 323,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sensitivity",
+  "word": "sensitivity",
+  "rank": 326,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rally",
+  "word": "rally",
+  "rank": 327,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intangible",
+  "word": "intangible",
+  "rank": 328,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-successor",
+  "word": "successor",
+  "rank": 329,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exempt",
+  "word": "exempt",
+  "rank": 330,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-globalization",
+  "word": "globalization",
+  "rank": 331,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-elasticity",
+  "word": "elasticity",
+  "rank": 333,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-weaken",
+  "word": "weaken",
+  "rank": 334,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accrue",
+  "word": "accrue",
+  "rank": 335,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-interim",
+  "word": "interim",
+  "rank": 340,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-payout",
+  "word": "payout",
+  "rank": 341,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-suppress",
+  "word": "suppress",
+  "rank": 342,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-electoral",
+  "word": "electoral",
+  "rank": 344,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-jurisdiction",
+  "word": "jurisdiction",
+  "rank": 345,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ambition",
+  "word": "ambition",
+  "rank": 346,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-systematic",
+  "word": "systematic",
+  "rank": 347,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outsider",
+  "word": "outsider",
+  "rank": 348,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prevail",
+  "word": "prevail",
+  "rank": 349,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-virtual",
+  "word": "virtual",
+  "rank": 350,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-observer",
+  "word": "observer",
+  "rank": 353,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-algorithm",
+  "word": "algorithm",
+  "rank": 356,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-horizon",
+  "word": "horizon",
+  "rank": 357,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-quantitative",
+  "word": "quantitative",
+  "rank": 359,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-counterpart",
+  "word": "counterpart",
+  "rank": 362,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diminish",
+  "word": "diminish",
+  "rank": 363,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-collective",
+  "word": "collective",
+  "rank": 364,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-repayment",
+  "word": "repayment",
+  "rank": 367,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-offshore",
+  "word": "offshore",
+  "rank": 368,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-marketplace",
+  "word": "marketplace",
+  "rank": 369,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-comparable",
+  "word": "comparable",
+  "rank": 371,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proxy",
+  "word": "proxy",
+  "rank": 374,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-politically",
+  "word": "politically",
+  "rank": 375,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-municipal",
+  "word": "municipal",
+  "rank": 377,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hostile",
+  "word": "hostile",
+  "rank": 378,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tonne",
+  "word": "tonne",
+  "rank": 379,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-periodic",
+  "word": "periodic",
+  "rank": 382,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-barrel",
+  "word": "barrel",
+  "rank": 383,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accelerate",
+  "word": "accelerate",
+  "rank": 384,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mandate",
+  "word": "mandate",
+  "rank": 389,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-donor",
+  "word": "donor",
+  "rank": 394,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-gamble",
+  "word": "gamble",
+  "rank": 395,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-norm",
+  "word": "norm",
+  "rank": 396,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tighten",
+  "word": "tighten",
+  "rank": 399,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-amend",
+  "word": "amend",
+  "rank": 400,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-squeeze",
+  "word": "squeeze",
+  "rank": 401,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ultimate",
+  "word": "ultimate",
+  "rank": 406,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-neutral",
+  "word": "neutral",
+  "rank": 407,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-axis",
+  "word": "axis",
+  "rank": 408,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scrap",
+  "word": "scrap",
+  "rank": 413,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-petrol",
+  "word": "petrol",
+  "rank": 414,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-uncertain",
+  "word": "uncertain",
+  "rank": 415,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pipeline",
+  "word": "pipeline",
+  "rank": 417,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-suicide",
+  "word": "suicide",
+  "rank": 419,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-terror",
+  "word": "terror",
+  "rank": 420,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-quota",
+  "word": "quota",
+  "rank": 421,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-trustee",
+  "word": "trustee",
+  "rank": 424,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-domain",
+  "word": "domain",
+  "rank": 426,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-frontier",
+  "word": "frontier",
+  "rank": 427,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-seize",
+  "word": "seize",
+  "rank": 428,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-beneficiary",
+  "word": "beneficiary",
+  "rank": 429,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-comparative",
+  "word": "comparative",
+  "rank": 430,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-capitalism",
+  "word": "capitalism",
+  "rank": 431,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-readily",
+  "word": "readily",
+  "rank": 433,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fraction",
+  "word": "fraction",
+  "rank": 434,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-solely",
+  "word": "solely",
+  "rank": 437,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-capitalization",
+  "word": "capitalization",
+  "rank": 438,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pioneer",
+  "word": "pioneer",
+  "rank": 440,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diplomat",
+  "word": "diplomat",
+  "rank": 441,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-endorse",
+  "word": "endorse",
+  "rank": 443,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cheque",
+  "word": "cheque",
+  "rank": 444,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intent",
+  "word": "intent",
+  "rank": 447,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lessor",
+  "word": "lessor",
+  "rank": 449,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-yen",
+  "word": "yen",
+  "rank": 451,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-affiliate",
+  "word": "affiliate",
+  "rank": 452,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-statutory",
+  "word": "statutory",
+  "rank": 453,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exporter",
+  "word": "exporter",
+  "rank": 458,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prosecutor",
+  "word": "prosecutor",
+  "rank": 460,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-slump",
+  "word": "slump",
+  "rank": 463,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lag",
+  "word": "lag",
+  "rank": 464,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-volatile",
+  "word": "volatile",
+  "rank": 465,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enforcement",
+  "word": "enforcement",
+  "rank": 466,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sack",
+  "word": "sack",
+  "rank": 467,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-initiate",
+  "word": "initiate",
+  "rank": 470,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-obstacle",
+  "word": "obstacle",
+  "rank": 472,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-render",
+  "word": "render",
+  "rank": 473,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-coup",
+  "word": "coup",
+  "rank": 474,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bundle",
+  "word": "bundle",
+  "rank": 475,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-issuance",
+  "word": "issuance",
+  "rank": 478,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-capitalist",
+  "word": "capitalist",
+  "rank": 479,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-capitalize",
+  "word": "capitalize",
+  "rank": 480,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-contractual",
+  "word": "contractual",
+  "rank": 481,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-differential",
+  "word": "differential",
+  "rank": 482,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-amortization",
+  "word": "amortization",
+  "rank": 483,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unfair",
+  "word": "unfair",
+  "rank": 484,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inter",
+  "word": "inter",
+  "rank": 487,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-induce",
+  "word": "induce",
+  "rank": 488,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-elite",
+  "word": "elite",
+  "rank": 489,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-nationalist",
+  "word": "nationalist",
+  "rank": 491,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-simultaneously",
+  "word": "simultaneously",
+  "rank": 494,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-broadly",
+  "word": "broadly",
+  "rank": 495,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-demographic",
+  "word": "demographic",
+  "rank": 496,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conglomerate",
+  "word": "conglomerate",
+  "rank": 499,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sustainable",
+  "word": "sustainable",
+  "rank": 501,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-credibility",
+  "word": "credibility",
+  "rank": 504,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-simulation",
+  "word": "simulation",
+  "rank": 505,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-senator",
+  "word": "senator",
+  "rank": 506,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-adoption",
+  "word": "adoption",
+  "rank": 507,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-standardize",
+  "word": "standardize",
+  "rank": 509,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-consolidation",
+  "word": "consolidation",
+  "rank": 511,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sensible",
+  "word": "sensible",
+  "rank": 513,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-headline",
+  "word": "headline",
+  "rank": 514,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deploy",
+  "word": "deploy",
+  "rank": 516,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-macroeconomic",
+  "word": "macroeconomic",
+  "rank": 517,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-concession",
+  "word": "concession",
+  "rank": 518,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-contingent",
+  "word": "contingent",
+  "rank": 520,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diverse",
+  "word": "diverse",
+  "rank": 521,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-privately",
+  "word": "privately",
+  "rank": 523,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-guerrilla",
+  "word": "guerrilla",
+  "rank": 524,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-repurchase",
+  "word": "repurchase",
+  "rank": 528,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-denote",
+  "word": "denote",
+  "rank": 529,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inequality",
+  "word": "inequality",
+  "rank": 530,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-plunge",
+  "word": "plunge",
+  "rank": 531,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intensive",
+  "word": "intensive",
+  "rank": 532,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-nonetheless",
+  "word": "nonetheless",
+  "rank": 533,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-horizontal",
+  "word": "horizontal",
+  "rank": 537,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-legally",
+  "word": "legally",
+  "rank": 538,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-installment",
+  "word": "installment",
+  "rank": 539,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-empirical",
+  "word": "empirical",
+  "rank": 540,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-revive",
+  "word": "revive",
+  "rank": 541,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inevitable",
+  "word": "inevitable",
+  "rank": 543,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-array",
+  "word": "array",
+  "rank": 544,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ballot",
+  "word": "ballot",
+  "rank": 545,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-treasury",
+  "word": "treasury",
+  "rank": 546,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intermediary",
+  "word": "intermediary",
+  "rank": 547,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-boast",
+  "word": "boast",
+  "rank": 549,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-militant",
+  "word": "militant",
+  "rank": 550,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discourage",
+  "word": "discourage",
+  "rank": 551,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hierarchy",
+  "word": "hierarchy",
+  "rank": 552,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fate",
+  "word": "fate",
+  "rank": 554,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-widen",
+  "word": "widen",
+  "rank": 555,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-transformation",
+  "word": "transformation",
+  "rank": 558,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-qualitative",
+  "word": "qualitative",
+  "rank": 559,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-gang",
+  "word": "gang",
+  "rank": 561,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-curb",
+  "word": "curb",
+  "rank": 565,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-robust",
+  "word": "robust",
+  "rank": 567,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-brokerage",
+  "word": "brokerage",
+  "rank": 568,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tolerance",
+  "word": "tolerance",
+  "rank": 571,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-devise",
+  "word": "devise",
+  "rank": 572,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-speculation",
+  "word": "speculation",
+  "rank": 573,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-incremental",
+  "word": "incremental",
+  "rank": 575,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fighter",
+  "word": "fighter",
+  "rank": 576,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-grip",
+  "word": "grip",
+  "rank": 578,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mathematical",
+  "word": "mathematical",
+  "rank": 579,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-assert",
+  "word": "assert",
+  "rank": 580,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-underwrite",
+  "word": "underwrite",
+  "rank": 581,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-differentiate",
+  "word": "differentiate",
+  "rank": 582,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-correlate",
+  "word": "correlate",
+  "rank": 583,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-compel",
+  "word": "compel",
+  "rank": 584,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-agriculture",
+  "word": "agriculture",
+  "rank": 586,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-multiplier",
+  "word": "multiplier",
+  "rank": 588,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-slowdown",
+  "word": "slowdown",
+  "rank": 589,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-adverse",
+  "word": "adverse",
+  "rank": 590,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-suspicion",
+  "word": "suspicion",
+  "rank": 591,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-virtue",
+  "word": "virtue",
+  "rank": 592,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-flee",
+  "word": "flee",
+  "rank": 593,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bureaucracy",
+  "word": "bureaucracy",
+  "rank": 594,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-threshold",
+  "word": "threshold",
+  "rank": 595,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-wholesale",
+  "word": "wholesale",
+  "rank": 597,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-legitimate",
+  "word": "legitimate",
+  "rank": 598,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-privacy",
+  "word": "privacy",
+  "rank": 599,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-behavioral",
+  "word": "behavioral",
+  "rank": 600,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tangible",
+  "word": "tangible",
+  "rank": 601,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dump",
+  "word": "dump",
+  "rank": 602,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discharge",
+  "word": "discharge",
+  "rank": 606,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-explicit",
+  "word": "explicit",
+  "rank": 607,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-breakdown",
+  "word": "breakdown",
+  "rank": 608,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-span",
+  "word": "span",
+  "rank": 609,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bail",
+  "word": "bail",
+  "rank": 610,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-incumbent",
+  "word": "incumbent",
+  "rank": 611,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outflow",
+  "word": "outflow",
+  "rank": 614,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-albeit",
+  "word": "albeit",
+  "rank": 615,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tricky",
+  "word": "tricky",
+  "rank": 616,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-spokesman",
+  "word": "spokesman",
+  "rank": 617,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-contingency",
+  "word": "contingency",
+  "rank": 619,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-surrender",
+  "word": "surrender",
+  "rank": 623,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-judicial",
+  "word": "judicial",
+  "rank": 624,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-certainty",
+  "word": "certainty",
+  "rank": 625,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mainstream",
+  "word": "mainstream",
+  "rank": 626,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rebuild",
+  "word": "rebuild",
+  "rank": 629,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-corrupt",
+  "word": "corrupt",
+  "rank": 630,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-integrity",
+  "word": "integrity",
+  "rank": 631,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proposition",
+  "word": "proposition",
+  "rank": 632,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-litigation",
+  "word": "litigation",
+  "rank": 633,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-amid",
+  "word": "amid",
+  "rank": 634,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bold",
+  "word": "bold",
+  "rank": 636,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-straightforward",
+  "word": "straightforward",
+  "rank": 639,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-handful",
+  "word": "handful",
+  "rank": 640,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unchanged",
+  "word": "unchanged",
+  "rank": 643,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-queue",
+  "word": "queue",
+  "rank": 644,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bidder",
+  "word": "bidder",
+  "rank": 645,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-respective",
+  "word": "respective",
+  "rank": 646,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deliverable",
+  "word": "deliverable",
+  "rank": 647,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-depict",
+  "word": "depict",
+  "rank": 649,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-odds",
+  "word": "odds",
+  "rank": 650,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-allegation",
+  "word": "allegation",
+  "rank": 653,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-redemption",
+  "word": "redemption",
+  "rank": 654,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-downward",
+  "word": "downward",
+  "rank": 655,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-grid",
+  "word": "grid",
+  "rank": 656,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-depreciate",
+  "word": "depreciate",
+  "rank": 659,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-interface",
+  "word": "interface",
+  "rank": 660,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-digit",
+  "word": "digit",
+  "rank": 661,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hybrid",
+  "word": "hybrid",
+  "rank": 664,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-provoke",
+  "word": "provoke",
+  "rank": 666,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inevitably",
+  "word": "inevitably",
+  "rank": 667,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dilemma",
+  "word": "dilemma",
+  "rank": 669,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-info",
+  "word": "info",
+  "rank": 671,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-secular",
+  "word": "secular",
+  "rank": 673,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cease",
+  "word": "cease",
+  "rank": 674,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-distress",
+  "word": "distress",
+  "rank": 675,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-withhold",
+  "word": "withhold",
+  "rank": 676,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sterling",
+  "word": "sterling",
+  "rank": 677,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-legacy",
+  "word": "legacy",
+  "rank": 678,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-thrive",
+  "word": "thrive",
+  "rank": 679,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-autonomy",
+  "word": "autonomy",
+  "rank": 680,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-commander",
+  "word": "commander",
+  "rank": 681,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accountability",
+  "word": "accountability",
+  "rank": 683,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-incorporation",
+  "word": "incorporation",
+  "rank": 684,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-batch",
+  "word": "batch",
+  "rank": 686,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-essence",
+  "word": "essence",
+  "rank": 687,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-invasion",
+  "word": "invasion",
+  "rank": 691,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bondholder",
+  "word": "bondholder",
+  "rank": 692,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unveil",
+  "word": "unveil",
+  "rank": 693,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intrinsic",
+  "word": "intrinsic",
+  "rank": 694,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-continent",
+  "word": "continent",
+  "rank": 695,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-computation",
+  "word": "computation",
+  "rank": 697,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diplomatic",
+  "word": "diplomatic",
+  "rank": 698,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-formerly",
+  "word": "formerly",
+  "rank": 705,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-optimization",
+  "word": "optimization",
+  "rank": 706,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-spectrum",
+  "word": "spectrum",
+  "rank": 709,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tuple",
+  "word": "tuple",
+  "rank": 710,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-magnitude",
+  "word": "magnitude",
+  "rank": 711,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-validity",
+  "word": "validity",
+  "rank": 714,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-interact",
+  "word": "interact",
+  "rank": 715,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intervene",
+  "word": "intervene",
+  "rank": 718,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-repertoire",
+  "word": "repertoire",
+  "rank": 719,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-halt",
+  "word": "halt",
+  "rank": 720,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-niche",
+  "word": "niche",
+  "rank": 721,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-shed",
+  "word": "shed",
+  "rank": 722,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-motive",
+  "word": "motive",
+  "rank": 723,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-whereby",
+  "word": "whereby",
+  "rank": 724,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-median",
+  "word": "median",
+  "rank": 725,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-wholly",
+  "word": "wholly",
+  "rank": 726,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-supposedly",
+  "word": "supposedly",
+  "rank": 727,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-crude",
+  "word": "crude",
+  "rank": 728,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-commissioner",
+  "word": "commissioner",
+  "rank": 729,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sufficiently",
+  "word": "sufficiently",
+  "rank": 730,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-protocol",
+  "word": "protocol",
+  "rank": 731,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-constrain",
+  "word": "constrain",
+  "rank": 732,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-blank",
+  "word": "blank",
+  "rank": 735,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-legislature",
+  "word": "legislature",
+  "rank": 737,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-punish",
+  "word": "punish",
+  "rank": 740,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-predictable",
+  "word": "predictable",
+  "rank": 741,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liquidation",
+  "word": "liquidation",
+  "rank": 742,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-chaos",
+  "word": "chaos",
+  "rank": 743,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-impairment",
+  "word": "impairment",
+  "rank": 745,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-harvest",
+  "word": "harvest",
+  "rank": 746,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-migrant",
+  "word": "migrant",
+  "rank": 751,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-objection",
+  "word": "objection",
+  "rank": 752,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-macroeconomics",
+  "word": "macroeconomics",
+  "rank": 753,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accrual",
+  "word": "accrual",
+  "rank": 757,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-confront",
+  "word": "confront",
+  "rank": 758,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-punishment",
+  "word": "punishment",
+  "rank": 759,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-passive",
+  "word": "passive",
+  "rank": 760,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conditional",
+  "word": "conditional",
+  "rank": 761,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scrutiny",
+  "word": "scrutiny",
+  "rank": 764,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exile",
+  "word": "exile",
+  "rank": 766,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inherent",
+  "word": "inherent",
+  "rank": 768,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-explicitly",
+  "word": "explicitly",
+  "rank": 769,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-clever",
+  "word": "clever",
+  "rank": 770,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-payback",
+  "word": "payback",
+  "rank": 772,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sacrifice",
+  "word": "sacrifice",
+  "rank": 773,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-semi",
+  "word": "semi",
+  "rank": 774,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-feasible",
+  "word": "feasible",
+  "rank": 775,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conviction",
+  "word": "conviction",
+  "rank": 776,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-continuously",
+  "word": "continuously",
+  "rank": 777,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tier",
+  "word": "tier",
+  "rank": 780,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-transparency",
+  "word": "transparency",
+  "rank": 781,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inadequate",
+  "word": "inadequate",
+  "rank": 782,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-acre",
+  "word": "acre",
+  "rank": 783,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-levy",
+  "word": "levy",
+  "rank": 784,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-freely",
+  "word": "freely",
+  "rank": 785,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reliance",
+  "word": "reliance",
+  "rank": 786,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-covenant",
+  "word": "covenant",
+  "rank": 787,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prosecute",
+  "word": "prosecute",
+  "rank": 789,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-materially",
+  "word": "materially",
+  "rank": 790,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-convict",
+  "word": "convict",
+  "rank": 791,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-procurement",
+  "word": "procurement",
+  "rank": 792,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-clash",
+  "word": "clash",
+  "rank": 793,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deter",
+  "word": "deter",
+  "rank": 794,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prosecution",
+  "word": "prosecution",
+  "rank": 795,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-nasty",
+  "word": "nasty",
+  "rank": 796,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-condemn",
+  "word": "condemn",
+  "rank": 797,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-operative",
+  "word": "operative",
+  "rank": 799,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-privatize",
+  "word": "privatize",
+  "rank": 800,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-endure",
+  "word": "endure",
+  "rank": 801,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-doctrine",
+  "word": "doctrine",
+  "rank": 802,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-distort",
+  "word": "distort",
+  "rank": 803,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-triple",
+  "word": "triple",
+  "rank": 804,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-textile",
+  "word": "textile",
+  "rank": 805,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-manipulate",
+  "word": "manipulate",
+  "rank": 807,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unity",
+  "word": "unity",
+  "rank": 808,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-alpha",
+  "word": "alpha",
+  "rank": 809,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-refine",
+  "word": "refine",
+  "rank": 810,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-implicit",
+  "word": "implicit",
+  "rank": 811,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deflation",
+  "word": "deflation",
+  "rank": 812,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-antitrust",
+  "word": "antitrust",
+  "rank": 813,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-practitioner",
+  "word": "practitioner",
+  "rank": 814,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prosperity",
+  "word": "prosperity",
+  "rank": 815,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-riot",
+  "word": "riot",
+  "rank": 816,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-align",
+  "word": "align",
+  "rank": 820,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reinvest",
+  "word": "reinvest",
+  "rank": 821,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-provincial",
+  "word": "provincial",
+  "rank": 823,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-concede",
+  "word": "concede",
+  "rank": 826,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-controversy",
+  "word": "controversy",
+  "rank": 830,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fierce",
+  "word": "fierce",
+  "rank": 832,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-veto",
+  "word": "veto",
+  "rank": 833,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-instant",
+  "word": "instant",
+  "rank": 834,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ceasefire",
+  "word": "ceasefire",
+  "rank": 835,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-handset",
+  "word": "handset",
+  "rank": 836,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sentiment",
+  "word": "sentiment",
+  "rank": 837,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vest",
+  "word": "vest",
+  "rank": 838,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-beef",
+  "word": "beef",
+  "rank": 839,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-combat",
+  "word": "combat",
+  "rank": 841,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-parity",
+  "word": "parity",
+  "rank": 842,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-centralize",
+  "word": "centralize",
+  "rank": 844,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sovereign",
+  "word": "sovereign",
+  "rank": 845,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-estimation",
+  "word": "estimation",
+  "rank": 846,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lucrative",
+  "word": "lucrative",
+  "rank": 849,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-stabilize",
+  "word": "stabilize",
+  "rank": 850,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-molecule",
+  "word": "molecule",
+  "rank": 852,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-variability",
+  "word": "variability",
+  "rank": 853,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-strive",
+  "word": "strive",
+  "rank": 854,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cure",
+  "word": "cure",
+  "rank": 855,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bribe",
+  "word": "bribe",
+  "rank": 857,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-militia",
+  "word": "militia",
+  "rank": 861,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-wisdom",
+  "word": "wisdom",
+  "rank": 862,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enact",
+  "word": "enact",
+  "rank": 863,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-controller",
+  "word": "controller",
+  "rank": 864,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-shield",
+  "word": "shield",
+  "rank": 866,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pact",
+  "word": "pact",
+  "rank": 867,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discretion",
+  "word": "discretion",
+  "rank": 868,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-supervision",
+  "word": "supervision",
+  "rank": 870,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dictate",
+  "word": "dictate",
+  "rank": 872,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-purely",
+  "word": "purely",
+  "rank": 873,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-substitution",
+  "word": "substitution",
+  "rank": 874,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pursuit",
+  "word": "pursuit",
+  "rank": 875,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-minimal",
+  "word": "minimal",
+  "rank": 876,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vector",
+  "word": "vector",
+  "rank": 879,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-endowment",
+  "word": "endowment",
+  "rank": 881,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disability",
+  "word": "disability",
+  "rank": 883,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-governmental",
+  "word": "governmental",
+  "rank": 884,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-competence",
+  "word": "competence",
+  "rank": 887,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-slash",
+  "word": "slash",
+  "rank": 889,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-logistics",
+  "word": "logistics",
+  "rank": 891,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scarce",
+  "word": "scarce",
+  "rank": 892,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-restraint",
+  "word": "restraint",
+  "rank": 894,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-follower",
+  "word": "follower",
+  "rank": 895,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-torture",
+  "word": "torture",
+  "rank": 896,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-crunch",
+  "word": "crunch",
+  "rank": 897,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-receiver",
+  "word": "receiver",
+  "rank": 899,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-overlap",
+  "word": "overlap",
+  "rank": 902,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-encyclopedia",
+  "word": "encyclopedia",
+  "rank": 904,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lump",
+  "word": "lump",
+  "rank": 905,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-momentum",
+  "word": "momentum",
+  "rank": 906,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-probe",
+  "word": "probe",
+  "rank": 907,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-aversion",
+  "word": "aversion",
+  "rank": 908,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reconcile",
+  "word": "reconcile",
+  "rank": 909,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-indirectly",
+  "word": "indirectly",
+  "rank": 910,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-yuan",
+  "word": "yuan",
+  "rank": 912,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-namely",
+  "word": "namely",
+  "rank": 913,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liberty",
+  "word": "liberty",
+  "rank": 914,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-decent",
+  "word": "decent",
+  "rank": 916,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-appetite",
+  "word": "appetite",
+  "rank": 918,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tobacco",
+  "word": "tobacco",
+  "rank": 919,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unpopular",
+  "word": "unpopular",
+  "rank": 920,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-confine",
+  "word": "confine",
+  "rank": 921,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-quantify",
+  "word": "quantify",
+  "rank": 923,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-persist",
+  "word": "persist",
+  "rank": 926,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-gauge",
+  "word": "gauge",
+  "rank": 927,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-corn",
+  "word": "corn",
+  "rank": 929,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-skeptical",
+  "word": "skeptical",
+  "rank": 930,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-legislative",
+  "word": "legislative",
+  "rank": 931,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-independently",
+  "word": "independently",
+  "rank": 932,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-negligence",
+  "word": "negligence",
+  "rank": 934,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-determinant",
+  "word": "determinant",
+  "rank": 936,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-redeem",
+  "word": "redeem",
+  "rank": 937,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tribunal",
+  "word": "tribunal",
+  "rank": 938,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-chunk",
+  "word": "chunk",
+  "rank": 940,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proprietary",
+  "word": "proprietary",
+  "rank": 941,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-icon",
+  "word": "icon",
+  "rank": 942,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intermediate",
+  "word": "intermediate",
+  "rank": 943,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-steep",
+  "word": "steep",
+  "rank": 944,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-acid",
+  "word": "acid",
+  "rank": 946,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-safeguard",
+  "word": "safeguard",
+  "rank": 947,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-loom",
+  "word": "loom",
+  "rank": 948,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-uranium",
+  "word": "uranium",
+  "rank": 949,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deductible",
+  "word": "deductible",
+  "rank": 950,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conceptual",
+  "word": "conceptual",
+  "rank": 952,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-assault",
+  "word": "assault",
+  "rank": 953,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-optimism",
+  "word": "optimism",
+  "rank": 954,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-painful",
+  "word": "painful",
+  "rank": 955,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ruler",
+  "word": "ruler",
+  "rank": 956,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-faction",
+  "word": "faction",
+  "rank": 957,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-null",
+  "word": "null",
+  "rank": 958,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-forge",
+  "word": "forge",
+  "rank": 959,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rig",
+  "word": "rig",
+  "rank": 961,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accountable",
+  "word": "accountable",
+  "rank": 962,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-super",
+  "word": "super",
+  "rank": 963,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-abolish",
+  "word": "abolish",
+  "rank": 964,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-predetermine",
+  "word": "predetermine",
+  "rank": 965,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inherit",
+  "word": "inherit",
+  "rank": 966,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-analytical",
+  "word": "analytical",
+  "rank": 971,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-congressional",
+  "word": "congressional",
+  "rank": 972,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-spy",
+  "word": "spy",
+  "rank": 973,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fiber",
+  "word": "fiber",
+  "rank": 975,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-stall",
+  "word": "stall",
+  "rank": 976,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lure",
+  "word": "lure",
+  "rank": 979,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-populist",
+  "word": "populist",
+  "rank": 981,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-contemplate",
+  "word": "contemplate",
+  "rank": 984,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-socially",
+  "word": "socially",
+  "rank": 985,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-raid",
+  "word": "raid",
+  "rank": 987,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diplomacy",
+  "word": "diplomacy",
+  "rank": 988,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liquidate",
+  "word": "liquidate",
+  "rank": 989,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rocket",
+  "word": "rocket",
+  "rank": 991,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-debenture",
+  "word": "debenture",
+  "rank": 992,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-collar",
+  "word": "collar",
+  "rank": 993,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outperform",
+  "word": "outperform",
+  "rank": 994,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-optimize",
+  "word": "optimize",
+  "rank": 997,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-broadband",
+  "word": "broadband",
+  "rank": 999,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reactor",
+  "word": "reactor",
+  "rank": 1000,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-equality",
+  "word": "equality",
+  "rank": 1002,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-entail",
+  "word": "entail",
+  "rank": 1003,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-attributable",
+  "word": "attributable",
+  "rank": 1007,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-revolutionary",
+  "word": "revolutionary",
+  "rank": 1008,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-carmaker",
+  "word": "carmaker",
+  "rank": 1009,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discretionary",
+  "word": "discretionary",
+  "rank": 1010,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reconciliation",
+  "word": "reconciliation",
+  "rank": 1011,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-directive",
+  "word": "directive",
+  "rank": 1012,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mutually",
+  "word": "mutually",
+  "rank": 1013,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-viable",
+  "word": "viable",
+  "rank": 1014,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subprime",
+  "word": "subprime",
+  "rank": 1015,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-refusal",
+  "word": "refusal",
+  "rank": 1016,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-geographic",
+  "word": "geographic",
+  "rank": 1019,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-consortium",
+  "word": "consortium",
+  "rank": 1020,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-speculative",
+  "word": "speculative",
+  "rank": 1021,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-policeman",
+  "word": "policeman",
+  "rank": 1022,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-historically",
+  "word": "historically",
+  "rank": 1023,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-amortize",
+  "word": "amortize",
+  "rank": 1025,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exploration",
+  "word": "exploration",
+  "rank": 1026,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deliberately",
+  "word": "deliberately",
+  "rank": 1027,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mill",
+  "word": "mill",
+  "rank": 1028,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-loser",
+  "word": "loser",
+  "rank": 1029,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subjective",
+  "word": "subjective",
+  "rank": 1030,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-builder",
+  "word": "builder",
+  "rank": 1031,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mainland",
+  "word": "mainland",
+  "rank": 1032,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-peaceful",
+  "word": "peaceful",
+  "rank": 1034,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-importantly",
+  "word": "importantly",
+  "rank": 1035,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-backward",
+  "word": "backward",
+  "rank": 1036,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-counterparty",
+  "word": "counterparty",
+  "rank": 1037,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-overwhelm",
+  "word": "overwhelm",
+  "rank": 1039,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-consistency",
+  "word": "consistency",
+  "rank": 1040,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unprecedented",
+  "word": "unprecedented",
+  "rank": 1041,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-declaration",
+  "word": "declaration",
+  "rank": 1042,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-retention",
+  "word": "retention",
+  "rank": 1044,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-harsh",
+  "word": "harsh",
+  "rank": 1045,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-contend",
+  "word": "contend",
+  "rank": 1046,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-covariance",
+  "word": "covariance",
+  "rank": 1047,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-jointly",
+  "word": "jointly",
+  "rank": 1048,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exclusion",
+  "word": "exclusion",
+  "rank": 1052,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bomber",
+  "word": "bomber",
+  "rank": 1053,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-viewer",
+  "word": "viewer",
+  "rank": 1056,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-spur",
+  "word": "spur",
+  "rank": 1057,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prospectus",
+  "word": "prospectus",
+  "rank": 1062,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conscious",
+  "word": "conscious",
+  "rank": 1063,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-robot",
+  "word": "robot",
+  "rank": 1064,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-buffer",
+  "word": "buffer",
+  "rank": 1068,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-infect",
+  "word": "infect",
+  "rank": 1070,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-formulate",
+  "word": "formulate",
+  "rank": 1071,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-socialist",
+  "word": "socialist",
+  "rank": 1072,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-browser",
+  "word": "browser",
+  "rank": 1073,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cyclical",
+  "word": "cyclical",
+  "rank": 1074,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exaggerate",
+  "word": "exaggerate",
+  "rank": 1075,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cartel",
+  "word": "cartel",
+  "rank": 1077,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-triumph",
+  "word": "triumph",
+  "rank": 1078,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rationale",
+  "word": "rationale",
+  "rank": 1079,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-processor",
+  "word": "processor",
+  "rank": 1080,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-divert",
+  "word": "divert",
+  "rank": 1081,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-delegation",
+  "word": "delegation",
+  "rank": 1082,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-arguably",
+  "word": "arguably",
+  "rank": 1083,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ordinate",
+  "word": "ordinate",
+  "rank": 1084,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-casualty",
+  "word": "casualty",
+  "rank": 1085,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-verdict",
+  "word": "verdict",
+  "rank": 1086,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dot",
+  "word": "dot",
+  "rank": 1087,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-distinctive",
+  "word": "distinctive",
+  "rank": 1088,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inflationary",
+  "word": "inflationary",
+  "rank": 1089,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tort",
+  "word": "tort",
+  "rank": 1091,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-positively",
+  "word": "positively",
+  "rank": 1092,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-constituency",
+  "word": "constituency",
+  "rank": 1095,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-explosion",
+  "word": "explosion",
+  "rank": 1097,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liberalization",
+  "word": "liberalization",
+  "rank": 1098,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-buyout",
+  "word": "buyout",
+  "rank": 1099,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-separation",
+  "word": "separation",
+  "rank": 1100,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dissolve",
+  "word": "dissolve",
+  "rank": 1102,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-remarkably",
+  "word": "remarkably",
+  "rank": 1104,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-spark",
+  "word": "spark",
+  "rank": 1106,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-migration",
+  "word": "migration",
+  "rank": 1107,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dip",
+  "word": "dip",
+  "rank": 1111,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-slogan",
+  "word": "slogan",
+  "rank": 1113,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-competitiveness",
+  "word": "competitiveness",
+  "rank": 1114,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inclusion",
+  "word": "inclusion",
+  "rank": 1115,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-copper",
+  "word": "copper",
+  "rank": 1116,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-poison",
+  "word": "poison",
+  "rank": 1117,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-justification",
+  "word": "justification",
+  "rank": 1118,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outright",
+  "word": "outright",
+  "rank": 1119,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-stance",
+  "word": "stance",
+  "rank": 1120,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fringe",
+  "word": "fringe",
+  "rank": 1121,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bitter",
+  "word": "bitter",
+  "rank": 1122,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-wheat",
+  "word": "wheat",
+  "rank": 1123,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hostility",
+  "word": "hostility",
+  "rank": 1124,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enlargement",
+  "word": "enlargement",
+  "rank": 1125,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hub",
+  "word": "hub",
+  "rank": 1126,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-trim",
+  "word": "trim",
+  "rank": 1127,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-lesser",
+  "word": "lesser",
+  "rank": 1128,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-republic",
+  "word": "republic",
+  "rank": 1129,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-forthcoming",
+  "word": "forthcoming",
+  "rank": 1130,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-denounce",
+  "word": "denounce",
+  "rank": 1133,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-artificial",
+  "word": "artificial",
+  "rank": 1134,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-trait",
+  "word": "trait",
+  "rank": 1135,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-protester",
+  "word": "protester",
+  "rank": 1137,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-portray",
+  "word": "portray",
+  "rank": 1138,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-echo",
+  "word": "echo",
+  "rank": 1139,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-haul",
+  "word": "haul",
+  "rank": 1140,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-financially",
+  "word": "financially",
+  "rank": 1141,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-maximization",
+  "word": "maximization",
+  "rank": 1142,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bureaucrat",
+  "word": "bureaucrat",
+  "rank": 1143,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-competency",
+  "word": "competency",
+  "rank": 1145,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dissolution",
+  "word": "dissolution",
+  "rank": 1148,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-distortion",
+  "word": "distortion",
+  "rank": 1149,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-continually",
+  "word": "continually",
+  "rank": 1150,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-coordination",
+  "word": "coordination",
+  "rank": 1151,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-awkward",
+  "word": "awkward",
+  "rank": 1154,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-slack",
+  "word": "slack",
+  "rank": 1155,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-drift",
+  "word": "drift",
+  "rank": 1157,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vaccine",
+  "word": "vaccine",
+  "rank": 1158,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-particle",
+  "word": "particle",
+  "rank": 1160,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-emergence",
+  "word": "emergence",
+  "rank": 1162,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-interference",
+  "word": "interference",
+  "rank": 1163,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-indifference",
+  "word": "indifference",
+  "rank": 1164,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-geographical",
+  "word": "geographical",
+  "rank": 1165,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-encompass",
+  "word": "encompass",
+  "rank": 1167,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proportional",
+  "word": "proportional",
+  "rank": 1168,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-uncover",
+  "word": "uncover",
+  "rank": 1170,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-petty",
+  "word": "petty",
+  "rank": 1171,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-convergence",
+  "word": "convergence",
+  "rank": 1172,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-worsen",
+  "word": "worsen",
+  "rank": 1173,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rejection",
+  "word": "rejection",
+  "rank": 1174,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reorganization",
+  "word": "reorganization",
+  "rank": 1175,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mitigate",
+  "word": "mitigate",
+  "rank": 1176,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-successive",
+  "word": "successive",
+  "rank": 1177,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-blend",
+  "word": "blend",
+  "rank": 1178,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-simplicity",
+  "word": "simplicity",
+  "rank": 1180,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-static",
+  "word": "static",
+  "rank": 1181,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deregulation",
+  "word": "deregulation",
+  "rank": 1182,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-computerize",
+  "word": "computerize",
+  "rank": 1183,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-succession",
+  "word": "succession",
+  "rank": 1184,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-royalty",
+  "word": "royalty",
+  "rank": 1185,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-classroom",
+  "word": "classroom",
+  "rank": 1186,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-spectacular",
+  "word": "spectacular",
+  "rank": 1187,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-macro",
+  "word": "macro",
+  "rank": 1188,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-flourish",
+  "word": "flourish",
+  "rank": 1189,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-insurgent",
+  "word": "insurgent",
+  "rank": 1190,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-script",
+  "word": "script",
+  "rank": 1191,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-relevance",
+  "word": "relevance",
+  "rank": 1192,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-complement",
+  "word": "complement",
+  "rank": 1193,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-oral",
+  "word": "oral",
+  "rank": 1194,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-setup",
+  "word": "setup",
+  "rank": 1195,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-notable",
+  "word": "notable",
+  "rank": 1196,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tranche",
+  "word": "tranche",
+  "rank": 1197,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-numerical",
+  "word": "numerical",
+  "rank": 1198,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-policymaker",
+  "word": "policymaker",
+  "rank": 1199,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-technically",
+  "word": "technically",
+  "rank": 1200,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-organ",
+  "word": "organ",
+  "rank": 1201,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cheat",
+  "word": "cheat",
+  "rank": 1202,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-utilization",
+  "word": "utilization",
+  "rank": 1203,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tumble",
+  "word": "tumble",
+  "rank": 1204,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-baseline",
+  "word": "baseline",
+  "rank": 1205,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-template",
+  "word": "template",
+  "rank": 1206,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-instability",
+  "word": "instability",
+  "rank": 1209,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-obituary",
+  "word": "obituary",
+  "rank": 1210,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-peso",
+  "word": "peso",
+  "rank": 1212,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-denominate",
+  "word": "denominate",
+  "rank": 1213,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-shortfall",
+  "word": "shortfall",
+  "rank": 1214,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-originate",
+  "word": "originate",
+  "rank": 1217,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bureaucratic",
+  "word": "bureaucratic",
+  "rank": 1218,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-stochastic",
+  "word": "stochastic",
+  "rank": 1221,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-kidnap",
+  "word": "kidnap",
+  "rank": 1222,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prevention",
+  "word": "prevention",
+  "rank": 1223,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-redundancy",
+  "word": "redundancy",
+  "rank": 1224,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dictator",
+  "word": "dictator",
+  "rank": 1225,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dual",
+  "word": "dual",
+  "rank": 1226,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-brick",
+  "word": "brick",
+  "rank": 1227,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-internally",
+  "word": "internally",
+  "rank": 1228,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-erode",
+  "word": "erode",
+  "rank": 1230,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-refinance",
+  "word": "refinance",
+  "rank": 1231,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tribal",
+  "word": "tribal",
+  "rank": 1232,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-empower",
+  "word": "empower",
+  "rank": 1233,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-oversight",
+  "word": "oversight",
+  "rank": 1234,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-transparent",
+  "word": "transparent",
+  "rank": 1235,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-predictor",
+  "word": "predictor",
+  "rank": 1236,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dominance",
+  "word": "dominance",
+  "rank": 1238,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-segmentation",
+  "word": "segmentation",
+  "rank": 1239,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hugely",
+  "word": "hugely",
+  "rank": 1240,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-arbitrary",
+  "word": "arbitrary",
+  "rank": 1241,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-seemingly",
+  "word": "seemingly",
+  "rank": 1242,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-wholesaler",
+  "word": "wholesaler",
+  "rank": 1244,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-renewable",
+  "word": "renewable",
+  "rank": 1245,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bilateral",
+  "word": "bilateral",
+  "rank": 1246,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cotton",
+  "word": "cotton",
+  "rank": 1249,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intensity",
+  "word": "intensity",
+  "rank": 1250,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-routinely",
+  "word": "routinely",
+  "rank": 1251,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-displace",
+  "word": "displace",
+  "rank": 1252,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-immune",
+  "word": "immune",
+  "rank": 1253,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-obscure",
+  "word": "obscure",
+  "rank": 1254,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mobility",
+  "word": "mobility",
+  "rank": 1255,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dilute",
+  "word": "dilute",
+  "rank": 1256,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-precedent",
+  "word": "precedent",
+  "rank": 1257,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-elaborate",
+  "word": "elaborate",
+  "rank": 1258,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reprint",
+  "word": "reprint",
+  "rank": 1259,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bull",
+  "word": "bull",
+  "rank": 1260,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-clone",
+  "word": "clone",
+  "rank": 1263,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-extremist",
+  "word": "extremist",
+  "rank": 1264,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-peg",
+  "word": "peg",
+  "rank": 1265,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-idle",
+  "word": "idle",
+  "rank": 1266,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-allegedly",
+  "word": "allegedly",
+  "rank": 1269,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-annualize",
+  "word": "annualize",
+  "rank": 1271,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-turmoil",
+  "word": "turmoil",
+  "rank": 1272,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reinforcement",
+  "word": "reinforcement",
+  "rank": 1273,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-wary",
+  "word": "wary",
+  "rank": 1274,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-credible",
+  "word": "credible",
+  "rank": 1276,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-woe",
+  "word": "woe",
+  "rank": 1277,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-capita",
+  "word": "capita",
+  "rank": 1278,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-underestimate",
+  "word": "underestimate",
+  "rank": 1279,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tolerate",
+  "word": "tolerate",
+  "rank": 1280,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-casino",
+  "word": "casino",
+  "rank": 1281,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-downside",
+  "word": "downside",
+  "rank": 1283,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fragile",
+  "word": "fragile",
+  "rank": 1284,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-invade",
+  "word": "invade",
+  "rank": 1285,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-steam",
+  "word": "steam",
+  "rank": 1286,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subtle",
+  "word": "subtle",
+  "rank": 1287,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hydrogen",
+  "word": "hydrogen",
+  "rank": 1288,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-replicate",
+  "word": "replicate",
+  "rank": 1290,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-crush",
+  "word": "crush",
+  "rank": 1291,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-thereafter",
+  "word": "thereafter",
+  "rank": 1293,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-breakthrough",
+  "word": "breakthrough",
+  "rank": 1295,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rhetoric",
+  "word": "rhetoric",
+  "rank": 1296,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-delta",
+  "word": "delta",
+  "rank": 1297,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-marketable",
+  "word": "marketable",
+  "rank": 1299,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conjunction",
+  "word": "conjunction",
+  "rank": 1302,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-overhaul",
+  "word": "overhaul",
+  "rank": 1304,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sensor",
+  "word": "sensor",
+  "rank": 1305,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-doubtful",
+  "word": "doubtful",
+  "rank": 1306,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ideological",
+  "word": "ideological",
+  "rank": 1307,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tribe",
+  "word": "tribe",
+  "rank": 1308,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-grasp",
+  "word": "grasp",
+  "rank": 1309,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-injection",
+  "word": "injection",
+  "rank": 1311,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bracket",
+  "word": "bracket",
+  "rank": 1312,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outrage",
+  "word": "outrage",
+  "rank": 1314,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hurdle",
+  "word": "hurdle",
+  "rank": 1315,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-coincide",
+  "word": "coincide",
+  "rank": 1317,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-commentator",
+  "word": "commentator",
+  "rank": 1318,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-premier",
+  "word": "premier",
+  "rank": 1319,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-insurgency",
+  "word": "insurgency",
+  "rank": 1320,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-incline",
+  "word": "incline",
+  "rank": 1321,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-averse",
+  "word": "averse",
+  "rank": 1322,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enlarge",
+  "word": "enlarge",
+  "rank": 1325,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ethanol",
+  "word": "ethanol",
+  "rank": 1326,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fairness",
+  "word": "fairness",
+  "rank": 1327,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dependency",
+  "word": "dependency",
+  "rank": 1329,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prepayment",
+  "word": "prepayment",
+  "rank": 1330,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-externality",
+  "word": "externality",
+  "rank": 1331,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-helicopter",
+  "word": "helicopter",
+  "rank": 1332,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-perpetual",
+  "word": "perpetual",
+  "rank": 1336,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ration",
+  "word": "ration",
+  "rank": 1338,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mosque",
+  "word": "mosque",
+  "rank": 1340,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inability",
+  "word": "inability",
+  "rank": 1341,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discriminate",
+  "word": "discriminate",
+  "rank": 1343,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-analytic",
+  "word": "analytic",
+  "rank": 1344,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proliferation",
+  "word": "proliferation",
+  "rank": 1346,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-autonomous",
+  "word": "autonomous",
+  "rank": 1347,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prone",
+  "word": "prone",
+  "rank": 1348,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inefficiency",
+  "word": "inefficiency",
+  "rank": 1351,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-downgrade",
+  "word": "downgrade",
+  "rank": 1353,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ideology",
+  "word": "ideology",
+  "rank": 1354,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-greenhouse",
+  "word": "greenhouse",
+  "rank": 1355,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-plead",
+  "word": "plead",
+  "rank": 1356,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-openly",
+  "word": "openly",
+  "rank": 1357,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-elastic",
+  "word": "elastic",
+  "rank": 1358,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-oust",
+  "word": "oust",
+  "rank": 1359,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-entrant",
+  "word": "entrant",
+  "rank": 1363,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-underwriter",
+  "word": "underwriter",
+  "rank": 1364,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cattle",
+  "word": "cattle",
+  "rank": 1365,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-newcomer",
+  "word": "newcomer",
+  "rank": 1367,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prolong",
+  "word": "prolong",
+  "rank": 1368,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-salvage",
+  "word": "salvage",
+  "rank": 1369,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pursuant",
+  "word": "pursuant",
+  "rank": 1370,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-appropriately",
+  "word": "appropriately",
+  "rank": 1371,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accusation",
+  "word": "accusation",
+  "rank": 1373,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-entrepreneurial",
+  "word": "entrepreneurial",
+  "rank": 1374,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-devaluation",
+  "word": "devaluation",
+  "rank": 1375,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outlay",
+  "word": "outlay",
+  "rank": 1376,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-simulate",
+  "word": "simulate",
+  "rank": 1377,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-precious",
+  "word": "precious",
+  "rank": 1379,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-regain",
+  "word": "regain",
+  "rank": 1380,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-differentiation",
+  "word": "differentiation",
+  "rank": 1381,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-restrictive",
+  "word": "restrictive",
+  "rank": 1382,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deed",
+  "word": "deed",
+  "rank": 1383,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-competent",
+  "word": "competent",
+  "rank": 1384,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-horror",
+  "word": "horror",
+  "rank": 1385,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-occasional",
+  "word": "occasional",
+  "rank": 1388,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-globe",
+  "word": "globe",
+  "rank": 1391,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sovereignty",
+  "word": "sovereignty",
+  "rank": 1392,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-asylum",
+  "word": "asylum",
+  "rank": 1393,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-isolation",
+  "word": "isolation",
+  "rank": 1394,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-overstate",
+  "word": "overstate",
+  "rank": 1396,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-partition",
+  "word": "partition",
+  "rank": 1397,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hypothetical",
+  "word": "hypothetical",
+  "rank": 1398,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deprive",
+  "word": "deprive",
+  "rank": 1399,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-investigator",
+  "word": "investigator",
+  "rank": 1401,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-explosive",
+  "word": "explosive",
+  "rank": 1402,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tactical",
+  "word": "tactical",
+  "rank": 1403,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-psychology",
+  "word": "psychology",
+  "rank": 1404,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reap",
+  "word": "reap",
+  "rank": 1405,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disposable",
+  "word": "disposable",
+  "rank": 1406,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-arbitration",
+  "word": "arbitration",
+  "rank": 1407,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-boycott",
+  "word": "boycott",
+  "rank": 1409,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-discrete",
+  "word": "discrete",
+  "rank": 1410,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-gloomy",
+  "word": "gloomy",
+  "rank": 1411,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unpredictable",
+  "word": "unpredictable",
+  "rank": 1412,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-accumulation",
+  "word": "accumulation",
+  "rank": 1415,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disastrous",
+  "word": "disastrous",
+  "rank": 1416,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dissident",
+  "word": "dissident",
+  "rank": 1417,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prototype",
+  "word": "prototype",
+  "rank": 1419,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-defensive",
+  "word": "defensive",
+  "rank": 1420,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-communism",
+  "word": "communism",
+  "rank": 1422,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-drain",
+  "word": "drain",
+  "rank": 1424,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-frustration",
+  "word": "frustration",
+  "rank": 1425,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fret",
+  "word": "fret",
+  "rank": 1427,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-undervalue",
+  "word": "undervalue",
+  "rank": 1429,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diligence",
+  "word": "diligence",
+  "rank": 1430,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outweigh",
+  "word": "outweigh",
+  "rank": 1432,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-undoubtedly",
+  "word": "undoubtedly",
+  "rank": 1435,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-composite",
+  "word": "composite",
+  "rank": 1436,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-micro",
+  "word": "micro",
+  "rank": 1439,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-amongst",
+  "word": "amongst",
+  "rank": 1442,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-congressman",
+  "word": "congressman",
+  "rank": 1443,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ratify",
+  "word": "ratify",
+  "rank": 1446,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-eventual",
+  "word": "eventual",
+  "rank": 1448,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vague",
+  "word": "vague",
+  "rank": 1449,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-correspondent",
+  "word": "correspondent",
+  "rank": 1450,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-doom",
+  "word": "doom",
+  "rank": 1451,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rage",
+  "word": "rage",
+  "rank": 1452,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-myth",
+  "word": "myth",
+  "rank": 1453,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-synthetic",
+  "word": "synthetic",
+  "rank": 1454,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outbreak",
+  "word": "outbreak",
+  "rank": 1456,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-separatist",
+  "word": "separatist",
+  "rank": 1457,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deficiency",
+  "word": "deficiency",
+  "rank": 1458,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-imbalance",
+  "word": "imbalance",
+  "rank": 1459,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bolster",
+  "word": "bolster",
+  "rank": 1460,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-constructive",
+  "word": "constructive",
+  "rank": 1461,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-laser",
+  "word": "laser",
+  "rank": 1462,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-smuggle",
+  "word": "smuggle",
+  "rank": 1463,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-loop",
+  "word": "loop",
+  "rank": 1464,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proclaim",
+  "word": "proclaim",
+  "rank": 1465,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-audio",
+  "word": "audio",
+  "rank": 1467,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-commence",
+  "word": "commence",
+  "rank": 1470,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-skeptic",
+  "word": "skeptic",
+  "rank": 1471,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bounce",
+  "word": "bounce",
+  "rank": 1472,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reformer",
+  "word": "reformer",
+  "rank": 1474,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-endorsement",
+  "word": "endorsement",
+  "rank": 1475,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unwilling",
+  "word": "unwilling",
+  "rank": 1476,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cheaply",
+  "word": "cheaply",
+  "rank": 1477,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enrich",
+  "word": "enrich",
+  "rank": 1478,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prop",
+  "word": "prop",
+  "rank": 1479,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-depositor",
+  "word": "depositor",
+  "rank": 1480,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-clout",
+  "word": "clout",
+  "rank": 1482,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-thumb",
+  "word": "thumb",
+  "rank": 1483,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-decree",
+  "word": "decree",
+  "rank": 1487,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-collectively",
+  "word": "collectively",
+  "rank": 1488,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conspiracy",
+  "word": "conspiracy",
+  "rank": 1489,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dioxide",
+  "word": "dioxide",
+  "rank": 1490,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enhancement",
+  "word": "enhancement",
+  "rank": 1491,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-decentralize",
+  "word": "decentralize",
+  "rank": 1492,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-explode",
+  "word": "explode",
+  "rank": 1493,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pensioner",
+  "word": "pensioner",
+  "rank": 1494,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unauthorize",
+  "word": "unauthorize",
+  "rank": 1495,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pin",
+  "word": "pin",
+  "rank": 1496,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-aluminum",
+  "word": "aluminum",
+  "rank": 1497,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-presume",
+  "word": "presume",
+  "rank": 1498,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prudent",
+  "word": "prudent",
+  "rank": 1499,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-census",
+  "word": "census",
+  "rank": 1502,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-vow",
+  "word": "vow",
+  "rank": 1503,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ineffective",
+  "word": "ineffective",
+  "rank": 1504,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-adequately",
+  "word": "adequately",
+  "rank": 1505,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prosper",
+  "word": "prosper",
+  "rank": 1506,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-testimony",
+  "word": "testimony",
+  "rank": 1508,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-manipulation",
+  "word": "manipulation",
+  "rank": 1509,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cooperative",
+  "word": "cooperative",
+  "rank": 1510,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rigid",
+  "word": "rigid",
+  "rank": 1512,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tenure",
+  "word": "tenure",
+  "rank": 1513,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-milestone",
+  "word": "milestone",
+  "rank": 1514,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-optimum",
+  "word": "optimum",
+  "rank": 1515,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-subsection",
+  "word": "subsection",
+  "rank": 1516,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-formulation",
+  "word": "formulation",
+  "rank": 1520,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-exert",
+  "word": "exert",
+  "rank": 1521,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-expectancy",
+  "word": "expectancy",
+  "rank": 1522,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-syndicate",
+  "word": "syndicate",
+  "rank": 1523,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unfavorable",
+  "word": "unfavorable",
+  "rank": 1525,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-proprietorship",
+  "word": "proprietorship",
+  "rank": 1526,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-franc",
+  "word": "franc",
+  "rank": 1527,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-policyholder",
+  "word": "policyholder",
+  "rank": 1528,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sustainability",
+  "word": "sustainability",
+  "rank": 1529,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-supervisory",
+  "word": "supervisory",
+  "rank": 1530,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sheer",
+  "word": "sheer",
+  "rank": 1532,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-electorate",
+  "word": "electorate",
+  "rank": 1533,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-realization",
+  "word": "realization",
+  "rank": 1534,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-neo",
+  "word": "neo",
+  "rank": 1535,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reinvestment",
+  "word": "reinvestment",
+  "rank": 1536,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scratch",
+  "word": "scratch",
+  "rank": 1538,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dissent",
+  "word": "dissent",
+  "rank": 1539,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pit",
+  "word": "pit",
+  "rank": 1540,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intrigue",
+  "word": "intrigue",
+  "rank": 1541,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-patch",
+  "word": "patch",
+  "rank": 1542,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-brave",
+  "word": "brave",
+  "rank": 1543,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pending",
+  "word": "pending",
+  "rank": 1544,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scatter",
+  "word": "scatter",
+  "rank": 1545,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-annum",
+  "word": "annum",
+  "rank": 1546,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mar",
+  "word": "mar",
+  "rank": 1547,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-restrain",
+  "word": "restrain",
+  "rank": 1548,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-configuration",
+  "word": "configuration",
+  "rank": 1549,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reportedly",
+  "word": "reportedly",
+  "rank": 1550,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-negotiator",
+  "word": "negotiator",
+  "rank": 1553,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-offensive",
+  "word": "offensive",
+  "rank": 1554,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rape",
+  "word": "rape",
+  "rank": 1555,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-embody",
+  "word": "embody",
+  "rank": 1556,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deployment",
+  "word": "deployment",
+  "rank": 1557,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-detection",
+  "word": "detection",
+  "rank": 1558,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bullet",
+  "word": "bullet",
+  "rank": 1559,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intelligent",
+  "word": "intelligent",
+  "rank": 1561,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conservation",
+  "word": "conservation",
+  "rank": 1562,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-slim",
+  "word": "slim",
+  "rank": 1563,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-synergy",
+  "word": "synergy",
+  "rank": 1564,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-beam",
+  "word": "beam",
+  "rank": 1566,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disguise",
+  "word": "disguise",
+  "rank": 1567,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-selective",
+  "word": "selective",
+  "rank": 1569,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-assertion",
+  "word": "assertion",
+  "rank": 1570,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dictatorship",
+  "word": "dictatorship",
+  "rank": 1571,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fraudulent",
+  "word": "fraudulent",
+  "rank": 1572,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-constituent",
+  "word": "constituent",
+  "rank": 1573,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-fiduciary",
+  "word": "fiduciary",
+  "rank": 1575,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inference",
+  "word": "inference",
+  "rank": 1576,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-speculate",
+  "word": "speculate",
+  "rank": 1577,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-citizenship",
+  "word": "citizenship",
+  "rank": 1579,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rebound",
+  "word": "rebound",
+  "rank": 1580,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-scorecard",
+  "word": "scorecard",
+  "rank": 1582,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-ounce",
+  "word": "ounce",
+  "rank": 1583,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-plague",
+  "word": "plague",
+  "rank": 1587,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-killer",
+  "word": "killer",
+  "rank": 1588,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-grave",
+  "word": "grave",
+  "rank": 1589,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-contributor",
+  "word": "contributor",
+  "rank": 1592,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cognitive",
+  "word": "cognitive",
+  "rank": 1593,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-negotiable",
+  "word": "negotiable",
+  "rank": 1594,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reconstruction",
+  "word": "reconstruction",
+  "rank": 1595,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-restate",
+  "word": "restate",
+  "rank": 1596,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rightly",
+  "word": "rightly",
+  "rank": 1597,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-converge",
+  "word": "converge",
+  "rank": 1598,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sadly",
+  "word": "sadly",
+  "rank": 1599,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-paramilitary",
+  "word": "paramilitary",
+  "rank": 1600,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-incorrect",
+  "word": "incorrect",
+  "rank": 1601,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-compulsory",
+  "word": "compulsory",
+  "rank": 1602,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dismantle",
+  "word": "dismantle",
+  "rank": 1603,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-precision",
+  "word": "precision",
+  "rank": 1604,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-duly",
+  "word": "duly",
+  "rank": 1606,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reformist",
+  "word": "reformist",
+  "rank": 1608,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-imminent",
+  "word": "imminent",
+  "rank": 1609,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-sympathy",
+  "word": "sympathy",
+  "rank": 1611,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-forecaster",
+  "word": "forecaster",
+  "rank": 1612,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-conceal",
+  "word": "conceal",
+  "rank": 1614,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unrelated",
+  "word": "unrelated",
+  "rank": 1616,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-clarity",
+  "word": "clarity",
+  "rank": 1617,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rigorous",
+  "word": "rigorous",
+  "rank": 1618,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-flotation",
+  "word": "flotation",
+  "rank": 1620,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-atom",
+  "word": "atom",
+  "rank": 1621,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-hitherto",
+  "word": "hitherto",
+  "rank": 1622,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-maneuver",
+  "word": "maneuver",
+  "rank": 1624,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prosperous",
+  "word": "prosperous",
+  "rank": 1625,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-launder",
+  "word": "launder",
+  "rank": 1626,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-statistically",
+  "word": "statistically",
+  "rank": 1627,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-specialization",
+  "word": "specialization",
+  "rank": 1630,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-globally",
+  "word": "globally",
+  "rank": 1631,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-cleric",
+  "word": "cleric",
+  "rank": 1633,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-pronounce",
+  "word": "pronounce",
+  "rank": 1634,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unify",
+  "word": "unify",
+  "rank": 1636,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dash",
+  "word": "dash",
+  "rank": 1639,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-rein",
+  "word": "rein",
+  "rank": 1641,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dismissal",
+  "word": "dismissal",
+  "rank": 1642,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-empowerment",
+  "word": "empowerment",
+  "rank": 1643,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-revival",
+  "word": "revival",
+  "rank": 1644,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-nationalize",
+  "word": "nationalize",
+  "rank": 1645,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-swiftly",
+  "word": "swiftly",
+  "rank": 1646,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-nationalism",
+  "word": "nationalism",
+  "rank": 1648,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-void",
+  "word": "void",
+  "rank": 1649,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prejudice",
+  "word": "prejudice",
+  "rank": 1651,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-enforceable",
+  "word": "enforceable",
+  "rank": 1652,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-instinct",
+  "word": "instinct",
+  "rank": 1653,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dub",
+  "word": "dub",
+  "rank": 1654,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-deliberate",
+  "word": "deliberate",
+  "rank": 1655,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-approximation",
+  "word": "approximation",
+  "rank": 1656,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unsecured",
+  "word": "unsecured",
+  "rank": 1657,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-quotation",
+  "word": "quotation",
+  "rank": 1658,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-mold",
+  "word": "mold",
+  "rank": 1661,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-blast",
+  "word": "blast",
+  "rank": 1662,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-alas",
+  "word": "alas",
+  "rank": 1665,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-impair",
+  "word": "impair",
+  "rank": 1666,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-testify",
+  "word": "testify",
+  "rank": 1668,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-prod",
+  "word": "prod",
+  "rank": 1669,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-liberalize",
+  "word": "liberalize",
+  "rank": 1670,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-bully",
+  "word": "bully",
+  "rank": 1671,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-persistent",
+  "word": "persistent",
+  "rank": 1672,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-catastrophe",
+  "word": "catastrophe",
+  "rank": 1673,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-endless",
+  "word": "endless",
+  "rank": 1674,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-revaluation",
+  "word": "revaluation",
+  "rank": 1675,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-swell",
+  "word": "swell",
+  "rank": 1676,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-worthy",
+  "word": "worthy",
+  "rank": 1678,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-resale",
+  "word": "resale",
+  "rank": 1679,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-progressive",
+  "word": "progressive",
+  "rank": 1680,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-corrective",
+  "word": "corrective",
+  "rank": 1681,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-genocide",
+  "word": "genocide",
+  "rank": 1683,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-legitimacy",
+  "word": "legitimacy",
+  "rank": 1684,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-speculator",
+  "word": "speculator",
+  "rank": 1685,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-inconsistent",
+  "word": "inconsistent",
+  "rank": 1686,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-plainly",
+  "word": "plainly",
+  "rank": 1688,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-equate",
+  "word": "equate",
+  "rank": 1689,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-unexpectedly",
+  "word": "unexpectedly",
+  "rank": 1691,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-timber",
+  "word": "timber",
+  "rank": 1692,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-credential",
+  "word": "credential",
+  "rank": 1693,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-randomly",
+  "word": "randomly",
+  "rank": 1695,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-colonial",
+  "word": "colonial",
+  "rank": 1696,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-underpin",
+  "word": "underpin",
+  "rank": 1697,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-diary",
+  "word": "diary",
+  "rank": 1698,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-heir",
+  "word": "heir",
+  "rank": 1699,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-genuinely",
+  "word": "genuinely",
+  "rank": 1700,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-severely",
+  "word": "severely",
+  "rank": 1702,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-grim",
+  "word": "grim",
+  "rank": 1703,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-relational",
+  "word": "relational",
+  "rank": 1704,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-brutal",
+  "word": "brutal",
+  "rank": 1705,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-quasi",
+  "word": "quasi",
+  "rank": 1706,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-monopolist",
+  "word": "monopolist",
+  "rank": 1707,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-physically",
+  "word": "physically",
+  "rank": 1708,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-disposition",
+  "word": "disposition",
+  "rank": 1709,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-histogram",
+  "word": "histogram",
+  "rank": 1710,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-misunderstand",
+  "word": "misunderstand",
+  "rank": 1711,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-outgoing",
+  "word": "outgoing",
+  "rank": 1714,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-worksheet",
+  "word": "worksheet",
+  "rank": 1715,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intercept",
+  "word": "intercept",
+  "rank": 1718,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dent",
+  "word": "dent",
+  "rank": 1719,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-absorption",
+  "word": "absorption",
+  "rank": 1720,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-importer",
+  "word": "importer",
+  "rank": 1721,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-peacekeeping",
+  "word": "peacekeeping",
+  "rank": 1723,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-continuity",
+  "word": "continuity",
+  "rank": 1724,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-geography",
+  "word": "geography",
+  "rank": 1725,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-dismal",
+  "word": "dismal",
+  "rank": 1726,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-magnetic",
+  "word": "magnetic",
+  "rank": 1727,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-generalize",
+  "word": "generalize",
+  "rank": 1728,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-confrontation",
+  "word": "confrontation",
+  "rank": 1729,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-demise",
+  "word": "demise",
+  "rank": 1730,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reversal",
+  "word": "reversal",
+  "rank": 1731,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tide",
+  "word": "tide",
+  "rank": 1732,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-saver",
+  "word": "saver",
+  "rank": 1733,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-tick",
+  "word": "tick",
+  "rank": 1734,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-intensify",
+  "word": "intensify",
+  "rank": 1736,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-reluctance",
+  "word": "reluctance",
+  "rank": 1737,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-aviation",
+  "word": "aviation",
+  "rank": 1738,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-defy",
+  "word": "defy",
+  "rank": 1739,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-confer",
+  "word": "confer",
+  "rank": 1740,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-surveillance",
+  "word": "surveillance",
+  "rank": 1742,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-decimal",
+  "word": "decimal",
+  "rank": 1743,
+  "band": "B7",
+  "def_seed": ""
+ },
+ {
+  "id": "bsl-realizable",
+  "word": "realizable",
+  "rank": 1744,
+  "band": "B7",
+  "def_seed": ""
+ }
+]
