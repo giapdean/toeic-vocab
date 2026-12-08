@@ -13,6 +13,7 @@ import {
   type LookupResult,
 } from '../lib/dictionary'
 import { playAudio } from '../lib/media'
+import { recognizeImage } from '../lib/ocr'
 import { useAllWords } from '../lib/useAllWords'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl
@@ -30,12 +31,16 @@ export default function Reader() {
   const [editingText, setEditingText] = useState(false)
   const [quickQuery, setQuickQuery] = useState('')
 
-  // PDF state
+  // PDF & OCR state
   const pdfDocRef = useRef<pdfjsLib.PDFDocumentProxy | null>(null)
   const [pdfName, setPdfName] = useState<string | null>(null)
   const [pdfPage, setPdfPage] = useState(1)
+  const [pageInput, setPageInput] = useState('1')
   const [pdfPages, setPdfPages] = useState(0)
   const [pdfLoading, setPdfLoading] = useState(false)
+  const [ocrProgress, setOcrProgress] = useState<number | null>(null)
+  const [pageImageUrl, setPageImageUrl] = useState<string | null>(null)
+  const [showOriginal, setShowOriginal] = useState(false)
 
   // Lookup state
   const [lookup, setLookup] = useState<LookupResult | null>(null)
@@ -46,7 +51,7 @@ export default function Reader() {
 
   const cardMap = useMemo(() => new Map(cards.map((c) => [c.wordId, c])), [cards])
 
-  // Deep-link support from Chrome Extension: #/reader?add=word&sentence=...
+  // Deep-link support: #/reader?add=word&sentence=...
   useEffect(() => {
     const addWord = searchParams.get('add')
     const sent = searchParams.get('sentence') ?? ''
@@ -66,20 +71,51 @@ export default function Reader() {
     setLookupLoading(false)
   }
 
-  async function renderPdfPage(doc: pdfjsLib.PDFDocumentProxy, pageNum: number) {
-    setPdfLoading(true)
+  async function runOcrOnUrl(imageUrl: string) {
+    setOcrProgress(0)
     try {
-      const page = await doc.getPage(pageNum)
+      const ocrText = await recognizeImage(imageUrl, (pct) => setOcrProgress(pct))
+      setText(ocrText || '(Không nhận diện được chữ nào trên trang này.)')
+      setEditingText(false)
+    } finally {
+      setOcrProgress(null)
+    }
+  }
+
+  async function renderPdfPage(doc: pdfjsLib.PDFDocumentProxy, pageNum: number, forceOcr = false) {
+    const target = Math.max(1, Math.min(pageNum, doc.numPages))
+    setPdfLoading(true)
+    setOcrProgress(null)
+    try {
+      const page = await doc.getPage(target)
       const content = await page.getTextContent()
       const items = content.items as Array<{ str?: string; hasEOL?: boolean }>
-      let out = ''
+      let extracted = ''
       for (const it of items) {
         if (!it.str) continue
-        out += it.str + (it.hasEOL ? '\n' : ' ')
+        extracted += it.str + (it.hasEOL ? '\n' : ' ')
       }
-      setText(out.replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim())
-      setPdfPage(pageNum)
+      extracted = extracted.replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim()
+
+      // Render high-res page image for viewing original layout & OCR
+      const viewport = page.getViewport({ scale: 2.0 })
+      const canvas = document.createElement('canvas')
+      canvas.width = viewport.width
+      canvas.height = viewport.height
+      const ctx = canvas.getContext('2d')!
+      await page.render({ canvasContext: ctx, viewport, canvas }).promise
+      const dataUrl = canvas.toDataURL('image/png')
+      setPageImageUrl(dataUrl)
+      setPdfPage(target)
+      setPageInput(String(target))
       setEditingText(false)
+
+      if (forceOcr || extracted.length < 40) {
+        setPdfLoading(false)
+        await runOcrOnUrl(dataUrl)
+      } else {
+        setText(extracted)
+      }
     } finally {
       setPdfLoading(false)
     }
@@ -95,11 +131,28 @@ export default function Reader() {
       pdfDocRef.current = doc
       setPdfName(file.name)
       setPdfPages(doc.numPages)
+      setShowOriginal(false)
       await renderPdfPage(doc, 1)
     } catch {
-      alert('Không đọc được file PDF này. Hãy thử copy đoạn văn bản và dán vào ô Văn bản.')
+      alert('Không đọc được file PDF này. Hãy thử copy văn bản hoặc chụp ảnh trang đề rồi bấm "Mở ảnh đề (OCR)".')
       setPdfLoading(false)
     }
+  }
+
+  async function handleImageUpload(e: ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0]
+    if (!file) return
+    const url = URL.createObjectURL(file)
+    setPdfDocRefUrl(url)
+    setPdfName(file.name)
+    setPdfPages(0)
+    setPageImageUrl(url)
+    setShowOriginal(false)
+    await runOcrOnUrl(url)
+  }
+
+  function setPdfDocRefUrl(_url: string) {
+    pdfDocRef.current = null
   }
 
   async function handleSaveToReview() {
@@ -120,7 +173,6 @@ export default function Reader() {
     }
   }
 
-  // Tokenize text into clickable word tokens + whitespace/punctuation
   const tokens = useMemo(() => {
     const out: Array<{ text: string; isWord: boolean; offset: number }> = []
     const re = /[A-Za-z]+(?:[-'][A-Za-z]+)*/g
@@ -141,7 +193,7 @@ export default function Reader() {
 
   return (
     <div className="stack">
-      <h1>📰 Đọc đề PDF / Báo &amp; Tra từ nhanh</h1>
+      <h1>📰 Đọc đề PDF / Ảnh / Báo &amp; Tra từ nhanh</h1>
 
       <div className="card stack">
         <div className="between">
@@ -150,8 +202,12 @@ export default function Reader() {
               📄 Mở file PDF đề thi
               <input type="file" accept="application/pdf,.pdf" style={{ display: 'none' }} onChange={handlePdfUpload} />
             </label>
+            <label className="btn btn-sm" style={{ cursor: 'pointer' }}>
+              🖼️ Mở ảnh đề (OCR)
+              <input type="file" accept="image/*" style={{ display: 'none' }} onChange={handleImageUpload} />
+            </label>
             <button type="button" className="btn btn-sm" onClick={() => setEditingText((v) => !v)}>
-              {editingText ? '✓ Xong (bấm để tra từ)' : '✏️ Dán văn bản đề'}
+              {editingText ? '✓ Xong (bấm để tra từ)' : '✏️ Dán văn bản'}
             </button>
           </div>
 
@@ -164,7 +220,7 @@ export default function Reader() {
           >
             <input
               className="input"
-              style={{ width: 190, padding: '6px 10px' }}
+              style={{ width: 180, padding: '6px 10px' }}
               placeholder="Tra nhanh 1 từ..."
               value={quickQuery}
               onChange={(e) => setQuickQuery(e.target.value)}
@@ -175,32 +231,88 @@ export default function Reader() {
           </form>
         </div>
 
-        {pdfName && pdfPages > 0 && (
+        {(pdfName || pageImageUrl) && (
           <div className="between small" style={{ background: '#f8fafc', padding: '8px 12px', borderRadius: 10 }}>
-            <span>
-              <strong>{pdfName}</strong> — Trang {pdfPage} / {pdfPages} {pdfLoading ? '(đang đọc...)' : ''}
-            </span>
             <div className="row">
-              <button
-                type="button"
-                className="btn btn-sm"
-                disabled={pdfPage <= 1 || pdfLoading}
-                onClick={() => pdfDocRef.current && void renderPdfPage(pdfDocRef.current, pdfPage - 1)}
-              >
-                ← Trang trước
-              </button>
-              <button
-                type="button"
-                className="btn btn-sm"
-                disabled={pdfPage >= pdfPages || pdfLoading}
-                onClick={() => pdfDocRef.current && void renderPdfPage(pdfDocRef.current, pdfPage + 1)}
-              >
-                Trang sau →
-              </button>
+              <strong>{pdfName}</strong>
+              {pdfPages > 0 && (
+                <form
+                  className="row"
+                  style={{ gap: 6 }}
+                  onSubmit={(e) => {
+                    e.preventDefault()
+                    const n = Number(pageInput)
+                    if (pdfDocRef.current && n >= 1 && n <= pdfPages) {
+                      void renderPdfPage(pdfDocRef.current, n)
+                    }
+                  }}
+                >
+                  <span>Trang</span>
+                  <input
+                    className="input"
+                    style={{ width: 58, padding: '3px 6px', textAlign: 'center' }}
+                    value={pageInput}
+                    onChange={(e) => setPageInput(e.target.value)}
+                  />
+                  <span>/ {pdfPages}</span>
+                </form>
+              )}
+              {pdfLoading && <span className="muted">(đang tải trang...)</span>}
+              {ocrProgress !== null && (
+                <span className="chip active">🔍 Đang nhận diện chữ (OCR)... {ocrProgress}%</span>
+              )}
+            </div>
+
+            <div className="row">
+              {pageImageUrl && (
+                <>
+                  <button type="button" className="btn btn-sm" onClick={() => setShowOriginal((v) => !v)}>
+                    {showOriginal ? '📝 Ẩn ảnh gốc' : '👁️ Xem trang gốc'}
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    disabled={ocrProgress !== null || pdfLoading}
+                    onClick={() => void runOcrOnUrl(pageImageUrl)}
+                  >
+                    🔍 Quét OCR trang này
+                  </button>
+                </>
+              )}
+              {pdfPages > 0 && (
+                <>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    disabled={pdfPage <= 1 || pdfLoading || ocrProgress !== null}
+                    onClick={() => pdfDocRef.current && void renderPdfPage(pdfDocRef.current, pdfPage - 1)}
+                  >
+                    ← Trước
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    disabled={pdfPage >= pdfPages || pdfLoading || ocrProgress !== null}
+                    onClick={() => pdfDocRef.current && void renderPdfPage(pdfDocRef.current, pdfPage + 1)}
+                  >
+                    Sau →
+                  </button>
+                </>
+              )}
             </div>
           </div>
         )}
       </div>
+
+      {showOriginal && pageImageUrl && (
+        <div className="card">
+          <img
+            src={pageImageUrl}
+            alt="Trang đề gốc"
+            style={{ width: '100%', maxHeight: 520, objectFit: 'contain', borderRadius: 8 }}
+          />
+        </div>
+      )}
 
       <div className="reader-grid">
         <div className="card">
