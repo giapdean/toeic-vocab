@@ -31,6 +31,7 @@ export default function Learn() {
   const [exIdx, setExIdx] = useState(0)
   const [wrongCount, setWrongCount] = useState(0)
   const [learnedSession, setLearnedSession] = useState(0)
+  const [dbErr, setDbErr] = useState<string | null>(null)
 
   const overrides = useMemo(
     () => new Map<string, OverrideRow>((overridesList ?? []).map((o) => [o.wordId, o])),
@@ -105,35 +106,42 @@ export default function Learn() {
     if (!currentWord) return
     const ex = exs[exIdx]
     const now = Date.now()
-    await db.logs.add({
-      wordId: currentWord.id,
-      ts: now,
-      mode: 'learn',
-      exercise: ex.type,
-      correct: res.correct,
-      ms: res.ms,
-    })
-    const nextWrong = wrongCount + (res.correct ? 0 : 1)
-    if (exIdx + 1 < exs.length) {
-      setWrongCount(nextWrong)
-      setExIdx(exIdx + 1)
-      return
+    setDbErr(null)
+    try {
+      await db.logs.add({
+        wordId: currentWord.id,
+        ts: now,
+        mode: 'learn',
+        exercise: ex.type,
+        correct: res.correct,
+        ms: res.ms,
+      })
+      const nextWrong = wrongCount + (res.correct ? 0 : 1)
+      if (exIdx + 1 < exs.length) {
+        setWrongCount(nextWrong)
+        setExIdx(exIdx + 1)
+        return
+      }
+      const nowDate = new Date(now)
+      const grade = gradeFromLearn(nextWrong)
+      const card = schedule(newCard(nowDate), grade, nowDate)
+      await db.cards.put({
+        wordId: currentWord.id,
+        status: 'learning',
+        fsrs: card,
+        due: card.due.getTime(),
+        firstLearnedAt: now,
+        lastReviewedAt: now,
+        correct: exs.length - nextWrong,
+        wrong: nextWrong,
+        source: 'learn',
+      })
+      advanceWord(true)
+    } catch (err) {
+      setDbErr(
+        `Không lưu được tiến độ học (${err instanceof Error ? err.message : 'DB bị khóa'}). Hãy đóng các tab TOEIC Vocab cũ rồi tải lại trang.`,
+      )
     }
-    const nowDate = new Date(now)
-    const grade = gradeFromLearn(nextWrong)
-    const card = schedule(newCard(nowDate), grade, nowDate)
-    await db.cards.put({
-      wordId: currentWord.id,
-      status: 'learning',
-      fsrs: card,
-      due: card.due.getTime(),
-      firstLearnedAt: now,
-      lastReviewedAt: now,
-      correct: exs.length - nextWrong,
-      wrong: nextWrong,
-      source: 'learn',
-    })
-    advanceWord(true)
   }
 
   function advanceWord(counted: boolean) {
@@ -189,6 +197,7 @@ export default function Learn() {
             Thoát
           </button>
         </div>
+        {dbErr && <div className="alert alert-warn small">{dbErr}</div>}
         <ExerciseRunner exercise={exs[exIdx]} autoplay={settings.autoplay} onDone={(r) => void onExerciseDone(r)} />
       </div>
     )

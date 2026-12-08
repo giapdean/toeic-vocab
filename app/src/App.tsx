@@ -1,6 +1,6 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { NavLink, Route, Routes } from 'react-router-dom'
-import { requestPersistence } from './lib/db'
+import { isDbReady, requestPersistence } from './lib/db'
 import Dashboard from './pages/Dashboard'
 import Placement from './pages/Placement'
 import Goal from './pages/Goal'
@@ -26,8 +26,13 @@ const NAV_ITEMS = [
 ]
 
 export default function App() {
+  const [dbBlocked, setDbBlocked] = useState(false)
+
   useEffect(() => {
     void requestPersistence()
+    void isDbReady(3000).then((ok) => {
+      if (!ok) setDbBlocked(true)
+    })
   }, [])
 
   return (
@@ -48,6 +53,12 @@ export default function App() {
       </aside>
 
       <main className="main">
+        {dbBlocked && (
+          <div className="alert alert-warn" style={{ marginBottom: 14 }}>
+            <strong>Cơ sở dữ liệu đang bị khóa:</strong> Có một tab TOEIC Vocab cũ khác đang mở nên dữ liệu mới chưa thể
+            lưu/hiển thị. Hãy <strong>đóng tất cả các tab TOEIC Vocab khác</strong> rồi bấm tải lại trang (F5).
+          </div>
+        )}
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/learn" element={<Learn />} />

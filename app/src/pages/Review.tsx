@@ -11,6 +11,7 @@ import { ExerciseRunner } from '../components/ExerciseRunner'
 export default function Review() {
   const { allWords, wordById } = useAllWords()
   const dueCards = useLiveQuery(() => getDueCards(), []) ?? []
+  const allLearning = useLiveQuery(() => db.cards.where('status').equals('learning').sortBy('due'), []) ?? []
   const overridesList = useLiveQuery(() => db.overrides.toArray(), [])
   const settings = useLiveQuery(() => getSettings(), []) ?? DEFAULT_SETTINGS
 
@@ -26,14 +27,22 @@ export default function Review() {
   )
   const media = useMemo(() => createMediaCtx(overrides, settings), [overrides, settings])
 
-  function start() {
-    const ids = dueCards.map((c) => c.wordId).filter((id) => wordById.has(id))
-    if (ids.length === 0) return
-    setQueue(ids)
+  function startWith(ids: string[]) {
+    const valid = ids.filter((id) => wordById.has(id))
+    if (valid.length === 0) return
+    setQueue(valid)
     setIdx(0)
     setStats({ correct: 0, wrong: 0 })
     setDone(false)
-    setExercise(reviewExercise(wordById.get(ids[0])!, allWords, media))
+    setExercise(reviewExercise(wordById.get(valid[0])!, allWords, media))
+  }
+
+  function start() {
+    startWith(dueCards.map((c) => c.wordId))
+  }
+
+  function startEarly() {
+    startWith(allLearning.slice(0, 20).map((c) => c.wordId))
   }
 
   async function handleDone(res: { correct: boolean; ms: number }) {
@@ -126,20 +135,38 @@ export default function Review() {
     )
   }
 
+  const nextDue = allLearning.find((c) => c.due > Date.now())
+
   return (
     <div className="stack">
       <h1>Ôn tập theo lịch (FSRS)</h1>
       <div className="card stack">
-        <div className="big-num">{dueCards.length} từ đến hạn ôn</div>
+        <div className="between">
+          <div>
+            <div className="big-num">{dueCards.length} từ đến hạn ôn</div>
+            <div className="muted small">
+              Đang trong lịch ôn FSRS: <strong>{allLearning.length}</strong> từ
+              {dueCards.length === 0 && nextDue
+                ? ` · Lượt ôn tiếp theo lúc ${new Date(nextDue.due).toLocaleString('vi-VN')}`
+                : ''}
+            </div>
+          </div>
+        </div>
         <p className="muted" style={{ margin: 0 }}>
           Hệ thống tự động chọn dạng bài tập (hình ảnh, âm thanh, ngữ cảnh) và lên lịch ôn tiếp theo trí nhớ của bạn.
+          Từ mới học xong thường được hẹn ôn sau 1–3 ngày; nếu muốn ôn ngay, hãy bấm &quot;Ôn sớm&quot;.
         </p>
         <div className="row">
           <button type="button" className="btn btn-primary" disabled={dueCards.length === 0} onClick={start}>
-            Bắt đầu ôn ngay
+            Bắt đầu ôn đến hạn ({dueCards.length})
           </button>
+          {allLearning.length > 0 && (
+            <button type="button" className="btn" onClick={startEarly}>
+              ⚡ Ôn sớm các từ đang học ({Math.min(20, allLearning.length)})
+            </button>
+          )}
           <Link to="/review-range" className="btn">
-            Hoặc lọc ôn theo khoảng ngày →
+            Lọc ôn theo khoảng ngày →
           </Link>
         </div>
       </div>

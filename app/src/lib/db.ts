@@ -44,6 +44,16 @@ export class ToeicVocabDB extends Dexie {
 
 export const db = new ToeicVocabDB()
 
+export async function isDbReady(timeoutMs = 3000): Promise<boolean> {
+  try {
+    const timer = new Promise<never>((_, reject) => setTimeout(() => reject(new Error('DB_LOCKED')), timeoutMs))
+    await Promise.race([db.open(), timer])
+    return true
+  } catch {
+    return false
+  }
+}
+
 export const DEFAULT_SETTINGS: Settings = {
   voice: 'both',
   autoplay: true,

@@ -2,10 +2,12 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
 import { db, getDueCards, getGoal, getPlacement, getStreak, getTodayNewCount } from '../lib/db'
 import { ORDERED_DECK } from '../lib/data'
+import { useAllWords } from '../lib/useAllWords'
 import { toeicRange } from '../lib/mapping'
 import { computeRoadmap } from '../lib/roadmap'
 
 export default function Dashboard() {
+  const { allWords } = useAllWords()
   const placement = useLiveQuery(() => getPlacement(), [])
   const goal = useLiveQuery(() => getGoal(), [])
   const dueCards = useLiveQuery(() => getDueCards(), [])
@@ -75,7 +77,7 @@ export default function Dashboard() {
             </span>
           </div>
           <div className="muted small">
-            Đã học: {learningCount ?? 0} · Đã biết sẵn: {knownCount ?? 0} / {ORDERED_DECK.length} từ TOEIC
+            Đang trong lịch ôn: <strong>{learningCount ?? 0}</strong> · Đã biết sẵn: {knownCount ?? 0} / {allWords.length} từ
           </div>
         </div>
 
