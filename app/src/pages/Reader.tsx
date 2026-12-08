@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import * as pdfjsLib from 'pdfjs-dist'
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { db } from '../lib/db'
@@ -101,7 +101,9 @@ export default function Reader() {
   const [lookupLoading, setLookupLoading] = useState(false)
   const [meaningDraft, setMeaningDraft] = useState('')
   const [sentenceDraft, setSentenceDraft] = useState('')
+  const [saving, setSaving] = useState(false)
   const [savedMsg, setSavedMsg] = useState<string | null>(null)
+  const [saveErr, setSaveErr] = useState<string | null>(null)
 
   const cardMap = useMemo(() => new Map(cards.map((c) => [c.wordId, c])), [cards])
 
@@ -118,6 +120,7 @@ export default function Reader() {
   async function openLookup(rawWord: string, sentence = '') {
     setLookupLoading(true)
     setSavedMsg(null)
+    setSaveErr(null)
     const res = await lookupWord(rawWord, allWords, sentence)
     setLookup(res)
     setMeaningDraft(res.meaning_vi)
@@ -220,9 +223,26 @@ export default function Reader() {
   }
 
   async function handleSaveToReview() {
-    if (!lookup) return
-    await saveToReview(lookup, meaningDraft, sentenceDraft)
-    setSavedMsg(`Đã thêm "${lookup.word}" vào danh sách Ôn tập FSRS!`)
+    if (!lookup || saving) return
+    setSaving(true)
+    setSavedMsg(null)
+    setSaveErr(null)
+    try {
+      const timeout = new Promise<never>((_, reject) =>
+        setTimeout(() => reject(new Error('DB_BLOCKED')), 4000),
+      )
+      await Promise.race([saveToReview(lookup, meaningDraft, sentenceDraft), timeout])
+      setSavedMsg(`Đã thêm "${lookup.word}" vào danh sách Ôn tập FSRS!`)
+    } catch (err) {
+      const isBlocked = err instanceof Error && err.message === 'DB_BLOCKED'
+      setSaveErr(
+        isBlocked
+          ? 'Cơ sở dữ liệu đang bị khóa bởi 1 tab TOEIC Vocab cũ đang mở. Hãy đóng các tab TOEIC Vocab khác rồi tải lại trang (F5) và bấm lại.'
+          : `Không lưu được từ: ${err instanceof Error ? err.message : 'Lỗi không xác định'}`,
+      )
+    } finally {
+      setSaving(false)
+    }
   }
 
   function speak(word: string, audioUrl?: string) {
@@ -536,13 +556,23 @@ export default function Reader() {
                 />
               </label>
 
-              <button type="button" className="btn btn-primary" onClick={() => void handleSaveToReview()}>
-                {existingCard?.status === 'learning'
-                  ? '✓ Đã có trong Ôn tập (Cập nhật)'
-                  : '➕ Thêm vào Ôn Tập (FSRS)'}
+              <button type="button" className="btn btn-primary" disabled={saving} onClick={() => void handleSaveToReview()}>
+                {saving
+                  ? 'Đang lưu...'
+                  : existingCard?.status === 'learning'
+                    ? '✓ Đã có trong Ôn tập (Cập nhật)'
+                    : '➕ Thêm vào Ôn Tập (FSRS)'}
               </button>
 
-              {savedMsg && <div className="alert alert-success small">{savedMsg}</div>}
+              {savedMsg && (
+                <div className="alert alert-success small between">
+                  <span>{savedMsg}</span>
+                  <Link to="/review" style={{ fontWeight: 700 }}>
+                    → Vào Ôn lịch ngay
+                  </Link>
+                </div>
+              )}
+              {saveErr && <div className="alert alert-warn small">{saveErr}</div>}
             </div>
           )}
         </div>

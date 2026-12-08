@@ -36,6 +36,9 @@ export class ToeicVocabDB extends Dexie {
       overrides: 'wordId',
       customWords: 'id, word',
     })
+    this.on('versionchange', () => {
+      this.close()
+    })
   }
 }
 

@@ -294,6 +294,12 @@ export async function saveToReview(
       wrong: 0,
       source: 'learn',
     })
+  } else {
+    await db.cards.put({
+      ...existingCard,
+      due: now,
+      lastReviewedAt: now,
+    })
   }
   return wordId
 }
