@@ -9,11 +9,11 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'TOEIC Vocab — Luyện từ vựng thông minh',
-        short_name: 'TOEIC Vocab',
+        name: 'AZ English — Luyện từ vựng TOEIC',
+        short_name: 'AZ English',
         description: 'Ôn lặp lại FSRS theo ngữ cảnh, hình ảnh và âm thanh Anh-Mỹ',
-        theme_color: '#2563eb',
-        background_color: '#f8fafc',
+        theme_color: '#e11d2a',
+        background_color: '#ffffff',
         display: 'standalone',
         icons: [
           {

@@ -6,7 +6,6 @@ import {
   BookMarked,
   BookOpen,
   FileSearch,
-  GraduationCap,
   Home,
   Repeat,
   Rocket,
@@ -46,14 +45,13 @@ export default function App() {
     })
   }, [])
 
+  const logoUrl = `${import.meta.env.BASE_URL}logo.png`
+
   return (
     <div className="layout">
       <aside className="sidebar">
         <div className="brand">
-          <span className="brand-badge">
-            <GraduationCap size={20} />
-          </span>
-          <span>TOEIC Vocab</span>
+          <img src={logoUrl} alt="AZ English" className="brand-logo" />
         </div>
         {NAV_ITEMS.map(({ to, label, Icon }) => (
           <NavLink
@@ -69,6 +67,9 @@ export default function App() {
       </aside>
 
       <main className="main">
+        <div className="mobile-brand">
+          <img src={logoUrl} alt="AZ English" className="brand-logo" style={{ height: 34 }} />
+        </div>
         {dbBlocked && (
           <div className="alert alert-warn" style={{ marginBottom: 14 }}>
             <AlertTriangle size={18} />
