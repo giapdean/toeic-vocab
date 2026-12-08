@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { WORD_BY_ID, WORDS } from '../lib/data'
+import { useAllWords } from '../lib/useAllWords'
 import { db, DEFAULT_SETTINGS, getDueCards, getSettings, type OverrideRow } from '../lib/db'
 import { reviewExercise, type Exercise } from '../lib/exercises'
 import { createMediaCtx } from '../lib/media'
@@ -9,6 +9,7 @@ import { gradeFromReview, reviveCard, schedule } from '../lib/srs'
 import { ExerciseRunner } from '../components/ExerciseRunner'
 
 export default function Review() {
+  const { allWords, wordById } = useAllWords()
   const dueCards = useLiveQuery(() => getDueCards(), []) ?? []
   const overridesList = useLiveQuery(() => db.overrides.toArray(), [])
   const settings = useLiveQuery(() => getSettings(), []) ?? DEFAULT_SETTINGS
@@ -26,13 +27,13 @@ export default function Review() {
   const media = useMemo(() => createMediaCtx(overrides, settings), [overrides, settings])
 
   function start() {
-    const ids = dueCards.map((c) => c.wordId).filter((id) => WORD_BY_ID.has(id))
+    const ids = dueCards.map((c) => c.wordId).filter((id) => wordById.has(id))
     if (ids.length === 0) return
     setQueue(ids)
     setIdx(0)
     setStats({ correct: 0, wrong: 0 })
     setDone(false)
-    setExercise(reviewExercise(WORD_BY_ID.get(ids[0])!, WORDS, media))
+    setExercise(reviewExercise(wordById.get(ids[0])!, allWords, media))
   }
 
   async function handleDone(res: { correct: boolean; ms: number }) {
@@ -75,7 +76,7 @@ export default function Review() {
       setQueue(nextQueue)
       const nextIdx = idx + 1
       setIdx(nextIdx)
-      setExercise(reviewExercise(WORD_BY_ID.get(nextQueue[nextIdx])!, WORDS, media))
+      setExercise(reviewExercise(wordById.get(nextQueue[nextIdx])!, allWords, media))
     } else {
       setQueue(null)
       setExercise(null)

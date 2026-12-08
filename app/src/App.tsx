@@ -8,6 +8,7 @@ import Learn from './pages/Learn'
 import Review from './pages/Review'
 import ReviewRange from './pages/ReviewRange'
 import Library from './pages/Library'
+import Reader from './pages/Reader'
 import Stats from './pages/Stats'
 import Settings from './pages/Settings'
 
@@ -16,6 +17,7 @@ const NAV_ITEMS = [
   { to: '/learn', label: 'Học mới', icon: '📖' },
   { to: '/review', label: 'Ôn lịch', icon: '🔁' },
   { to: '/review-range', label: 'Ôn theo ngày', icon: '📅' },
+  { to: '/reader', label: 'Đọc & Tra đề', icon: '📰' },
   { to: '/placement', label: 'Test đầu vào', icon: '🎯' },
   { to: '/goal', label: 'Mục tiêu', icon: '🚀' },
   { to: '/library', label: 'Thư viện', icon: '📚' },
@@ -54,6 +56,7 @@ export default function App() {
           <Route path="/placement" element={<Placement />} />
           <Route path="/goal" element={<Goal />} />
           <Route path="/library" element={<Library />} />
+          <Route path="/reader" element={<Reader />} />
           <Route path="/stats" element={<Stats />} />
           <Route path="/settings" element={<Settings />} />
         </Routes>

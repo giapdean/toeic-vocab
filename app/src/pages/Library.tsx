@@ -1,11 +1,13 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ORDERED_DECK, TOPICS } from '../lib/data'
+import { TOPICS } from '../lib/data'
+import { useAllWords } from '../lib/useAllWords'
 import { db, type OverrideRow } from '../lib/db'
 import type { Word } from '../lib/types'
 import { AudioBtn, WordDetailCard } from '../components/WordHelpers'
 
 export default function Library() {
+  const { allWords } = useAllWords()
   const cards = useLiveQuery(() => db.cards.toArray(), []) ?? []
   const overridesList = useLiveQuery(() => db.overrides.toArray(), []) ?? []
 
@@ -24,7 +26,7 @@ export default function Library() {
 
   const filtered = useMemo(() => {
     const query = q.trim().toLowerCase()
-    return ORDERED_DECK.filter((w) => {
+    return allWords.filter((w) => {
       if (band !== 'ALL' && w.band !== band) return false
       if (topic !== 'ALL' && w.topic !== topic) return false
       const st = cardMap.get(w.id)?.status ?? 'new'
@@ -35,11 +37,11 @@ export default function Library() {
       }
       return true
     })
-  }, [q, band, topic, status, cardMap, overrides])
+  }, [allWords, q, band, topic, status, cardMap, overrides])
 
   return (
     <div className="stack">
-      <h1>Thư viện từ vựng ({ORDERED_DECK.length} từ)</h1>
+      <h1>Thư viện từ vựng ({allWords.length} từ)</h1>
 
       <div className="card stack">
         <input
@@ -60,6 +62,7 @@ export default function Library() {
           </select>
           <select className="input" value={topic} onChange={(e) => setTopic(e.target.value)}>
             <option value="ALL">Tất cả chủ đề</option>
+            <option value="Từ tự thêm">Từ tự thêm (PDF/Web)</option>
             {TOPICS.map((t) => (
               <option key={t} value={t}>
                 {t}

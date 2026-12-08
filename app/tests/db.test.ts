@@ -4,7 +4,7 @@ import { db, exportBackup, importBackup, getDueCards, getStreak } from '../src/l
 
 describe('db', () => {
   beforeEach(async () => {
-    await Promise.all([db.cards.clear(), db.logs.clear(), db.kv.clear(), db.overrides.clear()])
+    await Promise.all([db.cards.clear(), db.logs.clear(), db.kv.clear(), db.overrides.clear(), db.customWords.clear()])
   })
 
   it('queries due cards, calculates streak, and roundtrips backups', async () => {
@@ -27,10 +27,31 @@ describe('db', () => {
     expect(await getDueCards(now.getTime())).toHaveLength(1)
     expect(await getStreak(now)).toBe(2)
 
+    await db.customWords.put({
+      id: 'custom-abide',
+      word: 'abide',
+      rank: 9999,
+      band: 'B9',
+      pos: 'verb',
+      ipa: '/əˈbaɪd/',
+      meaning_vi: 'tuân theo',
+      definition_en: 'accept or act in accordance with',
+      topic: 'Từ tự thêm',
+      examples: [{ en: 'We abide by the rules.', vi: 'tuân theo', target: 'abide' }],
+      collocations: [],
+      word_family: [],
+      image_query: 'abide',
+      concreteness: 'abstract',
+      images: [],
+      audio: {},
+    })
+
     const backup = await exportBackup()
     await db.cards.clear()
+    await db.customWords.clear()
     await importBackup(backup)
     expect(await db.cards.count()).toBe(1)
     expect(await db.logs.count()).toBe(2)
+    expect(await db.customWords.count()).toBe(1)
   })
 })

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { WORD_BY_ID, WORDS } from '../lib/data'
+import { useAllWords } from '../lib/useAllWords'
 import { db, DEFAULT_SETTINGS, getSettings, type OverrideRow } from '../lib/db'
 import { reviewExercise, type Exercise } from '../lib/exercises'
 import { createMediaCtx } from '../lib/media'
@@ -18,6 +18,7 @@ import { gradeFromReview, reviveCard, schedule } from '../lib/srs'
 import { ExerciseRunner } from '../components/ExerciseRunner'
 
 export default function ReviewRange() {
+  const { allWords, wordById } = useAllWords()
   const cards = useLiveQuery(() => db.cards.toArray(), []) ?? []
   const logs = useLiveQuery(() => db.logs.toArray(), []) ?? []
   const overridesList = useLiveQuery(() => db.overrides.toArray(), [])
@@ -44,11 +45,11 @@ export default function ReviewRange() {
   const matchedIds = useMemo(() => {
     try {
       const range = presetRange(preset, new Date(), { from: fromDate, to: toDate })
-      return filterByRange(cards, logs, range, basis, subset).filter((id) => WORD_BY_ID.has(id))
+      return filterByRange(cards, logs, range, basis, subset).filter((id) => wordById.has(id))
     } catch {
       return []
     }
-  }, [cards, logs, preset, fromDate, toDate, basis, subset])
+  }, [cards, logs, preset, fromDate, toDate, basis, subset, wordById])
 
   function start() {
     if (matchedIds.length === 0) return
@@ -56,7 +57,7 @@ export default function ReviewRange() {
     setIdx(0)
     setStats({ correct: 0, wrong: 0 })
     setDone(false)
-    setExercise(reviewExercise(WORD_BY_ID.get(matchedIds[0])!, WORDS, media))
+    setExercise(reviewExercise(wordById.get(matchedIds[0])!, allWords, media))
   }
 
   async function handleDone(res: { correct: boolean; ms: number }) {
@@ -95,7 +96,7 @@ export default function ReviewRange() {
     if (idx + 1 < queue.length) {
       const nextIdx = idx + 1
       setIdx(nextIdx)
-      setExercise(reviewExercise(WORD_BY_ID.get(queue[nextIdx])!, WORDS, media))
+      setExercise(reviewExercise(wordById.get(queue[nextIdx])!, allWords, media))
     } else {
       setQueue(null)
       setExercise(null)
@@ -244,7 +245,7 @@ export default function ReviewRange() {
           <h3>Xem trước danh sách ({matchedIds.length} từ)</h3>
           <div className="row">
             {matchedIds.slice(0, 40).map((id) => {
-              const w = WORD_BY_ID.get(id)!
+              const w = wordById.get(id)!
               return (
                 <span key={id} className="chip">
                   {w.word} — <span className="muted">{w.meaning_vi}</span>

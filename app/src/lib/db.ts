@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie'
-import type { CardRow, Goal, LogRow, PlacementResult, Settings } from './types'
+import type { CardRow, Goal, LogRow, PlacementResult, Settings, Word } from './types'
 import { startOfDay, toYmd } from './roadmap'
 
 export interface KvRow {
@@ -19,6 +19,7 @@ export class ToeicVocabDB extends Dexie {
   logs!: Table<LogRow, number>
   kv!: Table<KvRow, string>
   overrides!: Table<OverrideRow, string>
+  customWords!: Table<Word, string>
 
   constructor(name = 'toeic-vocab-db') {
     super(name)
@@ -27,6 +28,13 @@ export class ToeicVocabDB extends Dexie {
       logs: '++id, wordId, ts, mode',
       kv: 'key',
       overrides: 'wordId',
+    })
+    this.version(2).stores({
+      cards: 'wordId, status, due, firstLearnedAt, lastReviewedAt',
+      logs: '++id, wordId, ts, mode',
+      kv: 'key',
+      overrides: 'wordId',
+      customWords: 'id, word',
     })
   }
 }
@@ -100,14 +108,16 @@ export interface BackupPayload {
   logs: LogRow[]
   kv: KvRow[]
   overrides: OverrideRow[]
+  customWords?: Word[]
 }
 
 export async function exportBackup(): Promise<BackupPayload> {
-  const [cards, logs, kv, overrides] = await Promise.all([
+  const [cards, logs, kv, overrides, customWords] = await Promise.all([
     db.cards.toArray(),
     db.logs.toArray(),
     db.kv.toArray(),
     db.overrides.toArray(),
+    db.customWords.toArray(),
   ])
   return {
     version: 1,
@@ -116,6 +126,7 @@ export async function exportBackup(): Promise<BackupPayload> {
     logs,
     kv,
     overrides,
+    customWords,
   }
 }
 
@@ -123,12 +134,13 @@ export async function importBackup(data: BackupPayload): Promise<void> {
   if (!data || data.version !== 1 || !Array.isArray(data.cards)) {
     throw new Error('File sao lưu không hợp lệ')
   }
-  await db.transaction('rw', db.cards, db.logs, db.kv, db.overrides, async () => {
-    await Promise.all([db.cards.clear(), db.logs.clear(), db.kv.clear(), db.overrides.clear()])
+  await db.transaction('rw', db.cards, db.logs, db.kv, db.overrides, db.customWords, async () => {
+    await Promise.all([db.cards.clear(), db.logs.clear(), db.kv.clear(), db.overrides.clear(), db.customWords.clear()])
     if (data.cards.length) await db.cards.bulkPut(data.cards)
     if (data.logs?.length) await db.logs.bulkPut(data.logs)
     if (data.kv?.length) await db.kv.bulkPut(data.kv)
     if (data.overrides?.length) await db.overrides.bulkPut(data.overrides)
+    if (data.customWords?.length) await db.customWords.bulkPut(data.customWords)
   })
 }
 

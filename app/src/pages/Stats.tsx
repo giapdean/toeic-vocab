@@ -1,11 +1,13 @@
 import { useMemo } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ORDERED_DECK, WORD_BY_ID } from '../lib/data'
+import { ORDERED_DECK } from '../lib/data'
+import { useAllWords } from '../lib/useAllWords'
 import { db } from '../lib/db'
 import { isWeak } from '../lib/reviewFilter'
 import { addDays, startOfDay, toYmd } from '../lib/roadmap'
 
 export default function Stats() {
+  const { wordById } = useAllWords()
   const cards = useLiveQuery(() => db.cards.toArray(), []) ?? []
   const logs = useLiveQuery(() => db.logs.toArray(), []) ?? []
 
@@ -37,8 +39,8 @@ export default function Stats() {
   }, [logs])
 
   const weakWords = useMemo(
-    () => cards.filter((c) => c.status === 'learning' && isWeak(c) && WORD_BY_ID.has(c.wordId)),
-    [cards],
+    () => cards.filter((c) => c.status === 'learning' && isWeak(c) && wordById.has(c.wordId)),
+    [cards, wordById],
   )
 
   const nonPlacement = logs.filter((l) => l.mode !== 'placement')
@@ -112,7 +114,7 @@ export default function Stats() {
           <h2>Danh sách từ hay sai / cần chú ý</h2>
           <div className="row">
             {weakWords.slice(0, 30).map((c) => {
-              const w = WORD_BY_ID.get(c.wordId)!
+              const w = wordById.get(c.wordId)!
               return (
                 <span key={c.wordId} className="chip warn">
                   {w.word} ({c.correct}/{c.correct + c.wrong})

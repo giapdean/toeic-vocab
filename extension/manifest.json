@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "TOEIC Vocab Quick Lookup",
+  "version": "1.0.0",
+  "description": "Bôi đen từ tiếng Anh trên bất kỳ trang web nào để tra nghĩa, đồng nghĩa và thêm vào Ôn tập TOEIC Vocab.",
+  "permissions": [],
+  "host_permissions": [
+    "https://api.dictionaryapi.dev/*",
+    "https://api.mymemory.translated.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
