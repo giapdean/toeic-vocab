@@ -8,6 +8,7 @@ import {
   BANDS,
   buildPlacementTest,
   scorePlacement,
+  shouldUnlockAdvanced,
   type PlacementAnswer,
   type PlacementQuestion,
 } from '../lib/placement'
@@ -33,12 +34,15 @@ export default function Placement() {
   async function pick(ans: PlacementAnswer) {
     if (!questions) return
     const next = [...answers, ans]
-    if (idx + 1 < questions.length) {
+    const atStage1End = next.length === 36 && questions.length > 36
+    const stopEarly = atStage1End && !shouldUnlockAdvanced(questions.slice(0, 36), next)
+    if (!stopEarly && idx + 1 < questions.length) {
       setAnswers(next)
       setIdx(idx + 1)
       return
     }
-    const result = scorePlacement(questions, next)
+    const answeredQs = stopEarly ? questions.slice(0, 36) : questions
+    const result = scorePlacement(answeredQs, next)
     await setPlacement(result)
     const now = Date.now()
     for (const wid of result.knownWordIds) {
@@ -76,9 +80,12 @@ export default function Placement() {
       <div className="stack">
         <div className="between">
           <h1>Test đánh giá Vocab đầu vào</h1>
-          <span className="chip">
-            Câu {idx + 1} / {questions.length} · {q.word.band}
-          </span>
+          <div className="row">
+            {idx >= 36 && <span className="chip active">Chặng nâng cao B7–B9</span>}
+            <span className="chip">
+              Câu {idx + 1} / {questions.length} · {q.word.band}
+            </span>
+          </div>
         </div>
         <div className="progress-track">
           <div className="progress-fill" style={{ width: `${pct}%` }} />
@@ -127,7 +134,7 @@ export default function Placement() {
       <div className="between">
         <h1>Test đầu vào Vocab TOEIC</h1>
         <button type="button" className="btn btn-primary" onClick={startTest}>
-          {shown ? 'Làm lại bài test' : 'Bắt đầu test (~50 câu)'}
+          {shown ? 'Làm lại bài test' : 'Bắt đầu test (36–54 câu)'}
         </button>
       </div>
 
@@ -135,8 +142,8 @@ export default function Placement() {
         <div className="card stack">
           <h2>Đo band điểm từ vựng hiện tại của bạn</h2>
           <p className="muted" style={{ margin: 0 }}>
-            Bài test kiểm tra ngẫu nhiên trên 6 band tần suất (từ 2.800 từ thông dụng NGSL đến 1.233 từ TOEIC cốt lõi),
-            có hiệu chỉnh đoán mò để ước lượng chính xác vốn từ và khoảng điểm TOEIC tương ứng.
+            Bài test thích ứng kiểm tra tới 9 band tần suất (từ 2.800 từ thông dụng đến từ học thuật Part 7 &amp; C1/Phrasal
+            900–990), có hiệu chỉnh đoán mò để ước lượng chính xác vốn từ lên tới 7.500 từ.
           </p>
         </div>
       ) : (
@@ -166,11 +173,18 @@ export default function Placement() {
             </div>
           )}
 
+          {(shown.bandCounts?.B7?.total ?? 0) === 0 && (
+            <div className="alert alert-info">
+              Bài test trước đây chỉ đo đến band B6. Hãy <strong>Làm lại bài test</strong> để đo cả 3 band nâng cao B7–B9
+              (tới mức 990 TOEIC) và kích hoạt tự động nhảy band chính xác hơn.
+            </div>
+          )}
+
           <div className="card stack">
-            <h2>Chi tiết theo 6 band tần suất</h2>
+            <h2>Chi tiết theo 9 band tần suất</h2>
             {BANDS.map((b) => {
-              const rate = Math.round((shown.bandRates[b] ?? 0) * 100)
-              const c = shown.bandCounts[b]
+              const rate = Math.round((shown.bandRates?.[b] ?? 0) * 100)
+              const c = shown.bandCounts?.[b] ?? { correct: 0, wrong: 0, unknown: 0, total: 0 }
               return (
                 <div key={b} className="stack" style={{ gap: 4 }}>
                   <div className="between small">
@@ -178,7 +192,7 @@ export default function Placement() {
                       {b} — {BAND_LABELS[b]}
                     </strong>
                     <span className="muted">
-                      {rate}% (đúng {c.correct}/{c.total})
+                      {c.total > 0 ? `${rate}% (đúng ${c.correct}/${c.total})` : 'Chưa đo'}
                     </span>
                   </div>
                   <div className="progress-track">

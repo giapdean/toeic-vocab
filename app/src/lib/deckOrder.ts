@@ -6,8 +6,8 @@ const LEARN_BANDS: Band[] = ['B4', 'B5', 'B6', 'B7', 'B8', 'B9']
 const BAND_NUM: Record<string, number> = { B4: 4, B5: 5, B6: 6, B7: 7, B8: 8, B9: 9 }
 
 function bandRate(placement: PlacementResult | null | undefined, b: Band): number {
-  if (!placement || b === 'B7' || b === 'B8' || b === 'B9') return 0
-  return placement.bandRates[b as PlacementBand] ?? 0
+  if (!placement) return 0
+  return placement.bandRates?.[b as PlacementBand] ?? 0
 }
 
 /**

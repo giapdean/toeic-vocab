@@ -28,7 +28,17 @@ export const BRACKETS: { vocabMin: number; vocabMax: number; toeicMin: number; t
   { vocabMin: 6500, vocabMax: 7500, toeicMin: 930, toeicMax: 990 },
 ]
 
-export const BAND_SIZES: Record<PlacementBand, number> = { B1: 1000, B2: 1000, B3: 809, B4: 411, B5: 411, B6: 411 }
+export const BAND_SIZES: Record<PlacementBand, number> = {
+  B1: 1000,
+  B2: 1000,
+  B3: 809,
+  B4: 411,
+  B5: 411,
+  B6: 411,
+  B7: 1172,
+  B8: 800,
+  B9: 1500,
+}
 export const MAX_VOCAB = Object.values(BAND_SIZES).reduce((a, b) => a + b, 0)
 
 export const BAND_LABELS: Record<Band, string> = {
