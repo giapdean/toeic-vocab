@@ -117,8 +117,8 @@ h3 { font-size: 1rem; margin: 0 0 4px; }
 .alert-success { background: var(--success-soft); border-color: #bbf7d0; color: #166534; }
 
 .word-photo {
-  width: 100%; max-height: 240px; object-fit: cover; border-radius: 12px;
-  background: #e2e8f0; display: block;
+  width: 100%; max-height: 380px; object-fit: contain; border-radius: 12px;
+  background: #f1f5f9; display: block;
 }
 
 .options-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -132,7 +132,7 @@ h3 { font-size: 1rem; margin: 0 0 4px; }
 .opt-btn.correct { border-color: var(--success); background: var(--success-soft); color: #166534; }
 .opt-btn.wrong { border-color: var(--danger); background: var(--danger-soft); color: #991b1b; }
 .opt-img-btn { padding: 6px; overflow: hidden; display: flex; flex-direction: column; }
-.opt-img-btn img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; }
+.opt-img-btn img { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center 25%; border-radius: 8px; background: #f1f5f9; }
 
 .input {
   width: 100%; padding: 10px 12px; border-radius: 10px;

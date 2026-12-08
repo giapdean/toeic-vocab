@@ -27,6 +27,14 @@ export function stopAudio(): void {
   }
 }
 
+export function hiResImage(url?: string, width = 1200): string | undefined {
+  if (!url) return undefined
+  if (url.includes('images.pexels.com/photos/')) {
+    return `${url.split('?')[0]}?auto=compress&cs=tinysrgb&w=${width}`
+  }
+  return url
+}
+
 export function createMediaCtx(
   overrides: Map<string, OverrideRow>,
   settings: Settings,
@@ -34,8 +42,8 @@ export function createMediaCtx(
   return {
     imageOf(w: Word): string | undefined {
       const ov = overrides.get(w.id)
-      if (ov?.imageUrl) return ov.imageUrl
-      return w.images[0]?.url
+      if (ov?.imageUrl) return hiResImage(ov.imageUrl)
+      return hiResImage(w.images[0]?.url)
     },
     audioOf(w: Word, kind: 'word' | 'ex1' | 'ex2'): string | undefined {
       if (kind === 'ex1') return w.audio?.ex1

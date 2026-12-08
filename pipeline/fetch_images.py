@@ -41,8 +41,8 @@ def search_pexels(session: requests.Session, query: str) -> list[dict]:
         photos = r.json().get("photos", [])
         return [
             {
-                "url": p["src"]["medium"],
-                "thumb": p["src"]["small"],
+                "url": p["src"]["large"],
+                "thumb": p["src"]["medium"],
                 "credit": f"{p.get('photographer', 'Pexels')} / Pexels",
                 "link": p.get("url", ""),
             }

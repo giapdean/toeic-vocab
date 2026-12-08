@@ -1,7 +1,7 @@
 import { useState, type ChangeEvent } from 'react'
 import type { Word } from '../lib/types'
 import { db, type OverrideRow } from '../lib/db'
-import { playAudio } from '../lib/media'
+import { hiResImage, playAudio } from '../lib/media'
 
 export function AudioBtn({
   src,
@@ -70,7 +70,7 @@ export function ImagePickerModal({
                 className={`opt-btn opt-img-btn ${currentUrl === im.url ? 'correct' : ''}`}
                 onClick={() => void saveImage(im.url)}
               >
-                <img src={im.thumb || im.url} alt={word.word} loading="lazy" />
+                <img src={hiResImage(im.thumb || im.url, 400)} alt={word.word} loading="lazy" />
                 <span className="small muted" style={{ padding: '4px 6px' }}>
                   {im.credit}
                 </span>
@@ -121,7 +121,7 @@ export function WordDetailCard({
   const [editingMeaning, setEditingMeaning] = useState(false)
   const [meaningDraft, setMeaningDraft] = useState(override?.meaning_vi ?? word.meaning_vi)
 
-  const imgUrl = override?.imageUrl || word.images[0]?.url
+  const imgUrl = hiResImage(override?.imageUrl || word.images[0]?.url)
   const meaning = override?.meaning_vi || word.meaning_vi
 
   async function saveMeaning() {
