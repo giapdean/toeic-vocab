@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { ArrowRight, CheckCircle2, XCircle } from 'lucide-react'
 import { checkAnswer, EXERCISE_LABEL, type Exercise } from '../lib/exercises'
 import { playAudio } from '../lib/media'
 import { AudioBtn } from './WordHelpers'
@@ -48,7 +49,11 @@ export function ExerciseRunner({
 
       <h2 style={{ margin: 0 }}>{exercise.prompt}</h2>
 
-      {exercise.image && <img className="word-photo" src={exercise.image} alt="minh họa" />}
+      {exercise.image && (
+        <div className="word-photo-wrap">
+          <img className="word-photo" src={exercise.image} alt="minh họa" />
+        </div>
+      )}
 
       {exercise.audio && (
         <div className="row">
@@ -59,11 +64,12 @@ export function ExerciseRunner({
       {exercise.text && (
         <div
           style={{
-            fontSize: exercise.type === 'cloze' ? '1.1rem' : '1.35rem',
-            fontWeight: 600,
-            padding: '10px 14px',
-            background: '#f8fafc',
-            borderRadius: 10,
+            fontSize: exercise.type === 'cloze' ? '1.12rem' : '1.4rem',
+            fontWeight: 700,
+            padding: '12px 16px',
+            background: 'var(--surface-2)',
+            border: '1px solid var(--border)',
+            borderRadius: 12,
           }}
         >
           {exercise.text}
@@ -116,11 +122,12 @@ export function ExerciseRunner({
       )}
 
       {isCorrect !== null && (
-        <div className={`alert ${isCorrect ? 'alert-success' : 'alert-warn'} stack`}>
+        <div className={`alert ${isCorrect ? 'alert-success' : 'alert-warn'} stack`} style={{ alignItems: 'stretch' }}>
           <div className="between">
-            <strong>
-              {isCorrect ? 'Chính xác!' : `Chưa đúng — Đáp án: ${exercise.word.word}`}
-            </strong>
+            <span className="icon-inline">
+              {isCorrect ? <CheckCircle2 size={18} /> : <XCircle size={18} />}
+              <strong>{isCorrect ? 'Chính xác!' : `Chưa đúng — Đáp án: ${exercise.word.word}`}</strong>
+            </span>
             <span className="muted small">
               {exercise.word.word} ({exercise.word.ipa}) — {exercise.word.meaning_vi}
             </span>
@@ -136,7 +143,8 @@ export function ExerciseRunner({
               className="btn btn-primary"
               onClick={() => onDone({ correct: isCorrect, ms: elapsed() })}
             >
-              Tiếp tục →
+              <span>Tiếp tục</span>
+              <ArrowRight size={16} />
             </button>
           </div>
         </div>

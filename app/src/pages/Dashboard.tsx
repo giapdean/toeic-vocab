@@ -1,5 +1,16 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
+import {
+  AlertTriangle,
+  ArrowRight,
+  BookMarked,
+  BookOpen,
+  CalendarClock,
+  FileSearch,
+  Flame,
+  Repeat,
+  Target,
+} from 'lucide-react'
 import { db, getDueCards, getGoal, getPlacement, getStreak, getTodayNewCount } from '../lib/db'
 import { ORDERED_DECK } from '../lib/data'
 import { useAllWords } from '../lib/useAllWords'
@@ -42,16 +53,20 @@ export default function Dashboard() {
             Ôn lặp lại FSRS · Ngữ cảnh TOEIC · Hình ảnh · Giọng Anh-Mỹ
           </p>
         </div>
-        <span className="chip warn">🔥 Chuỗi: {streak ?? 0} ngày</span>
+        <span className="chip warn">
+          <Flame size={15} />
+          <span>Chuỗi: {streak ?? 0} ngày</span>
+        </span>
       </div>
 
       {!placement && (
         <div className="alert alert-info between">
           <div>
-            <strong>Chưa có bài test đầu vào.</strong> Làm bài test ~50 câu (~8 phút) để hệ thống đo vốn từ và gợi ý lộ trình.
+            <strong>Chưa có bài test đầu vào.</strong> Làm bài test thích ứng (36–54 câu) để đo vốn từ và mở đúng band.
           </div>
           <Link to="/placement" className="btn btn-primary btn-sm">
-            Làm test ngay
+            <span>Làm test ngay</span>
+            <ArrowRight size={15} />
           </Link>
         </div>
       )}
@@ -62,17 +77,18 @@ export default function Dashboard() {
             <strong>Chưa đặt mục tiêu TOEIC.</strong> Thiết lập điểm mục tiêu để hệ thống tính số từ cần học mỗi ngày.
           </div>
           <Link to="/goal" className="btn btn-primary btn-sm">
-            Đặt mục tiêu
+            <span>Đặt mục tiêu</span>
+            <ArrowRight size={15} />
           </Link>
         </div>
       )}
 
       <div className="grid-2">
-        <div className="card stack">
-          <span className="muted small">Vốn từ ước tính (NGSL + TSL)</span>
+        <div className="card hero-card stack">
+          <span className="muted small">Vốn từ ước tính (NGSL + TOEIC + BSL)</span>
           <div className="big-num">{currentVocab.toLocaleString('vi-VN')} từ</div>
           <div className="row">
-            <span className="chip active">
+            <span className="chip">
               TOEIC có khả năng đạt: {range.min} – {range.max}
             </span>
           </div>
@@ -82,7 +98,7 @@ export default function Dashboard() {
         </div>
 
         <div className="card stack">
-          <span className="muted small">Hôm nay</span>
+          <span className="muted small">Hoạt động hôm nay</span>
           <div className="grid-2" style={{ gap: 10 }}>
             <div>
               <div className="big-num" style={{ color: 'var(--primary)' }}>
@@ -100,10 +116,12 @@ export default function Dashboard() {
           </div>
           <div className="row">
             <Link to="/learn" className="btn btn-primary" style={{ flex: 1 }}>
-              Học từ mới {newQuota > 0 ? `(${newQuota})` : ''}
+              <BookOpen size={16} />
+              <span>Học mới {newQuota > 0 ? `(${newQuota})` : ''}</span>
             </Link>
             <Link to="/review" className="btn" style={{ flex: 1 }}>
-              Ôn theo lịch ({dueCards?.length ?? 0})
+              <Repeat size={16} />
+              <span>Ôn lịch ({dueCards?.length ?? 0})</span>
             </Link>
           </div>
         </div>
@@ -113,8 +131,9 @@ export default function Dashboard() {
         <div className="card stack">
           <div className="between">
             <h2 style={{ margin: 0 }}>Lộ trình tới mục tiêu TOEIC {goal.targetToeic}</h2>
-            <Link to="/goal" className="small">
-              Điều chỉnh mục tiêu →
+            <Link to="/goal" className="small icon-inline">
+              <span>Điều chỉnh mục tiêu</span>
+              <ArrowRight size={14} />
             </Link>
           </div>
           <div className="row">
@@ -134,33 +153,60 @@ export default function Dashboard() {
               }}
             />
           </div>
-          <div className="muted small">
-            Dự kiến hoàn thành kho từ mục tiêu: <strong>{roadmap.finishDate}</strong>
-            {!roadmap.feasible && roadmap.suggestion ? ` · ⚠️ ${roadmap.suggestion}` : ''}
+          <div className="muted small icon-inline">
+            <span>
+              Dự kiến hoàn thành kho từ mục tiêu: <strong>{roadmap.finishDate}</strong>
+            </span>
+            {!roadmap.feasible && roadmap.suggestion ? (
+              <span className="icon-inline" style={{ color: 'var(--warn)' }}>
+                <AlertTriangle size={14} />
+                {roadmap.suggestion}
+              </span>
+            ) : null}
           </div>
         </div>
       )}
 
       <div className="grid-3">
-        <Link to="/review-range" className="card stack" style={{ color: 'inherit' }}>
-          <h3>📅 Ôn theo khoảng ngày</h3>
+        <Link to="/reader" className="card card-hover stack" style={{ color: 'inherit' }}>
+          <h3 className="icon-inline">
+            <FileSearch size={18} color="var(--primary)" />
+            <span>Đọc &amp; Tra đề PDF</span>
+          </h3>
           <p className="muted small" style={{ margin: 0 }}>
-            Lọc lại từ đã học 1 tuần, 2 tuần, 1 tháng, 2 tháng trước hoặc ngày tùy chỉnh.
+            Mở file PDF/ảnh đề TOEIC, bôi đen tra từ &amp; cụm từ rồi thêm vào Ôn tập.
           </p>
         </Link>
-        <Link to="/placement" className="card stack" style={{ color: 'inherit' }}>
-          <h3>🎯 Test đầu vào</h3>
+        <Link to="/review-range" className="card card-hover stack" style={{ color: 'inherit' }}>
+          <h3 className="icon-inline">
+            <CalendarClock size={18} color="var(--primary)" />
+            <span>Ôn theo khoảng ngày</span>
+          </h3>
           <p className="muted small" style={{ margin: 0 }}>
-            Kiểm tra lại band điểm vocab hiện tại qua 6 cấp độ tần suất.
+            Lọc lại từ đã học 1 tuần, 2 tuần, 1 tháng, 2 tháng trước hoặc tùy chỉnh.
           </p>
         </Link>
-        <Link to="/library" className="card stack" style={{ color: 'inherit' }}>
-          <h3>📚 Thư viện {ORDERED_DECK.length} từ</h3>
+        <Link to="/placement" className="card card-hover stack" style={{ color: 'inherit' }}>
+          <h3 className="icon-inline">
+            <Target size={18} color="var(--primary)" />
+            <span>Test đầu vào</span>
+          </h3>
           <p className="muted small" style={{ margin: 0 }}>
-            Tra cứu nghĩa, ví dụ, nghe giọng Mỹ và đổi ảnh minh hoạ.
+            Kiểm tra lại band điểm vocab hiện tại qua 9 cấp độ (tới 990 TOEIC).
           </p>
         </Link>
       </div>
+
+      <Link to="/library" className="card card-hover between" style={{ color: 'inherit' }}>
+        <div className="row">
+          <BookMarked size={20} color="var(--primary)" />
+          <div>
+            <strong>Thư viện {allWords.length.toLocaleString('vi-VN')} từ vựng</strong>
+            <div className="muted small">Tra cứu nghĩa, ví dụ, nghe giọng Mỹ và đổi ảnh minh hoạ</div>
+          </div>
+        </div>
+        <ArrowRight size={18} color="var(--muted)" />
+      </Link>
     </div>
   )
 }

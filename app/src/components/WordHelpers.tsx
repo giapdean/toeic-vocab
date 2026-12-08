@@ -1,4 +1,5 @@
 import { useState, type ChangeEvent } from 'react'
+import { Check, Image as ImageIcon, Pencil, Volume2, X } from 'lucide-react'
 import type { Word } from '../lib/types'
 import { db, type OverrideRow } from '../lib/db'
 import { hiResImage, playAudio } from '../lib/media'
@@ -19,8 +20,21 @@ export function AudioBtn({
       className={`btn btn-sm ${className}`}
       onClick={() => void playAudio(src)}
     >
-      🔊 {label}
+      <Volume2 size={15} />
+      <span>{label}</span>
     </button>
+  )
+}
+
+function HighlightedSentence({ en, target }: { en: string; target?: string }) {
+  if (!target || !en.includes(target)) return <>{en}</>
+  const idx = en.indexOf(target)
+  return (
+    <>
+      {en.slice(0, idx)}
+      <span className="target-hl">{target}</span>
+      {en.slice(idx + target.length)}
+    </>
   )
 }
 
@@ -57,7 +71,8 @@ export function ImagePickerModal({
         <div className="between">
           <h3>Đổi ảnh minh hoạ: {word.word}</h3>
           <button type="button" className="btn btn-sm" onClick={onClose}>
-            Đóng
+            <X size={15} />
+            <span>Đóng</span>
           </button>
         </div>
 
@@ -136,8 +151,8 @@ export function WordDetailCard({
 
   return (
     <div className="card stack">
-      {imgUrl && (
-        <div style={{ position: 'relative' }}>
+      {imgUrl ? (
+        <div className="word-photo-wrap">
           <img className="word-photo" src={imgUrl} alt={word.word} />
           <button
             type="button"
@@ -145,15 +160,15 @@ export function WordDetailCard({
             style={{ position: 'absolute', right: 10, bottom: 10, background: 'rgba(255,255,255,0.92)' }}
             onClick={() => setPickImg(true)}
           >
-            🖼️ Đổi ảnh
+            <ImageIcon size={15} />
+            <span>Đổi ảnh</span>
           </button>
         </div>
-      )}
-
-      {!imgUrl && (
+      ) : (
         <div className="row">
           <button type="button" className="btn btn-sm" onClick={() => setPickImg(true)}>
-            🖼️ Thêm ảnh minh hoạ
+            <ImageIcon size={15} />
+            <span>Thêm ảnh minh hoạ</span>
           </button>
         </div>
       )}
@@ -161,12 +176,12 @@ export function WordDetailCard({
       <div className="between">
         <div>
           <div className="row">
-            <h1 style={{ margin: 0 }}>{word.word}</h1>
-            <span className="chip">{word.pos}</span>
+            <h1 style={{ margin: 0, fontSize: '1.7rem' }}>{word.word}</h1>
+            <span className="chip active">{word.pos}</span>
             <span className="chip">{word.band}</span>
             <span className="muted">{word.ipa}</span>
           </div>
-          <div className="muted small">{word.topic}</div>
+          <div className="muted small" style={{ marginTop: 2 }}>{word.topic}</div>
         </div>
         <div className="row">
           <AudioBtn src={word.audio?.word_f} label="Giọng nữ (US)" />
@@ -184,7 +199,8 @@ export function WordDetailCard({
               onChange={(e) => setMeaningDraft(e.target.value)}
             />
             <button type="button" className="btn btn-primary btn-sm" onClick={() => void saveMeaning()}>
-              Lưu
+              <Check size={15} />
+              <span>Lưu</span>
             </button>
             <button type="button" className="btn btn-sm" onClick={() => setEditingMeaning(false)}>
               Hủy
@@ -192,7 +208,7 @@ export function WordDetailCard({
           </div>
         ) : (
           <div className="row">
-            <strong style={{ fontSize: '1.15rem' }}>{meaning}</strong>
+            <strong style={{ fontSize: '1.2rem', color: 'var(--primary-dark)' }}>{meaning}</strong>
             {word.meaning_vi_extra && <span className="muted">({word.meaning_vi_extra})</span>}
             <button
               type="button"
@@ -202,7 +218,8 @@ export function WordDetailCard({
                 setEditingMeaning(true)
               }}
             >
-              ✏️ Sửa nghĩa
+              <Pencil size={14} />
+              <span>Sửa nghĩa</span>
             </button>
           </div>
         )}
@@ -213,11 +230,13 @@ export function WordDetailCard({
 
       <div className="stack" style={{ gap: 8 }}>
         {word.examples.map((ex, i) => (
-          <div key={i} className="card" style={{ padding: 12, background: '#f8fafc' }}>
+          <div key={i} className="ex-box">
             <div className="between" style={{ alignItems: 'flex-start' }}>
               <div>
-                <div>{ex.en}</div>
-                <div className="muted small">{ex.vi}</div>
+                <div style={{ fontWeight: 500 }}>
+                  <HighlightedSentence en={ex.en} target={ex.target} />
+                </div>
+                <div className="muted small" style={{ marginTop: 2 }}>{ex.vi}</div>
               </div>
               <AudioBtn src={i === 0 ? word.audio?.ex1 : word.audio?.ex2} label="Nghe câu" />
             </div>

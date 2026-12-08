@@ -1,5 +1,6 @@
 import { useState, type ChangeEvent } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
+import { Download, Trash2, Upload } from 'lucide-react'
 import { db, DEFAULT_SETTINGS, exportBackup, getSettings, importBackup, setSettings, type BackupPayload } from '../lib/db'
 import type { Settings as SettingsType } from '../lib/types'
 
@@ -90,10 +91,12 @@ export default function Settings() {
         </p>
         <div className="row">
           <button type="button" className="btn btn-primary" onClick={() => void doExport()}>
-            ⬇️ Xuất file sao lưu (.json)
+            <Download size={16} />
+            <span>Xuất file sao lưu (.json)</span>
           </button>
           <label className="btn" style={{ cursor: 'pointer' }}>
-            ⬆️ Nhập file sao lưu
+            <Upload size={16} />
+            <span>Nhập file sao lưu</span>
             <input type="file" accept=".json,application/json" style={{ display: 'none' }} onChange={doImport} />
           </label>
         </div>
@@ -103,7 +106,8 @@ export default function Settings() {
         <h2>Vùng nguy hiểm</h2>
         <div className="row">
           <button type="button" className="btn btn-danger" onClick={() => void resetAll()}>
-            Xóa toàn bộ tiến độ
+            <Trash2 size={16} />
+            <span>Xóa toàn bộ tiến độ</span>
           </button>
         </div>
       </div>

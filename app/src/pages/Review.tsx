@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
+import { ArrowRight, CalendarClock, Repeat, Zap } from 'lucide-react'
 import { useAllWords } from '../lib/useAllWords'
 import { db, DEFAULT_SETTINGS, getDueCards, getSettings, type OverrideRow } from '../lib/db'
 import { reviewExercise, type Exercise } from '../lib/exercises'
@@ -158,15 +159,19 @@ export default function Review() {
         </p>
         <div className="row">
           <button type="button" className="btn btn-primary" disabled={dueCards.length === 0} onClick={start}>
-            Bắt đầu ôn đến hạn ({dueCards.length})
+            <Repeat size={16} />
+            <span>Bắt đầu ôn đến hạn ({dueCards.length})</span>
           </button>
           {allLearning.length > 0 && (
             <button type="button" className="btn" onClick={startEarly}>
-              ⚡ Ôn sớm các từ đang học ({Math.min(20, allLearning.length)})
+              <Zap size={16} />
+              <span>Ôn sớm các từ đang học ({Math.min(20, allLearning.length)})</span>
             </button>
           )}
           <Link to="/review-range" className="btn">
-            Lọc ôn theo khoảng ngày →
+            <CalendarClock size={16} />
+            <span>Lọc ôn theo khoảng ngày</span>
+            <ArrowRight size={15} />
           </Link>
         </div>
       </div>

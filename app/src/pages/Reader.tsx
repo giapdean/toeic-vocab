@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useSearchParams } from 'react-router-dom'
+import { Check, ChevronLeft, ChevronRight, FileText, Image as ImageIcon, Pencil, Plus, ScanText, Search, Volume2 } from 'lucide-react'
 import * as pdfjsLib from 'pdfjs-dist'
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { db } from '../lib/db'
@@ -281,17 +282,19 @@ export default function Reader() {
 
   return (
     <div className="stack">
-      <h1>📰 Đọc đề PDF / Ảnh / Báo &amp; Tra từ nhanh</h1>
+      <h1>Đọc đề PDF / Ảnh / Báo &amp; Tra từ nhanh</h1>
 
       <div className="card stack">
         <div className="between">
           <div className="row">
             <label className="btn btn-primary btn-sm" style={{ cursor: 'pointer' }}>
-              📄 Mở file PDF đề thi
+              <FileText size={15} />
+              <span>Mở file PDF đề thi</span>
               <input type="file" accept="application/pdf,.pdf" style={{ display: 'none' }} onChange={handlePdfUpload} />
             </label>
             <label className="btn btn-sm" style={{ cursor: 'pointer' }}>
-              🖼️ Mở ảnh đề (OCR)
+              <ImageIcon size={15} />
+              <span>Mở ảnh đề (OCR)</span>
               <input type="file" accept="image/*" style={{ display: 'none' }} onChange={handleImageUpload} />
             </label>
             <button
@@ -302,7 +305,8 @@ export default function Reader() {
                 setEditingText((v) => !v)
               }}
             >
-              {editingText ? '✓ Xong (bấm để tra từ)' : '✏️ Dán văn bản'}
+              {editingText ? <Check size={15} /> : <Pencil size={15} />}
+              <span>{editingText ? 'Xong (bấm để tra từ)' : 'Dán văn bản'}</span>
             </button>
           </div>
 
@@ -354,7 +358,10 @@ export default function Reader() {
               )}
               {pdfLoading && <span className="muted">(đang tải trang...)</span>}
               {ocrProgress !== null && (
-                <span className="chip active">🔍 Đang nhận diện chữ trên trang (OCR)... {ocrProgress}%</span>
+                <span className="chip active">
+                  <ScanText size={14} />
+                  <span>Đang nhận diện chữ trên trang (OCR)... {ocrProgress}%</span>
+                </span>
               )}
             </div>
 
@@ -369,7 +376,8 @@ export default function Reader() {
                       setEditingText(false)
                     }}
                   >
-                    📄 Xem trang PDF
+                    <FileText size={14} />
+                    <span>Xem trang PDF</span>
                   </button>
                   <button
                     type="button"
@@ -379,7 +387,8 @@ export default function Reader() {
                       setEditingText(false)
                     }}
                   >
-                    📝 Dạng chữ
+                    <Pencil size={14} />
+                    <span>Dạng chữ</span>
                   </button>
                   <button
                     type="button"
@@ -387,7 +396,8 @@ export default function Reader() {
                     disabled={ocrProgress !== null || pdfLoading}
                     onClick={() => void runOcrOnImage(pageImageUrl, pageSize.w, pageSize.h)}
                   >
-                    🔍 Quét lại OCR
+                    <Search size={14} />
+                    <span>Quét lại OCR</span>
                   </button>
                 </>
               )}
@@ -399,7 +409,8 @@ export default function Reader() {
                     disabled={pdfPage <= 1 || pdfLoading || ocrProgress !== null}
                     onClick={() => pdfDocRef.current && void renderPdfPage(pdfDocRef.current, pdfPage - 1)}
                   >
-                    ← Trước
+                    <ChevronLeft size={15} />
+                    <span>Trước</span>
                   </button>
                   <button
                     type="button"
@@ -407,7 +418,8 @@ export default function Reader() {
                     disabled={pdfPage >= pdfPages || pdfLoading || ocrProgress !== null}
                     onClick={() => pdfDocRef.current && void renderPdfPage(pdfDocRef.current, pdfPage + 1)}
                   >
-                    Sau →
+                    <span>Sau</span>
+                    <ChevronRight size={15} />
                   </button>
                 </>
               )}
@@ -582,7 +594,8 @@ export default function Reader() {
                   className="btn btn-sm"
                   onClick={() => speak(lookup.word, lookup.audio_url)}
                 >
-                  🔊 Nghe
+                  <Volume2 size={15} />
+                  <span>Nghe</span>
                 </button>
               </div>
 
@@ -635,11 +648,14 @@ export default function Reader() {
               </label>
 
               <button type="button" className="btn btn-primary" disabled={saving} onClick={() => void handleSaveToReview()}>
-                {saving
-                  ? 'Đang lưu...'
-                  : existingCard?.status === 'learning'
-                    ? '✓ Đã có trong Ôn tập (Cập nhật)'
-                    : '➕ Thêm vào Ôn Tập (FSRS)'}
+                {saving ? null : existingCard?.status === 'learning' ? <Check size={16} /> : <Plus size={16} />}
+                <span>
+                  {saving
+                    ? 'Đang lưu...'
+                    : existingCard?.status === 'learning'
+                      ? 'Đã có trong Ôn tập (Cập nhật)'
+                      : 'Thêm vào Ôn Tập (FSRS)'}
+                </span>
               </button>
 
               {savedMsg && (

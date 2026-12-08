@@ -1,5 +1,19 @@
 import { useEffect, useState } from 'react'
 import { NavLink, Route, Routes } from 'react-router-dom'
+import {
+  AlertTriangle,
+  BarChart3,
+  BookMarked,
+  BookOpen,
+  CalendarClock,
+  FileSearch,
+  GraduationCap,
+  Home,
+  Repeat,
+  Rocket,
+  Settings as SettingsIcon,
+  Target,
+} from 'lucide-react'
 import { isDbReady, requestPersistence } from './lib/db'
 import Dashboard from './pages/Dashboard'
 import Placement from './pages/Placement'
@@ -13,16 +27,16 @@ import Stats from './pages/Stats'
 import Settings from './pages/Settings'
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Tổng quan', icon: '🏠' },
-  { to: '/learn', label: 'Học mới', icon: '📖' },
-  { to: '/review', label: 'Ôn lịch', icon: '🔁' },
-  { to: '/review-range', label: 'Ôn theo ngày', icon: '📅' },
-  { to: '/reader', label: 'Đọc & Tra đề', icon: '📰' },
-  { to: '/placement', label: 'Test đầu vào', icon: '🎯' },
-  { to: '/goal', label: 'Mục tiêu', icon: '🚀' },
-  { to: '/library', label: 'Thư viện', icon: '📚' },
-  { to: '/stats', label: 'Thống kê', icon: '📊' },
-  { to: '/settings', label: 'Cài đặt', icon: '⚙️' },
+  { to: '/', label: 'Tổng quan', Icon: Home },
+  { to: '/learn', label: 'Học mới', Icon: BookOpen },
+  { to: '/review', label: 'Ôn lịch', Icon: Repeat },
+  { to: '/review-range', label: 'Ôn theo ngày', Icon: CalendarClock },
+  { to: '/reader', label: 'Đọc & Tra đề', Icon: FileSearch },
+  { to: '/placement', label: 'Test đầu vào', Icon: Target },
+  { to: '/goal', label: 'Mục tiêu', Icon: Rocket },
+  { to: '/library', label: 'Thư viện', Icon: BookMarked },
+  { to: '/stats', label: 'Thống kê', Icon: BarChart3 },
+  { to: '/settings', label: 'Cài đặt', Icon: SettingsIcon },
 ]
 
 export default function App() {
@@ -38,16 +52,21 @@ export default function App() {
   return (
     <div className="layout">
       <aside className="sidebar">
-        <div className="brand">📘 TOEIC Vocab</div>
-        {NAV_ITEMS.map((n) => (
+        <div className="brand">
+          <span className="brand-badge">
+            <GraduationCap size={20} />
+          </span>
+          <span>TOEIC Vocab</span>
+        </div>
+        {NAV_ITEMS.map(({ to, label, Icon }) => (
           <NavLink
-            key={n.to}
-            to={n.to}
-            end={n.to === '/'}
+            key={to}
+            to={to}
+            end={to === '/'}
             className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
           >
-            <span>{n.icon}</span>
-            <span>{n.label}</span>
+            <Icon size={18} strokeWidth={2} />
+            <span>{label}</span>
           </NavLink>
         ))}
       </aside>
@@ -55,8 +74,11 @@ export default function App() {
       <main className="main">
         {dbBlocked && (
           <div className="alert alert-warn" style={{ marginBottom: 14 }}>
-            <strong>Cơ sở dữ liệu đang bị khóa:</strong> Có một tab TOEIC Vocab cũ khác đang mở nên dữ liệu mới chưa thể
-            lưu/hiển thị. Hãy <strong>đóng tất cả các tab TOEIC Vocab khác</strong> rồi bấm tải lại trang (F5).
+            <AlertTriangle size={18} />
+            <span>
+              <strong>Cơ sở dữ liệu đang bị khóa:</strong> Có một tab TOEIC Vocab cũ khác đang mở nên dữ liệu mới chưa
+              thể lưu/hiển thị. Hãy <strong>đóng tất cả các tab TOEIC Vocab khác</strong> rồi bấm tải lại trang (F5).
+            </span>
           </div>
         )}
         <Routes>
@@ -74,15 +96,15 @@ export default function App() {
       </main>
 
       <nav className="bottom-nav">
-        {NAV_ITEMS.slice(0, 5).map((n) => (
+        {NAV_ITEMS.slice(0, 5).map(({ to, label, Icon }) => (
           <NavLink
-            key={n.to}
-            to={n.to}
-            end={n.to === '/'}
+            key={to}
+            to={to}
+            end={to === '/'}
             className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
           >
-            <span>{n.icon}</span>
-            <span>{n.label}</span>
+            <Icon size={19} strokeWidth={2} />
+            <span>{label}</span>
           </NavLink>
         ))}
       </nav>

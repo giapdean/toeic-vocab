@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
+import { AlertTriangle, ArrowRight, Check, Info } from 'lucide-react'
 import { db, getGoal, getPlacement, setGoal } from '../lib/db'
 import { ORDERED_DECK } from '../lib/data'
 import { BRACKETS, toeicToVocab } from '../lib/mapping'
@@ -102,11 +103,17 @@ export default function Goal() {
 
         <div className="row">
           <button type="button" className="btn btn-primary" onClick={() => void save()}>
-            Lưu mục tiêu & Lộ trình
+            Lưu mục tiêu &amp; Lộ trình
           </button>
-          {savedNotice && <span className="chip success">✓ Đã lưu lộ trình</span>}
+          {savedNotice && (
+            <span className="chip success">
+              <Check size={14} />
+              <span>Đã lưu lộ trình</span>
+            </span>
+          )}
           <Link to="/learn" className="btn">
-            Bắt đầu học →
+            <span>Bắt đầu học</span>
+            <ArrowRight size={15} />
           </Link>
         </div>
       </div>
@@ -131,14 +138,20 @@ export default function Goal() {
 
         {!roadmap.feasible && roadmap.suggestion && (
           <div className="alert alert-warn">
-            <strong>Cảnh báo quá tải:</strong> {roadmap.suggestion}
+            <AlertTriangle size={17} />
+            <span>
+              <strong>Cảnh báo quá tải:</strong> {roadmap.suggestion}
+            </span>
           </div>
         )}
 
         {roadmap.deckShortfall > 0 && (
           <div className="alert alert-info">
-            Kho TOEIC hiện có {ORDERED_DECK.length} từ ({availableWords} từ chưa học). Phần chênh lệch{' '}
-            {roadmap.deckShortfall} từ là nhóm từ vựng cơ bản (NGSL) sẽ mở rộng ở giai đoạn sau.
+            <Info size={17} />
+            <span>
+              Kho TOEIC hiện có {ORDERED_DECK.length} từ ({availableWords} từ chưa học). Phần chênh lệch{' '}
+              {roadmap.deckShortfall} từ là nhóm từ vựng cơ bản (NGSL) sẽ mở rộng ở giai đoạn sau.
+            </span>
           </div>
         )}
       </div>

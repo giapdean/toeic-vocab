@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
+import { ArrowRight, Check, CheckCircle2, Flame, Sparkles, Target } from 'lucide-react'
 import { ORDERED_DECK, WORDS } from '../lib/data'
 import { db, DEFAULT_SETTINGS, getGoal, getPlacement, getSettings, getTodayNewCount, type OverrideRow } from '../lib/db'
 import { learnSet, type Exercise } from '../lib/exercises'
@@ -271,23 +272,24 @@ export default function Learn() {
           <div className="row">
             {(
               [
-                ['auto', '🎯 Tự động theo test'],
-                ['B4', 'B4 Cốt lõi'],
-                ['B5', 'B5 Trung cấp'],
-                ['B6', 'B6 Nâng cao'],
-                ['B7', 'B7 Kinh doanh 800+'],
-                ['B8', 'B8 Học thuật Part 7'],
-                ['B9', 'B9 C1 & Phrasal 900+'],
-                ['hardest', '🔥 Khó → dễ'],
+                ['auto', 'Tự động theo test', Target],
+                ['B4', 'B4 Cốt lõi', null],
+                ['B5', 'B5 Trung cấp', null],
+                ['B6', 'B6 Nâng cao', null],
+                ['B7', 'B7 Kinh doanh 800+', null],
+                ['B8', 'B8 Học thuật Part 7', null],
+                ['B9', 'B9 C1 & Phrasal 900+', null],
+                ['hardest', 'Khó → dễ', Flame],
               ] as const
-            ).map(([m, label]) => (
+            ).map(([m, label, Icon]) => (
               <button
                 key={m}
                 type="button"
                 className={`chip ${learnMode === m ? 'active' : ''}`}
                 onClick={() => setLearnMode(m)}
               >
-                {label}
+                {Icon && <Icon size={14} />}
+                <span>{label}</span>
               </button>
             ))}
           </div>
@@ -295,16 +297,25 @@ export default function Learn() {
 
         {learnMode === 'auto' && placement && (
           <div className="alert alert-info small">
-            Dựa trên bài test đầu vào, hệ thống ưu tiên bắt đầu từ band <strong>{autoBand} ({BAND_LABELS[autoBand]})</strong>
-            {unseen[0] ? ` — từ tiếp theo: "${unseen[0].word}"` : ''}.
+            <Sparkles size={16} />
+            <span>
+              Dựa trên bài test đầu vào, hệ thống ưu tiên bắt đầu từ band{' '}
+              <strong>
+                {autoBand} ({BAND_LABELS[autoBand]})
+              </strong>
+              {unseen[0] ? ` — từ tiếp theo: "${unseen[0].word}"` : ''}.
+            </span>
           </div>
         )}
 
         {unseen.length === 0 ? (
           <div className="alert alert-success">
-            {activeBand
-              ? `Bạn đã học hoặc biết toàn bộ từ trong band ${activeBand}! Hãy chọn band khác hoặc chế độ Tự động.`
-              : `Bạn đã học hoặc biết toàn bộ ${ORDERED_DECK.length} từ hiện có!`}
+            <CheckCircle2 size={16} />
+            <span>
+              {activeBand
+                ? `Bạn đã học hoặc biết toàn bộ từ trong band ${activeBand}! Hãy chọn band khác hoặc chế độ Tự động.`
+                : `Bạn đã học hoặc biết toàn bộ ${ORDERED_DECK.length} từ hiện có!`}
+            </span>
           </div>
         ) : (
           <div className="row">
@@ -313,14 +324,16 @@ export default function Learn() {
               className="btn btn-primary"
               onClick={() => startSession(Math.min(remainingToday, unseen.length, 10))}
             >
-              Học phiên {Math.min(remainingToday, unseen.length, 10)} từ
+              <span>Học phiên {Math.min(remainingToday, unseen.length, 10)} từ</span>
+              <ArrowRight size={16} />
             </button>
             <button type="button" className="btn" onClick={() => startSession(Math.min(5, unseen.length))}>
               Học nhanh 5 từ
             </button>
             {activeBand && (
               <button type="button" className="btn" onClick={() => void markBandKnown(activeBand)}>
-                Đánh dấu đã biết cả band {activeBand}
+                <Check size={15} />
+                <span>Đánh dấu đã biết cả band {activeBand}</span>
               </button>
             )}
           </div>
