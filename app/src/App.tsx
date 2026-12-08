@@ -5,7 +5,6 @@ import {
   BarChart3,
   BookMarked,
   BookOpen,
-  CalendarClock,
   FileSearch,
   GraduationCap,
   Home,
@@ -20,7 +19,6 @@ import Placement from './pages/Placement'
 import Goal from './pages/Goal'
 import Learn from './pages/Learn'
 import Review from './pages/Review'
-import ReviewRange from './pages/ReviewRange'
 import Library from './pages/Library'
 import Reader from './pages/Reader'
 import Stats from './pages/Stats'
@@ -29,8 +27,7 @@ import Settings from './pages/Settings'
 const NAV_ITEMS = [
   { to: '/', label: 'Tổng quan', Icon: Home },
   { to: '/learn', label: 'Học mới', Icon: BookOpen },
-  { to: '/review', label: 'Ôn lịch', Icon: Repeat },
-  { to: '/review-range', label: 'Ôn theo ngày', Icon: CalendarClock },
+  { to: '/review', label: 'Ôn tập', Icon: Repeat },
   { to: '/reader', label: 'Đọc & Tra đề', Icon: FileSearch },
   { to: '/placement', label: 'Test đầu vào', Icon: Target },
   { to: '/goal', label: 'Mục tiêu', Icon: Rocket },
@@ -85,7 +82,7 @@ export default function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/learn" element={<Learn />} />
           <Route path="/review" element={<Review />} />
-          <Route path="/review-range" element={<ReviewRange />} />
+          <Route path="/review-range" element={<Review defaultTab="range" />} />
           <Route path="/placement" element={<Placement />} />
           <Route path="/goal" element={<Goal />} />
           <Route path="/library" element={<Library />} />

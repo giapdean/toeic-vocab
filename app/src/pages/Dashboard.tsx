@@ -121,7 +121,7 @@ export default function Dashboard() {
             </Link>
             <Link to="/review" className="btn" style={{ flex: 1 }}>
               <Repeat size={16} />
-              <span>Ôn lịch ({dueCards?.length ?? 0})</span>
+              <span>Ôn tập ({dueCards?.length ?? 0})</span>
             </Link>
           </div>
         </div>
@@ -177,7 +177,7 @@ export default function Dashboard() {
             Mở file PDF/ảnh đề TOEIC, bôi đen tra từ &amp; cụm từ rồi thêm vào Ôn tập.
           </p>
         </Link>
-        <Link to="/review-range" className="card card-hover stack" style={{ color: 'inherit' }}>
+        <Link to="/review?tab=range" className="card card-hover stack" style={{ color: 'inherit' }}>
           <h3 className="icon-inline">
             <CalendarClock size={18} color="var(--primary)" />
             <span>Ôn theo khoảng ngày</span>
