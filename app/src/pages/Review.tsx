@@ -1,0 +1,147 @@
+import { useMemo, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { Link } from 'react-router-dom'
+import { WORD_BY_ID, WORDS } from '../lib/data'
+import { db, DEFAULT_SETTINGS, getDueCards, getSettings, type OverrideRow } from '../lib/db'
+import { reviewExercise, type Exercise } from '../lib/exercises'
+import { createMediaCtx } from '../lib/media'
+import { gradeFromReview, reviveCard, schedule } from '../lib/srs'
+import { ExerciseRunner } from '../components/ExerciseRunner'
+
+export default function Review() {
+  const dueCards = useLiveQuery(() => getDueCards(), []) ?? []
+  const overridesList = useLiveQuery(() => db.overrides.toArray(), [])
+  const settings = useLiveQuery(() => getSettings(), []) ?? DEFAULT_SETTINGS
+
+  const [queue, setQueue] = useState<string[] | null>(null)
+  const [idx, setIdx] = useState(0)
+  const [exercise, setExercise] = useState<Exercise | null>(null)
+  const [stats, setStats] = useState({ correct: 0, wrong: 0 })
+  const [done, setDone] = useState(false)
+
+  const overrides = useMemo(
+    () => new Map<string, OverrideRow>((overridesList ?? []).map((o) => [o.wordId, o])),
+    [overridesList],
+  )
+  const media = useMemo(() => createMediaCtx(overrides, settings), [overrides, settings])
+
+  function start() {
+    const ids = dueCards.map((c) => c.wordId).filter((id) => WORD_BY_ID.has(id))
+    if (ids.length === 0) return
+    setQueue(ids)
+    setIdx(0)
+    setStats({ correct: 0, wrong: 0 })
+    setDone(false)
+    setExercise(reviewExercise(WORD_BY_ID.get(ids[0])!, WORDS, media))
+  }
+
+  async function handleDone(res: { correct: boolean; ms: number }) {
+    if (!queue || !exercise) return
+    const wid = queue[idx]
+    const now = Date.now()
+    const row = await db.cards.get(wid)
+    const isTyping = exercise.type === 'dictation'
+    const grade = gradeFromReview(res.correct, res.ms, isTyping)
+
+    if (row) {
+      const nextFsrs = schedule(reviveCard(row.fsrs), grade, new Date(now))
+      await db.cards.put({
+        ...row,
+        fsrs: nextFsrs,
+        due: nextFsrs.due.getTime(),
+        lastReviewedAt: now,
+        correct: row.correct + (res.correct ? 1 : 0),
+        wrong: row.wrong + (res.correct ? 0 : 1),
+      })
+    }
+    await db.logs.add({
+      wordId: wid,
+      ts: now,
+      mode: 'srs',
+      exercise: exercise.type,
+      correct: res.correct,
+      rating: grade,
+      ms: res.ms,
+    })
+
+    setStats((s) => ({
+      correct: s.correct + (res.correct ? 1 : 0),
+      wrong: s.wrong + (res.correct ? 0 : 1),
+    }))
+
+    // Wrong answers are re-queued once at the end of the session
+    const nextQueue = res.correct ? queue : [...queue, wid]
+    if (idx + 1 < nextQueue.length) {
+      setQueue(nextQueue)
+      const nextIdx = idx + 1
+      setIdx(nextIdx)
+      setExercise(reviewExercise(WORD_BY_ID.get(nextQueue[nextIdx])!, WORDS, media))
+    } else {
+      setQueue(null)
+      setExercise(null)
+      setDone(true)
+    }
+  }
+
+  if (queue && exercise) {
+    return (
+      <div className="stack">
+        <div className="between">
+          <h2>
+            Ôn tập theo lịch ({idx + 1} / {queue.length})
+          </h2>
+          <button
+            type="button"
+            className="btn btn-ghost btn-sm"
+            onClick={() => {
+              setQueue(null)
+              setExercise(null)
+            }}
+          >
+            Thoát
+          </button>
+        </div>
+        <ExerciseRunner exercise={exercise} autoplay={settings.autoplay} onDone={(r) => void handleDone(r)} />
+      </div>
+    )
+  }
+
+  if (done) {
+    return (
+      <div className="card stack">
+        <h1>Đã ôn xong phiên hôm nay!</h1>
+        <p className="muted">
+          Đúng: <strong>{stats.correct}</strong> · Sai (đã lặp lại): <strong>{stats.wrong}</strong>
+        </p>
+        <div className="row">
+          <Link to="/" className="btn btn-primary">
+            Về tổng quan
+          </Link>
+          <Link to="/review-range" className="btn">
+            Ôn theo khoảng ngày
+          </Link>
+        </div>
+      </div>
+    )
+  }
+
+  return (
+    <div className="stack">
+      <h1>Ôn tập theo lịch (FSRS)</h1>
+      <div className="card stack">
+        <div className="big-num">{dueCards.length} từ đến hạn ôn</div>
+        <p className="muted" style={{ margin: 0 }}>
+          Hệ thống tự động chọn dạng bài tập (hình ảnh, âm thanh, ngữ cảnh) và lên lịch ôn tiếp theo trí nhớ của bạn.
+        </p>
+        <div className="row">
+          <button type="button" className="btn btn-primary" disabled={dueCards.length === 0} onClick={start}>
+            Bắt đầu ôn ngay
+          </button>
+          <Link to="/review-range" className="btn">
+            Hoặc lọc ôn theo khoảng ngày →
+          </Link>
+        </div>
+      </div>
+    </div>
+  )
+}

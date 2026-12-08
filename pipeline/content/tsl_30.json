@@ -1,0 +1,1069 @@
+[
+ {
+  "collocations": [
+   "company gymnasium",
+   "modern gymnasium",
+   "indoor gymnasium"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a large room or building with equipment for exercising and indoor sports",
+  "examples": [
+   {
+    "en": "Employees can use the company gymnasium for free after work hours.",
+    "target": "gymnasium",
+    "vi": "Nhân viên có thể sử dụng phòng tập thể dục của công ty miễn phí sau giờ làm."
+   },
+   {
+    "en": "Our corporate wellness center includes a modern gymnasium equipped with cardio machines and weights.",
+    "target": "gymnasium",
+    "vi": "Trung tâm chăm sóc sức khỏe doanh nghiệp của chúng tôi có phòng tập hiện đại với máy tập tim mạch và tạ."
+   }
+  ],
+  "id": "tsl-gymnasium",
+  "image_query": "modern indoor gym fitness equipment",
+  "ipa": "/dʒɪmˈneɪziəm/",
+  "meaning_vi": "phòng tập thể dục",
+  "meaning_vi_extra": "nhà thi đấu",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "gymnasium",
+  "word_family": [
+   "gym (n)",
+   "gymnastic (adj)",
+   "gymnastics (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "hereby declare",
+   "hereby notify",
+   "are hereby canceled"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "used in formal statements to mean by this official action or document",
+  "examples": [
+   {
+    "en": "I hereby inform you that I will leave my job next month.",
+    "target": "hereby",
+    "vi": "Tôi theo đây thông báo rằng tôi sẽ nghỉ việc vào tháng tới."
+   },
+   {
+    "en": "All previous terms and conditions of the service agreement are hereby canceled effective immediately.",
+    "target": "hereby",
+    "vi": "Mọi điều khoản và điều kiện trước đây của thỏa thuận dịch vụ theo đây bị hủy bỏ có hiệu lực ngay lập tức."
+   }
+  ],
+  "id": "tsl-hereby",
+  "image_query": "signing official business contract desk",
+  "ipa": "/ˌhɪrˈbaɪ/",
+  "meaning_vi": "theo đây",
+  "meaning_vi_extra": "bằng văn bản này; qua đây",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "hereby",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "without hesitation",
+   "brief hesitation",
+   "slight hesitation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act of pausing briefly because you are unsure or nervous",
+  "examples": [
+   {
+    "en": "She answered the interviewer's difficult question clearly without any hesitation.",
+    "target": "hesitation",
+    "vi": "Cô ấy trả lời câu hỏi khó của người phỏng vấn một cách rõ ràng mà không chút do dự."
+   },
+   {
+    "en": "After brief hesitation, the board of directors approved the proposed budget for the next quarter.",
+    "target": "hesitation",
+    "vi": "Sau một chút do dự, hội đồng quản trị đã phê duyệt ngân sách đề xuất cho quý tới."
+   }
+  ],
+  "id": "tsl-hesitation",
+  "image_query": "businesswoman thinking uncertain office",
+  "ipa": "/ˌhezɪˈteɪʃən/",
+  "meaning_vi": "sự do dự",
+  "meaning_vi_extra": "sự ngập ngừng; sự lưỡng lự",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "hesitation",
+  "word_family": [
+   "hesitate (v)",
+   "hesitant (adj)",
+   "hesitantly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "homemade food",
+   "homemade pastries",
+   "homemade soup"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "made at home rather than bought from a store or factory",
+  "examples": [
+   {
+    "en": "The small cafe is famous for its fresh coffee and homemade pastries.",
+    "target": "homemade",
+    "vi": "Quán cà phê nhỏ nổi tiếng với cà phê tươi và bánh ngọt tự làm tại nhà."
+   },
+   {
+    "en": "Our catering menu features homemade soups and artisan breads prepared daily in our kitchen.",
+    "target": "homemade",
+    "vi": "Thực đơn tiệc của chúng tôi có các món súp tự làm và bánh mì thủ công được chuẩn bị hằng ngày."
+   }
+  ],
+  "id": "tsl-homemade",
+  "image_query": "homemade baked bread kitchen table",
+  "ipa": "/ˌhoʊmˈmeɪd/",
+  "meaning_vi": "tự làm tại nhà",
+  "meaning_vi_extra": "nhà làm",
+  "pos": "adjective",
+  "topic": "Dining & Food",
+  "word": "homemade",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "hospitality industry",
+   "warm hospitality",
+   "extend hospitality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "friendly and generous treatment toward guests, visitors, or customers",
+  "examples": [
+   {
+    "en": "We thanked the local staff for their warm hospitality during our stay.",
+    "target": "hospitality",
+    "vi": "Chúng tôi cảm ơn nhân viên địa phương vì lòng hiếu khách nồng hậu trong suốt kỳ nghỉ."
+   },
+   {
+    "en": "Ms. Carter has over ten years of management experience in the luxury hospitality industry.",
+    "target": "hospitality",
+    "vi": "Bà Carter có hơn mười năm kinh nghiệm quản lý trong ngành dịch vụ khách sạn cao cấp."
+   }
+  ],
+  "id": "tsl-hospitality",
+  "image_query": "hotel receptionist welcoming guest smile",
+  "ipa": "/ˌhɑːspɪˈtæləti/",
+  "meaning_vi": "lòng hiếu khách",
+  "meaning_vi_extra": "ngành dịch vụ khách sạn; sự tiếp đón nồng hậu",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "hospitality",
+  "word_family": [
+   "hospitable (adj)",
+   "hospitably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "incoming calls",
+   "incoming mail",
+   "incoming director"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "arriving, received, or about to take over a new position",
+  "examples": [
+   {
+    "en": "The receptionist is responsible for answering all incoming phone calls politely.",
+    "target": "incoming",
+    "vi": "Nhân viên lễ tân chịu trách nhiệm trả lời lịch sự tất cả các cuộc gọi đến."
+   },
+   {
+    "en": "The incoming director plans to meet with every department head during her first week.",
+    "target": "incoming",
+    "vi": "Vị giám đốc mới nhậm chức dự định gặp gỡ từng trưởng bộ phận trong tuần đầu tiên."
+   }
+  ],
+  "id": "tsl-incoming",
+  "image_query": "receptionist answering office phone call",
+  "ipa": "/ˈɪnkʌmɪŋ/",
+  "meaning_vi": "mới đến",
+  "meaning_vi_extra": "gửi đến; sắp nhậm chức",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "incoming",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "induction program",
+   "induction session",
+   "staff induction"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the process of formally introducing someone to a new job or organization",
+  "examples": [
+   {
+    "en": "All newly hired staff must attend a short induction session on Monday.",
+    "target": "induction",
+    "vi": "Tất cả nhân viên mới tuyển phải tham gia một buổi định hướng ngắn vào thứ Hai."
+   },
+   {
+    "en": "The human resources department updated the induction program to include cybersecurity awareness training.",
+    "target": "induction",
+    "vi": "Phòng nhân sự đã cập nhật chương trình đào tạo hội nhập để bổ sung khóa nhận thức an ninh mạng."
+   }
+  ],
+  "id": "tsl-induction",
+  "image_query": "new employee orientation meeting office",
+  "ipa": "/ɪnˈdʌkʃən/",
+  "meaning_vi": "buổi định hướng",
+  "meaning_vi_extra": "sự kết nạp; lễ nhậm chức",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "induction",
+  "word_family": [
+   "induct (v)",
+   "inductive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "source of inspiration",
+   "draw inspiration from",
+   "creative inspiration"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person, thing, or idea that motivates you to create or succeed",
+  "examples": [
+   {
+    "en": "Our team leader is a great source of inspiration for new employees.",
+    "target": "inspiration",
+    "vi": "Trưởng nhóm của chúng tôi là một nguồn cảm hứng lớn cho nhân viên mới."
+   },
+   {
+    "en": "The architects drew inspiration from traditional wooden houses when designing the eco-friendly resort.",
+    "target": "inspiration",
+    "vi": "Các kiến trúc sư đã lấy cảm hứng từ những ngôi nhà gỗ truyền thống khi thiết kế khu nghỉ dưỡng sinh thái."
+   }
+  ],
+  "id": "tsl-inspiration",
+  "image_query": "creative designer sketching ideas notebook",
+  "ipa": "/ˌɪnspəˈreɪʃən/",
+  "meaning_vi": "nguồn cảm hứng",
+  "meaning_vi_extra": "cảm hứng sáng tạo",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "inspiration",
+  "word_family": [
+   "inspire (v)",
+   "inspiring (adj)",
+   "inspired (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "listen intently",
+   "watch intently",
+   "examine intently"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a very focused and attentive manner",
+  "examples": [
+   {
+    "en": "The audience listened intently as the guest speaker shared her career advice.",
+    "target": "intently",
+    "vi": "Khán giả lắng nghe một cách chăm chú khi diễn giả khách mời chia sẻ lời khuyên nghề nghiệp."
+   },
+   {
+    "en": "The quality inspector examined the circuit boards intently before signing the final approval sheet.",
+    "target": "intently",
+    "vi": "Thanh tra chất lượng kiểm tra chăm chú các bảng mạch trước khi ký vào phiếu phê duyệt cuối cùng."
+   }
+  ],
+  "id": "tsl-intently",
+  "image_query": "person focusing closely computer screen",
+  "ipa": "/ɪnˈtentli/",
+  "meaning_vi": "một cách chăm chú",
+  "meaning_vi_extra": "tập trung cao độ",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "intently",
+  "word_family": [
+   "intent (adj)",
+   "intent (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "lawn mower",
+   "electric mower",
+   "commercial mower"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a machine with rotating blades used for cutting grass on lawns",
+  "examples": [
+   {
+    "en": "He bought a quiet electric mower to trim the grass behind his house.",
+    "target": "mower",
+    "vi": "Anh ấy đã mua một chiếc máy cắt cỏ chạy điện êm ái để cắt cỏ phía sau nhà."
+   },
+   {
+    "en": "The groundskeeping crew requested two new commercial mowers for maintaining the office park lawns.",
+    "target": "mowers",
+    "vi": "Đội bảo trì khuôn viên đã yêu cầu hai máy cắt cỏ thương mại mới để chăm sóc thảm cỏ khu văn phòng."
+   }
+  ],
+  "id": "tsl-mower",
+  "image_query": "lawn mower cutting green grass",
+  "ipa": "/ˈmoʊər/",
+  "meaning_vi": "máy cắt cỏ",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "mower",
+  "word_family": [
+   "mow (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "good nutrition",
+   "nutrition label",
+   "proper nutrition"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the process of getting the food and nutrients needed for health",
+  "examples": [
+   {
+    "en": "Good nutrition and regular sleep help workers stay productive throughout the day.",
+    "target": "nutrition",
+    "vi": "Dinh dưỡng tốt và ngủ đủ giấc giúp nhân viên duy trì năng suất suốt cả ngày."
+   },
+   {
+    "en": "All packaged beverages sold in our stores now display clear nutrition labels on the back.",
+    "target": "nutrition",
+    "vi": "Tất cả đồ uống đóng gói bán tại cửa hàng chúng tôi hiện đều hiển thị nhãn dinh dưỡng rõ ràng ở mặt sau."
+   }
+  ],
+  "id": "tsl-nutrition",
+  "image_query": "fresh healthy fruits vegetables table",
+  "ipa": "/nuˈtrɪʃən/",
+  "meaning_vi": "dinh dưỡng",
+  "meaning_vi_extra": "chế độ dinh dưỡng",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "nutrition",
+  "word_family": [
+   "nutritious (adj)",
+   "nutrient (n)",
+   "nutritional (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "luxury sedan",
+   "mid-size sedan",
+   "four-door sedan"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a standard passenger car with four doors and a separate trunk",
+  "examples": [
+   {
+    "en": "We rented a mid-size sedan at the airport for our weekend trip.",
+    "target": "sedan",
+    "vi": "Chúng tôi đã thuê một chiếc xe hơi bốn cửa cỡ trung tại sân bay cho chuyến đi cuối tuần."
+   },
+   {
+    "en": "The automaker plans to launch an electric luxury sedan at the international auto show.",
+    "target": "sedan",
+    "vi": "Hãng sản xuất ô tô dự định ra mắt một mẫu xe hơi bốn cửa chạy điện hạng sang tại triển lãm xe quốc tế."
+   }
+  ],
+  "id": "tsl-sedan",
+  "image_query": "modern silver sedan car parked",
+  "ipa": "/sɪˈdæn/",
+  "meaning_vi": "xe hơi bốn cửa",
+  "meaning_vi_extra": "xe sedan",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "sedan",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "apply sunscreen",
+   "waterproof sunscreen",
+   "sunscreen lotion"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a cream or lotion applied to skin to block harmful sun rays",
+  "examples": [
+   {
+    "en": "Remember to apply sunscreen before going to the beach this afternoon.",
+    "target": "sunscreen",
+    "vi": "Hãy nhớ thoa kem chống nắng trước khi ra bãi biển chiều nay."
+   },
+   {
+    "en": "The pharmacy chain reported higher summer sales of waterproof sunscreen and skincare products.",
+    "target": "sunscreen",
+    "vi": "Chuỗi nhà thuốc báo cáo doanh số mùa hè tăng cao đối với kem chống nắng chống nước và sản phẩm chăm sóc da."
+   }
+  ],
+  "id": "tsl-sunscreen",
+  "image_query": "sunscreen bottle beach sunny day",
+  "ipa": "/ˈsʌnskriːn/",
+  "meaning_vi": "kem chống nắng",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "sunscreen",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "wellness program",
+   "employee wellness",
+   "health and wellness"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the state of being in good physical and mental health",
+  "examples": [
+   {
+    "en": "Yoga and daily walking are simple habits that improve overall wellness.",
+    "target": "wellness",
+    "vi": "Yoga và đi bộ hằng ngày là những thói quen đơn giản giúp cải thiện sự khỏe mạnh toàn diện."
+   },
+   {
+    "en": "Our company introduced a new employee wellness program that covers gym memberships.",
+    "target": "wellness",
+    "vi": "Công ty chúng tôi đã triển khai chương trình chăm sóc sức khỏe nhân viên mới có tài trợ thẻ tập gym."
+   }
+  ],
+  "id": "tsl-wellness",
+  "image_query": "woman practicing yoga peaceful studio",
+  "ipa": "/ˈwelnəs/",
+  "meaning_vi": "sự khỏe mạnh",
+  "meaning_vi_extra": "sức khỏe toàn diện; chăm sóc sức khỏe",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "wellness",
+  "word_family": [
+   "well (adj)",
+   "well-being (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "training workbook",
+   "practice workbook",
+   "student workbook"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a book containing exercises and practice activities for students or trainees",
+  "examples": [
+   {
+    "en": "Each student received a printed workbook at the beginning of the course.",
+    "target": "workbook",
+    "vi": "Mỗi học viên nhận được một cuốn sách bài tập in sẵn vào đầu khóa học."
+   },
+   {
+    "en": "Workshop participants should complete the exercises in their training workbook before Friday's session.",
+    "target": "workbook",
+    "vi": "Người tham gia hội thảo nên hoàn thành các bài tập trong sổ tay thực hành trước buổi học thứ Sáu."
+   }
+  ],
+  "id": "tsl-workbook",
+  "image_query": "open notebook workbook pen desk",
+  "ipa": "/ˈwɜːrkbʊk/",
+  "meaning_vi": "sách bài tập",
+  "meaning_vi_extra": "sổ tay thực hành",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "workbook",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "wooden bookcase",
+   "tall bookcase",
+   "office bookcase"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a piece of furniture with shelves designed for holding books",
+  "examples": [
+   {
+    "en": "We placed a tall wooden bookcase against the living room wall.",
+    "target": "bookcase",
+    "vi": "Chúng tôi đặt một chiếc tủ sách gỗ cao sát bức tường phòng khách."
+   },
+   {
+    "en": "The office supply catalog features a five-shelf steel bookcase suitable for storing archive binders.",
+    "target": "bookcase",
+    "vi": "Danh mục văn phòng phẩm có mẫu tủ sách thép năm tầng phù hợp để lưu trữ bìa hồ sơ."
+   }
+  ],
+  "id": "tsl-bookcase",
+  "image_query": "wooden bookcase filled with books",
+  "ipa": "/ˈbʊkkeɪs/",
+  "meaning_vi": "tủ sách",
+  "meaning_vi_extra": "giá sách",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "bookcase",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "strict cleanliness",
+   "cleanliness standards",
+   "maintain cleanliness"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the state of being clean or the habit of keeping things clean",
+  "examples": [
+   {
+    "en": "Guests often praise this small hotel for its quiet rooms and cleanliness.",
+    "target": "cleanliness",
+    "vi": "Khách lưu trú thường khen ngợi khách sạn nhỏ này vì phòng yên tĩnh và sự sạch sẽ."
+   },
+   {
+    "en": "All restaurant franchises must pass strict monthly inspections for food safety and kitchen cleanliness.",
+    "target": "cleanliness",
+    "vi": "Tất cả các cửa hàng nhượng quyền phải vượt qua kiểm tra nghiêm ngặt hằng tháng về an toàn thực phẩm và vệ sinh bếp."
+   }
+  ],
+  "id": "tsl-cleanliness",
+  "image_query": "spotless clean modern kitchen counter",
+  "ipa": "/ˈklenlinəs/",
+  "meaning_vi": "sự sạch sẽ",
+  "meaning_vi_extra": "tính gọn gàng sạch sẽ",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "cleanliness",
+  "word_family": [
+   "clean (adj)",
+   "clean (v)",
+   "cleanly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "eligible contestant",
+   "winning contestant",
+   "fellow contestants"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person who takes part in a competition or game show",
+  "examples": [
+   {
+    "en": "Every contestant in the cooking show had thirty minutes to finish.",
+    "target": "contestant",
+    "vi": "Mỗi thí sinh trong chương trình nấu ăn có ba mươi phút để hoàn thành."
+   },
+   {
+    "en": "All contestants must submit their original photography portfolios before the registration deadline closes.",
+    "target": "contestants",
+    "vi": "Tất cả thí sinh phải nộp bộ ảnh gốc của mình trước khi hết hạn đăng ký."
+   }
+  ],
+  "id": "tsl-contestant",
+  "image_query": "participants competing stage game show",
+  "ipa": "/kənˈtestənt/",
+  "meaning_vi": "thí sinh",
+  "meaning_vi_extra": "người dự thi",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "contestant",
+  "word_family": [
+   "contest (n)",
+   "contest (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "business ethics",
+   "code of ethics",
+   "work ethics"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "moral principles that guide a person's or organization's behavior",
+  "examples": [
+   {
+    "en": "Honesty and fairness are central values in our company's business ethics.",
+    "target": "ethics",
+    "vi": "Sự trung thực và công bằng là những giá trị cốt lõi trong đạo đức kinh doanh của công ty chúng tôi."
+   },
+   {
+    "en": "Every newly appointed manager is required to sign the updated corporate code of ethics.",
+    "target": "ethics",
+    "vi": "Mọi quản lý mới được bổ nhiệm đều phải ký vào bộ quy tắc đạo đức doanh nghiệp cập nhật."
+   }
+  ],
+  "id": "tsl-ethics",
+  "image_query": "business handshake trust office meeting",
+  "ipa": "/ˈeθɪks/",
+  "meaning_vi": "đạo đức",
+  "meaning_vi_extra": "đạo đức nghề nghiệp; chuẩn mực đạo đức",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "ethics",
+  "word_family": [
+   "ethical (adj)",
+   "ethically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "healthful diet",
+   "healthful food",
+   "healthful habits"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "good for your physical or mental health",
+  "examples": [
+   {
+    "en": "Eating fresh vegetables and drinking plenty of water is a healthful habit.",
+    "target": "healthful",
+    "vi": "Ăn rau tươi và uống nhiều nước là một thói quen tốt cho sức khỏe."
+   },
+   {
+    "en": "The corporate cafeteria added several healthful meal options to meet rising employee demand.",
+    "target": "healthful",
+    "vi": "Nhà ăn công ty đã bổ sung nhiều lựa chọn bữa ăn lành mạnh để đáp ứng nhu cầu ngày càng tăng của nhân viên."
+   }
+  ],
+  "id": "tsl-healthful",
+  "image_query": "healthy salad bowl fresh vegetables",
+  "ipa": "/ˈhelθfəl/",
+  "meaning_vi": "tốt cho sức khỏe",
+  "meaning_vi_extra": "lành mạnh; bổ dưỡng",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "healthful",
+  "word_family": [
+   "health (n)",
+   "healthy (adj)",
+   "healthfully (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "inefficient system",
+   "inefficient use",
+   "highly inefficient"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "not achieving good results without wasting time, money, or energy",
+  "examples": [
+   {
+    "en": "Using paper forms for every simple request is slow and inefficient.",
+    "target": "inefficient",
+    "vi": "Việc dùng biểu mẫu giấy cho mọi yêu cầu đơn giản vừa chậm vừa kém hiệu quả."
+   },
+   {
+    "en": "The audit revealed that our outdated shipping software has created an inefficient delivery schedule.",
+    "target": "inefficient",
+    "vi": "Cuộc kiểm toán cho thấy phần mềm vận chuyển lỗi thời của chúng tôi đã tạo ra lịch giao hàng kém hiệu quả."
+   }
+  ],
+  "id": "tsl-inefficient",
+  "image_query": "frustrated office worker messy paperwork",
+  "ipa": "/ˌɪnɪˈfɪʃənt/",
+  "meaning_vi": "kém hiệu quả",
+  "meaning_vi_extra": "không hiệu quả; lãng phí",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "inefficient",
+  "word_family": [
+   "inefficiency (n)",
+   "inefficiently (adv)",
+   "efficient (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "per liter",
+   "liter bottle",
+   "liters of water"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a standard metric unit used for measuring liquid volume",
+  "examples": [
+   {
+    "en": "Please buy a two-liter bottle of sparkling water for the meeting.",
+    "target": "liter",
+    "vi": "Vui lòng mua một chai nước có ga hai lít cho cuộc họp."
+   },
+   {
+    "en": "The new hybrid delivery van consumes twenty percent fewer liters of fuel per kilometer.",
+    "target": "liters",
+    "vi": "Mẫu xe tải giao hàng hybrid mới tiêu thụ ít hơn hai mươi phần trăm lít nhiên liệu mỗi ki-lô-mét."
+   }
+  ],
+  "id": "tsl-liter",
+  "image_query": "measuring jug water glass bottle",
+  "ipa": "/ˈliːtər/",
+  "meaning_vi": "lít",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "liter",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "economic recession",
+   "global recession",
+   "during a recession"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a period when business activity and the economy slow down significantly",
+  "examples": [
+   {
+    "en": "Many small retail shops struggled to survive during the recent recession.",
+    "target": "recession",
+    "vi": "Nhiều cửa hàng bán lẻ nhỏ đã chật vật để tồn tại trong đợt suy thoái kinh tế gần đây."
+   },
+   {
+    "en": "Central bank economists warned that high interest rates could trigger a mild global recession.",
+    "target": "recession",
+    "vi": "Các nhà kinh tế ngân hàng trung ương cảnh báo rằng lãi suất cao có thể gây ra suy thoái kinh tế toàn cầu nhẹ."
+   }
+  ],
+  "id": "tsl-recession",
+  "image_query": "stock market declining red chart",
+  "ipa": "/rɪˈseʃən/",
+  "meaning_vi": "suy thoái kinh tế",
+  "meaning_vi_extra": "thời kỳ suy thoái",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "recession",
+  "word_family": [
+   "recede (v)",
+   "recessionary (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "project timeline",
+   "realistic timeline",
+   "production timeline"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a plan or visual line showing events or tasks in order of time",
+  "examples": [
+   {
+    "en": "The project manager shared a clear timeline for the office move.",
+    "target": "timeline",
+    "vi": "Người quản lý dự án đã chia sẻ một lộ trình thời gian rõ ràng cho việc chuyển văn phòng."
+   },
+   {
+    "en": "Due to unexpected supply delays, we must revise the production timeline for our fall collection.",
+    "target": "timeline",
+    "vi": "Do sự chậm trễ nguồn cung ngoài dự kiến, chúng tôi phải điều chỉnh lại tiến độ sản xuất cho bộ sưu tập mùa thu."
+   }
+  ],
+  "id": "tsl-timeline",
+  "image_query": "project schedule gantt chart laptop",
+  "ipa": "/ˈtaɪmlaɪn/",
+  "meaning_vi": "dòng thời gian",
+  "meaning_vi_extra": "lộ trình thời gian; tiến độ",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "timeline",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "unreliable source",
+   "unreliable service",
+   "unreliable equipment"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "not able to be trusted or depended on to work well",
+  "examples": [
+   {
+    "en": "We replaced the old supplier because their delivery service was unreliable.",
+    "target": "unreliable",
+    "vi": "Chúng tôi đã thay nhà cung cấp cũ vì dịch vụ giao hàng của họ không đáng tin cậy."
+   },
+   {
+    "en": "Management decided to replace the unreliable wireless network before the international video conference.",
+    "target": "unreliable",
+    "vi": "Ban quản lý quyết định thay thế mạng không dây kém ổn định trước hội nghị truyền hình quốc tế."
+   }
+  ],
+  "id": "tsl-unreliable",
+  "image_query": "broken office printer technician fixing",
+  "ipa": "/ˌʌnrɪˈlaɪəbəl/",
+  "meaning_vi": "không đáng tin cậy",
+  "meaning_vi_extra": "hay hỏng hóc; thất thường",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "unreliable",
+  "word_family": [
+   "rely (v)",
+   "reliable (adj)",
+   "reliability (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "critical acclaim",
+   "international acclaim",
+   "win acclaim"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "enthusiastic public praise and approval for an achievement",
+  "examples": [
+   {
+    "en": "The documentary film won wide acclaim at several international festivals.",
+    "target": "acclaim",
+    "vi": "Bộ phim tài liệu đã nhận được sự tán dương rộng rãi tại nhiều liên hoan phim quốc tế."
+   },
+   {
+    "en": "Her innovative architectural design earned critical acclaim from industry leaders across Europe.",
+    "target": "acclaim",
+    "vi": "Thiết kế kiến trúc sáng tạo của cô đã giành được sự khen ngợi từ giới chuyên môn khắp châu Âu."
+   }
+  ],
+  "id": "tsl-acclaim",
+  "image_query": "audience clapping applause auditorium stage",
+  "ipa": "/əˈkleɪm/",
+  "meaning_vi": "sự tán dương",
+  "meaning_vi_extra": "sự khen ngợi; sự hoan nghênh",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "acclaim",
+  "word_family": [
+   "acclaim (v)",
+   "acclaimed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "chronic pain",
+   "chronic illness",
+   "chronic shortage"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "continuing for a long time or constantly returning",
+  "examples": [
+   {
+    "en": "Ergonomic office chairs can help prevent chronic back pain among staff.",
+    "target": "chronic",
+    "vi": "Ghế văn phòng công thái học có thể giúp ngăn ngừa chứng đau lưng mãn tính ở nhân viên."
+   },
+   {
+    "en": "The regional factory has suffered from a chronic shortage of skilled technicians all year.",
+    "target": "chronic",
+    "vi": "Nhà máy khu vực đã chịu tình trạng thiếu hụt kỹ thuật viên lành nghề kéo dài suốt cả năm."
+   }
+  ],
+  "id": "tsl-chronic",
+  "image_query": "office worker stretching back pain",
+  "ipa": "/ˈkrɑːnɪk/",
+  "meaning_vi": "mãn tính",
+  "meaning_vi_extra": "kéo dài; kinh niên",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "chronic",
+  "word_family": [
+   "chronically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "deteriorate rapidly",
+   "deteriorate over time",
+   "conditions deteriorate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to become worse in quality, condition, or strength over time",
+  "examples": [
+   {
+    "en": "Weather conditions began to deteriorate rapidly before the outdoor event ended.",
+    "target": "deteriorate",
+    "vi": "Điều kiện thời tiết bắt đầu xấu đi nhanh chóng trước khi sự kiện ngoài trời kết thúc."
+   },
+   {
+    "en": "Without regular maintenance, the historic warehouse roof will deteriorate and require costly repairs.",
+    "target": "deteriorate",
+    "vi": "Nếu không bảo trì định kỳ, mái nhà kho cổ sẽ xuống cấp và cần sửa chữa tốn kém."
+   }
+  ],
+  "id": "tsl-deteriorate",
+  "image_query": "old weathered building peeling paint",
+  "ipa": "/dɪˈtɪriəreɪt/",
+  "meaning_vi": "xấu đi; xuống cấp",
+  "meaning_vi_extra": "suy giảm",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "deteriorate",
+  "word_family": [
+   "deterioration (n)",
+   "deteriorating (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "closely resemble",
+   "strongly resemble",
+   "resemble each other"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to look like or have similar features to someone or something",
+  "examples": [
+   {
+    "en": "The new tablet computer closely resembles the company's bestselling smartphone model.",
+    "target": "resembles",
+    "vi": "Chiếc máy tính bảng mới trông rất giống mẫu điện thoại thông minh bán chạy nhất của công ty."
+   },
+   {
+    "en": "Our renovated branch office was designed to resemble a modern coffee lounge for clients.",
+    "target": "resemble",
+    "vi": "Văn phòng chi nhánh được cải tạo của chúng tôi được thiết kế để trông giống một quán cà phê hiện đại cho khách hàng."
+   }
+  ],
+  "id": "tsl-resemble",
+  "image_query": "two similar laptops on desk",
+  "ipa": "/rɪˈzembəl/",
+  "meaning_vi": "giống với",
+  "meaning_vi_extra": "trông giống",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "resemble",
+  "word_family": [
+   "resemblance (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "unauthorized access",
+   "unauthorized personnel",
+   "unauthorized use"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "not having official permission or legal approval",
+  "examples": [
+   {
+    "en": "Unauthorized visitors are not allowed to enter the laboratory area.",
+    "target": "Unauthorized",
+    "vi": "Những người không được phép không được vào khu vực phòng thí nghiệm."
+   },
+   {
+    "en": "Please contact the security desk immediately if you notice any unauthorized charges on your statement.",
+    "target": "unauthorized",
+    "vi": "Vui lòng liên hệ bộ phận an ninh ngay lập tức nếu bạn phát hiện bất kỳ khoản phí trái phép nào trên sao kê."
+   }
+  ],
+  "id": "tsl-unauthorized",
+  "image_query": "restricted area security door badge",
+  "ipa": "/ʌnˈɔːθəraɪzd/",
+  "meaning_vi": "không được phép",
+  "meaning_vi_extra": "trái phép; không được ủy quyền",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "unauthorized",
+  "word_family": [
+   "authorize (v)",
+   "authorization (n)",
+   "authorized (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "violate a policy",
+   "violate the law",
+   "violate an agreement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to break or fail to obey a rule, agreement, or law",
+  "examples": [
+   {
+    "en": "Employees who violate safety rules may face a formal warning.",
+    "target": "violate",
+    "vi": "Nhân viên vi phạm quy định an toàn có thể bị cảnh cáo chính thức."
+   },
+   {
+    "en": "Sharing confidential client data with outside parties strictly violates our company privacy policy.",
+    "target": "violates",
+    "vi": "Việc chia sẻ dữ liệu mật của khách hàng với bên ngoài vi phạm nghiêm trọng chính sách bảo mật của công ty."
+   }
+  ],
+  "id": "tsl-violate",
+  "image_query": "safety inspector warning sign factory",
+  "ipa": "/ˈvaɪəleɪt/",
+  "meaning_vi": "vi phạm",
+  "meaning_vi_extra": "xâm phạm",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "violate",
+  "word_family": [
+   "violation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "unplug the device",
+   "unplug the cord",
+   "unplug from the outlet"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "to disconnect an electrical device by pulling its plug out of a socket",
+  "examples": [
+   {
+    "en": "Always unplug the coffee maker before cleaning its glass pot.",
+    "target": "unplug",
+    "vi": "Luôn rút phích cắm máy pha cà phê trước khi vệ sinh bình thủy tinh."
+   },
+   {
+    "en": "Technicians must unplug all office computers before inspecting the building's main electrical panel.",
+    "target": "unplug",
+    "vi": "Kỹ thuật viên phải rút phích cắm tất cả máy tính văn phòng trước khi kiểm tra tủ điện chính của tòa nhà."
+   }
+  ],
+  "id": "tsl-unplug",
+  "image_query": "hand pulling electrical plug socket",
+  "ipa": "/ˌʌnˈplʌɡ/",
+  "meaning_vi": "rút phích cắm",
+  "meaning_vi_extra": "ngắt kết nối điện",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "unplug",
+  "word_family": [
+   "plug (v)",
+   "plug (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "hold a videoconference",
+   "join a videoconference",
+   "videoconference call"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a meeting held over the internet using live video and audio",
+  "examples": [
+   {
+    "en": "Our London and Tokyo teams hold a weekly videoconference every Tuesday morning.",
+    "target": "videoconference",
+    "vi": "Nhóm ở London và Tokyo của chúng tôi tổ chức một cuộc họp truyền hình hằng tuần vào sáng thứ Ba."
+   },
+   {
+    "en": "Please test your microphone and camera fifteen minutes before the international client videoconference begins.",
+    "target": "videoconference",
+    "vi": "Vui lòng kiểm tra micrô và máy ảnh mười lăm phút trước khi hội nghị truyền hình với khách hàng quốc tế bắt đầu."
+   }
+  ],
+  "id": "tsl-videoconference",
+  "image_query": "business team video conference laptop",
+  "ipa": "/ˈvɪdioʊˌkɑːnfərəns/",
+  "meaning_vi": "hội nghị truyền hình",
+  "meaning_vi_extra": "cuộc họp trực tuyến",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "videoconference",
+  "word_family": [
+   "videoconference (v)",
+   "videoconferencing (n)"
+  ]
+ }
+]

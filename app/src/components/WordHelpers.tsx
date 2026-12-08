@@ -1,0 +1,240 @@
+import { useState, type ChangeEvent } from 'react'
+import type { Word } from '../lib/types'
+import { db, type OverrideRow } from '../lib/db'
+import { playAudio } from '../lib/media'
+
+export function AudioBtn({
+  src,
+  label = 'Nghe',
+  className = '',
+}: {
+  src?: string
+  label?: string
+  className?: string
+}) {
+  if (!src) return null
+  return (
+    <button
+      type="button"
+      className={`btn btn-sm ${className}`}
+      onClick={() => void playAudio(src)}
+    >
+      🔊 {label}
+    </button>
+  )
+}
+
+export function ImagePickerModal({
+  word,
+  currentUrl,
+  onClose,
+}: {
+  word: Word
+  currentUrl?: string
+  onClose: () => void
+}) {
+  const [urlInput, setUrlInput] = useState('')
+
+  async function saveImage(url?: string) {
+    const existing = await db.overrides.get(word.id)
+    await db.overrides.put({ ...existing, wordId: word.id, imageUrl: url })
+    onClose()
+  }
+
+  function handleFile(e: ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0]
+    if (!file) return
+    const reader = new FileReader()
+    reader.onload = () => {
+      if (typeof reader.result === 'string') void saveImage(reader.result)
+    }
+    reader.readAsDataURL(file)
+  }
+
+  return (
+    <div className="modal-backdrop" onClick={onClose}>
+      <div className="modal stack" onClick={(e) => e.stopPropagation()}>
+        <div className="between">
+          <h3>Đổi ảnh minh hoạ: {word.word}</h3>
+          <button type="button" className="btn btn-sm" onClick={onClose}>
+            Đóng
+          </button>
+        </div>
+
+        {word.images.length > 0 ? (
+          <div className="options-img-grid">
+            {word.images.map((im, idx) => (
+              <button
+                key={idx}
+                type="button"
+                className={`opt-btn opt-img-btn ${currentUrl === im.url ? 'correct' : ''}`}
+                onClick={() => void saveImage(im.url)}
+              >
+                <img src={im.thumb || im.url} alt={word.word} loading="lazy" />
+                <span className="small muted" style={{ padding: '4px 6px' }}>
+                  {im.credit}
+                </span>
+              </button>
+            ))}
+          </div>
+        ) : (
+          <p className="muted">Chưa có ảnh gợi ý cho từ này. Bạn có thể dán URL hoặc tải ảnh lên bên dưới.</p>
+        )}
+
+        <div className="stack" style={{ borderTop: '1px solid var(--border)', paddingTop: 12 }}>
+          <label className="small muted">Hoặc dán link ảnh (từ Google Images, web...):</label>
+          <div className="row">
+            <input
+              className="input"
+              style={{ flex: 1 }}
+              placeholder="https://..."
+              value={urlInput}
+              onChange={(e) => setUrlInput(e.target.value)}
+            />
+            <button
+              type="button"
+              className="btn btn-primary btn-sm"
+              disabled={!urlInput.trim()}
+              onClick={() => void saveImage(urlInput.trim())}
+            >
+              Lưu URL
+            </button>
+          </div>
+          <label className="small muted">Hoặc tải ảnh từ máy:</label>
+          <input type="file" accept="image/*" onChange={handleFile} />
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export function WordDetailCard({
+  word,
+  override,
+  actions,
+}: {
+  word: Word
+  override?: OverrideRow
+  actions?: React.ReactNode
+}) {
+  const [pickImg, setPickImg] = useState(false)
+  const [editingMeaning, setEditingMeaning] = useState(false)
+  const [meaningDraft, setMeaningDraft] = useState(override?.meaning_vi ?? word.meaning_vi)
+
+  const imgUrl = override?.imageUrl || word.images[0]?.url
+  const meaning = override?.meaning_vi || word.meaning_vi
+
+  async function saveMeaning() {
+    const existing = await db.overrides.get(word.id)
+    await db.overrides.put({
+      ...existing,
+      wordId: word.id,
+      meaning_vi: meaningDraft.trim() || undefined,
+    })
+    setEditingMeaning(false)
+  }
+
+  return (
+    <div className="card stack">
+      {imgUrl && (
+        <div style={{ position: 'relative' }}>
+          <img className="word-photo" src={imgUrl} alt={word.word} />
+          <button
+            type="button"
+            className="btn btn-sm"
+            style={{ position: 'absolute', right: 10, bottom: 10, background: 'rgba(255,255,255,0.92)' }}
+            onClick={() => setPickImg(true)}
+          >
+            🖼️ Đổi ảnh
+          </button>
+        </div>
+      )}
+
+      {!imgUrl && (
+        <div className="row">
+          <button type="button" className="btn btn-sm" onClick={() => setPickImg(true)}>
+            🖼️ Thêm ảnh minh hoạ
+          </button>
+        </div>
+      )}
+
+      <div className="between">
+        <div>
+          <div className="row">
+            <h1 style={{ margin: 0 }}>{word.word}</h1>
+            <span className="chip">{word.pos}</span>
+            <span className="chip">{word.band}</span>
+            <span className="muted">{word.ipa}</span>
+          </div>
+          <div className="muted small">{word.topic}</div>
+        </div>
+        <div className="row">
+          <AudioBtn src={word.audio?.word_f} label="Giọng nữ (US)" />
+          <AudioBtn src={word.audio?.word_m} label="Giọng nam (US)" />
+        </div>
+      </div>
+
+      <div>
+        {editingMeaning ? (
+          <div className="row">
+            <input
+              className="input"
+              style={{ flex: 1 }}
+              value={meaningDraft}
+              onChange={(e) => setMeaningDraft(e.target.value)}
+            />
+            <button type="button" className="btn btn-primary btn-sm" onClick={() => void saveMeaning()}>
+              Lưu
+            </button>
+            <button type="button" className="btn btn-sm" onClick={() => setEditingMeaning(false)}>
+              Hủy
+            </button>
+          </div>
+        ) : (
+          <div className="row">
+            <strong style={{ fontSize: '1.15rem' }}>{meaning}</strong>
+            {word.meaning_vi_extra && <span className="muted">({word.meaning_vi_extra})</span>}
+            <button
+              type="button"
+              className="btn btn-ghost btn-sm"
+              onClick={() => {
+                setMeaningDraft(meaning)
+                setEditingMeaning(true)
+              }}
+            >
+              ✏️ Sửa nghĩa
+            </button>
+          </div>
+        )}
+        <div className="muted small" style={{ marginTop: 4 }}>
+          {word.definition_en}
+        </div>
+      </div>
+
+      <div className="stack" style={{ gap: 8 }}>
+        {word.examples.map((ex, i) => (
+          <div key={i} className="card" style={{ padding: 12, background: '#f8fafc' }}>
+            <div className="between" style={{ alignItems: 'flex-start' }}>
+              <div>
+                <div>{ex.en}</div>
+                <div className="muted small">{ex.vi}</div>
+              </div>
+              <AudioBtn src={i === 0 ? word.audio?.ex1 : word.audio?.ex2} label="Nghe câu" />
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {(word.collocations.length > 0 || word.word_family.length > 0) && (
+        <div className="row small muted">
+          {word.collocations.length > 0 && <span>Cụm từ: {word.collocations.join(' · ')}</span>}
+          {word.word_family.length > 0 && <span>| Gia đình từ: {word.word_family.join(', ')}</span>}
+        </div>
+      )}
+
+      {actions}
+
+      {pickImg && <ImagePickerModal word={word} currentUrl={imgUrl} onClose={() => setPickImg(false)} />}
+    </div>
+  )
+}

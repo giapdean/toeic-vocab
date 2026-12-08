@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#2563eb"/>
+  <text x="64" y="58" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="34" fill="#ffffff">TOEIC</text>
+  <text x="64" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="22" fill="#bfdbfe">VOCAB</text>
+</svg>

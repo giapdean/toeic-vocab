@@ -1,0 +1,1287 @@
+[
+ {
+  "collocations": [
+   "company anniversary",
+   "wedding anniversary",
+   "celebrate an anniversary"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a date that marks an important event from a previous year",
+  "examples": [
+   {
+    "en": "Our office will hold a small party for its tenth anniversary.",
+    "target": "anniversary",
+    "vi": "Văn phòng chúng tôi sẽ tổ chức một bữa tiệc nhỏ nhân dịp kỷ niệm mười năm."
+   },
+   {
+    "en": "To celebrate the company's twentieth anniversary, management offered every employee a special bonus.",
+    "target": "anniversary",
+    "vi": "Để kỷ niệm hai mươi năm thành lập công ty, ban quản lý đã thưởng đặc biệt cho mỗi nhân viên."
+   }
+  ],
+  "id": "tsl-anniversary",
+  "image_query": "company celebration cake balloons office",
+  "ipa": "/ˌænɪˈvɜːrsəri/",
+  "meaning_vi": "ngày kỷ niệm",
+  "meaning_vi_extra": "lễ kỷ niệm",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "anniversary",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "breakfast buffet",
+   "lunch buffet",
+   "buffet dinner"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a meal where guests serve themselves from a variety of dishes",
+  "examples": [
+   {
+    "en": "The hotel serves a hot breakfast buffet every morning at seven.",
+    "target": "buffet",
+    "vi": "Khách sạn phục vụ tiệc sáng tự chọn nóng hổi lúc bảy giờ mỗi ngày."
+   },
+   {
+    "en": "Conference attendees are invited to enjoy the complimentary lunch buffet in the main hall.",
+    "target": "buffet",
+    "vi": "Người tham dự hội nghị được mời thưởng thức tiệc trưa tự chọn miễn phí tại sảnh chính."
+   }
+  ],
+  "id": "tsl-buffet",
+  "image_query": "hotel breakfast buffet food trays",
+  "ipa": "/bəˈfeɪ/",
+  "meaning_vi": "tiệc tự chọn",
+  "meaning_vi_extra": "quầy đồ ăn tự chọn",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "buffet",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "defective product",
+   "defective part",
+   "return defective goods"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "having a fault or flaw that prevents something from working properly",
+  "examples": [
+   {
+    "en": "Please return any defective items to the store within thirty days.",
+    "target": "defective",
+    "vi": "Vui lòng trả lại bất kỳ món hàng bị lỗi nào cho cửa hàng trong vòng ba mươi ngày."
+   },
+   {
+    "en": "The quality control team recalled the entire batch after discovering several defective components.",
+    "target": "defective",
+    "vi": "Đội kiểm soát chất lượng đã thu hồi toàn bộ lô hàng sau khi phát hiện một số linh kiện bị lỗi."
+   }
+  ],
+  "id": "tsl-defective",
+  "image_query": "broken electronic device repair inspection",
+  "ipa": "/dɪˈfektɪv/",
+  "meaning_vi": "bị lỗi",
+  "meaning_vi_extra": "hỏng hóc; có khuyết tật",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "defective",
+  "word_family": [
+   "defect (n)",
+   "defectively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "ice cream cone",
+   "ice cream shop",
+   "vanilla ice cream"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a sweet frozen food made from cream, milk, and sugar",
+  "examples": [
+   {
+    "en": "Children love eating chocolate ice cream on hot summer afternoons.",
+    "target": "ice cream",
+    "vi": "Trẻ em rất thích ăn kem sô-cô-la vào những buổi chiều hè nóng bức."
+   },
+   {
+    "en": "The downtown cafe added three new artisan ice cream flavors to its summer menu.",
+    "target": "ice cream",
+    "vi": "Quán cà phê ở trung tâm đã thêm ba hương vị kem thủ công mới vào thực đơn mùa hè."
+   }
+  ],
+  "id": "tsl-ice-cream",
+  "image_query": "ice cream cone summer dessert",
+  "ipa": "/ˈaɪs kriːm/",
+  "meaning_vi": "kem",
+  "meaning_vi_extra": "món kem lạnh",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "ice cream",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "begin to leak",
+   "leak information",
+   "leak water"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to let liquid, gas, or secret information escape through a hole or crack",
+  "examples": [
+   {
+    "en": "The old pipe under the kitchen sink started to leak yesterday.",
+    "target": "leak",
+    "vi": "Đường ống cũ dưới bồn rửa bát đã bắt đầu rò rỉ từ hôm qua."
+   },
+   {
+    "en": "Maintenance workers quickly repaired the roof because rainwater began to leak into the warehouse.",
+    "target": "leak",
+    "vi": "Nhân viên bảo trì đã nhanh chóng sửa mái nhà vì nước mưa bắt đầu dột vào nhà kho."
+   }
+  ],
+  "id": "tsl-leak",
+  "image_query": "leaking water pipe sink repair",
+  "ipa": "/liːk/",
+  "meaning_vi": "rò rỉ",
+  "meaning_vi_extra": "chảy nước; làm lộ thông tin",
+  "pos": "verb",
+  "topic": "Housing & Property",
+  "word": "leak",
+  "word_family": [
+   "leak (n)",
+   "leakage (n)",
+   "leaky (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "occupancy rate",
+   "full occupancy",
+   "maximum occupancy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act or state of living in or using a building or room",
+  "examples": [
+   {
+    "en": "The small hotel reached full occupancy during the holiday weekend.",
+    "target": "occupancy",
+    "vi": "Khách sạn nhỏ đã kín phòng hoàn toàn vào dịp cuối tuần nghỉ lễ."
+   },
+   {
+    "en": "Our coastal resort reported an average occupancy rate of eighty-five percent this quarter.",
+    "target": "occupancy",
+    "vi": "Khu nghỉ dưỡng ven biển của chúng tôi báo cáo tỷ lệ lấp đầy trung bình đạt tám mươi lăm phần trăm trong quý này."
+   }
+  ],
+  "id": "tsl-occupancy",
+  "image_query": "modern apartment building hotel rooms",
+  "ipa": "/ˈɑːkjəpənsi/",
+  "meaning_vi": "tỷ lệ lấp đầy",
+  "meaning_vi_extra": "sự sử dụng; việc cư trú",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "occupancy",
+  "word_family": [
+   "occupy (v)",
+   "occupant (n)",
+   "occupied (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "language proficiency",
+   "proficiency test",
+   "demonstrate proficiency"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a high degree of skill or ability in doing something",
+  "examples": [
+   {
+    "en": "Applicants must demonstrate high proficiency in both spoken and written English.",
+    "target": "proficiency",
+    "vi": "Ứng viên phải chứng minh khả năng thành thạo cao cả tiếng Anh nói và viết."
+   },
+   {
+    "en": "The training program is designed to improve staff proficiency with the new accounting software.",
+    "target": "proficiency",
+    "vi": "Chương trình đào tạo được thiết kế nhằm nâng cao sự thành thạo của nhân viên với phần mềm kế toán mới."
+   }
+  ],
+  "id": "tsl-proficiency",
+  "image_query": "office worker typing computer confidently",
+  "ipa": "/prəˈfɪʃənsi/",
+  "meaning_vi": "sự thành thạo",
+  "meaning_vi_extra": "trình độ chuyên môn",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "proficiency",
+  "word_family": [
+   "proficient (adj)",
+   "proficiently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "contract renewal",
+   "membership renewal",
+   "automatic renewal"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act of extending a contract, license, or subscription for another period",
+  "examples": [
+   {
+    "en": "Please submit your membership renewal form before the end of May.",
+    "target": "renewal",
+    "vi": "Vui lòng nộp biểu mẫu gia hạn thành viên trước cuối tháng Năm."
+   },
+   {
+    "en": "Both companies agreed on an automatic contract renewal for an additional three years.",
+    "target": "renewal",
+    "vi": "Cả hai công ty đã đồng ý tự động gia hạn hợp đồng thêm ba năm nữa."
+   }
+  ],
+  "id": "tsl-renewal",
+  "image_query": "signing business contract document pen",
+  "ipa": "/rɪˈnuːəl/",
+  "meaning_vi": "sự gia hạn",
+  "meaning_vi_extra": "sự đổi mới; sự hồi phục",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "renewal",
+  "word_family": [
+   "renew (v)",
+   "renewable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "urgent matter",
+   "urgent request",
+   "urgent attention"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "very important and needing immediate attention or action",
+  "examples": [
+   {
+    "en": "The manager sent an urgent email to everyone in the department.",
+    "target": "urgent",
+    "vi": "Người quản lý đã gửi một email khẩn cấp cho mọi người trong phòng ban."
+   },
+   {
+    "en": "Due to an urgent client request, we must postpone the afternoon team meeting.",
+    "target": "urgent",
+    "vi": "Do một yêu cầu khẩn cấp từ khách hàng, chúng tôi phải hoãn cuộc họp nhóm buổi chiều."
+   }
+  ],
+  "id": "tsl-urgent",
+  "image_query": "stressed office worker checking watch",
+  "ipa": "/ˈɜːrdʒənt/",
+  "meaning_vi": "khẩn cấp",
+  "meaning_vi_extra": "cấp bách",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "urgent",
+  "word_family": [
+   "urgency (n)",
+   "urgently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "meet annually",
+   "held annually",
+   "paid annually"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "happening once every year",
+  "examples": [
+   {
+    "en": "All full-time employees receive a paid health checkup annually.",
+    "target": "annually",
+    "vi": "Tất cả nhân viên toàn thời gian được khám sức khỏe có lương hàng năm."
+   },
+   {
+    "en": "Our finance department audits all branch accounts annually at the end of December.",
+    "target": "annually",
+    "vi": "Phòng tài chính của chúng tôi kiểm toán tất cả tài khoản chi nhánh hàng năm vào cuối tháng Mười Hai."
+   }
+  ],
+  "id": "tsl-annually",
+  "image_query": "yearly calendar planner desk office",
+  "ipa": "/ˈænjuəli/",
+  "meaning_vi": "hàng năm",
+  "meaning_vi_extra": "mỗi năm một lần",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "annually",
+  "word_family": [
+   "annual (adj)",
+   "annual (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "play basketball",
+   "basketball court",
+   "basketball tournament"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a team sport played by throwing a ball through a raised hoop",
+  "examples": [
+   {
+    "en": "Many employees play basketball together at the community gym after work.",
+    "target": "basketball",
+    "vi": "Nhiều nhân viên chơi bóng rổ cùng nhau tại phòng tập cộng đồng sau giờ làm."
+   },
+   {
+    "en": "Our company sponsored a local charity basketball tournament at the city sports center.",
+    "target": "basketball",
+    "vi": "Công ty chúng tôi đã tài trợ một giải đấu bóng rổ từ thiện địa phương tại trung tâm thể thao thành phố."
+   }
+  ],
+  "id": "tsl-basketball",
+  "image_query": "basketball game indoor court players",
+  "ipa": "/ˈbæskɪtbɔːl/",
+  "meaning_vi": "bóng rổ",
+  "meaning_vi_extra": "quả bóng rổ",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "basketball",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "delete a file",
+   "delete an email",
+   "accidentally delete"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to remove written text, a file, or data from a computer",
+  "examples": [
+   {
+    "en": "Please delete any old draft files from the shared folder.",
+    "target": "delete",
+    "vi": "Vui lòng xóa các tệp nháp cũ khỏi thư mục dùng chung."
+   },
+   {
+    "en": "Do not delete the monthly financial records until the IT team completes the backup.",
+    "target": "delete",
+    "vi": "Đừng xóa hồ sơ tài chính hàng tháng cho đến khi đội ngũ IT hoàn tất việc sao lưu."
+   }
+  ],
+  "id": "tsl-delete",
+  "image_query": "person pressing delete key laptop",
+  "ipa": "/dɪˈliːt/",
+  "meaning_vi": "xóa bỏ",
+  "meaning_vi_extra": "gỡ bỏ",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "delete",
+  "word_family": [
+   "deletion (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "keep a pet",
+   "pet food",
+   "pet store"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a domestic animal kept at home for companionship and enjoyment",
+  "examples": [
+   {
+    "en": "This apartment building allows each tenant to keep one small pet.",
+    "target": "pet",
+    "vi": "Tòa nhà chung cư này cho phép mỗi người thuê nuôi một thú cưng nhỏ."
+   },
+   {
+    "en": "Several upscale hotels now welcome travelers who bring a pet for an additional cleaning fee.",
+    "target": "pet",
+    "vi": "Một số khách sạn cao cấp hiện chào đón du khách mang theo thú cưng với một khoản phí dọn dẹp bổ sung."
+   }
+  ],
+  "id": "tsl-pet",
+  "image_query": "dog cat pet home sofa",
+  "ipa": "/pet/",
+  "meaning_vi": "thú cưng",
+  "meaning_vi_extra": "vật nuôi trong nhà",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "pet",
+  "word_family": [
+   "pet (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "college textbook",
+   "buy a textbook",
+   "textbook edition"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a book containing standard information for studying a particular subject",
+  "examples": [
+   {
+    "en": "Students can buy used textbooks at a discount in the campus bookstore.",
+    "target": "textbooks",
+    "vi": "Sinh viên có thể mua sách giáo trình cũ với giá giảm tại hiệu sách trong khuôn viên trường."
+   },
+   {
+    "en": "The training manual reads like a practical textbook for newly hired marketing assistants.",
+    "target": "textbook",
+    "vi": "Cuốn sổ tay đào tạo giống như một giáo trình thực tế dành cho các trợ lý tiếp thị mới tuyển."
+   }
+  ],
+  "id": "tsl-textbook",
+  "image_query": "open textbook stack library desk",
+  "ipa": "/ˈtekstbʊk/",
+  "meaning_vi": "sách giáo khoa",
+  "meaning_vi_extra": "sách giáo trình",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "textbook",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "measure accurately",
+   "reflect accurately",
+   "report accurately"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a way that is exact and free from mistakes",
+  "examples": [
+   {
+    "en": "The new scale measures package weights quickly and accurately.",
+    "target": "accurately",
+    "vi": "Chiếc cân mới đo trọng lượng kiện hàng nhanh chóng và chính xác."
+   },
+   {
+    "en": "Please ensure all travel expenses are recorded accurately on the monthly reimbursement form.",
+    "target": "accurately",
+    "vi": "Vui lòng đảm bảo mọi chi phí đi lại được ghi chép chính xác trên biểu mẫu hoàn tiền hàng tháng."
+   }
+  ],
+  "id": "tsl-accurately",
+  "image_query": "accountant checking numbers calculator desk",
+  "ipa": "/ˈækjərətli/",
+  "meaning_vi": "một cách chính xác",
+  "meaning_vi_extra": "đúng đắn",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "accurately",
+  "word_family": [
+   "accurate (adj)",
+   "accuracy (n)",
+   "inaccurate (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "wooden cabin",
+   "rent a cabin",
+   "mountain cabin"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a small simple house made of wood, often located in a forest or mountains",
+  "examples": [
+   {
+    "en": "We rented a cozy wooden cabin near the lake for the weekend.",
+    "target": "cabin",
+    "vi": "Chúng tôi đã thuê một căn nhà gỗ ấm cúng gần hồ cho kỳ nghỉ cuối tuần."
+   },
+   {
+    "en": "Travelers can book a private mountain cabin with full kitchen facilities through our agency.",
+    "target": "cabin",
+    "vi": "Du khách có thể đặt một căn nhà gỗ riêng trên núi có đầy đủ tiện nghi bếp qua đại lý của chúng tôi."
+   }
+  ],
+  "id": "tsl-cabin",
+  "image_query": "wooden cabin forest lake trees",
+  "ipa": "/ˈkæbɪn/",
+  "meaning_vi": "nhà gỗ nhỏ",
+  "meaning_vi_extra": "khoang máy bay; buồng tàu",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "cabin",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "orchestra conductor",
+   "chief conductor",
+   "guest conductor"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person who stands in front of musicians and directs their performance",
+  "examples": [
+   {
+    "en": "The conductor raised his baton before the concert began.",
+    "target": "conductor",
+    "vi": "Nhạc trưởng giơ cây đũa chỉ huy lên trước khi buổi hòa nhạc bắt đầu."
+   },
+   {
+    "en": "Under the new conductor, the city symphony orchestra attracted larger audiences this season.",
+    "target": "conductor",
+    "vi": "Dưới sự chỉ huy của nhạc trưởng mới, dàn nhạc giao hưởng thành phố đã thu hút đông đảo khán giả hơn mùa này."
+   }
+  ],
+  "id": "tsl-conductor",
+  "image_query": "orchestra conductor stage concert musicians",
+  "ipa": "/kənˈdʌktər/",
+  "meaning_vi": "nhạc trưởng",
+  "meaning_vi_extra": "người soát vé tàu; chất dẫn điện",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "conductor",
+  "word_family": [
+   "conduct (v)",
+   "conduction (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "safety inspector",
+   "building inspector",
+   "health inspector"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an official who examines buildings, goods, or work to check safety and quality",
+  "examples": [
+   {
+    "en": "A safety inspector will visit our factory tomorrow morning.",
+    "target": "inspector",
+    "vi": "Một thanh tra viên an toàn sẽ đến thăm nhà máy của chúng tôi vào sáng mai."
+   },
+   {
+    "en": "The building inspector approved the renovated office space after checking all emergency exits.",
+    "target": "inspector",
+    "vi": "Thanh tra xây dựng đã phê duyệt không gian văn phòng được cải tạo sau khi kiểm tra tất cả các lối thoát hiểm."
+   }
+  ],
+  "id": "tsl-inspector",
+  "image_query": "factory safety inspector hard hat",
+  "ipa": "/ɪnˈspektər/",
+  "meaning_vi": "thanh tra viên",
+  "meaning_vi_extra": "người kiểm tra; cảnh sát thanh tra",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "inspector",
+  "word_family": [
+   "inspect (v)",
+   "inspection (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "summer intern",
+   "paid intern",
+   "hire an intern"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a student or recent graduate working temporarily to gain practical job experience",
+  "examples": [
+   {
+    "en": "Our marketing team hired a summer intern from the local university.",
+    "target": "intern",
+    "vi": "Nhóm tiếp thị của chúng tôi đã tuyển một thực tập sinh mùa hè từ trường đại học địa phương."
+   },
+   {
+    "en": "Every new intern is paired with a senior mentor during the three-month training period.",
+    "target": "intern",
+    "vi": "Mỗi thực tập sinh mới đều được ghép cặp với một cố vấn cấp cao trong suốt thời gian đào tạo ba tháng."
+   }
+  ],
+  "id": "tsl-intern",
+  "image_query": "young office intern laptop meeting",
+  "ipa": "/ˈɪntɜːrn/",
+  "meaning_vi": "thực tập sinh",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "intern",
+  "word_family": [
+   "internship (n)",
+   "intern (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "fall semester",
+   "spring semester",
+   "final semester"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "one of the two main periods into which a school year is divided",
+  "examples": [
+   {
+    "en": "The fall semester at the business college begins in September.",
+    "target": "semester",
+    "vi": "Học kỳ mùa thu tại trường cao đẳng kinh doanh bắt đầu vào tháng Chín."
+   },
+   {
+    "en": "Students must register for their evening management courses before the spring semester starts.",
+    "target": "semester",
+    "vi": "Sinh viên phải đăng ký các khóa học quản lý buổi tối trước khi học kỳ mùa xuân bắt đầu."
+   }
+  ],
+  "id": "tsl-semester",
+  "image_query": "university students classroom lecture hall",
+  "ipa": "/sɪˈmestər/",
+  "meaning_vi": "học kỳ",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "semester",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "confirmation number",
+   "written confirmation",
+   "email confirmation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a statement or document showing that an arrangement or fact is definite",
+  "examples": [
+   {
+    "en": "You will receive an email confirmation shortly after booking your flight.",
+    "target": "confirmation",
+    "vi": "Bạn sẽ nhận được email xác nhận ngay sau khi đặt chuyến bay."
+   },
+   {
+    "en": "Please present your printed confirmation number at the hotel front desk upon arrival.",
+    "target": "confirmation",
+    "vi": "Vui lòng xuất trình mã xác nhận đã in tại quầy lễ tân khách sạn khi đến nơi."
+   }
+  ],
+  "id": "tsl-confirmation",
+  "image_query": "person checking booking confirmation phone",
+  "ipa": "/ˌkɑːnfərˈmeɪʃən/",
+  "meaning_vi": "sự xác nhận",
+  "meaning_vi_extra": "thư xác nhận",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "confirmation",
+  "word_family": [
+   "confirm (v)",
+   "confirmed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "letter of congratulation",
+   "warm congratulations",
+   "express congratulations"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "an expression of praise and happiness for someone's success or good news",
+  "examples": [
+   {
+    "en": "She received warm congratulations from all her colleagues on her promotion.",
+    "target": "congratulations",
+    "vi": "Cô ấy nhận được những lời chúc mừng nồng nhiệt từ tất cả đồng nghiệp nhân dịp được thăng chức."
+   },
+   {
+    "en": "The director sent a letter of congratulation to the team for exceeding sales goals.",
+    "target": "congratulation",
+    "vi": "Giám đốc đã gửi thư chúc mừng đến cả nhóm vì đã vượt mục tiêu doanh số."
+   }
+  ],
+  "id": "tsl-congratulation",
+  "image_query": "colleagues applauding celebrating office promotion",
+  "ipa": "/kənˌɡrætʃəˈleɪʃən/",
+  "meaning_vi": "lời chúc mừng",
+  "meaning_vi_extra": "sự chúc mừng",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "congratulation",
+  "word_family": [
+   "congratulate (v)",
+   "congratulatory (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "technical expertise",
+   "area of expertise",
+   "share expertise"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a high level of special skill or knowledge in a particular field",
+  "examples": [
+   {
+    "en": "Ms. Chen has extensive expertise in international tax law.",
+    "target": "expertise",
+    "vi": "Cô Chen có chuyên môn sâu rộng về luật thuế quốc tế."
+   },
+   {
+    "en": "We hired an outside consultant for her technical expertise in modernizing factory operations.",
+    "target": "expertise",
+    "vi": "Chúng tôi đã thuê một chuyên gia tư vấn bên ngoài vì chuyên môn kỹ thuật của bà trong việc hiện đại hóa hoạt động nhà máy."
+   }
+  ],
+  "id": "tsl-expertise",
+  "image_query": "business consultant explaining strategy team",
+  "ipa": "/ˌekspɜːrˈtiːz/",
+  "meaning_vi": "chuyên môn",
+  "meaning_vi_extra": "kiến thức chuyên sâu",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "expertise",
+  "word_family": [
+   "expert (n)",
+   "expert (adj)",
+   "expertly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "bar graph",
+   "line graph",
+   "display a graph"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a visual diagram that uses lines or bars to show numerical data",
+  "examples": [
+   {
+    "en": "This bar graph shows our monthly electricity usage over one year.",
+    "target": "graph",
+    "vi": "Biểu đồ cột này cho thấy mức sử dụng điện hàng tháng của chúng tôi trong một năm."
+   },
+   {
+    "en": "During the presentation, the manager pointed to a graph illustrating steady revenue growth.",
+    "target": "graph",
+    "vi": "Trong buổi thuyết trình, người quản lý chỉ vào một biểu đồ minh họa sự tăng trưởng doanh thu ổn định."
+   }
+  ],
+  "id": "tsl-graph",
+  "image_query": "business financial graph chart screen",
+  "ipa": "/ɡræf/",
+  "meaning_vi": "biểu đồ",
+  "meaning_vi_extra": "đồ thị",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "graph",
+  "word_family": [
+   "graphic (adj)",
+   "graphically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "utility bill",
+   "public utility",
+   "utility company"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a public service such as electricity or water, or the quality of being useful",
+  "examples": [
+   {
+    "en": "Monthly rent for this studio apartment includes all basic utility costs.",
+    "target": "utility",
+    "vi": "Tiền thuê hàng tháng cho căn hộ studio này đã bao gồm mọi chi phí tiện ích cơ bản."
+   },
+   {
+    "en": "The office building installed solar panels to reduce its monthly electric utility expenses.",
+    "target": "utility",
+    "vi": "Tòa nhà văn phòng đã lắp đặt các tấm pin mặt trời để giảm chi phí tiền điện hàng tháng."
+   }
+  ],
+  "id": "tsl-utility",
+  "image_query": "electricity meter home utility bill",
+  "ipa": "/juːˈtɪləti/",
+  "meaning_vi": "dịch vụ tiện ích",
+  "meaning_vi_extra": "tính hữu ích; điện nước",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "utility",
+  "word_family": [
+   "utilize (v)",
+   "utilization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "gift voucher",
+   "discount voucher",
+   "meal voucher"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a printed or digital ticket that can be exchanged for goods or discounts",
+  "examples": [
+   {
+    "en": "Customers who spend fifty dollars receive a free meal voucher.",
+    "target": "voucher",
+    "vi": "Khách hàng chi tiêu năm mươi đô la sẽ nhận được một phiếu ăn miễn phí."
+   },
+   {
+    "en": "The airline offered each delayed passenger a travel voucher for a future domestic flight.",
+    "target": "voucher",
+    "vi": "Hãng hàng không đã tặng mỗi hành khách bị trễ chuyến một phiếu ưu đãi cho chuyến bay nội địa sau này."
+   }
+  ],
+  "id": "tsl-voucher",
+  "image_query": "person holding gift discount voucher",
+  "ipa": "/ˈvaʊtʃər/",
+  "meaning_vi": "phiếu giảm giá",
+  "meaning_vi_extra": "phiếu quà tặng; chứng từ",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "voucher",
+  "word_family": [
+   "vouch (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "investment banker",
+   "commercial banker",
+   "senior banker"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person who works in or manages a bank",
+  "examples": [
+   {
+    "en": "The friendly banker helped Mr. Lee open a new savings account.",
+    "target": "banker",
+    "vi": "Nhân viên ngân hàng thân thiện đã giúp ông Lee mở một tài khoản tiết kiệm mới."
+   },
+   {
+    "en": "Our startup met with an investment banker to discuss funding options for international expansion.",
+    "target": "banker",
+    "vi": "Công ty khởi nghiệp của chúng tôi đã gặp một chuyên gia ngân hàng đầu tư để thảo luận về các phương án gọi vốn mở rộng quốc tế."
+   }
+  ],
+  "id": "tsl-banker",
+  "image_query": "banker advising client bank office",
+  "ipa": "/ˈbæŋkər/",
+  "meaning_vi": "nhân viên ngân hàng",
+  "meaning_vi_extra": "chủ ngân hàng",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "banker",
+  "word_family": [
+   "bank (n)",
+   "banking (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "on behalf of",
+   "act on behalf of",
+   "speak on behalf of"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "used in 'on behalf of' to mean acting for or representing someone",
+  "examples": [
+   {
+    "en": "I am writing this email on behalf of our regional manager.",
+    "target": "behalf",
+    "vi": "Tôi viết email này thay mặt cho quản lý khu vực của chúng tôi."
+   },
+   {
+    "en": "The legal team signed the partnership agreement on behalf of the company's board of directors.",
+    "target": "behalf",
+    "vi": "Đội ngũ pháp lý đã ký thỏa thuận hợp tác thay mặt cho hội đồng quản trị của công ty."
+   }
+  ],
+  "id": "tsl-behalf",
+  "image_query": "businessperson shaking hands representing team",
+  "ipa": "/bɪˈhæf/",
+  "meaning_vi": "thay mặt",
+  "meaning_vi_extra": "đại diện cho",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "behalf",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "minimize costs",
+   "minimize risk",
+   "minimize delays"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to reduce something, especially something bad or unwanted, to the smallest possible amount",
+  "examples": [
+   {
+    "en": "Turning off unused lights helps minimize our monthly energy costs.",
+    "target": "minimize",
+    "vi": "Tắt các bóng đèn không sử dụng giúp giảm thiểu chi phí năng lượng hàng tháng của chúng tôi."
+   },
+   {
+    "en": "The factory updated its scheduling system to minimize production delays during peak shipping seasons.",
+    "target": "minimize",
+    "vi": "Nhà máy đã cập nhật hệ thống lập lịch để giảm thiểu sự chậm trễ sản xuất trong mùa cao điểm vận chuyển."
+   }
+  ],
+  "id": "tsl-minimize",
+  "image_query": "manager reviewing cost reduction chart",
+  "ipa": "/ˈmɪnɪmaɪz/",
+  "meaning_vi": "giảm thiểu",
+  "meaning_vi_extra": "thu nhỏ; hạ thấp",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "minimize",
+  "word_family": [
+   "minimum (n)",
+   "minimum (adj)",
+   "minimal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "optional feature",
+   "optional coverage",
+   "completely optional"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "available to be chosen, but not required or mandatory",
+  "examples": [
+   {
+    "en": "Attending the Friday afternoon workshop is completely optional for new staff.",
+    "target": "optional",
+    "vi": "Việc tham dự hội thảo chiều thứ Sáu là hoàn toàn không bắt buộc đối với nhân viên mới."
+   },
+   {
+    "en": "Customers may purchase optional travel insurance when booking international flights on our website.",
+    "target": "optional",
+    "vi": "Khách hàng có thể mua bảo hiểm du lịch tùy chọn khi đặt chuyến bay quốc tế trên trang web của chúng tôi."
+   }
+  ],
+  "id": "tsl-optional",
+  "image_query": "checkboxes survey form pen desk",
+  "ipa": "/ˈɑːpʃənəl/",
+  "meaning_vi": "tùy chọn",
+  "meaning_vi_extra": "không bắt buộc",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "optional",
+  "word_family": [
+   "option (n)",
+   "optionally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "monthly paycheck",
+   "receive a paycheck",
+   "direct deposit paycheck"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a check or payment given to an employee for work performed",
+  "examples": [
+   {
+    "en": "Employees receive their paycheck every second Friday through direct deposit.",
+    "target": "paycheck",
+    "vi": "Nhân viên nhận lương hai tuần một lần vào thứ Sáu qua hình thức chuyển khoản trực tiếp."
+   },
+   {
+    "en": "Please contact the payroll department immediately if you notice an error on your paycheck.",
+    "target": "paycheck",
+    "vi": "Vui lòng liên hệ ngay với phòng tính lương nếu bạn phát hiện sai sót trên phiếu lương của mình."
+   }
+  ],
+  "id": "tsl-paycheck",
+  "image_query": "employee holding paycheck envelope desk",
+  "ipa": "/ˈpeɪtʃek/",
+  "meaning_vi": "phiếu lương",
+  "meaning_vi_extra": "tiền lương; séc trả lương",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "paycheck",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "polite manner",
+   "polite reminder",
+   "remain polite"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "showing good manners and respect toward other people",
+  "examples": [
+   {
+    "en": "The receptionist always greets visitors with a warm and polite smile.",
+    "target": "polite",
+    "vi": "Nhân viên lễ tân luôn chào đón khách bằng một nụ cười ấm áp và lịch sự."
+   },
+   {
+    "en": "Customer service representatives are trained to remain polite even when handling difficult complaints.",
+    "target": "polite",
+    "vi": "Nhân viên chăm sóc khách hàng được đào tạo để luôn giữ thái độ lịch sự ngay cả khi xử lý các khiếu nại khó khăn."
+   }
+  ],
+  "id": "tsl-polite",
+  "image_query": "hotel receptionist smiling welcoming guest",
+  "ipa": "/pəˈlaɪt/",
+  "meaning_vi": "lịch sự",
+  "meaning_vi_extra": "lễ phép",
+  "pos": "adjective",
+  "topic": "Everyday Life",
+  "word": "polite",
+  "word_family": [
+   "politely (adv)",
+   "politeness (n)",
+   "impolite (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "protective gear",
+   "protective eyewear",
+   "protective cover"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "designed or intended to keep someone or something safe from harm",
+  "examples": [
+   {
+    "en": "All workers must wear protective eyewear inside the assembly area.",
+    "target": "protective",
+    "vi": "Tất cả công nhân phải đeo kính bảo hộ bên trong khu vực lắp ráp."
+   },
+   {
+    "en": "Fragile electronics are wrapped in protective foam before being packed into shipping cartons.",
+    "target": "protective",
+    "vi": "Các thiết bị điện tử dễ vỡ được bọc trong lớp xốp bảo vệ trước khi đóng vào thùng vận chuyển."
+   }
+  ],
+  "id": "tsl-protective",
+  "image_query": "worker wearing protective helmet goggles",
+  "ipa": "/prəˈtektɪv/",
+  "meaning_vi": "bảo vệ",
+  "meaning_vi_extra": "che chở; phòng hộ",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "protective",
+  "word_family": [
+   "protect (v)",
+   "protection (n)",
+   "protectively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "best seller",
+   "online seller",
+   "verified seller"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person or company that sells goods or services",
+  "examples": [
+   {
+    "en": "The online seller shipped my order within twenty-four hours.",
+    "target": "seller",
+    "vi": "Người bán hàng trực tuyến đã giao đơn hàng của tôi trong vòng hai mươi bốn giờ."
+   },
+   {
+    "en": "Before finalizing the real estate purchase, the buyer and seller signed the inspection report.",
+    "target": "seller",
+    "vi": "Trước khi hoàn tất việc mua bất động sản, bên mua và bên bán đã ký báo cáo kiểm định."
+   }
+  ],
+  "id": "tsl-seller",
+  "image_query": "shopkeeper handing package to customer",
+  "ipa": "/ˈselər/",
+  "meaning_vi": "người bán",
+  "meaning_vi_extra": "bên bán; sản phẩm bán chạy",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "seller",
+  "word_family": [
+   "sell (v)",
+   "sale (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "city sidewalk",
+   "sidewalk cafe",
+   "pedestrian sidewalk"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a paved path along the side of a road for pedestrians",
+  "examples": [
+   {
+    "en": "Several cafes set up outdoor tables along the wide sidewalk.",
+    "target": "sidewalk",
+    "vi": "Một vài quán cà phê đặt bàn ngoài trời dọc theo vỉa hè rộng."
+   },
+   {
+    "en": "City workers are repairing the damaged sidewalk in front of the central post office.",
+    "target": "sidewalk",
+    "vi": "Công nhân thành phố đang sửa chữa đoạn vỉa hè bị hư hỏng trước bưu điện trung tâm."
+   }
+  ],
+  "id": "tsl-sidewalk",
+  "image_query": "pedestrians walking city street sidewalk",
+  "ipa": "/ˈsaɪdwɔːk/",
+  "meaning_vi": "vỉa hè",
+  "meaning_vi_extra": "lối đi bộ bên đường",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "sidewalk",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "plan to sightsee",
+   "time to sightsee",
+   "sightsee downtown"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to visit interesting or famous places as a tourist",
+  "examples": [
+   {
+    "en": "We plan to sightsee around the historic district tomorrow afternoon.",
+    "target": "sightsee",
+    "vi": "Chúng tôi dự định đi tham quan quanh khu phố cổ vào chiều mai."
+   },
+   {
+    "en": "Although the conference schedule was busy, delegates found time to sightsee in downtown Paris.",
+    "target": "sightsee",
+    "vi": "Mặc dù lịch trình hội nghị khá bận rộn, các đại biểu vẫn tranh thủ thời gian đi tham quan trung tâm Paris."
+   }
+  ],
+  "id": "tsl-sightsee",
+  "image_query": "tourists taking photos city landmarks",
+  "ipa": "/ˈsaɪtsiː/",
+  "meaning_vi": "đi tham quan",
+  "meaning_vi_extra": "ngắm cảnh",
+  "pos": "verb",
+  "topic": "Travel & Transportation",
+  "word": "sightsee",
+  "word_family": [
+   "sightseeing (n)",
+   "sightseer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "vegetable soup",
+   "hot soup",
+   "bowl of soup"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a hot or cold liquid food made from vegetables, meat, or fish",
+  "examples": [
+   {
+    "en": "The lunch special includes a fresh salad and vegetable soup.",
+    "target": "soup",
+    "vi": "Món đặc biệt bữa trưa bao gồm một phần sa-lát tươi và súp rau củ."
+   },
+   {
+    "en": "During the winter season, our restaurant offers three varieties of homemade soup every day.",
+    "target": "soup",
+    "vi": "Trong mùa đông, nhà hàng chúng tôi phục vụ ba loại súp tự nấu mỗi ngày."
+   }
+  ],
+  "id": "tsl-soup",
+  "image_query": "hot bowl vegetable soup spoon",
+  "ipa": "/suːp/",
+  "meaning_vi": "súp",
+  "meaning_vi_extra": "món canh",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "soup",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "public transit",
+   "in transit",
+   "mass transit"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the movement of people or goods from one place to another",
+  "examples": [
+   {
+    "en": "Many office commuters rely on public transit every weekday morning.",
+    "target": "transit",
+    "vi": "Nhiều nhân viên văn phòng đi làm phụ thuộc vào giao thông công cộng vào mỗi sáng các ngày trong tuần."
+   },
+   {
+    "en": "Unfortunately, two fragile glass panels were damaged in transit to our Chicago warehouse.",
+    "target": "transit",
+    "vi": "Thật không may, hai tấm kính dễ vỡ đã bị hư hỏng trong quá trình vận chuyển đến kho hàng của chúng tôi tại Chicago."
+   }
+  ],
+  "id": "tsl-transit",
+  "image_query": "city commuter train public transit",
+  "ipa": "/ˈtrænzɪt/",
+  "meaning_vi": "sự vận chuyển",
+  "meaning_vi_extra": "giao thông công cộng; quá cảnh",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "transit",
+  "word_family": [
+   "transit (v)",
+   "transition (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "leather wallet",
+   "lost wallet",
+   "digital wallet"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a small flat folding case used for carrying cash and cards",
+  "examples": [
+   {
+    "en": "Someone found a black leather wallet near the reception desk.",
+    "target": "wallet",
+    "vi": "Ai đó đã nhặt được một chiếc ví da màu đen gần quầy lễ tân."
+   },
+   {
+    "en": "Please keep your wallet and passport secure when traveling through crowded train stations.",
+    "target": "wallet",
+    "vi": "Vui lòng giữ ví tiền và hộ chiếu cẩn thận khi di chuyển qua các nhà ga đông đúc."
+   }
+  ],
+  "id": "tsl-wallet",
+  "image_query": "leather wallet credit cards cash",
+  "ipa": "/ˈwɑːlɪt/",
+  "meaning_vi": "ví tiền",
+  "meaning_vi_extra": "bóp tiền",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "wallet",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "store cashier",
+   "cashier counter",
+   "part-time cashier"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person whose job is to handle payments in a store or bank",
+  "examples": [
+   {
+    "en": "Please pay the cashier at the front counter before leaving.",
+    "target": "cashier",
+    "vi": "Vui lòng thanh toán cho nhân viên thu ngân tại quầy phía trước trước khi rời đi."
+   },
+   {
+    "en": "The supermarket plans to hire two part-time cashiers to handle the weekend rush.",
+    "target": "cashiers",
+    "vi": "Siêu thị dự định tuyển thêm hai nhân viên thu ngân bán thời gian để phục vụ lượng khách đông vào cuối tuần."
+   }
+  ],
+  "id": "tsl-cashier",
+  "image_query": "supermarket cashier scanning groceries customer",
+  "ipa": "/kæˈʃɪr/",
+  "meaning_vi": "thu ngân",
+  "meaning_vi_extra": "nhân viên thu ngân",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "cashier",
+  "word_family": []
+ }
+]

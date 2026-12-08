@@ -1,0 +1,14047 @@
+[
+ {
+  "word": "the",
+  "rank": 1,
+  "band": "B1"
+ },
+ {
+  "word": "be",
+  "rank": 2,
+  "band": "B1"
+ },
+ {
+  "word": "and",
+  "rank": 3,
+  "band": "B1"
+ },
+ {
+  "word": "of",
+  "rank": 4,
+  "band": "B1"
+ },
+ {
+  "word": "to",
+  "rank": 5,
+  "band": "B1"
+ },
+ {
+  "word": "a",
+  "rank": 6,
+  "band": "B1"
+ },
+ {
+  "word": "in",
+  "rank": 7,
+  "band": "B1"
+ },
+ {
+  "word": "have",
+  "rank": 8,
+  "band": "B1"
+ },
+ {
+  "word": "it",
+  "rank": 9,
+  "band": "B1"
+ },
+ {
+  "word": "you",
+  "rank": 10,
+  "band": "B1"
+ },
+ {
+  "word": "he",
+  "rank": 11,
+  "band": "B1"
+ },
+ {
+  "word": "for",
+  "rank": 12,
+  "band": "B1"
+ },
+ {
+  "word": "they",
+  "rank": 13,
+  "band": "B1"
+ },
+ {
+  "word": "not",
+  "rank": 14,
+  "band": "B1"
+ },
+ {
+  "word": "that",
+  "rank": 15,
+  "band": "B1"
+ },
+ {
+  "word": "we",
+  "rank": 16,
+  "band": "B1"
+ },
+ {
+  "word": "on",
+  "rank": 17,
+  "band": "B1"
+ },
+ {
+  "word": "with",
+  "rank": 18,
+  "band": "B1"
+ },
+ {
+  "word": "this",
+  "rank": 19,
+  "band": "B1"
+ },
+ {
+  "word": "I",
+  "rank": 20,
+  "band": "B1"
+ },
+ {
+  "word": "do",
+  "rank": 21,
+  "band": "B1"
+ },
+ {
+  "word": "as",
+  "rank": 22,
+  "band": "B1"
+ },
+ {
+  "word": "at",
+  "rank": 23,
+  "band": "B1"
+ },
+ {
+  "word": "she",
+  "rank": 24,
+  "band": "B1"
+ },
+ {
+  "word": "but",
+  "rank": 25,
+  "band": "B1"
+ },
+ {
+  "word": "from",
+  "rank": 26,
+  "band": "B1"
+ },
+ {
+  "word": "by",
+  "rank": 27,
+  "band": "B1"
+ },
+ {
+  "word": "will",
+  "rank": 28,
+  "band": "B1"
+ },
+ {
+  "word": "or",
+  "rank": 29,
+  "band": "B1"
+ },
+ {
+  "word": "say",
+  "rank": 30,
+  "band": "B1"
+ },
+ {
+  "word": "go",
+  "rank": 31,
+  "band": "B1"
+ },
+ {
+  "word": "so",
+  "rank": 32,
+  "band": "B1"
+ },
+ {
+  "word": "all",
+  "rank": 33,
+  "band": "B1"
+ },
+ {
+  "word": "if",
+  "rank": 34,
+  "band": "B1"
+ },
+ {
+  "word": "one",
+  "rank": 35,
+  "band": "B1"
+ },
+ {
+  "word": "would",
+  "rank": 36,
+  "band": "B1"
+ },
+ {
+  "word": "about",
+  "rank": 37,
+  "band": "B1"
+ },
+ {
+  "word": "can",
+  "rank": 38,
+  "band": "B1"
+ },
+ {
+  "word": "which",
+  "rank": 39,
+  "band": "B1"
+ },
+ {
+  "word": "there",
+  "rank": 40,
+  "band": "B1"
+ },
+ {
+  "word": "know",
+  "rank": 41,
+  "band": "B1"
+ },
+ {
+  "word": "more",
+  "rank": 42,
+  "band": "B1"
+ },
+ {
+  "word": "get",
+  "rank": 43,
+  "band": "B1"
+ },
+ {
+  "word": "who",
+  "rank": 44,
+  "band": "B1"
+ },
+ {
+  "word": "like",
+  "rank": 45,
+  "band": "B1"
+ },
+ {
+  "word": "when",
+  "rank": 46,
+  "band": "B1"
+ },
+ {
+  "word": "think",
+  "rank": 47,
+  "band": "B1"
+ },
+ {
+  "word": "make",
+  "rank": 48,
+  "band": "B1"
+ },
+ {
+  "word": "time",
+  "rank": 49,
+  "band": "B1"
+ },
+ {
+  "word": "see",
+  "rank": 50,
+  "band": "B1"
+ },
+ {
+  "word": "what",
+  "rank": 51,
+  "band": "B1"
+ },
+ {
+  "word": "up",
+  "rank": 52,
+  "band": "B1"
+ },
+ {
+  "word": "some",
+  "rank": 53,
+  "band": "B1"
+ },
+ {
+  "word": "other",
+  "rank": 54,
+  "band": "B1"
+ },
+ {
+  "word": "out",
+  "rank": 55,
+  "band": "B1"
+ },
+ {
+  "word": "good",
+  "rank": 56,
+  "band": "B1"
+ },
+ {
+  "word": "people",
+  "rank": 57,
+  "band": "B1"
+ },
+ {
+  "word": "year",
+  "rank": 58,
+  "band": "B1"
+ },
+ {
+  "word": "take",
+  "rank": 59,
+  "band": "B1"
+ },
+ {
+  "word": "no",
+  "rank": 60,
+  "band": "B1"
+ },
+ {
+  "word": "well",
+  "rank": 61,
+  "band": "B1"
+ },
+ {
+  "word": "because",
+  "rank": 62,
+  "band": "B1"
+ },
+ {
+  "word": "very",
+  "rank": 63,
+  "band": "B1"
+ },
+ {
+  "word": "just",
+  "rank": 64,
+  "band": "B1"
+ },
+ {
+  "word": "come",
+  "rank": 65,
+  "band": "B1"
+ },
+ {
+  "word": "could",
+  "rank": 66,
+  "band": "B1"
+ },
+ {
+  "word": "work",
+  "rank": 67,
+  "band": "B1"
+ },
+ {
+  "word": "use",
+  "rank": 68,
+  "band": "B1"
+ },
+ {
+  "word": "than",
+  "rank": 69,
+  "band": "B1"
+ },
+ {
+  "word": "now",
+  "rank": 70,
+  "band": "B1"
+ },
+ {
+  "word": "then",
+  "rank": 71,
+  "band": "B1"
+ },
+ {
+  "word": "also",
+  "rank": 72,
+  "band": "B1"
+ },
+ {
+  "word": "into",
+  "rank": 73,
+  "band": "B1"
+ },
+ {
+  "word": "only",
+  "rank": 74,
+  "band": "B1"
+ },
+ {
+  "word": "look",
+  "rank": 75,
+  "band": "B1"
+ },
+ {
+  "word": "want",
+  "rank": 76,
+  "band": "B1"
+ },
+ {
+  "word": "give",
+  "rank": 77,
+  "band": "B1"
+ },
+ {
+  "word": "first",
+  "rank": 78,
+  "band": "B1"
+ },
+ {
+  "word": "new",
+  "rank": 79,
+  "band": "B1"
+ },
+ {
+  "word": "way",
+  "rank": 80,
+  "band": "B1"
+ },
+ {
+  "word": "find",
+  "rank": 81,
+  "band": "B1"
+ },
+ {
+  "word": "over",
+  "rank": 82,
+  "band": "B1"
+ },
+ {
+  "word": "any",
+  "rank": 83,
+  "band": "B1"
+ },
+ {
+  "word": "after",
+  "rank": 84,
+  "band": "B1"
+ },
+ {
+  "word": "day",
+  "rank": 85,
+  "band": "B1"
+ },
+ {
+  "word": "where",
+  "rank": 86,
+  "band": "B1"
+ },
+ {
+  "word": "thing",
+  "rank": 87,
+  "band": "B1"
+ },
+ {
+  "word": "most",
+  "rank": 88,
+  "band": "B1"
+ },
+ {
+  "word": "should",
+  "rank": 89,
+  "band": "B1"
+ },
+ {
+  "word": "need",
+  "rank": 90,
+  "band": "B1"
+ },
+ {
+  "word": "much",
+  "rank": 91,
+  "band": "B1"
+ },
+ {
+  "word": "right",
+  "rank": 92,
+  "band": "B1"
+ },
+ {
+  "word": "how",
+  "rank": 93,
+  "band": "B1"
+ },
+ {
+  "word": "back",
+  "rank": 94,
+  "band": "B1"
+ },
+ {
+  "word": "mean",
+  "rank": 95,
+  "band": "B1"
+ },
+ {
+  "word": "even",
+  "rank": 96,
+  "band": "B1"
+ },
+ {
+  "word": "may",
+  "rank": 97,
+  "band": "B1"
+ },
+ {
+  "word": "here",
+  "rank": 98,
+  "band": "B1"
+ },
+ {
+  "word": "many",
+  "rank": 99,
+  "band": "B1"
+ },
+ {
+  "word": "such",
+  "rank": 100,
+  "band": "B1"
+ },
+ {
+  "word": "last",
+  "rank": 101,
+  "band": "B1"
+ },
+ {
+  "word": "child",
+  "rank": 102,
+  "band": "B1"
+ },
+ {
+  "word": "tell",
+  "rank": 103,
+  "band": "B1"
+ },
+ {
+  "word": "really",
+  "rank": 104,
+  "band": "B1"
+ },
+ {
+  "word": "call",
+  "rank": 105,
+  "band": "B1"
+ },
+ {
+  "word": "before",
+  "rank": 106,
+  "band": "B1"
+ },
+ {
+  "word": "company",
+  "rank": 107,
+  "band": "B1"
+ },
+ {
+  "word": "through",
+  "rank": 108,
+  "band": "B1"
+ },
+ {
+  "word": "down",
+  "rank": 109,
+  "band": "B1"
+ },
+ {
+  "word": "show",
+  "rank": 110,
+  "band": "B1"
+ },
+ {
+  "word": "life",
+  "rank": 111,
+  "band": "B1"
+ },
+ {
+  "word": "man",
+  "rank": 112,
+  "band": "B1"
+ },
+ {
+  "word": "change",
+  "rank": 113,
+  "band": "B1"
+ },
+ {
+  "word": "place",
+  "rank": 114,
+  "band": "B1"
+ },
+ {
+  "word": "long",
+  "rank": 115,
+  "band": "B1"
+ },
+ {
+  "word": "between",
+  "rank": 116,
+  "band": "B1"
+ },
+ {
+  "word": "feel",
+  "rank": 117,
+  "band": "B1"
+ },
+ {
+  "word": "too",
+  "rank": 118,
+  "band": "B1"
+ },
+ {
+  "word": "still",
+  "rank": 119,
+  "band": "B1"
+ },
+ {
+  "word": "problem",
+  "rank": 120,
+  "band": "B1"
+ },
+ {
+  "word": "write",
+  "rank": 121,
+  "band": "B1"
+ },
+ {
+  "word": "same",
+  "rank": 122,
+  "band": "B1"
+ },
+ {
+  "word": "lot",
+  "rank": 123,
+  "band": "B1"
+ },
+ {
+  "word": "great",
+  "rank": 124,
+  "band": "B1"
+ },
+ {
+  "word": "try",
+  "rank": 125,
+  "band": "B1"
+ },
+ {
+  "word": "leave",
+  "rank": 126,
+  "band": "B1"
+ },
+ {
+  "word": "number",
+  "rank": 127,
+  "band": "B1"
+ },
+ {
+  "word": "both",
+  "rank": 128,
+  "band": "B1"
+ },
+ {
+  "word": "own",
+  "rank": 129,
+  "band": "B1"
+ },
+ {
+  "word": "part",
+  "rank": 130,
+  "band": "B1"
+ },
+ {
+  "word": "point",
+  "rank": 131,
+  "band": "B1"
+ },
+ {
+  "word": "little",
+  "rank": 132,
+  "band": "B1"
+ },
+ {
+  "word": "help",
+  "rank": 133,
+  "band": "B1"
+ },
+ {
+  "word": "ask",
+  "rank": 134,
+  "band": "B1"
+ },
+ {
+  "word": "meet",
+  "rank": 135,
+  "band": "B1"
+ },
+ {
+  "word": "start",
+  "rank": 136,
+  "band": "B1"
+ },
+ {
+  "word": "talk",
+  "rank": 137,
+  "band": "B1"
+ },
+ {
+  "word": "something",
+  "rank": 138,
+  "band": "B1"
+ },
+ {
+  "word": "put",
+  "rank": 139,
+  "band": "B1"
+ },
+ {
+  "word": "another",
+  "rank": 140,
+  "band": "B1"
+ },
+ {
+  "word": "become",
+  "rank": 141,
+  "band": "B1"
+ },
+ {
+  "word": "interest",
+  "rank": 142,
+  "band": "B1"
+ },
+ {
+  "word": "country",
+  "rank": 143,
+  "band": "B1"
+ },
+ {
+  "word": "old",
+  "rank": 144,
+  "band": "B1"
+ },
+ {
+  "word": "each",
+  "rank": 145,
+  "band": "B1"
+ },
+ {
+  "word": "school",
+  "rank": 146,
+  "band": "B1"
+ },
+ {
+  "word": "late",
+  "rank": 147,
+  "band": "B1"
+ },
+ {
+  "word": "high",
+  "rank": 148,
+  "band": "B1"
+ },
+ {
+  "word": "different",
+  "rank": 149,
+  "band": "B1"
+ },
+ {
+  "word": "off",
+  "rank": 150,
+  "band": "B1"
+ },
+ {
+  "word": "next",
+  "rank": 151,
+  "band": "B1"
+ },
+ {
+  "word": "end",
+  "rank": 152,
+  "band": "B1"
+ },
+ {
+  "word": "live",
+  "rank": 153,
+  "band": "B1"
+ },
+ {
+  "word": "why",
+  "rank": 154,
+  "band": "B1"
+ },
+ {
+  "word": "while",
+  "rank": 155,
+  "band": "B1"
+ },
+ {
+  "word": "world",
+  "rank": 156,
+  "band": "B1"
+ },
+ {
+  "word": "week",
+  "rank": 157,
+  "band": "B1"
+ },
+ {
+  "word": "play",
+  "rank": 158,
+  "band": "B1"
+ },
+ {
+  "word": "might",
+  "rank": 159,
+  "band": "B1"
+ },
+ {
+  "word": "must",
+  "rank": 160,
+  "band": "B1"
+ },
+ {
+  "word": "home",
+  "rank": 161,
+  "band": "B1"
+ },
+ {
+  "word": "never",
+  "rank": 162,
+  "band": "B1"
+ },
+ {
+  "word": "include",
+  "rank": 163,
+  "band": "B1"
+ },
+ {
+  "word": "course",
+  "rank": 164,
+  "band": "B1"
+ },
+ {
+  "word": "house",
+  "rank": 165,
+  "band": "B1"
+ },
+ {
+  "word": "report",
+  "rank": 166,
+  "band": "B1"
+ },
+ {
+  "word": "group",
+  "rank": 167,
+  "band": "B1"
+ },
+ {
+  "word": "case",
+  "rank": 168,
+  "band": "B1"
+ },
+ {
+  "word": "woman",
+  "rank": 169,
+  "band": "B1"
+ },
+ {
+  "word": "around",
+  "rank": 170,
+  "band": "B1"
+ },
+ {
+  "word": "book",
+  "rank": 171,
+  "band": "B1"
+ },
+ {
+  "word": "family",
+  "rank": 172,
+  "band": "B1"
+ },
+ {
+  "word": "seem",
+  "rank": 173,
+  "band": "B1"
+ },
+ {
+  "word": "let",
+  "rank": 174,
+  "band": "B1"
+ },
+ {
+  "word": "again",
+  "rank": 175,
+  "band": "B1"
+ },
+ {
+  "word": "kind",
+  "rank": 176,
+  "band": "B1"
+ },
+ {
+  "word": "keep",
+  "rank": 177,
+  "band": "B1"
+ },
+ {
+  "word": "hear",
+  "rank": 178,
+  "band": "B1"
+ },
+ {
+  "word": "system",
+  "rank": 179,
+  "band": "B1"
+ },
+ {
+  "word": "every",
+  "rank": 180,
+  "band": "B1"
+ },
+ {
+  "word": "question",
+  "rank": 181,
+  "band": "B1"
+ },
+ {
+  "word": "during",
+  "rank": 182,
+  "band": "B1"
+ },
+ {
+  "word": "always",
+  "rank": 183,
+  "band": "B1"
+ },
+ {
+  "word": "big",
+  "rank": 184,
+  "band": "B1"
+ },
+ {
+  "word": "set",
+  "rank": 185,
+  "band": "B1"
+ },
+ {
+  "word": "small",
+  "rank": 186,
+  "band": "B1"
+ },
+ {
+  "word": "study",
+  "rank": 187,
+  "band": "B1"
+ },
+ {
+  "word": "follow",
+  "rank": 188,
+  "band": "B1"
+ },
+ {
+  "word": "begin",
+  "rank": 189,
+  "band": "B1"
+ },
+ {
+  "word": "important",
+  "rank": 190,
+  "band": "B1"
+ },
+ {
+  "word": "since",
+  "rank": 191,
+  "band": "B1"
+ },
+ {
+  "word": "run",
+  "rank": 192,
+  "band": "B1"
+ },
+ {
+  "word": "under",
+  "rank": 193,
+  "band": "B1"
+ },
+ {
+  "word": "turn",
+  "rank": 194,
+  "band": "B1"
+ },
+ {
+  "word": "few",
+  "rank": 195,
+  "band": "B1"
+ },
+ {
+  "word": "bring",
+  "rank": 196,
+  "band": "B1"
+ },
+ {
+  "word": "early",
+  "rank": 197,
+  "band": "B1"
+ },
+ {
+  "word": "hand",
+  "rank": 198,
+  "band": "B1"
+ },
+ {
+  "word": "state",
+  "rank": 199,
+  "band": "B1"
+ },
+ {
+  "word": "move",
+  "rank": 200,
+  "band": "B1"
+ },
+ {
+  "word": "money",
+  "rank": 201,
+  "band": "B1"
+ },
+ {
+  "word": "fact",
+  "rank": 202,
+  "band": "B1"
+ },
+ {
+  "word": "however",
+  "rank": 203,
+  "band": "B1"
+ },
+ {
+  "word": "area",
+  "rank": 204,
+  "band": "B1"
+ },
+ {
+  "word": "provide",
+  "rank": 205,
+  "band": "B1"
+ },
+ {
+  "word": "name",
+  "rank": 206,
+  "band": "B1"
+ },
+ {
+  "word": "read",
+  "rank": 207,
+  "band": "B1"
+ },
+ {
+  "word": "friend",
+  "rank": 208,
+  "band": "B1"
+ },
+ {
+  "word": "month",
+  "rank": 209,
+  "band": "B1"
+ },
+ {
+  "word": "large",
+  "rank": 210,
+  "band": "B1"
+ },
+ {
+  "word": "business",
+  "rank": 211,
+  "band": "B1"
+ },
+ {
+  "word": "without",
+  "rank": 212,
+  "band": "B1"
+ },
+ {
+  "word": "information",
+  "rank": 213,
+  "band": "B1"
+ },
+ {
+  "word": "open",
+  "rank": 214,
+  "band": "B1"
+ },
+ {
+  "word": "order",
+  "rank": 215,
+  "band": "B1"
+ },
+ {
+  "word": "government",
+  "rank": 216,
+  "band": "B1"
+ },
+ {
+  "word": "word",
+  "rank": 217,
+  "band": "B1"
+ },
+ {
+  "word": "issue",
+  "rank": 218,
+  "band": "B1"
+ },
+ {
+  "word": "market",
+  "rank": 219,
+  "band": "B1"
+ },
+ {
+  "word": "pay",
+  "rank": 220,
+  "band": "B1"
+ },
+ {
+  "word": "build",
+  "rank": 221,
+  "band": "B1"
+ },
+ {
+  "word": "hold",
+  "rank": 222,
+  "band": "B1"
+ },
+ {
+  "word": "service",
+  "rank": 223,
+  "band": "B1"
+ },
+ {
+  "word": "against",
+  "rank": 224,
+  "band": "B1"
+ },
+ {
+  "word": "believe",
+  "rank": 225,
+  "band": "B1"
+ },
+ {
+  "word": "second",
+  "rank": 226,
+  "band": "B1"
+ },
+ {
+  "word": "though",
+  "rank": 227,
+  "band": "B1"
+ },
+ {
+  "word": "yes",
+  "rank": 228,
+  "band": "B1"
+ },
+ {
+  "word": "love",
+  "rank": 229,
+  "band": "B1"
+ },
+ {
+  "word": "increase",
+  "rank": 230,
+  "band": "B1"
+ },
+ {
+  "word": "job",
+  "rank": 231,
+  "band": "B1"
+ },
+ {
+  "word": "plan",
+  "rank": 232,
+  "band": "B1"
+ },
+ {
+  "word": "result",
+  "rank": 233,
+  "band": "B1"
+ },
+ {
+  "word": "away",
+  "rank": 234,
+  "band": "B1"
+ },
+ {
+  "word": "example",
+  "rank": 235,
+  "band": "B1"
+ },
+ {
+  "word": "happen",
+  "rank": 236,
+  "band": "B1"
+ },
+ {
+  "word": "offer",
+  "rank": 237,
+  "band": "B1"
+ },
+ {
+  "word": "young",
+  "rank": 238,
+  "band": "B1"
+ },
+ {
+  "word": "close",
+  "rank": 239,
+  "band": "B1"
+ },
+ {
+  "word": "program",
+  "rank": 240,
+  "band": "B1"
+ },
+ {
+  "word": "lead",
+  "rank": 241,
+  "band": "B1"
+ },
+ {
+  "word": "buy",
+  "rank": 242,
+  "band": "B1"
+ },
+ {
+  "word": "understand",
+  "rank": 243,
+  "band": "B1"
+ },
+ {
+  "word": "thank",
+  "rank": 244,
+  "band": "B1"
+ },
+ {
+  "word": "far",
+  "rank": 245,
+  "band": "B1"
+ },
+ {
+  "word": "today",
+  "rank": 246,
+  "band": "B1"
+ },
+ {
+  "word": "hour",
+  "rank": 247,
+  "band": "B1"
+ },
+ {
+  "word": "student",
+  "rank": 248,
+  "band": "B1"
+ },
+ {
+  "word": "face",
+  "rank": 249,
+  "band": "B1"
+ },
+ {
+  "word": "hope",
+  "rank": 250,
+  "band": "B1"
+ },
+ {
+  "word": "idea",
+  "rank": 251,
+  "band": "B1"
+ },
+ {
+  "word": "cost",
+  "rank": 252,
+  "band": "B1"
+ },
+ {
+  "word": "less",
+  "rank": 253,
+  "band": "B1"
+ },
+ {
+  "word": "room",
+  "rank": 254,
+  "band": "B1"
+ },
+ {
+  "word": "until",
+  "rank": 255,
+  "band": "B1"
+ },
+ {
+  "word": "reason",
+  "rank": 256,
+  "band": "B1"
+ },
+ {
+  "word": "form",
+  "rank": 257,
+  "band": "B1"
+ },
+ {
+  "word": "spend",
+  "rank": 258,
+  "band": "B1"
+ },
+ {
+  "word": "head",
+  "rank": 259,
+  "band": "B1"
+ },
+ {
+  "word": "car",
+  "rank": 260,
+  "band": "B1"
+ },
+ {
+  "word": "learn",
+  "rank": 261,
+  "band": "B1"
+ },
+ {
+  "word": "level",
+  "rank": 262,
+  "band": "B1"
+ },
+ {
+  "word": "person",
+  "rank": 263,
+  "band": "B1"
+ },
+ {
+  "word": "experience",
+  "rank": 264,
+  "band": "B1"
+ },
+ {
+  "word": "once",
+  "rank": 265,
+  "band": "B1"
+ },
+ {
+  "word": "member",
+  "rank": 266,
+  "band": "B1"
+ },
+ {
+  "word": "enough",
+  "rank": 267,
+  "band": "B1"
+ },
+ {
+  "word": "bad",
+  "rank": 268,
+  "band": "B1"
+ },
+ {
+  "word": "city",
+  "rank": 269,
+  "band": "B1"
+ },
+ {
+  "word": "night",
+  "rank": 270,
+  "band": "B1"
+ },
+ {
+  "word": "able",
+  "rank": 271,
+  "band": "B1"
+ },
+ {
+  "word": "support",
+  "rank": 272,
+  "band": "B1"
+ },
+ {
+  "word": "whether",
+  "rank": 273,
+  "band": "B1"
+ },
+ {
+  "word": "line",
+  "rank": 274,
+  "band": "B1"
+ },
+ {
+  "word": "present",
+  "rank": 275,
+  "band": "B1"
+ },
+ {
+  "word": "side",
+  "rank": 276,
+  "band": "B1"
+ },
+ {
+  "word": "quite",
+  "rank": 277,
+  "band": "B1"
+ },
+ {
+  "word": "although",
+  "rank": 278,
+  "band": "B1"
+ },
+ {
+  "word": "sure",
+  "rank": 279,
+  "band": "B1"
+ },
+ {
+  "word": "term",
+  "rank": 280,
+  "band": "B1"
+ },
+ {
+  "word": "least",
+  "rank": 281,
+  "band": "B1"
+ },
+ {
+  "word": "age",
+  "rank": 282,
+  "band": "B1"
+ },
+ {
+  "word": "low",
+  "rank": 283,
+  "band": "B1"
+ },
+ {
+  "word": "speak",
+  "rank": 284,
+  "band": "B1"
+ },
+ {
+  "word": "within",
+  "rank": 285,
+  "band": "B1"
+ },
+ {
+  "word": "process",
+  "rank": 286,
+  "band": "B1"
+ },
+ {
+  "word": "public",
+  "rank": 287,
+  "band": "B1"
+ },
+ {
+  "word": "often",
+  "rank": 288,
+  "band": "B1"
+ },
+ {
+  "word": "train",
+  "rank": 289,
+  "band": "B1"
+ },
+ {
+  "word": "possible",
+  "rank": 290,
+  "band": "B1"
+ },
+ {
+  "word": "actually",
+  "rank": 291,
+  "band": "B1"
+ },
+ {
+  "word": "rather",
+  "rank": 292,
+  "band": "B1"
+ },
+ {
+  "word": "view",
+  "rank": 293,
+  "band": "B1"
+ },
+ {
+  "word": "together",
+  "rank": 294,
+  "band": "B1"
+ },
+ {
+  "word": "consider",
+  "rank": 295,
+  "band": "B1"
+ },
+ {
+  "word": "price",
+  "rank": 296,
+  "band": "B1"
+ },
+ {
+  "word": "parent",
+  "rank": 297,
+  "band": "B1"
+ },
+ {
+  "word": "hard",
+  "rank": 298,
+  "band": "B1"
+ },
+ {
+  "word": "party",
+  "rank": 299,
+  "band": "B1"
+ },
+ {
+  "word": "local",
+  "rank": 300,
+  "band": "B1"
+ },
+ {
+  "word": "control",
+  "rank": 301,
+  "band": "B1"
+ },
+ {
+  "word": "already",
+  "rank": 302,
+  "band": "B1"
+ },
+ {
+  "word": "concern",
+  "rank": 303,
+  "band": "B1"
+ },
+ {
+  "word": "product",
+  "rank": 304,
+  "band": "B1"
+ },
+ {
+  "word": "lose",
+  "rank": 305,
+  "band": "B1"
+ },
+ {
+  "word": "story",
+  "rank": 306,
+  "band": "B1"
+ },
+ {
+  "word": "almost",
+  "rank": 307,
+  "band": "B1"
+ },
+ {
+  "word": "continue",
+  "rank": 308,
+  "band": "B1"
+ },
+ {
+  "word": "stand",
+  "rank": 309,
+  "band": "B1"
+ },
+ {
+  "word": "whole",
+  "rank": 310,
+  "band": "B1"
+ },
+ {
+  "word": "yet",
+  "rank": 311,
+  "band": "B1"
+ },
+ {
+  "word": "rate",
+  "rank": 312,
+  "band": "B1"
+ },
+ {
+  "word": "care",
+  "rank": 313,
+  "band": "B1"
+ },
+ {
+  "word": "expect",
+  "rank": 314,
+  "band": "B1"
+ },
+ {
+  "word": "effect",
+  "rank": 315,
+  "band": "B1"
+ },
+ {
+  "word": "sort",
+  "rank": 316,
+  "band": "B1"
+ },
+ {
+  "word": "ever",
+  "rank": 317,
+  "band": "B1"
+ },
+ {
+  "word": "anything",
+  "rank": 318,
+  "band": "B1"
+ },
+ {
+  "word": "cause",
+  "rank": 319,
+  "band": "B1"
+ },
+ {
+  "word": "fall",
+  "rank": 320,
+  "band": "B1"
+ },
+ {
+  "word": "deal",
+  "rank": 321,
+  "band": "B1"
+ },
+ {
+  "word": "water",
+  "rank": 322,
+  "band": "B1"
+ },
+ {
+  "word": "send",
+  "rank": 323,
+  "band": "B1"
+ },
+ {
+  "word": "allow",
+  "rank": 324,
+  "band": "B1"
+ },
+ {
+  "word": "soon",
+  "rank": 325,
+  "band": "B1"
+ },
+ {
+  "word": "watch",
+  "rank": 326,
+  "band": "B1"
+ },
+ {
+  "word": "base",
+  "rank": 327,
+  "band": "B1"
+ },
+ {
+  "word": "probably",
+  "rank": 328,
+  "band": "B1"
+ },
+ {
+  "word": "suggest",
+  "rank": 329,
+  "band": "B1"
+ },
+ {
+  "word": "past",
+  "rank": 330,
+  "band": "B1"
+ },
+ {
+  "word": "power",
+  "rank": 331,
+  "band": "B1"
+ },
+ {
+  "word": "test",
+  "rank": 332,
+  "band": "B1"
+ },
+ {
+  "word": "visit",
+  "rank": 333,
+  "band": "B1"
+ },
+ {
+  "word": "center",
+  "rank": 334,
+  "band": "B1"
+ },
+ {
+  "word": "grow",
+  "rank": 335,
+  "band": "B1"
+ },
+ {
+  "word": "nothing",
+  "rank": 336,
+  "band": "B1"
+ },
+ {
+  "word": "return",
+  "rank": 337,
+  "band": "B1"
+ },
+ {
+  "word": "mother",
+  "rank": 338,
+  "band": "B1"
+ },
+ {
+  "word": "walk",
+  "rank": 339,
+  "band": "B1"
+ },
+ {
+  "word": "matter",
+  "rank": 340,
+  "band": "B1"
+ },
+ {
+  "word": "mind",
+  "rank": 341,
+  "band": "B1"
+ },
+ {
+  "word": "value",
+  "rank": 342,
+  "band": "B1"
+ },
+ {
+  "word": "office",
+  "rank": 343,
+  "band": "B1"
+ },
+ {
+  "word": "record",
+  "rank": 344,
+  "band": "B1"
+ },
+ {
+  "word": "stay",
+  "rank": 345,
+  "band": "B1"
+ },
+ {
+  "word": "force",
+  "rank": 346,
+  "band": "B1"
+ },
+ {
+  "word": "stop",
+  "rank": 347,
+  "band": "B1"
+ },
+ {
+  "word": "several",
+  "rank": 348,
+  "band": "B1"
+ },
+ {
+  "word": "light",
+  "rank": 349,
+  "band": "B1"
+ },
+ {
+  "word": "develop",
+  "rank": 350,
+  "band": "B1"
+ },
+ {
+  "word": "remember",
+  "rank": 351,
+  "band": "B1"
+ },
+ {
+  "word": "bit",
+  "rank": 352,
+  "band": "B1"
+ },
+ {
+  "word": "share",
+  "rank": 353,
+  "band": "B1"
+ },
+ {
+  "word": "real",
+  "rank": 354,
+  "band": "B1"
+ },
+ {
+  "word": "answer",
+  "rank": 355,
+  "band": "B1"
+ },
+ {
+  "word": "sit",
+  "rank": 356,
+  "band": "B1"
+ },
+ {
+  "word": "figure",
+  "rank": 357,
+  "band": "B1"
+ },
+ {
+  "word": "letter",
+  "rank": 358,
+  "band": "B1"
+ },
+ {
+  "word": "decide",
+  "rank": 359,
+  "band": "B1"
+ },
+ {
+  "word": "language",
+  "rank": 360,
+  "band": "B1"
+ },
+ {
+  "word": "subject",
+  "rank": 361,
+  "band": "B1"
+ },
+ {
+  "word": "class",
+  "rank": 362,
+  "band": "B1"
+ },
+ {
+  "word": "development",
+  "rank": 363,
+  "band": "B1"
+ },
+ {
+  "word": "town",
+  "rank": 364,
+  "band": "B1"
+ },
+ {
+  "word": "half",
+  "rank": 365,
+  "band": "B1"
+ },
+ {
+  "word": "minute",
+  "rank": 366,
+  "band": "B1"
+ },
+ {
+  "word": "food",
+  "rank": 367,
+  "band": "B1"
+ },
+ {
+  "word": "break",
+  "rank": 368,
+  "band": "B1"
+ },
+ {
+  "word": "clear",
+  "rank": 369,
+  "band": "B1"
+ },
+ {
+  "word": "future",
+  "rank": 370,
+  "band": "B1"
+ },
+ {
+  "word": "either",
+  "rank": 371,
+  "band": "B1"
+ },
+ {
+  "word": "ago",
+  "rank": 372,
+  "band": "B1"
+ },
+ {
+  "word": "per",
+  "rank": 373,
+  "band": "B1"
+ },
+ {
+  "word": "remain",
+  "rank": 374,
+  "band": "B1"
+ },
+ {
+  "word": "top",
+  "rank": 375,
+  "band": "B1"
+ },
+ {
+  "word": "among",
+  "rank": 376,
+  "band": "B1"
+ },
+ {
+  "word": "win",
+  "rank": 377,
+  "band": "B1"
+ },
+ {
+  "word": "color",
+  "rank": 378,
+  "band": "B1"
+ },
+ {
+  "word": "involve",
+  "rank": 379,
+  "band": "B1"
+ },
+ {
+  "word": "reach",
+  "rank": 380,
+  "band": "B1"
+ },
+ {
+  "word": "social",
+  "rank": 381,
+  "band": "B1"
+ },
+ {
+  "word": "period",
+  "rank": 382,
+  "band": "B1"
+ },
+ {
+  "word": "across",
+  "rank": 383,
+  "band": "B1"
+ },
+ {
+  "word": "note",
+  "rank": 384,
+  "band": "B1"
+ },
+ {
+  "word": "history",
+  "rank": 385,
+  "band": "B1"
+ },
+ {
+  "word": "create",
+  "rank": 386,
+  "band": "B1"
+ },
+ {
+  "word": "drive",
+  "rank": 387,
+  "band": "B1"
+ },
+ {
+  "word": "along",
+  "rank": 388,
+  "band": "B1"
+ },
+ {
+  "word": "type",
+  "rank": 389,
+  "band": "B1"
+ },
+ {
+  "word": "sound",
+  "rank": 390,
+  "band": "B1"
+ },
+ {
+  "word": "eye",
+  "rank": 391,
+  "band": "B1"
+ },
+ {
+  "word": "music",
+  "rank": 392,
+  "band": "B1"
+ },
+ {
+  "word": "game",
+  "rank": 393,
+  "band": "B1"
+ },
+ {
+  "word": "political",
+  "rank": 394,
+  "band": "B1"
+ },
+ {
+  "word": "free",
+  "rank": 395,
+  "band": "B1"
+ },
+ {
+  "word": "receive",
+  "rank": 396,
+  "band": "B1"
+ },
+ {
+  "word": "moment",
+  "rank": 397,
+  "band": "B1"
+ },
+ {
+  "word": "sale",
+  "rank": 398,
+  "band": "B1"
+ },
+ {
+  "word": "policy",
+  "rank": 399,
+  "band": "B1"
+ },
+ {
+  "word": "further",
+  "rank": 400,
+  "band": "B1"
+ },
+ {
+  "word": "body",
+  "rank": 401,
+  "band": "B1"
+ },
+ {
+  "word": "require",
+  "rank": 402,
+  "band": "B1"
+ },
+ {
+  "word": "wait",
+  "rank": 403,
+  "band": "B1"
+ },
+ {
+  "word": "general",
+  "rank": 404,
+  "band": "B1"
+ },
+ {
+  "word": "appear",
+  "rank": 405,
+  "band": "B1"
+ },
+ {
+  "word": "toward",
+  "rank": 406,
+  "band": "B1"
+ },
+ {
+  "word": "team",
+  "rank": 407,
+  "band": "B1"
+ },
+ {
+  "word": "easy",
+  "rank": 408,
+  "band": "B1"
+ },
+ {
+  "word": "individual",
+  "rank": 409,
+  "band": "B1"
+ },
+ {
+  "word": "full",
+  "rank": 410,
+  "band": "B1"
+ },
+ {
+  "word": "black",
+  "rank": 411,
+  "band": "B1"
+ },
+ {
+  "word": "sense",
+  "rank": 412,
+  "band": "B1"
+ },
+ {
+  "word": "perhaps",
+  "rank": 413,
+  "band": "B1"
+ },
+ {
+  "word": "add",
+  "rank": 414,
+  "band": "B1"
+ },
+ {
+  "word": "rule",
+  "rank": 415,
+  "band": "B1"
+ },
+ {
+  "word": "pass",
+  "rank": 416,
+  "band": "B1"
+ },
+ {
+  "word": "produce",
+  "rank": 417,
+  "band": "B1"
+ },
+ {
+  "word": "sell",
+  "rank": 418,
+  "band": "B1"
+ },
+ {
+  "word": "short",
+  "rank": 419,
+  "band": "B1"
+ },
+ {
+  "word": "agree",
+  "rank": 420,
+  "band": "B1"
+ },
+ {
+  "word": "law",
+  "rank": 421,
+  "band": "B1"
+ },
+ {
+  "word": "everything",
+  "rank": 422,
+  "band": "B1"
+ },
+ {
+  "word": "research",
+  "rank": 423,
+  "band": "B1"
+ },
+ {
+  "word": "cover",
+  "rank": 424,
+  "band": "B1"
+ },
+ {
+  "word": "paper",
+  "rank": 425,
+  "band": "B1"
+ },
+ {
+  "word": "position",
+  "rank": 426,
+  "band": "B1"
+ },
+ {
+  "word": "near",
+  "rank": 427,
+  "band": "B1"
+ },
+ {
+  "word": "human",
+  "rank": 428,
+  "band": "B1"
+ },
+ {
+  "word": "computer",
+  "rank": 429,
+  "band": "B1"
+ },
+ {
+  "word": "situation",
+  "rank": 430,
+  "band": "B1"
+ },
+ {
+  "word": "staff",
+  "rank": 431,
+  "band": "B1"
+ },
+ {
+  "word": "activity",
+  "rank": 432,
+  "band": "B1"
+ },
+ {
+  "word": "film",
+  "rank": 433,
+  "band": "B1"
+ },
+ {
+  "word": "morning",
+  "rank": 434,
+  "band": "B1"
+ },
+ {
+  "word": "war",
+  "rank": 435,
+  "band": "B1"
+ },
+ {
+  "word": "account",
+  "rank": 436,
+  "band": "B1"
+ },
+ {
+  "word": "shop",
+  "rank": 437,
+  "band": "B1"
+ },
+ {
+  "word": "major",
+  "rank": 438,
+  "band": "B1"
+ },
+ {
+  "word": "someone",
+  "rank": 439,
+  "band": "B1"
+ },
+ {
+  "word": "above",
+  "rank": 440,
+  "band": "B1"
+ },
+ {
+  "word": "design",
+  "rank": 441,
+  "band": "B1"
+ },
+ {
+  "word": "event",
+  "rank": 442,
+  "band": "B1"
+ },
+ {
+  "word": "special",
+  "rank": 443,
+  "band": "B1"
+ },
+ {
+  "word": "sometimes",
+  "rank": 444,
+  "band": "B1"
+ },
+ {
+  "word": "condition",
+  "rank": 445,
+  "band": "B1"
+ },
+ {
+  "word": "carry",
+  "rank": 446,
+  "band": "B1"
+ },
+ {
+  "word": "choose",
+  "rank": 447,
+  "band": "B1"
+ },
+ {
+  "word": "father",
+  "rank": 448,
+  "band": "B1"
+ },
+ {
+  "word": "decision",
+  "rank": 449,
+  "band": "B1"
+ },
+ {
+  "word": "table",
+  "rank": 450,
+  "band": "B1"
+ },
+ {
+  "word": "certain",
+  "rank": 451,
+  "band": "B1"
+ },
+ {
+  "word": "forward",
+  "rank": 452,
+  "band": "B1"
+ },
+ {
+  "word": "main",
+  "rank": 453,
+  "band": "B1"
+ },
+ {
+  "word": "die",
+  "rank": 454,
+  "band": "B1"
+ },
+ {
+  "word": "bear",
+  "rank": 455,
+  "band": "B1"
+ },
+ {
+  "word": "cut",
+  "rank": 456,
+  "band": "B1"
+ },
+ {
+  "word": "describe",
+  "rank": 457,
+  "band": "B1"
+ },
+ {
+  "word": "himself",
+  "rank": 458,
+  "band": "B1"
+ },
+ {
+  "word": "available",
+  "rank": 459,
+  "band": "B1"
+ },
+ {
+  "word": "especially",
+  "rank": 460,
+  "band": "B1"
+ },
+ {
+  "word": "strong",
+  "rank": 461,
+  "band": "B1"
+ },
+ {
+  "word": "rise",
+  "rank": 462,
+  "band": "B1"
+ },
+ {
+  "word": "girl",
+  "rank": 463,
+  "band": "B1"
+ },
+ {
+  "word": "maybe",
+  "rank": 464,
+  "band": "B1"
+ },
+ {
+  "word": "community",
+  "rank": 465,
+  "band": "B1"
+ },
+ {
+  "word": "else",
+  "rank": 466,
+  "band": "B1"
+ },
+ {
+  "word": "particular",
+  "rank": 467,
+  "band": "B1"
+ },
+ {
+  "word": "role",
+  "rank": 468,
+  "band": "B1"
+ },
+ {
+  "word": "join",
+  "rank": 469,
+  "band": "B1"
+ },
+ {
+  "word": "difficult",
+  "rank": 470,
+  "band": "B1"
+ },
+ {
+  "word": "please",
+  "rank": 471,
+  "band": "B1"
+ },
+ {
+  "word": "detail",
+  "rank": 472,
+  "band": "B1"
+ },
+ {
+  "word": "difference",
+  "rank": 473,
+  "band": "B1"
+ },
+ {
+  "word": "action",
+  "rank": 474,
+  "band": "B1"
+ },
+ {
+  "word": "health",
+  "rank": 475,
+  "band": "B1"
+ },
+ {
+  "word": "eat",
+  "rank": 476,
+  "band": "B1"
+ },
+ {
+  "word": "step",
+  "rank": 477,
+  "band": "B1"
+ },
+ {
+  "word": "TRUE",
+  "rank": 478,
+  "band": "B1"
+ },
+ {
+  "word": "phone",
+  "rank": 479,
+  "band": "B1"
+ },
+ {
+  "word": "themselves",
+  "rank": 480,
+  "band": "B1"
+ },
+ {
+  "word": "draw",
+  "rank": 481,
+  "band": "B1"
+ },
+ {
+  "word": "white",
+  "rank": 482,
+  "band": "B1"
+ },
+ {
+  "word": "date",
+  "rank": 483,
+  "band": "B1"
+ },
+ {
+  "word": "practice",
+  "rank": 484,
+  "band": "B1"
+ },
+ {
+  "word": "model",
+  "rank": 485,
+  "band": "B1"
+ },
+ {
+  "word": "raise",
+  "rank": 486,
+  "band": "B1"
+ },
+ {
+  "word": "customer",
+  "rank": 487,
+  "band": "B1"
+ },
+ {
+  "word": "front",
+  "rank": 488,
+  "band": "B1"
+ },
+ {
+  "word": "explain",
+  "rank": 489,
+  "band": "B1"
+ },
+ {
+  "word": "door",
+  "rank": 490,
+  "band": "B1"
+ },
+ {
+  "word": "outside",
+  "rank": 491,
+  "band": "B1"
+ },
+ {
+  "word": "behind",
+  "rank": 492,
+  "band": "B1"
+ },
+ {
+  "word": "economic",
+  "rank": 493,
+  "band": "B1"
+ },
+ {
+  "word": "site",
+  "rank": 494,
+  "band": "B1"
+ },
+ {
+  "word": "approach",
+  "rank": 495,
+  "band": "B1"
+ },
+ {
+  "word": "teacher",
+  "rank": 496,
+  "band": "B1"
+ },
+ {
+  "word": "land",
+  "rank": 497,
+  "band": "B1"
+ },
+ {
+  "word": "charge",
+  "rank": 498,
+  "band": "B1"
+ },
+ {
+  "word": "finally",
+  "rank": 499,
+  "band": "B1"
+ },
+ {
+  "word": "sign",
+  "rank": 500,
+  "band": "B1"
+ },
+ {
+  "word": "claim",
+  "rank": 501,
+  "band": "B1"
+ },
+ {
+  "word": "relationship",
+  "rank": 502,
+  "band": "B1"
+ },
+ {
+  "word": "travel",
+  "rank": 503,
+  "band": "B1"
+ },
+ {
+  "word": "enjoy",
+  "rank": 504,
+  "band": "B1"
+ },
+ {
+  "word": "death",
+  "rank": 505,
+  "band": "B1"
+ },
+ {
+  "word": "nice",
+  "rank": 506,
+  "band": "B1"
+ },
+ {
+  "word": "amount",
+  "rank": 507,
+  "band": "B1"
+ },
+ {
+  "word": "improve",
+  "rank": 508,
+  "band": "B1"
+ },
+ {
+  "word": "picture",
+  "rank": 509,
+  "band": "B1"
+ },
+ {
+  "word": "boy",
+  "rank": 510,
+  "band": "B1"
+ },
+ {
+  "word": "regard",
+  "rank": 511,
+  "band": "B1"
+ },
+ {
+  "word": "organization",
+  "rank": 512,
+  "band": "B1"
+ },
+ {
+  "word": "happy",
+  "rank": 513,
+  "band": "B1"
+ },
+ {
+  "word": "couple",
+  "rank": 514,
+  "band": "B1"
+ },
+ {
+  "word": "act",
+  "rank": 515,
+  "band": "B1"
+ },
+ {
+  "word": "range",
+  "rank": 516,
+  "band": "B1"
+ },
+ {
+  "word": "quality",
+  "rank": 517,
+  "band": "B1"
+ },
+ {
+  "word": "project",
+  "rank": 518,
+  "band": "B1"
+ },
+ {
+  "word": "round",
+  "rank": 519,
+  "band": "B1"
+ },
+ {
+  "word": "opportunity",
+  "rank": 520,
+  "band": "B1"
+ },
+ {
+  "word": "road",
+  "rank": 521,
+  "band": "B1"
+ },
+ {
+  "word": "accord",
+  "rank": 522,
+  "band": "B1"
+ },
+ {
+  "word": "list",
+  "rank": 523,
+  "band": "B1"
+ },
+ {
+  "word": "wish",
+  "rank": 524,
+  "band": "B1"
+ },
+ {
+  "word": "therefore",
+  "rank": 525,
+  "band": "B1"
+ },
+ {
+  "word": "wear",
+  "rank": 526,
+  "band": "B1"
+ },
+ {
+  "word": "fund",
+  "rank": 527,
+  "band": "B1"
+ },
+ {
+  "word": "rest",
+  "rank": 528,
+  "band": "B1"
+ },
+ {
+  "word": "kid",
+  "rank": 529,
+  "band": "B1"
+ },
+ {
+  "word": "industry",
+  "rank": 530,
+  "band": "B1"
+ },
+ {
+  "word": "education",
+  "rank": 531,
+  "band": "B1"
+ },
+ {
+  "word": "measure",
+  "rank": 532,
+  "band": "B1"
+ },
+ {
+  "word": "kill",
+  "rank": 533,
+  "band": "B1"
+ },
+ {
+  "word": "serve",
+  "rank": 534,
+  "band": "B1"
+ },
+ {
+  "word": "likely",
+  "rank": 535,
+  "band": "B1"
+ },
+ {
+  "word": "certainly",
+  "rank": 536,
+  "band": "B1"
+ },
+ {
+  "word": "national",
+  "rank": 537,
+  "band": "B1"
+ },
+ {
+  "word": "itself",
+  "rank": 538,
+  "band": "B1"
+ },
+ {
+  "word": "teach",
+  "rank": 539,
+  "band": "B1"
+ },
+ {
+  "word": "field",
+  "rank": 540,
+  "band": "B1"
+ },
+ {
+  "word": "security",
+  "rank": 541,
+  "band": "B1"
+ },
+ {
+  "word": "air",
+  "rank": 542,
+  "band": "B1"
+ },
+ {
+  "word": "benefit",
+  "rank": 543,
+  "band": "B1"
+ },
+ {
+  "word": "trade",
+  "rank": 544,
+  "band": "B1"
+ },
+ {
+  "word": "risk",
+  "rank": 545,
+  "band": "B1"
+ },
+ {
+  "word": "news",
+  "rank": 546,
+  "band": "B1"
+ },
+ {
+  "word": "standard",
+  "rank": 547,
+  "band": "B1"
+ },
+ {
+  "word": "vote",
+  "rank": 548,
+  "band": "B1"
+ },
+ {
+  "word": "percent",
+  "rank": 549,
+  "band": "B1"
+ },
+ {
+  "word": "focus",
+  "rank": 550,
+  "band": "B1"
+ },
+ {
+  "word": "stage",
+  "rank": 551,
+  "band": "B1"
+ },
+ {
+  "word": "space",
+  "rank": 552,
+  "band": "B1"
+ },
+ {
+  "word": "instead",
+  "rank": 553,
+  "band": "B1"
+ },
+ {
+  "word": "realize",
+  "rank": 554,
+  "band": "B1"
+ },
+ {
+  "word": "usually",
+  "rank": 555,
+  "band": "B1"
+ },
+ {
+  "word": "data",
+  "rank": 556,
+  "band": "B1"
+ },
+ {
+  "word": "single",
+  "rank": 557,
+  "band": "B1"
+ },
+ {
+  "word": "address",
+  "rank": 558,
+  "band": "B1"
+ },
+ {
+  "word": "performance",
+  "rank": 559,
+  "band": "B1"
+ },
+ {
+  "word": "chance",
+  "rank": 560,
+  "band": "B1"
+ },
+ {
+  "word": "accept",
+  "rank": 561,
+  "band": "B1"
+ },
+ {
+  "word": "society",
+  "rank": 562,
+  "band": "B1"
+ },
+ {
+  "word": "technology",
+  "rank": 563,
+  "band": "B1"
+ },
+ {
+  "word": "mention",
+  "rank": 564,
+  "band": "B1"
+ },
+ {
+  "word": "choice",
+  "rank": 565,
+  "band": "B1"
+ },
+ {
+  "word": "save",
+  "rank": 566,
+  "band": "B1"
+ },
+ {
+  "word": "common",
+  "rank": 567,
+  "band": "B1"
+ },
+ {
+  "word": "culture",
+  "rank": 568,
+  "band": "B1"
+ },
+ {
+  "word": "total",
+  "rank": 569,
+  "band": "B1"
+ },
+ {
+  "word": "demand",
+  "rank": 570,
+  "band": "B1"
+ },
+ {
+  "word": "material",
+  "rank": 571,
+  "band": "B1"
+ },
+ {
+  "word": "limit",
+  "rank": 572,
+  "band": "B1"
+ },
+ {
+  "word": "listen",
+  "rank": 573,
+  "band": "B1"
+ },
+ {
+  "word": "due",
+  "rank": 574,
+  "band": "B1"
+ },
+ {
+  "word": "wrong",
+  "rank": 575,
+  "band": "B1"
+ },
+ {
+  "word": "foot",
+  "rank": 576,
+  "band": "B1"
+ },
+ {
+  "word": "effort",
+  "rank": 577,
+  "band": "B1"
+ },
+ {
+  "word": "attention",
+  "rank": 578,
+  "band": "B1"
+ },
+ {
+  "word": "upon",
+  "rank": 579,
+  "band": "B1"
+ },
+ {
+  "word": "check",
+  "rank": 580,
+  "band": "B1"
+ },
+ {
+  "word": "complete",
+  "rank": 581,
+  "band": "B1"
+ },
+ {
+  "word": "lie",
+  "rank": 582,
+  "band": "B1"
+ },
+ {
+  "word": "pick",
+  "rank": 583,
+  "band": "B1"
+ },
+ {
+  "word": "reduce",
+  "rank": 584,
+  "band": "B1"
+ },
+ {
+  "word": "personal",
+  "rank": 585,
+  "band": "B1"
+ },
+ {
+  "word": "ground",
+  "rank": 586,
+  "band": "B1"
+ },
+ {
+  "word": "animal",
+  "rank": 587,
+  "band": "B1"
+ },
+ {
+  "word": "arrive",
+  "rank": 588,
+  "band": "B1"
+ },
+ {
+  "word": "patient",
+  "rank": 589,
+  "band": "B1"
+ },
+ {
+  "word": "current",
+  "rank": 590,
+  "band": "B1"
+ },
+ {
+  "word": "century",
+  "rank": 591,
+  "band": "B1"
+ },
+ {
+  "word": "evidence",
+  "rank": 592,
+  "band": "B1"
+ },
+ {
+  "word": "exist",
+  "rank": 593,
+  "band": "B1"
+ },
+ {
+  "word": "similar",
+  "rank": 594,
+  "band": "B1"
+ },
+ {
+  "word": "fight",
+  "rank": 595,
+  "band": "B1"
+ },
+ {
+  "word": "leader",
+  "rank": 596,
+  "band": "B1"
+ },
+ {
+  "word": "fine",
+  "rank": 597,
+  "band": "B1"
+ },
+ {
+  "word": "street",
+  "rank": 598,
+  "band": "B1"
+ },
+ {
+  "word": "former",
+  "rank": 599,
+  "band": "B1"
+ },
+ {
+  "word": "contact",
+  "rank": 600,
+  "band": "B1"
+ },
+ {
+  "word": "particularly",
+  "rank": 601,
+  "band": "B1"
+ },
+ {
+  "word": "wife",
+  "rank": 602,
+  "band": "B1"
+ },
+ {
+  "word": "sport",
+  "rank": 603,
+  "band": "B1"
+ },
+ {
+  "word": "prepare",
+  "rank": 604,
+  "band": "B1"
+ },
+ {
+  "word": "discuss",
+  "rank": 605,
+  "band": "B1"
+ },
+ {
+  "word": "response",
+  "rank": 606,
+  "band": "B1"
+ },
+ {
+  "word": "voice",
+  "rank": 607,
+  "band": "B1"
+ },
+ {
+  "word": "piece",
+  "rank": 608,
+  "band": "B1"
+ },
+ {
+  "word": "finish",
+  "rank": 609,
+  "band": "B1"
+ },
+ {
+  "word": "suppose",
+  "rank": 610,
+  "band": "B1"
+ },
+ {
+  "word": "apply",
+  "rank": 611,
+  "band": "B1"
+ },
+ {
+  "word": "president",
+  "rank": 612,
+  "band": "B1"
+ },
+ {
+  "word": "fire",
+  "rank": 613,
+  "band": "B1"
+ },
+ {
+  "word": "compare",
+  "rank": 614,
+  "band": "B1"
+ },
+ {
+  "word": "court",
+  "rank": 615,
+  "band": "B1"
+ },
+ {
+  "word": "police",
+  "rank": 616,
+  "band": "B1"
+ },
+ {
+  "word": "store",
+  "rank": 617,
+  "band": "B1"
+ },
+ {
+  "word": "poor",
+  "rank": 618,
+  "band": "B1"
+ },
+ {
+  "word": "knowledge",
+  "rank": 619,
+  "band": "B1"
+ },
+ {
+  "word": "laugh",
+  "rank": 620,
+  "band": "B1"
+ },
+ {
+  "word": "arm",
+  "rank": 621,
+  "band": "B1"
+ },
+ {
+  "word": "heart",
+  "rank": 622,
+  "band": "B1"
+ },
+ {
+  "word": "source",
+  "rank": 623,
+  "band": "B1"
+ },
+ {
+  "word": "employee",
+  "rank": 624,
+  "band": "B1"
+ },
+ {
+  "word": "manage",
+  "rank": 625,
+  "band": "B1"
+ },
+ {
+  "word": "simply",
+  "rank": 626,
+  "band": "B1"
+ },
+ {
+  "word": "bank",
+  "rank": 627,
+  "band": "B1"
+ },
+ {
+  "word": "firm",
+  "rank": 628,
+  "band": "B1"
+ },
+ {
+  "word": "cell",
+  "rank": 629,
+  "band": "B1"
+ },
+ {
+  "word": "article",
+  "rank": 630,
+  "band": "B1"
+ },
+ {
+  "word": "fast",
+  "rank": 631,
+  "band": "B1"
+ },
+ {
+  "word": "attack",
+  "rank": 632,
+  "band": "B1"
+ },
+ {
+  "word": "foreign",
+  "rank": 633,
+  "band": "B1"
+ },
+ {
+  "word": "surprise",
+  "rank": 634,
+  "band": "B1"
+ },
+ {
+  "word": "feature",
+  "rank": 635,
+  "band": "B1"
+ },
+ {
+  "word": "factor",
+  "rank": 636,
+  "band": "B1"
+ },
+ {
+  "word": "pretty",
+  "rank": 637,
+  "band": "B1"
+ },
+ {
+  "word": "recently",
+  "rank": 638,
+  "band": "B1"
+ },
+ {
+  "word": "affect",
+  "rank": 639,
+  "band": "B1"
+ },
+ {
+  "word": "drop",
+  "rank": 640,
+  "band": "B1"
+ },
+ {
+  "word": "recent",
+  "rank": 641,
+  "band": "B1"
+ },
+ {
+  "word": "relate",
+  "rank": 642,
+  "band": "B1"
+ },
+ {
+  "word": "official",
+  "rank": 643,
+  "band": "B1"
+ },
+ {
+  "word": "financial",
+  "rank": 644,
+  "band": "B1"
+ },
+ {
+  "word": "miss",
+  "rank": 645,
+  "band": "B1"
+ },
+ {
+  "word": "art",
+  "rank": 646,
+  "band": "B1"
+ },
+ {
+  "word": "campaign",
+  "rank": 647,
+  "band": "B1"
+ },
+ {
+  "word": "private",
+  "rank": 648,
+  "band": "B1"
+ },
+ {
+  "word": "pause",
+  "rank": 649,
+  "band": "B1"
+ },
+ {
+  "word": "everyone",
+  "rank": 650,
+  "band": "B1"
+ },
+ {
+  "word": "forget",
+  "rank": 651,
+  "band": "B1"
+ },
+ {
+  "word": "page",
+  "rank": 652,
+  "band": "B1"
+ },
+ {
+  "word": "worry",
+  "rank": 653,
+  "band": "B1"
+ },
+ {
+  "word": "summer",
+  "rank": 654,
+  "band": "B1"
+ },
+ {
+  "word": "drink",
+  "rank": 655,
+  "band": "B1"
+ },
+ {
+  "word": "opinion",
+  "rank": 656,
+  "band": "B1"
+ },
+ {
+  "word": "park",
+  "rank": 657,
+  "band": "B1"
+ },
+ {
+  "word": "represent",
+  "rank": 658,
+  "band": "B1"
+ },
+ {
+  "word": "key",
+  "rank": 659,
+  "band": "B1"
+ },
+ {
+  "word": "inside",
+  "rank": 660,
+  "band": "B1"
+ },
+ {
+  "word": "manager",
+  "rank": 661,
+  "band": "B1"
+ },
+ {
+  "word": "international",
+  "rank": 662,
+  "band": "B1"
+ },
+ {
+  "word": "contain",
+  "rank": 663,
+  "band": "B1"
+ },
+ {
+  "word": "notice",
+  "rank": 664,
+  "band": "B1"
+ },
+ {
+  "word": "wonder",
+  "rank": 665,
+  "band": "B1"
+ },
+ {
+  "word": "nature",
+  "rank": 666,
+  "band": "B1"
+ },
+ {
+  "word": "structure",
+  "rank": 667,
+  "band": "B1"
+ },
+ {
+  "word": "section",
+  "rank": 668,
+  "band": "B1"
+ },
+ {
+  "word": "myself",
+  "rank": 669,
+  "band": "B1"
+ },
+ {
+  "word": "exactly",
+  "rank": 670,
+  "band": "B1"
+ },
+ {
+  "word": "plant",
+  "rank": 671,
+  "band": "B1"
+ },
+ {
+  "word": "paint",
+  "rank": 672,
+  "band": "B1"
+ },
+ {
+  "word": "worker",
+  "rank": 673,
+  "band": "B1"
+ },
+ {
+  "word": "press",
+  "rank": 674,
+  "band": "B1"
+ },
+ {
+  "word": "whatever",
+  "rank": 675,
+  "band": "B1"
+ },
+ {
+  "word": "necessary",
+  "rank": 676,
+  "band": "B1"
+ },
+ {
+  "word": "region",
+  "rank": 677,
+  "band": "B1"
+ },
+ {
+  "word": "growth",
+  "rank": 678,
+  "band": "B1"
+ },
+ {
+  "word": "evening",
+  "rank": 679,
+  "band": "B1"
+ },
+ {
+  "word": "influence",
+  "rank": 680,
+  "band": "B1"
+ },
+ {
+  "word": "respect",
+  "rank": 681,
+  "band": "B1"
+ },
+ {
+  "word": "various",
+  "rank": 682,
+  "band": "B1"
+ },
+ {
+  "word": "catch",
+  "rank": 683,
+  "band": "B1"
+ },
+ {
+  "word": "thus",
+  "rank": 684,
+  "band": "B1"
+ },
+ {
+  "word": "skill",
+  "rank": 685,
+  "band": "B1"
+ },
+ {
+  "word": "attempt",
+  "rank": 686,
+  "band": "B1"
+ },
+ {
+  "word": "son",
+  "rank": 687,
+  "band": "B1"
+ },
+ {
+  "word": "simple",
+  "rank": 688,
+  "band": "B1"
+ },
+ {
+  "word": "medium",
+  "rank": 689,
+  "band": "B1"
+ },
+ {
+  "word": "average",
+  "rank": 690,
+  "band": "B1"
+ },
+ {
+  "word": "stock",
+  "rank": 691,
+  "band": "B1"
+ },
+ {
+  "word": "management",
+  "rank": 692,
+  "band": "B1"
+ },
+ {
+  "word": "character",
+  "rank": 693,
+  "band": "B1"
+ },
+ {
+  "word": "bed",
+  "rank": 694,
+  "band": "B1"
+ },
+ {
+  "word": "hit",
+  "rank": 695,
+  "band": "B1"
+ },
+ {
+  "word": "establish",
+  "rank": 696,
+  "band": "B1"
+ },
+ {
+  "word": "indeed",
+  "rank": 697,
+  "band": "B1"
+ },
+ {
+  "word": "final",
+  "rank": 698,
+  "band": "B1"
+ },
+ {
+  "word": "economy",
+  "rank": 699,
+  "band": "B1"
+ },
+ {
+  "word": "fit",
+  "rank": 700,
+  "band": "B1"
+ },
+ {
+  "word": "guy",
+  "rank": 701,
+  "band": "B1"
+ },
+ {
+  "word": "function",
+  "rank": 702,
+  "band": "B1"
+ },
+ {
+  "word": "yesterday",
+  "rank": 703,
+  "band": "B1"
+ },
+ {
+  "word": "image",
+  "rank": 704,
+  "band": "B1"
+ },
+ {
+  "word": "size",
+  "rank": 705,
+  "band": "B1"
+ },
+ {
+  "word": "behavior",
+  "rank": 706,
+  "band": "B1"
+ },
+ {
+  "word": "addition",
+  "rank": 707,
+  "band": "B1"
+ },
+ {
+  "word": "determine",
+  "rank": 708,
+  "band": "B1"
+ },
+ {
+  "word": "station",
+  "rank": 709,
+  "band": "B1"
+ },
+ {
+  "word": "population",
+  "rank": 710,
+  "band": "B1"
+ },
+ {
+  "word": "fail",
+  "rank": 711,
+  "band": "B1"
+ },
+ {
+  "word": "environment",
+  "rank": 712,
+  "band": "B1"
+ },
+ {
+  "word": "production",
+  "rank": 713,
+  "band": "B1"
+ },
+ {
+  "word": "contract",
+  "rank": 714,
+  "band": "B1"
+ },
+ {
+  "word": "player",
+  "rank": 715,
+  "band": "B1"
+ },
+ {
+  "word": "comment",
+  "rank": 716,
+  "band": "B1"
+ },
+ {
+  "word": "enter",
+  "rank": 717,
+  "band": "B1"
+ },
+ {
+  "word": "occur",
+  "rank": 718,
+  "band": "B1"
+ },
+ {
+  "word": "alone",
+  "rank": 719,
+  "band": "B1"
+ },
+ {
+  "word": "significant",
+  "rank": 720,
+  "band": "B1"
+ },
+ {
+  "word": "drug",
+  "rank": 721,
+  "band": "B1"
+ },
+ {
+  "word": "wall",
+  "rank": 722,
+  "band": "B1"
+ },
+ {
+  "word": "series",
+  "rank": 723,
+  "band": "B1"
+ },
+ {
+  "word": "direct",
+  "rank": 724,
+  "band": "B1"
+ },
+ {
+  "word": "success",
+  "rank": 725,
+  "band": "B1"
+ },
+ {
+  "word": "tomorrow",
+  "rank": 726,
+  "band": "B1"
+ },
+ {
+  "word": "director",
+  "rank": 727,
+  "band": "B1"
+ },
+ {
+  "word": "clearly",
+  "rank": 728,
+  "band": "B1"
+ },
+ {
+  "word": "lack",
+  "rank": 729,
+  "band": "B1"
+ },
+ {
+  "word": "review",
+  "rank": 730,
+  "band": "B1"
+ },
+ {
+  "word": "depend",
+  "rank": 731,
+  "band": "B1"
+ },
+ {
+  "word": "race",
+  "rank": 732,
+  "band": "B1"
+ },
+ {
+  "word": "recognize",
+  "rank": 733,
+  "band": "B1"
+ },
+ {
+  "word": "window",
+  "rank": 734,
+  "band": "B1"
+ },
+ {
+  "word": "purpose",
+  "rank": 735,
+  "band": "B1"
+ },
+ {
+  "word": "department",
+  "rank": 736,
+  "band": "B1"
+ },
+ {
+  "word": "gain",
+  "rank": 737,
+  "band": "B1"
+ },
+ {
+  "word": "tree",
+  "rank": 738,
+  "band": "B1"
+ },
+ {
+  "word": "college",
+  "rank": 739,
+  "band": "B1"
+ },
+ {
+  "word": "argue",
+  "rank": 740,
+  "band": "B1"
+ },
+ {
+  "word": "board",
+  "rank": 741,
+  "band": "B1"
+ },
+ {
+  "word": "holiday",
+  "rank": 742,
+  "band": "B1"
+ },
+ {
+  "word": "mark",
+  "rank": 743,
+  "band": "B1"
+ },
+ {
+  "word": "church",
+  "rank": 744,
+  "band": "B1"
+ },
+ {
+  "word": "machine",
+  "rank": 745,
+  "band": "B1"
+ },
+ {
+  "word": "achieve",
+  "rank": 746,
+  "band": "B1"
+ },
+ {
+  "word": "item",
+  "rank": 747,
+  "band": "B1"
+ },
+ {
+  "word": "prove",
+  "rank": 748,
+  "band": "B1"
+ },
+ {
+  "word": "cent",
+  "rank": 749,
+  "band": "B1"
+ },
+ {
+  "word": "season",
+  "rank": 750,
+  "band": "B1"
+ },
+ {
+  "word": "floor",
+  "rank": 751,
+  "band": "B1"
+ },
+ {
+  "word": "stuff",
+  "rank": 752,
+  "band": "B1"
+ },
+ {
+  "word": "wide",
+  "rank": 753,
+  "band": "B1"
+ },
+ {
+  "word": "anyone",
+  "rank": 754,
+  "band": "B1"
+ },
+ {
+  "word": "method",
+  "rank": 755,
+  "band": "B1"
+ },
+ {
+  "word": "analysis",
+  "rank": 756,
+  "band": "B1"
+ },
+ {
+  "word": "election",
+  "rank": 757,
+  "band": "B1"
+ },
+ {
+  "word": "military",
+  "rank": 758,
+  "band": "B1"
+ },
+ {
+  "word": "hotel",
+  "rank": 759,
+  "band": "B1"
+ },
+ {
+  "word": "club",
+  "rank": 760,
+  "band": "B1"
+ },
+ {
+  "word": "below",
+  "rank": 761,
+  "band": "B1"
+ },
+ {
+  "word": "movie",
+  "rank": 762,
+  "band": "B1"
+ },
+ {
+  "word": "doctor",
+  "rank": 763,
+  "band": "B1"
+ },
+ {
+  "word": "discussion",
+  "rank": 764,
+  "band": "B1"
+ },
+ {
+  "word": "sorry",
+  "rank": 765,
+  "band": "B1"
+ },
+ {
+  "word": "challenge",
+  "rank": 766,
+  "band": "B1"
+ },
+ {
+  "word": "nation",
+  "rank": 767,
+  "band": "B1"
+ },
+ {
+  "word": "nearly",
+  "rank": 768,
+  "band": "B1"
+ },
+ {
+  "word": "statement",
+  "rank": 769,
+  "band": "B1"
+ },
+ {
+  "word": "link",
+  "rank": 770,
+  "band": "B1"
+ },
+ {
+  "word": "despite",
+  "rank": 771,
+  "band": "B1"
+ },
+ {
+  "word": "introduce",
+  "rank": 772,
+  "band": "B1"
+ },
+ {
+  "word": "advantage",
+  "rank": 773,
+  "band": "B1"
+ },
+ {
+  "word": "ready",
+  "rank": 774,
+  "band": "B1"
+ },
+ {
+  "word": "marry",
+  "rank": 775,
+  "band": "B1"
+ },
+ {
+  "word": "strike",
+  "rank": 776,
+  "band": "B1"
+ },
+ {
+  "word": "mile",
+  "rank": 777,
+  "band": "B1"
+ },
+ {
+  "word": "seek",
+  "rank": 778,
+  "band": "B1"
+ },
+ {
+  "word": "ability",
+  "rank": 779,
+  "band": "B1"
+ },
+ {
+  "word": "unit",
+  "rank": 780,
+  "band": "B1"
+ },
+ {
+  "word": "card",
+  "rank": 781,
+  "band": "B1"
+ },
+ {
+  "word": "hospital",
+  "rank": 782,
+  "band": "B1"
+ },
+ {
+  "word": "quickly",
+  "rank": 783,
+  "band": "B1"
+ },
+ {
+  "word": "interview",
+  "rank": 784,
+  "band": "B1"
+ },
+ {
+  "word": "agreement",
+  "rank": 785,
+  "band": "B1"
+ },
+ {
+  "word": "release",
+  "rank": 786,
+  "band": "B1"
+ },
+ {
+  "word": "tax",
+  "rank": 787,
+  "band": "B1"
+ },
+ {
+  "word": "solution",
+  "rank": 788,
+  "band": "B1"
+ },
+ {
+  "word": "capital",
+  "rank": 789,
+  "band": "B1"
+ },
+ {
+  "word": "popular",
+  "rank": 790,
+  "band": "B1"
+ },
+ {
+  "word": "specific",
+  "rank": 791,
+  "band": "B1"
+ },
+ {
+  "word": "beautiful",
+  "rank": 792,
+  "band": "B1"
+ },
+ {
+  "word": "fear",
+  "rank": 793,
+  "band": "B1"
+ },
+ {
+  "word": "aim",
+  "rank": 794,
+  "band": "B1"
+ },
+ {
+  "word": "television",
+  "rank": 795,
+  "band": "B1"
+ },
+ {
+  "word": "serious",
+  "rank": 796,
+  "band": "B1"
+ },
+ {
+  "word": "target",
+  "rank": 797,
+  "band": "B1"
+ },
+ {
+  "word": "degree",
+  "rank": 798,
+  "band": "B1"
+ },
+ {
+  "word": "pull",
+  "rank": 799,
+  "band": "B1"
+ },
+ {
+  "word": "red",
+  "rank": 800,
+  "band": "B1"
+ },
+ {
+  "word": "husband",
+  "rank": 801,
+  "band": "B1"
+ },
+ {
+  "word": "access",
+  "rank": 802,
+  "band": "B1"
+ },
+ {
+  "word": "movement",
+  "rank": 803,
+  "band": "B1"
+ },
+ {
+  "word": "treat",
+  "rank": 804,
+  "band": "B1"
+ },
+ {
+  "word": "identify",
+  "rank": 805,
+  "band": "B1"
+ },
+ {
+  "word": "loss",
+  "rank": 806,
+  "band": "B1"
+ },
+ {
+  "word": "shall",
+  "rank": 807,
+  "band": "B1"
+ },
+ {
+  "word": "modern",
+  "rank": 808,
+  "band": "B1"
+ },
+ {
+  "word": "pressure",
+  "rank": 809,
+  "band": "B1"
+ },
+ {
+  "word": "bus",
+  "rank": 810,
+  "band": "B1"
+ },
+ {
+  "word": "treatment",
+  "rank": 811,
+  "band": "B1"
+ },
+ {
+  "word": "conference",
+  "rank": 812,
+  "band": "B1"
+ },
+ {
+  "word": "yourself",
+  "rank": 813,
+  "band": "B1"
+ },
+ {
+  "word": "supply",
+  "rank": 814,
+  "band": "B1"
+ },
+ {
+  "word": "village",
+  "rank": 815,
+  "band": "B1"
+ },
+ {
+  "word": "worth",
+  "rank": 816,
+  "band": "B1"
+ },
+ {
+  "word": "natural",
+  "rank": 817,
+  "band": "B1"
+ },
+ {
+  "word": "express",
+  "rank": 818,
+  "band": "B1"
+ },
+ {
+  "word": "indicate",
+  "rank": 819,
+  "band": "B1"
+ },
+ {
+  "word": "attend",
+  "rank": 820,
+  "band": "B1"
+ },
+ {
+  "word": "brother",
+  "rank": 821,
+  "band": "B1"
+ },
+ {
+  "word": "investment",
+  "rank": 822,
+  "band": "B1"
+ },
+ {
+  "word": "score",
+  "rank": 823,
+  "band": "B1"
+ },
+ {
+  "word": "organize",
+  "rank": 824,
+  "band": "B1"
+ },
+ {
+  "word": "trip",
+  "rank": 825,
+  "band": "B1"
+ },
+ {
+  "word": "beyond",
+  "rank": 826,
+  "band": "B1"
+ },
+ {
+  "word": "sleep",
+  "rank": 827,
+  "band": "B1"
+ },
+ {
+  "word": "fish",
+  "rank": 828,
+  "band": "B1"
+ },
+ {
+  "word": "promise",
+  "rank": 829,
+  "band": "B1"
+ },
+ {
+  "word": "potential",
+  "rank": 830,
+  "band": "B1"
+ },
+ {
+  "word": "energy",
+  "rank": 831,
+  "band": "B1"
+ },
+ {
+  "word": "trouble",
+  "rank": 832,
+  "band": "B1"
+ },
+ {
+  "word": "relation",
+  "rank": 833,
+  "band": "B1"
+ },
+ {
+  "word": "touch",
+  "rank": 834,
+  "band": "B1"
+ },
+ {
+  "word": "file",
+  "rank": 835,
+  "band": "B1"
+ },
+ {
+  "word": "middle",
+  "rank": 836,
+  "band": "B1"
+ },
+ {
+  "word": "bar",
+  "rank": 837,
+  "band": "B1"
+ },
+ {
+  "word": "suffer",
+  "rank": 838,
+  "band": "B1"
+ },
+ {
+  "word": "strategy",
+  "rank": 839,
+  "band": "B1"
+ },
+ {
+  "word": "deep",
+  "rank": 840,
+  "band": "B1"
+ },
+ {
+  "word": "except",
+  "rank": 841,
+  "band": "B1"
+ },
+ {
+  "word": "clean",
+  "rank": 842,
+  "band": "B1"
+ },
+ {
+  "word": "tend",
+  "rank": 843,
+  "band": "B1"
+ },
+ {
+  "word": "advance",
+  "rank": 844,
+  "band": "B1"
+ },
+ {
+  "word": "fill",
+  "rank": 845,
+  "band": "B1"
+ },
+ {
+  "word": "star",
+  "rank": 846,
+  "band": "B1"
+ },
+ {
+  "word": "network",
+  "rank": 847,
+  "band": "B1"
+ },
+ {
+  "word": "generally",
+  "rank": 848,
+  "band": "B1"
+ },
+ {
+  "word": "operation",
+  "rank": 849,
+  "band": "B1"
+ },
+ {
+  "word": "match",
+  "rank": 850,
+  "band": "B1"
+ },
+ {
+  "word": "avoid",
+  "rank": 851,
+  "band": "B1"
+ },
+ {
+  "word": "seat",
+  "rank": 852,
+  "band": "B1"
+ },
+ {
+  "word": "throw",
+  "rank": 853,
+  "band": "B1"
+ },
+ {
+  "word": "task",
+  "rank": 854,
+  "band": "B1"
+ },
+ {
+  "word": "normal",
+  "rank": 855,
+  "band": "B1"
+ },
+ {
+  "word": "goal",
+  "rank": 856,
+  "band": "B1"
+ },
+ {
+  "word": "associate",
+  "rank": 857,
+  "band": "B1"
+ },
+ {
+  "word": "blue",
+  "rank": 858,
+  "band": "B1"
+ },
+ {
+  "word": "positive",
+  "rank": 859,
+  "band": "B1"
+ },
+ {
+  "word": "option",
+  "rank": 860,
+  "band": "B1"
+ },
+ {
+  "word": "box",
+  "rank": 861,
+  "band": "B1"
+ },
+ {
+  "word": "huge",
+  "rank": 862,
+  "band": "B1"
+ },
+ {
+  "word": "message",
+  "rank": 863,
+  "band": "B1"
+ },
+ {
+  "word": "instance",
+  "rank": 864,
+  "band": "B1"
+ },
+ {
+  "word": "style",
+  "rank": 865,
+  "band": "B1"
+ },
+ {
+  "word": "refer",
+  "rank": 866,
+  "band": "B1"
+ },
+ {
+  "word": "cold",
+  "rank": 867,
+  "band": "B1"
+ },
+ {
+  "word": "push",
+  "rank": 868,
+  "band": "B1"
+ },
+ {
+  "word": "quarter",
+  "rank": 869,
+  "band": "B1"
+ },
+ {
+  "word": "assume",
+  "rank": 870,
+  "band": "B1"
+ },
+ {
+  "word": "baby",
+  "rank": 871,
+  "band": "B1"
+ },
+ {
+  "word": "successful",
+  "rank": 872,
+  "band": "B1"
+ },
+ {
+  "word": "sing",
+  "rank": 873,
+  "band": "B1"
+ },
+ {
+  "word": "doubt",
+  "rank": 874,
+  "band": "B1"
+ },
+ {
+  "word": "competition",
+  "rank": 875,
+  "band": "B1"
+ },
+ {
+  "word": "theory",
+  "rank": 876,
+  "band": "B1"
+ },
+ {
+  "word": "propose",
+  "rank": 877,
+  "band": "B1"
+ },
+ {
+  "word": "reference",
+  "rank": 878,
+  "band": "B1"
+ },
+ {
+  "word": "argument",
+  "rank": 879,
+  "band": "B1"
+ },
+ {
+  "word": "adult",
+  "rank": 880,
+  "band": "B1"
+ },
+ {
+  "word": "fly",
+  "rank": 881,
+  "band": "B1"
+ },
+ {
+  "word": "document",
+  "rank": 882,
+  "band": "B1"
+ },
+ {
+  "word": "pattern",
+  "rank": 883,
+  "band": "B1"
+ },
+ {
+  "word": "application",
+  "rank": 884,
+  "band": "B1"
+ },
+ {
+  "word": "hot",
+  "rank": 885,
+  "band": "B1"
+ },
+ {
+  "word": "obviously",
+  "rank": 886,
+  "band": "B1"
+ },
+ {
+  "word": "unclear",
+  "rank": 887,
+  "band": "B1"
+ },
+ {
+  "word": "bill",
+  "rank": 888,
+  "band": "B1"
+ },
+ {
+  "word": "search",
+  "rank": 889,
+  "band": "B1"
+ },
+ {
+  "word": "separate",
+  "rank": 890,
+  "band": "B1"
+ },
+ {
+  "word": "central",
+  "rank": 891,
+  "band": "B1"
+ },
+ {
+  "word": "career",
+  "rank": 892,
+  "band": "B1"
+ },
+ {
+  "word": "anyway",
+  "rank": 893,
+  "band": "B1"
+ },
+ {
+  "word": "speech",
+  "rank": 894,
+  "band": "B1"
+ },
+ {
+  "word": "dog",
+  "rank": 895,
+  "band": "B1"
+ },
+ {
+  "word": "officer",
+  "rank": 896,
+  "band": "B1"
+ },
+ {
+  "word": "throughout",
+  "rank": 897,
+  "band": "B1"
+ },
+ {
+  "word": "oil",
+  "rank": 898,
+  "band": "B1"
+ },
+ {
+  "word": "dress",
+  "rank": 899,
+  "band": "B1"
+ },
+ {
+  "word": "profit",
+  "rank": 900,
+  "band": "B1"
+ },
+ {
+  "word": "guess",
+  "rank": 901,
+  "band": "B1"
+ },
+ {
+  "word": "fun",
+  "rank": 902,
+  "band": "B1"
+ },
+ {
+  "word": "protect",
+  "rank": 903,
+  "band": "B1"
+ },
+ {
+  "word": "resource",
+  "rank": 904,
+  "band": "B1"
+ },
+ {
+  "word": "science",
+  "rank": 905,
+  "band": "B1"
+ },
+ {
+  "word": "disease",
+  "rank": 906,
+  "band": "B1"
+ },
+ {
+  "word": "balance",
+  "rank": 907,
+  "band": "B1"
+ },
+ {
+  "word": "damage",
+  "rank": 908,
+  "band": "B1"
+ },
+ {
+  "word": "basis",
+  "rank": 909,
+  "band": "B1"
+ },
+ {
+  "word": "author",
+  "rank": 910,
+  "band": "B1"
+ },
+ {
+  "word": "basic",
+  "rank": 911,
+  "band": "B1"
+ },
+ {
+  "word": "encourage",
+  "rank": 912,
+  "band": "B1"
+ },
+ {
+  "word": "hair",
+  "rank": 913,
+  "band": "B1"
+ },
+ {
+  "word": "male",
+  "rank": 914,
+  "band": "B1"
+ },
+ {
+  "word": "operate",
+  "rank": 915,
+  "band": "B1"
+ },
+ {
+  "word": "reflect",
+  "rank": 916,
+  "band": "B1"
+ },
+ {
+  "word": "exercise",
+  "rank": 917,
+  "band": "B1"
+ },
+ {
+  "word": "useful",
+  "rank": 918,
+  "band": "B1"
+ },
+ {
+  "word": "restaurant",
+  "rank": 919,
+  "band": "B1"
+ },
+ {
+  "word": "income",
+  "rank": 920,
+  "band": "B1"
+ },
+ {
+  "word": "property",
+  "rank": 921,
+  "band": "B1"
+ },
+ {
+  "word": "previous",
+  "rank": 922,
+  "band": "B1"
+ },
+ {
+  "word": "dark",
+  "rank": 923,
+  "band": "B1"
+ },
+ {
+  "word": "imagine",
+  "rank": 924,
+  "band": "B1"
+ },
+ {
+  "word": "okay",
+  "rank": 925,
+  "band": "B1"
+ },
+ {
+  "word": "earn",
+  "rank": 926,
+  "band": "B1"
+ },
+ {
+  "word": "daughter",
+  "rank": 927,
+  "band": "B1"
+ },
+ {
+  "word": "post",
+  "rank": 928,
+  "band": "B1"
+ },
+ {
+  "word": "newspaper",
+  "rank": 929,
+  "band": "B1"
+ },
+ {
+  "word": "define",
+  "rank": 930,
+  "band": "B1"
+ },
+ {
+  "word": "conclusion",
+  "rank": 931,
+  "band": "B1"
+ },
+ {
+  "word": "clock",
+  "rank": 932,
+  "band": "B1"
+ },
+ {
+  "word": "everybody",
+  "rank": 933,
+  "band": "B1"
+ },
+ {
+  "word": "weekend",
+  "rank": 934,
+  "band": "B1"
+ },
+ {
+  "word": "perform",
+  "rank": 935,
+  "band": "B1"
+ },
+ {
+  "word": "professional",
+  "rank": 936,
+  "band": "B1"
+ },
+ {
+  "word": "mine",
+  "rank": 937,
+  "band": "B1"
+ },
+ {
+  "word": "debate",
+  "rank": 938,
+  "band": "B1"
+ },
+ {
+  "word": "memory",
+  "rank": 939,
+  "band": "B1"
+ },
+ {
+  "word": "green",
+  "rank": 940,
+  "band": "B1"
+ },
+ {
+  "word": "song",
+  "rank": 941,
+  "band": "B1"
+ },
+ {
+  "word": "object",
+  "rank": 942,
+  "band": "B1"
+ },
+ {
+  "word": "maintain",
+  "rank": 943,
+  "band": "B1"
+ },
+ {
+  "word": "credit",
+  "rank": 944,
+  "band": "B1"
+ },
+ {
+  "word": "ring",
+  "rank": 945,
+  "band": "B1"
+ },
+ {
+  "word": "discover",
+  "rank": 946,
+  "band": "B1"
+ },
+ {
+  "word": "dead",
+  "rank": 947,
+  "band": "B1"
+ },
+ {
+  "word": "afternoon",
+  "rank": 948,
+  "band": "B1"
+ },
+ {
+  "word": "prefer",
+  "rank": 949,
+  "band": "B1"
+ },
+ {
+  "word": "extend",
+  "rank": 950,
+  "band": "B1"
+ },
+ {
+  "word": "possibility",
+  "rank": 951,
+  "band": "B1"
+ },
+ {
+  "word": "direction",
+  "rank": 952,
+  "band": "B1"
+ },
+ {
+  "word": "facility",
+  "rank": 953,
+  "band": "B1"
+ },
+ {
+  "word": "variety",
+  "rank": 954,
+  "band": "B1"
+ },
+ {
+  "word": "daily",
+  "rank": 955,
+  "band": "B1"
+ },
+ {
+  "word": "clothes",
+  "rank": 956,
+  "band": "B1"
+ },
+ {
+  "word": "screen",
+  "rank": 957,
+  "band": "B1"
+ },
+ {
+  "word": "track",
+  "rank": 958,
+  "band": "B1"
+ },
+ {
+  "word": "dance",
+  "rank": 959,
+  "band": "B1"
+ },
+ {
+  "word": "completely",
+  "rank": 960,
+  "band": "B1"
+ },
+ {
+  "word": "female",
+  "rank": 961,
+  "band": "B1"
+ },
+ {
+  "word": "responsibility",
+  "rank": 962,
+  "band": "B1"
+ },
+ {
+  "word": "original",
+  "rank": 963,
+  "band": "B1"
+ },
+ {
+  "word": "sister",
+  "rank": 964,
+  "band": "B1"
+ },
+ {
+  "word": "rock",
+  "rank": 965,
+  "band": "B1"
+ },
+ {
+  "word": "dream",
+  "rank": 966,
+  "band": "B1"
+ },
+ {
+  "word": "nor",
+  "rank": 967,
+  "band": "B1"
+ },
+ {
+  "word": "university",
+  "rank": 968,
+  "band": "B1"
+ },
+ {
+  "word": "easily",
+  "rank": 969,
+  "band": "B1"
+ },
+ {
+  "word": "agency",
+  "rank": 970,
+  "band": "B1"
+ },
+ {
+  "word": "dollar",
+  "rank": 971,
+  "band": "B1"
+ },
+ {
+  "word": "garden",
+  "rank": 972,
+  "band": "B1"
+ },
+ {
+  "word": "fix",
+  "rank": 973,
+  "band": "B1"
+ },
+ {
+  "word": "ahead",
+  "rank": 974,
+  "band": "B1"
+ },
+ {
+  "word": "cross",
+  "rank": 975,
+  "band": "B1"
+ },
+ {
+  "word": "yeah",
+  "rank": 976,
+  "band": "B1"
+ },
+ {
+  "word": "candidate",
+  "rank": 977,
+  "band": "B1"
+ },
+ {
+  "word": "weight",
+  "rank": 978,
+  "band": "B1"
+ },
+ {
+  "word": "legal",
+  "rank": 979,
+  "band": "B1"
+ },
+ {
+  "word": "proposal",
+  "rank": 980,
+  "band": "B1"
+ },
+ {
+  "word": "version",
+  "rank": 981,
+  "band": "B1"
+ },
+ {
+  "word": "conversation",
+  "rank": 982,
+  "band": "B1"
+ },
+ {
+  "word": "somebody",
+  "rank": 983,
+  "band": "B1"
+ },
+ {
+  "word": "pound",
+  "rank": 984,
+  "band": "B1"
+ },
+ {
+  "word": "magazine",
+  "rank": 985,
+  "band": "B1"
+ },
+ {
+  "word": "shape",
+  "rank": 986,
+  "band": "B1"
+ },
+ {
+  "word": "sea",
+  "rank": 987,
+  "band": "B1"
+ },
+ {
+  "word": "immediately",
+  "rank": 988,
+  "band": "B1"
+ },
+ {
+  "word": "welcome",
+  "rank": 989,
+  "band": "B1"
+ },
+ {
+  "word": "smile",
+  "rank": 990,
+  "band": "B1"
+ },
+ {
+  "word": "communication",
+  "rank": 991,
+  "band": "B1"
+ },
+ {
+  "word": "agent",
+  "rank": 992,
+  "band": "B1"
+ },
+ {
+  "word": "traditional",
+  "rank": 993,
+  "band": "B1"
+ },
+ {
+  "word": "replace",
+  "rank": 994,
+  "band": "B1"
+ },
+ {
+  "word": "judge",
+  "rank": 995,
+  "band": "B1"
+ },
+ {
+  "word": "herself",
+  "rank": 996,
+  "band": "B1"
+ },
+ {
+  "word": "suddenly",
+  "rank": 997,
+  "band": "B1"
+ },
+ {
+  "word": "generation",
+  "rank": 998,
+  "band": "B1"
+ },
+ {
+  "word": "estimate",
+  "rank": 999,
+  "band": "B1"
+ },
+ {
+  "word": "favorite",
+  "rank": 1000,
+  "band": "B1"
+ },
+ {
+  "word": "difficulty",
+  "rank": 1001,
+  "band": "B2"
+ },
+ {
+  "word": "purchase",
+  "rank": 1002,
+  "band": "B2"
+ },
+ {
+  "word": "shoot",
+  "rank": 1003,
+  "band": "B2"
+ },
+ {
+  "word": "announce",
+  "rank": 1004,
+  "band": "B2"
+ },
+ {
+  "word": "unless",
+  "rank": 1005,
+  "band": "B2"
+ },
+ {
+  "word": "independent",
+  "rank": 1006,
+  "band": "B2"
+ },
+ {
+  "word": "recommend",
+  "rank": 1007,
+  "band": "B2"
+ },
+ {
+  "word": "survey",
+  "rank": 1008,
+  "band": "B2"
+ },
+ {
+  "word": "majority",
+  "rank": 1009,
+  "band": "B2"
+ },
+ {
+  "word": "stick",
+  "rank": 1010,
+  "band": "B2"
+ },
+ {
+  "word": "request",
+  "rank": 1011,
+  "band": "B2"
+ },
+ {
+  "word": "rich",
+  "rank": 1012,
+  "band": "B2"
+ },
+ {
+  "word": "wind",
+  "rank": 1013,
+  "band": "B2"
+ },
+ {
+  "word": "none",
+  "rank": 1014,
+  "band": "B2"
+ },
+ {
+  "word": "exchange",
+  "rank": 1015,
+  "band": "B2"
+ },
+ {
+  "word": "budget",
+  "rank": 1016,
+  "band": "B2"
+ },
+ {
+  "word": "famous",
+  "rank": 1017,
+  "band": "B2"
+ },
+ {
+  "word": "blood",
+  "rank": 1018,
+  "band": "B2"
+ },
+ {
+  "word": "appropriate",
+  "rank": 1019,
+  "band": "B2"
+ },
+ {
+  "word": "block",
+  "rank": 1020,
+  "band": "B2"
+ },
+ {
+  "word": "warm",
+  "rank": 1021,
+  "band": "B2"
+ },
+ {
+  "word": "count",
+  "rank": 1022,
+  "band": "B2"
+ },
+ {
+  "word": "scene",
+  "rank": 1023,
+  "band": "B2"
+ },
+ {
+  "word": "writer",
+  "rank": 1024,
+  "band": "B2"
+ },
+ {
+  "word": "content",
+  "rank": 1025,
+  "band": "B2"
+ },
+ {
+  "word": "prevent",
+  "rank": 1026,
+  "band": "B2"
+ },
+ {
+  "word": "safe",
+  "rank": 1027,
+  "band": "B2"
+ },
+ {
+  "word": "invite",
+  "rank": 1028,
+  "band": "B2"
+ },
+ {
+  "word": "mix",
+  "rank": 1029,
+  "band": "B2"
+ },
+ {
+  "word": "element",
+  "rank": 1030,
+  "band": "B2"
+ },
+ {
+  "word": "effective",
+  "rank": 1031,
+  "band": "B2"
+ },
+ {
+  "word": "correct",
+  "rank": 1032,
+  "band": "B2"
+ },
+ {
+  "word": "medical",
+  "rank": 1033,
+  "band": "B2"
+ },
+ {
+  "word": "admit",
+  "rank": 1034,
+  "band": "B2"
+ },
+ {
+  "word": "beat",
+  "rank": 1035,
+  "band": "B2"
+ },
+ {
+  "word": "telephone",
+  "rank": 1036,
+  "band": "B2"
+ },
+ {
+  "word": "copy",
+  "rank": 1037,
+  "band": "B2"
+ },
+ {
+  "word": "committee",
+  "rank": 1038,
+  "band": "B2"
+ },
+ {
+  "word": "aware",
+  "rank": 1039,
+  "band": "B2"
+ },
+ {
+  "word": "advice",
+  "rank": 1040,
+  "band": "B2"
+ },
+ {
+  "word": "handle",
+  "rank": 1041,
+  "band": "B2"
+ },
+ {
+  "word": "glass",
+  "rank": 1042,
+  "band": "B2"
+ },
+ {
+  "word": "trial",
+  "rank": 1043,
+  "band": "B2"
+ },
+ {
+  "word": "stress",
+  "rank": 1044,
+  "band": "B2"
+ },
+ {
+  "word": "radio",
+  "rank": 1045,
+  "band": "B2"
+ },
+ {
+  "word": "administration",
+  "rank": 1046,
+  "band": "B2"
+ },
+ {
+  "word": "complex",
+  "rank": 1047,
+  "band": "B2"
+ },
+ {
+  "word": "text",
+  "rank": 1048,
+  "band": "B2"
+ },
+ {
+  "word": "context",
+  "rank": 1049,
+  "band": "B2"
+ },
+ {
+  "word": "ride",
+  "rank": 1050,
+  "band": "B2"
+ },
+ {
+  "word": "directly",
+  "rank": 1051,
+  "band": "B2"
+ },
+ {
+  "word": "heavy",
+  "rank": 1052,
+  "band": "B2"
+ },
+ {
+  "word": "remove",
+  "rank": 1053,
+  "band": "B2"
+ },
+ {
+  "word": "conduct",
+  "rank": 1054,
+  "band": "B2"
+ },
+ {
+  "word": "equipment",
+  "rank": 1055,
+  "band": "B2"
+ },
+ {
+  "word": "otherwise",
+  "rank": 1056,
+  "band": "B2"
+ },
+ {
+  "word": "title",
+  "rank": 1057,
+  "band": "B2"
+ },
+ {
+  "word": "extra",
+  "rank": 1058,
+  "band": "B2"
+ },
+ {
+  "word": "executive",
+  "rank": 1059,
+  "band": "B2"
+ },
+ {
+  "word": "chair",
+  "rank": 1060,
+  "band": "B2"
+ },
+ {
+  "word": "expensive",
+  "rank": 1061,
+  "band": "B2"
+ },
+ {
+  "word": "sample",
+  "rank": 1062,
+  "band": "B2"
+ },
+ {
+  "word": "sex",
+  "rank": 1063,
+  "band": "B2"
+ },
+ {
+  "word": "deliver",
+  "rank": 1064,
+  "band": "B2"
+ },
+ {
+  "word": "video",
+  "rank": 1065,
+  "band": "B2"
+ },
+ {
+  "word": "connection",
+  "rank": 1066,
+  "band": "B2"
+ },
+ {
+  "word": "primary",
+  "rank": 1067,
+  "band": "B2"
+ },
+ {
+  "word": "weather",
+  "rank": 1068,
+  "band": "B2"
+ },
+ {
+  "word": "collect",
+  "rank": 1069,
+  "band": "B2"
+ },
+ {
+  "word": "inform",
+  "rank": 1070,
+  "band": "B2"
+ },
+ {
+  "word": "principle",
+  "rank": 1071,
+  "band": "B2"
+ },
+ {
+  "word": "straight",
+  "rank": 1072,
+  "band": "B2"
+ },
+ {
+  "word": "appeal",
+  "rank": 1073,
+  "band": "B2"
+ },
+ {
+  "word": "highly",
+  "rank": 1074,
+  "band": "B2"
+ },
+ {
+  "word": "trust",
+  "rank": 1075,
+  "band": "B2"
+ },
+ {
+  "word": "wonderful",
+  "rank": 1076,
+  "band": "B2"
+ },
+ {
+  "word": "flat",
+  "rank": 1077,
+  "band": "B2"
+ },
+ {
+  "word": "absolutely",
+  "rank": 1078,
+  "band": "B2"
+ },
+ {
+  "word": "flow",
+  "rank": 1079,
+  "band": "B2"
+ },
+ {
+  "word": "fair",
+  "rank": 1080,
+  "band": "B2"
+ },
+ {
+  "word": "additional",
+  "rank": 1081,
+  "band": "B2"
+ },
+ {
+  "word": "responsible",
+  "rank": 1082,
+  "band": "B2"
+ },
+ {
+  "word": "farm",
+  "rank": 1083,
+  "band": "B2"
+ },
+ {
+  "word": "collection",
+  "rank": 1084,
+  "band": "B2"
+ },
+ {
+  "word": "hang",
+  "rank": 1085,
+  "band": "B2"
+ },
+ {
+  "word": "negative",
+  "rank": 1086,
+  "band": "B2"
+ },
+ {
+  "word": "band",
+  "rank": 1087,
+  "band": "B2"
+ },
+ {
+  "word": "relative",
+  "rank": 1088,
+  "band": "B2"
+ },
+ {
+  "word": "tour",
+  "rank": 1089,
+  "band": "B2"
+ },
+ {
+  "word": "alternative",
+  "rank": 1090,
+  "band": "B2"
+ },
+ {
+  "word": "software",
+  "rank": 1091,
+  "band": "B2"
+ },
+ {
+  "word": "pair",
+  "rank": 1092,
+  "band": "B2"
+ },
+ {
+  "word": "ship",
+  "rank": 1093,
+  "band": "B2"
+ },
+ {
+  "word": "attitude",
+  "rank": 1094,
+  "band": "B2"
+ },
+ {
+  "word": "cheap",
+  "rank": 1095,
+  "band": "B2"
+ },
+ {
+  "word": "double",
+  "rank": 1096,
+  "band": "B2"
+ },
+ {
+  "word": "leg",
+  "rank": 1097,
+  "band": "B2"
+ },
+ {
+  "word": "observe",
+  "rank": 1098,
+  "band": "B2"
+ },
+ {
+  "word": "sentence",
+  "rank": 1099,
+  "band": "B2"
+ },
+ {
+  "word": "print",
+  "rank": 1100,
+  "band": "B2"
+ },
+ {
+  "word": "progress",
+  "rank": 1101,
+  "band": "B2"
+ },
+ {
+  "word": "truth",
+  "rank": 1102,
+  "band": "B2"
+ },
+ {
+  "word": "nobody",
+  "rank": 1103,
+  "band": "B2"
+ },
+ {
+  "word": "examine",
+  "rank": 1104,
+  "band": "B2"
+ },
+ {
+  "word": "lay",
+  "rank": 1105,
+  "band": "B2"
+ },
+ {
+  "word": "speed",
+  "rank": 1106,
+  "band": "B2"
+ },
+ {
+  "word": "politics",
+  "rank": 1107,
+  "band": "B2"
+ },
+ {
+  "word": "reply",
+  "rank": 1108,
+  "band": "B2"
+ },
+ {
+  "word": "display",
+  "rank": 1109,
+  "band": "B2"
+ },
+ {
+  "word": "transfer",
+  "rank": 1110,
+  "band": "B2"
+ },
+ {
+  "word": "perfect",
+  "rank": 1111,
+  "band": "B2"
+ },
+ {
+  "word": "slightly",
+  "rank": 1112,
+  "band": "B2"
+ },
+ {
+  "word": "overall",
+  "rank": 1113,
+  "band": "B2"
+ },
+ {
+  "word": "intend",
+  "rank": 1114,
+  "band": "B2"
+ },
+ {
+  "word": "user",
+  "rank": 1115,
+  "band": "B2"
+ },
+ {
+  "word": "respond",
+  "rank": 1116,
+  "band": "B2"
+ },
+ {
+  "word": "dinner",
+  "rank": 1117,
+  "band": "B2"
+ },
+ {
+  "word": "slow",
+  "rank": 1118,
+  "band": "B2"
+ },
+ {
+  "word": "regular",
+  "rank": 1119,
+  "band": "B2"
+ },
+ {
+  "word": "physical",
+  "rank": 1120,
+  "band": "B2"
+ },
+ {
+  "word": "apart",
+  "rank": 1121,
+  "band": "B2"
+ },
+ {
+  "word": "suit",
+  "rank": 1122,
+  "band": "B2"
+ },
+ {
+  "word": "federal",
+  "rank": 1123,
+  "band": "B2"
+ },
+ {
+  "word": "reveal",
+  "rank": 1124,
+  "band": "B2"
+ },
+ {
+  "word": "percentage",
+  "rank": 1125,
+  "band": "B2"
+ },
+ {
+  "word": "peace",
+  "rank": 1126,
+  "band": "B2"
+ },
+ {
+  "word": "status",
+  "rank": 1127,
+  "band": "B2"
+ },
+ {
+  "word": "crime",
+  "rank": 1128,
+  "band": "B2"
+ },
+ {
+  "word": "decline",
+  "rank": 1129,
+  "band": "B2"
+ },
+ {
+  "word": "decade",
+  "rank": 1130,
+  "band": "B2"
+ },
+ {
+  "word": "launch",
+  "rank": 1131,
+  "band": "B2"
+ },
+ {
+  "word": "warn",
+  "rank": 1132,
+  "band": "B2"
+ },
+ {
+  "word": "consumer",
+  "rank": 1133,
+  "band": "B2"
+ },
+ {
+  "word": "favor",
+  "rank": 1134,
+  "band": "B2"
+ },
+ {
+  "word": "dry",
+  "rank": 1135,
+  "band": "B2"
+ },
+ {
+  "word": "partner",
+  "rank": 1136,
+  "band": "B2"
+ },
+ {
+  "word": "institution",
+  "rank": 1137,
+  "band": "B2"
+ },
+ {
+  "word": "spot",
+  "rank": 1138,
+  "band": "B2"
+ },
+ {
+  "word": "horse",
+  "rank": 1139,
+  "band": "B2"
+ },
+ {
+  "word": "eventually",
+  "rank": 1140,
+  "band": "B2"
+ },
+ {
+  "word": "heat",
+  "rank": 1141,
+  "band": "B2"
+ },
+ {
+  "word": "excite",
+  "rank": 1142,
+  "band": "B2"
+ },
+ {
+  "word": "reader",
+  "rank": 1143,
+  "band": "B2"
+ },
+ {
+  "word": "importance",
+  "rank": 1144,
+  "band": "B2"
+ },
+ {
+  "word": "distance",
+  "rank": 1145,
+  "band": "B2"
+ },
+ {
+  "word": "guide",
+  "rank": 1146,
+  "band": "B2"
+ },
+ {
+  "word": "grant",
+  "rank": 1147,
+  "band": "B2"
+ },
+ {
+  "word": "taxi",
+  "rank": 1148,
+  "band": "B2"
+ },
+ {
+  "word": "feed",
+  "rank": 1149,
+  "band": "B2"
+ },
+ {
+  "word": "pain",
+  "rank": 1150,
+  "band": "B2"
+ },
+ {
+  "word": "sector",
+  "rank": 1151,
+  "band": "B2"
+ },
+ {
+  "word": "mistake",
+  "rank": 1152,
+  "band": "B2"
+ },
+ {
+  "word": "ensure",
+  "rank": 1153,
+  "band": "B2"
+ },
+ {
+  "word": "satisfy",
+  "rank": 1154,
+  "band": "B2"
+ },
+ {
+  "word": "chief",
+  "rank": 1155,
+  "band": "B2"
+ },
+ {
+  "word": "cool",
+  "rank": 1156,
+  "band": "B2"
+ },
+ {
+  "word": "expert",
+  "rank": 1157,
+  "band": "B2"
+ },
+ {
+  "word": "wave",
+  "rank": 1158,
+  "band": "B2"
+ },
+ {
+  "word": "south",
+  "rank": 1159,
+  "band": "B2"
+ },
+ {
+  "word": "labor",
+  "rank": 1160,
+  "band": "B2"
+ },
+ {
+  "word": "surface",
+  "rank": 1161,
+  "band": "B2"
+ },
+ {
+  "word": "library",
+  "rank": 1162,
+  "band": "B2"
+ },
+ {
+  "word": "excellent",
+  "rank": 1163,
+  "band": "B2"
+ },
+ {
+  "word": "edge",
+  "rank": 1164,
+  "band": "B2"
+ },
+ {
+  "word": "camp",
+  "rank": 1165,
+  "band": "B2"
+ },
+ {
+  "word": "audience",
+  "rank": 1166,
+  "band": "B2"
+ },
+ {
+  "word": "lift",
+  "rank": 1167,
+  "band": "B2"
+ },
+ {
+  "word": "procedure",
+  "rank": 1168,
+  "band": "B2"
+ },
+ {
+  "word": "email",
+  "rank": 1169,
+  "band": "B2"
+ },
+ {
+  "word": "global",
+  "rank": 1170,
+  "band": "B2"
+ },
+ {
+  "word": "struggle",
+  "rank": 1171,
+  "band": "B2"
+ },
+ {
+  "word": "advertise",
+  "rank": 1172,
+  "band": "B2"
+ },
+ {
+  "word": "select",
+  "rank": 1173,
+  "band": "B2"
+ },
+ {
+  "word": "surround",
+  "rank": 1174,
+  "band": "B2"
+ },
+ {
+  "word": "extent",
+  "rank": 1175,
+  "band": "B2"
+ },
+ {
+  "word": "river",
+  "rank": 1176,
+  "band": "B2"
+ },
+ {
+  "word": "annual",
+  "rank": 1177,
+  "band": "B2"
+ },
+ {
+  "word": "fully",
+  "rank": 1178,
+  "band": "B2"
+ },
+ {
+  "word": "contrast",
+  "rank": 1179,
+  "band": "B2"
+ },
+ {
+  "word": "roll",
+  "rank": 1180,
+  "band": "B2"
+ },
+ {
+  "word": "reality",
+  "rank": 1181,
+  "band": "B2"
+ },
+ {
+  "word": "photograph",
+  "rank": 1182,
+  "band": "B2"
+ },
+ {
+  "word": "artist",
+  "rank": 1183,
+  "band": "B2"
+ },
+ {
+  "word": "conflict",
+  "rank": 1184,
+  "band": "B2"
+ },
+ {
+  "word": "entire",
+  "rank": 1185,
+  "band": "B2"
+ },
+ {
+  "word": "presence",
+  "rank": 1186,
+  "band": "B2"
+ },
+ {
+  "word": "crowd",
+  "rank": 1187,
+  "band": "B2"
+ },
+ {
+  "word": "corner",
+  "rank": 1188,
+  "band": "B2"
+ },
+ {
+  "word": "gas",
+  "rank": 1189,
+  "band": "B2"
+ },
+ {
+  "word": "shift",
+  "rank": 1190,
+  "band": "B2"
+ },
+ {
+  "word": "net",
+  "rank": 1191,
+  "band": "B2"
+ },
+ {
+  "word": "category",
+  "rank": 1192,
+  "band": "B2"
+ },
+ {
+  "word": "secretary",
+  "rank": 1193,
+  "band": "B2"
+ },
+ {
+  "word": "defense",
+  "rank": 1194,
+  "band": "B2"
+ },
+ {
+  "word": "quick",
+  "rank": 1195,
+  "band": "B2"
+ },
+ {
+  "word": "cook",
+  "rank": 1196,
+  "band": "B2"
+ },
+ {
+  "word": "spread",
+  "rank": 1197,
+  "band": "B2"
+ },
+ {
+  "word": "nuclear",
+  "rank": 1198,
+  "band": "B2"
+ },
+ {
+  "word": "scale",
+  "rank": 1199,
+  "band": "B2"
+ },
+ {
+  "word": "driver",
+  "rank": 1200,
+  "band": "B2"
+ },
+ {
+  "word": "ball",
+  "rank": 1201,
+  "band": "B2"
+ },
+ {
+  "word": "cry",
+  "rank": 1202,
+  "band": "B2"
+ },
+ {
+  "word": "introduction",
+  "rank": 1203,
+  "band": "B2"
+ },
+ {
+  "word": "requirement",
+  "rank": 1204,
+  "band": "B2"
+ },
+ {
+  "word": "north",
+  "rank": 1205,
+  "band": "B2"
+ },
+ {
+  "word": "confirm",
+  "rank": 1206,
+  "band": "B2"
+ },
+ {
+  "word": "senior",
+  "rank": 1207,
+  "band": "B2"
+ },
+ {
+  "word": "photo",
+  "rank": 1208,
+  "band": "B2"
+ },
+ {
+  "word": "refuse",
+  "rank": 1209,
+  "band": "B2"
+ },
+ {
+  "word": "transport",
+  "rank": 1210,
+  "band": "B2"
+ },
+ {
+  "word": "emerge",
+  "rank": 1211,
+  "band": "B2"
+ },
+ {
+  "word": "map",
+  "rank": 1212,
+  "band": "B2"
+ },
+ {
+  "word": "concept",
+  "rank": 1213,
+  "band": "B2"
+ },
+ {
+  "word": "island",
+  "rank": 1214,
+  "band": "B2"
+ },
+ {
+  "word": "reform",
+  "rank": 1215,
+  "band": "B2"
+ },
+ {
+  "word": "neither",
+  "rank": 1216,
+  "band": "B2"
+ },
+ {
+  "word": "football",
+  "rank": 1217,
+  "band": "B2"
+ },
+ {
+  "word": "survive",
+  "rank": 1218,
+  "band": "B2"
+ },
+ {
+  "word": "flight",
+  "rank": 1219,
+  "band": "B2"
+ },
+ {
+  "word": "left",
+  "rank": 1220,
+  "band": "B2"
+ },
+ {
+  "word": "solve",
+  "rank": 1221,
+  "band": "B2"
+ },
+ {
+  "word": "neighbor",
+  "rank": 1222,
+  "band": "B2"
+ },
+ {
+  "word": "background",
+  "rank": 1223,
+  "band": "B2"
+ },
+ {
+  "word": "technique",
+  "rank": 1224,
+  "band": "B2"
+ },
+ {
+  "word": "traffic",
+  "rank": 1225,
+  "band": "B2"
+ },
+ {
+  "word": "improvement",
+  "rank": 1226,
+  "band": "B2"
+ },
+ {
+  "word": "tool",
+  "rank": 1227,
+  "band": "B2"
+ },
+ {
+  "word": "consequence",
+  "rank": 1228,
+  "band": "B2"
+ },
+ {
+  "word": "circumstance",
+  "rank": 1229,
+  "band": "B2"
+ },
+ {
+  "word": "smoke",
+  "rank": 1230,
+  "band": "B2"
+ },
+ {
+  "word": "reaction",
+  "rank": 1231,
+  "band": "B2"
+ },
+ {
+  "word": "rain",
+  "rank": 1232,
+  "band": "B2"
+ },
+ {
+  "word": "busy",
+  "rank": 1233,
+  "band": "B2"
+ },
+ {
+  "word": "lesson",
+  "rank": 1234,
+  "band": "B2"
+ },
+ {
+  "word": "brain",
+  "rank": 1235,
+  "band": "B2"
+ },
+ {
+  "word": "mass",
+  "rank": 1236,
+  "band": "B2"
+ },
+ {
+  "word": "funny",
+  "rank": 1237,
+  "band": "B2"
+ },
+ {
+  "word": "contribute",
+  "rank": 1238,
+  "band": "B2"
+ },
+ {
+  "word": "failure",
+  "rank": 1239,
+  "band": "B2"
+ },
+ {
+  "word": "schedule",
+  "rank": 1240,
+  "band": "B2"
+ },
+ {
+  "word": "speaker",
+  "rank": 1241,
+  "band": "B2"
+ },
+ {
+  "word": "bottom",
+  "rank": 1242,
+  "band": "B2"
+ },
+ {
+  "word": "adopt",
+  "rank": 1243,
+  "band": "B2"
+ },
+ {
+  "word": "combine",
+  "rank": 1244,
+  "band": "B2"
+ },
+ {
+  "word": "mountain",
+  "rank": 1245,
+  "band": "B2"
+ },
+ {
+  "word": "waste",
+  "rank": 1246,
+  "band": "B2"
+ },
+ {
+  "word": "hide",
+  "rank": 1247,
+  "band": "B2"
+ },
+ {
+  "word": "marriage",
+  "rank": 1248,
+  "band": "B2"
+ },
+ {
+  "word": "ticket",
+  "rank": 1249,
+  "band": "B2"
+ },
+ {
+  "word": "meal",
+  "rank": 1250,
+  "band": "B2"
+ },
+ {
+  "word": "colleague",
+  "rank": 1251,
+  "band": "B2"
+ },
+ {
+  "word": "bag",
+  "rank": 1252,
+  "band": "B2"
+ },
+ {
+  "word": "repeat",
+  "rank": 1253,
+  "band": "B2"
+ },
+ {
+  "word": "equal",
+  "rank": 1254,
+  "band": "B2"
+ },
+ {
+  "word": "expression",
+  "rank": 1255,
+  "band": "B2"
+ },
+ {
+  "word": "plus",
+  "rank": 1256,
+  "band": "B2"
+ },
+ {
+  "word": "extremely",
+  "rank": 1257,
+  "band": "B2"
+ },
+ {
+  "word": "owner",
+  "rank": 1258,
+  "band": "B2"
+ },
+ {
+  "word": "plane",
+  "rank": 1259,
+  "band": "B2"
+ },
+ {
+  "word": "commercial",
+  "rank": 1260,
+  "band": "B2"
+ },
+ {
+  "word": "lady",
+  "rank": 1261,
+  "band": "B2"
+ },
+ {
+  "word": "duty",
+  "rank": 1262,
+  "band": "B2"
+ },
+ {
+  "word": "strength",
+  "rank": 1263,
+  "band": "B2"
+ },
+ {
+  "word": "connect",
+  "rank": 1264,
+  "band": "B2"
+ },
+ {
+  "word": "cultural",
+  "rank": 1265,
+  "band": "B2"
+ },
+ {
+  "word": "arrange",
+  "rank": 1266,
+  "band": "B2"
+ },
+ {
+  "word": "scheme",
+  "rank": 1267,
+  "band": "B2"
+ },
+ {
+  "word": "payment",
+  "rank": 1268,
+  "band": "B2"
+ },
+ {
+  "word": "unfortunately",
+  "rank": 1269,
+  "band": "B2"
+ },
+ {
+  "word": "brief",
+  "rank": 1270,
+  "band": "B2"
+ },
+ {
+  "word": "bird",
+  "rank": 1271,
+  "band": "B2"
+ },
+ {
+  "word": "demonstrate",
+  "rank": 1272,
+  "band": "B2"
+ },
+ {
+  "word": "contribution",
+  "rank": 1273,
+  "band": "B2"
+ },
+ {
+  "word": "appreciate",
+  "rank": 1274,
+  "band": "B2"
+ },
+ {
+  "word": "chapter",
+  "rank": 1275,
+  "band": "B2"
+ },
+ {
+  "word": "secret",
+  "rank": 1276,
+  "band": "B2"
+ },
+ {
+  "word": "apparently",
+  "rank": 1277,
+  "band": "B2"
+ },
+ {
+  "word": "novel",
+  "rank": 1278,
+  "band": "B2"
+ },
+ {
+  "word": "union",
+  "rank": 1279,
+  "band": "B2"
+ },
+ {
+  "word": "burn",
+  "rank": 1280,
+  "band": "B2"
+ },
+ {
+  "word": "trend",
+  "rank": 1281,
+  "band": "B2"
+ },
+ {
+  "word": "initial",
+  "rank": 1282,
+  "band": "B2"
+ },
+ {
+  "word": "pleasure",
+  "rank": 1283,
+  "band": "B2"
+ },
+ {
+  "word": "suggestion",
+  "rank": 1284,
+  "band": "B2"
+ },
+ {
+  "word": "critical",
+  "rank": 1285,
+  "band": "B2"
+ },
+ {
+  "word": "gather",
+  "rank": 1286,
+  "band": "B2"
+ },
+ {
+  "word": "mostly",
+  "rank": 1287,
+  "band": "B2"
+ },
+ {
+  "word": "earth",
+  "rank": 1288,
+  "band": "B2"
+ },
+ {
+  "word": "pop",
+  "rank": 1289,
+  "band": "B2"
+ },
+ {
+  "word": "essential",
+  "rank": 1290,
+  "band": "B2"
+ },
+ {
+  "word": "desire",
+  "rank": 1291,
+  "band": "B2"
+ },
+ {
+  "word": "promote",
+  "rank": 1292,
+  "band": "B2"
+ },
+ {
+  "word": "currently",
+  "rank": 1293,
+  "band": "B2"
+ },
+ {
+  "word": "employ",
+  "rank": 1294,
+  "band": "B2"
+ },
+ {
+  "word": "path",
+  "rank": 1295,
+  "band": "B2"
+ },
+ {
+  "word": "topic",
+  "rank": 1296,
+  "band": "B2"
+ },
+ {
+  "word": "beach",
+  "rank": 1297,
+  "band": "B2"
+ },
+ {
+  "word": "attract",
+  "rank": 1298,
+  "band": "B2"
+ },
+ {
+  "word": "engage",
+  "rank": 1299,
+  "band": "B2"
+ },
+ {
+  "word": "powerful",
+  "rank": 1300,
+  "band": "B2"
+ },
+ {
+  "word": "flower",
+  "rank": 1301,
+  "band": "B2"
+ },
+ {
+  "word": "crisis",
+  "rank": 1302,
+  "band": "B2"
+ },
+ {
+  "word": "settle",
+  "rank": 1303,
+  "band": "B2"
+ },
+ {
+  "word": "boat",
+  "rank": 1304,
+  "band": "B2"
+ },
+ {
+  "word": "aid",
+  "rank": 1305,
+  "band": "B2"
+ },
+ {
+  "word": "fan",
+  "rank": 1306,
+  "band": "B2"
+ },
+ {
+  "word": "kitchen",
+  "rank": 1307,
+  "band": "B2"
+ },
+ {
+  "word": "twice",
+  "rank": 1308,
+  "band": "B2"
+ },
+ {
+  "word": "fresh",
+  "rank": 1309,
+  "band": "B2"
+ },
+ {
+  "word": "delay",
+  "rank": 1310,
+  "band": "B2"
+ },
+ {
+  "word": "safety",
+  "rank": 1311,
+  "band": "B2"
+ },
+ {
+  "word": "engineer",
+  "rank": 1312,
+  "band": "B2"
+ },
+ {
+  "word": "quiet",
+  "rank": 1313,
+  "band": "B2"
+ },
+ {
+  "word": "insurance",
+  "rank": 1314,
+  "band": "B2"
+ },
+ {
+  "word": "nurse",
+  "rank": 1315,
+  "band": "B2"
+ },
+ {
+  "word": "divide",
+  "rank": 1316,
+  "band": "B2"
+ },
+ {
+  "word": "length",
+  "rank": 1317,
+  "band": "B2"
+ },
+ {
+  "word": "investigation",
+  "rank": 1318,
+  "band": "B2"
+ },
+ {
+  "word": "package",
+  "rank": 1319,
+  "band": "B2"
+ },
+ {
+  "word": "somewhere",
+  "rank": 1320,
+  "band": "B2"
+ },
+ {
+  "word": "expand",
+  "rank": 1321,
+  "band": "B2"
+ },
+ {
+  "word": "commit",
+  "rank": 1322,
+  "band": "B2"
+ },
+ {
+  "word": "obvious",
+  "rank": 1323,
+  "band": "B2"
+ },
+ {
+  "word": "jump",
+  "rank": 1324,
+  "band": "B2"
+ },
+ {
+  "word": "weapon",
+  "rank": 1325,
+  "band": "B2"
+ },
+ {
+  "word": "relatively",
+  "rank": 1326,
+  "band": "B2"
+ },
+ {
+  "word": "host",
+  "rank": 1327,
+  "band": "B2"
+ },
+ {
+  "word": "winter",
+  "rank": 1328,
+  "band": "B2"
+ },
+ {
+  "word": "district",
+  "rank": 1329,
+  "band": "B2"
+ },
+ {
+  "word": "broad",
+  "rank": 1330,
+  "band": "B2"
+ },
+ {
+  "word": "tire",
+  "rank": 1331,
+  "band": "B2"
+ },
+ {
+  "word": "spring",
+  "rank": 1332,
+  "band": "B2"
+ },
+ {
+  "word": "spirit",
+  "rank": 1333,
+  "band": "B2"
+ },
+ {
+  "word": "lunch",
+  "rank": 1334,
+  "band": "B2"
+ },
+ {
+  "word": "actual",
+  "rank": 1335,
+  "band": "B2"
+ },
+ {
+  "word": "pool",
+  "rank": 1336,
+  "band": "B2"
+ },
+ {
+  "word": "battle",
+  "rank": 1337,
+  "band": "B2"
+ },
+ {
+  "word": "tradition",
+  "rank": 1338,
+  "band": "B2"
+ },
+ {
+  "word": "cash",
+  "rank": 1339,
+  "band": "B2"
+ },
+ {
+  "word": "hardly",
+  "rank": 1340,
+  "band": "B2"
+ },
+ {
+  "word": "award",
+  "rank": 1341,
+  "band": "B2"
+ },
+ {
+  "word": "coach",
+  "rank": 1342,
+  "band": "B2"
+ },
+ {
+  "word": "experiment",
+  "rank": 1343,
+  "band": "B2"
+ },
+ {
+  "word": "consideration",
+  "rank": 1344,
+  "band": "B2"
+ },
+ {
+  "word": "strange",
+  "rank": 1345,
+  "band": "B2"
+ },
+ {
+  "word": "code",
+  "rank": 1346,
+  "band": "B2"
+ },
+ {
+  "word": "possibly",
+  "rank": 1347,
+  "band": "B2"
+ },
+ {
+  "word": "threat",
+  "rank": 1348,
+  "band": "B2"
+ },
+ {
+  "word": "accident",
+  "rank": 1349,
+  "band": "B2"
+ },
+ {
+  "word": "impossible",
+  "rank": 1350,
+  "band": "B2"
+ },
+ {
+  "word": "revenue",
+  "rank": 1351,
+  "band": "B2"
+ },
+ {
+  "word": "enable",
+  "rank": 1352,
+  "band": "B2"
+ },
+ {
+  "word": "afraid",
+  "rank": 1353,
+  "band": "B2"
+ },
+ {
+  "word": "active",
+  "rank": 1354,
+  "band": "B2"
+ },
+ {
+  "word": "conclude",
+  "rank": 1355,
+  "band": "B2"
+ },
+ {
+  "word": "religious",
+  "rank": 1356,
+  "band": "B2"
+ },
+ {
+  "word": "cancer",
+  "rank": 1357,
+  "band": "B2"
+ },
+ {
+  "word": "convince",
+  "rank": 1358,
+  "band": "B2"
+ },
+ {
+  "word": "vary",
+  "rank": 1359,
+  "band": "B2"
+ },
+ {
+  "word": "environmental",
+  "rank": 1360,
+  "band": "B2"
+ },
+ {
+  "word": "sun",
+  "rank": 1361,
+  "band": "B2"
+ },
+ {
+  "word": "healthy",
+  "rank": 1362,
+  "band": "B2"
+ },
+ {
+  "word": "blow",
+  "rank": 1363,
+  "band": "B2"
+ },
+ {
+  "word": "volume",
+  "rank": 1364,
+  "band": "B2"
+ },
+ {
+  "word": "location",
+  "rank": 1365,
+  "band": "B2"
+ },
+ {
+  "word": "invest",
+  "rank": 1366,
+  "band": "B2"
+ },
+ {
+  "word": "proceed",
+  "rank": 1367,
+  "band": "B2"
+ },
+ {
+  "word": "wash",
+  "rank": 1368,
+  "band": "B2"
+ },
+ {
+  "word": "actor",
+  "rank": 1369,
+  "band": "B2"
+ },
+ {
+  "word": "glad",
+  "rank": 1370,
+  "band": "B2"
+ },
+ {
+  "word": "tape",
+  "rank": 1371,
+  "band": "B2"
+ },
+ {
+  "word": "whereas",
+  "rank": 1372,
+  "band": "B2"
+ },
+ {
+  "word": "opposite",
+  "rank": 1373,
+  "band": "B2"
+ },
+ {
+  "word": "stone",
+  "rank": 1374,
+  "band": "B2"
+ },
+ {
+  "word": "sum",
+  "rank": 1375,
+  "band": "B2"
+ },
+ {
+  "word": "murder",
+  "rank": 1376,
+  "band": "B2"
+ },
+ {
+  "word": "monitor",
+  "rank": 1377,
+  "band": "B2"
+ },
+ {
+  "word": "soldier",
+  "rank": 1378,
+  "band": "B2"
+ },
+ {
+  "word": "finance",
+  "rank": 1379,
+  "band": "B2"
+ },
+ {
+  "word": "hate",
+  "rank": 1380,
+  "band": "B2"
+ },
+ {
+  "word": "egg",
+  "rank": 1381,
+  "band": "B2"
+ },
+ {
+  "word": "concert",
+  "rank": 1382,
+  "band": "B2"
+ },
+ {
+  "word": "shock",
+  "rank": 1383,
+  "band": "B2"
+ },
+ {
+  "word": "comfortable",
+  "rank": 1384,
+  "band": "B2"
+ },
+ {
+  "word": "usual",
+  "rank": 1385,
+  "band": "B2"
+ },
+ {
+  "word": "carefully",
+  "rank": 1386,
+  "band": "B2"
+ },
+ {
+  "word": "pack",
+  "rank": 1387,
+  "band": "B2"
+ },
+ {
+  "word": "recall",
+  "rank": 1388,
+  "band": "B2"
+ },
+ {
+  "word": "wine",
+  "rank": 1389,
+  "band": "B2"
+ },
+ {
+  "word": "camera",
+  "rank": 1390,
+  "band": "B2"
+ },
+ {
+  "word": "swim",
+  "rank": 1391,
+  "band": "B2"
+ },
+ {
+  "word": "manufacture",
+  "rank": 1392,
+  "band": "B2"
+ },
+ {
+  "word": "theater",
+  "rank": 1393,
+  "band": "B2"
+ },
+ {
+  "word": "cycle",
+  "rank": 1394,
+  "band": "B2"
+ },
+ {
+  "word": "coffee",
+  "rank": 1395,
+  "band": "B2"
+ },
+ {
+  "word": "totally",
+  "rank": 1396,
+  "band": "B2"
+ },
+ {
+  "word": "museum",
+  "rank": 1397,
+  "band": "B2"
+ },
+ {
+  "word": "visitor",
+  "rank": 1398,
+  "band": "B2"
+ },
+ {
+  "word": "freedom",
+  "rank": 1399,
+  "band": "B2"
+ },
+ {
+  "word": "construction",
+  "rank": 1400,
+  "band": "B2"
+ },
+ {
+  "word": "dear",
+  "rank": 1401,
+  "band": "B2"
+ },
+ {
+  "word": "objective",
+  "rank": 1402,
+  "band": "B2"
+ },
+ {
+  "word": "moreover",
+  "rank": 1403,
+  "band": "B2"
+ },
+ {
+  "word": "onto",
+  "rank": 1404,
+  "band": "B2"
+ },
+ {
+  "word": "historical",
+  "rank": 1405,
+  "band": "B2"
+ },
+ {
+  "word": "oppose",
+  "rank": 1406,
+  "band": "B2"
+ },
+ {
+  "word": "branch",
+  "rank": 1407,
+  "band": "B2"
+ },
+ {
+  "word": "vehicle",
+  "rank": 1408,
+  "band": "B2"
+ },
+ {
+  "word": "scientist",
+  "rank": 1409,
+  "band": "B2"
+ },
+ {
+  "word": "route",
+  "rank": 1410,
+  "band": "B2"
+ },
+ {
+  "word": "bind",
+  "rank": 1411,
+  "band": "B2"
+ },
+ {
+  "word": "belong",
+  "rank": 1412,
+  "band": "B2"
+ },
+ {
+  "word": "taste",
+  "rank": 1413,
+  "band": "B2"
+ },
+ {
+  "word": "tonight",
+  "rank": 1414,
+  "band": "B2"
+ },
+ {
+  "word": "fashion",
+  "rank": 1415,
+  "band": "B2"
+ },
+ {
+  "word": "danger",
+  "rank": 1416,
+  "band": "B2"
+ },
+ {
+  "word": "bomb",
+  "rank": 1417,
+  "band": "B2"
+ },
+ {
+  "word": "army",
+  "rank": 1418,
+  "band": "B2"
+ },
+ {
+  "word": "dangerous",
+  "rank": 1419,
+  "band": "B2"
+ },
+ {
+  "word": "decrease",
+  "rank": 1420,
+  "band": "B2"
+ },
+ {
+  "word": "hurt",
+  "rank": 1421,
+  "band": "B2"
+ },
+ {
+  "word": "council",
+  "rank": 1422,
+  "band": "B2"
+ },
+ {
+  "word": "editor",
+  "rank": 1423,
+  "band": "B2"
+ },
+ {
+  "word": "normally",
+  "rank": 1424,
+  "band": "B2"
+ },
+ {
+  "word": "sight",
+  "rank": 1425,
+  "band": "B2"
+ },
+ {
+  "word": "generate",
+  "rank": 1426,
+  "band": "B2"
+ },
+ {
+  "word": "gift",
+  "rank": 1427,
+  "band": "B2"
+ },
+ {
+  "word": "delivery",
+  "rank": 1428,
+  "band": "B2"
+ },
+ {
+  "word": "deny",
+  "rank": 1429,
+  "band": "B2"
+ },
+ {
+  "word": "guest",
+  "rank": 1430,
+  "band": "B2"
+ },
+ {
+  "word": "anybody",
+  "rank": 1431,
+  "band": "B2"
+ },
+ {
+  "word": "bedroom",
+  "rank": 1432,
+  "band": "B2"
+ },
+ {
+  "word": "quote",
+  "rank": 1433,
+  "band": "B2"
+ },
+ {
+  "word": "climb",
+  "rank": 1434,
+  "band": "B2"
+ },
+ {
+  "word": "basically",
+  "rank": 1435,
+  "band": "B2"
+ },
+ {
+  "word": "violence",
+  "rank": 1436,
+  "band": "B2"
+ },
+ {
+  "word": "minister",
+  "rank": 1437,
+  "band": "B2"
+ },
+ {
+  "word": "mainly",
+  "rank": 1438,
+  "band": "B2"
+ },
+ {
+  "word": "mouth",
+  "rank": 1439,
+  "band": "B2"
+ },
+ {
+  "word": "noise",
+  "rank": 1440,
+  "band": "B2"
+ },
+ {
+  "word": "manner",
+  "rank": 1441,
+  "band": "B2"
+ },
+ {
+  "word": "gun",
+  "rank": 1442,
+  "band": "B2"
+ },
+ {
+  "word": "square",
+  "rank": 1443,
+  "band": "B2"
+ },
+ {
+  "word": "occasion",
+  "rank": 1444,
+  "band": "B2"
+ },
+ {
+  "word": "familiar",
+  "rank": 1445,
+  "band": "B2"
+ },
+ {
+  "word": "ignore",
+  "rank": 1446,
+  "band": "B2"
+ },
+ {
+  "word": "destroy",
+  "rank": 1447,
+  "band": "B2"
+ },
+ {
+  "word": "affair",
+  "rank": 1448,
+  "band": "B2"
+ },
+ {
+  "word": "civil",
+  "rank": 1449,
+  "band": "B2"
+ },
+ {
+  "word": "locate",
+  "rank": 1450,
+  "band": "B2"
+ },
+ {
+  "word": "citizen",
+  "rank": 1451,
+  "band": "B2"
+ },
+ {
+  "word": "temperature",
+  "rank": 1452,
+  "band": "B2"
+ },
+ {
+  "word": "gold",
+  "rank": 1453,
+  "band": "B2"
+ },
+ {
+  "word": "domestic",
+  "rank": 1454,
+  "band": "B2"
+ },
+ {
+  "word": "load",
+  "rank": 1455,
+  "band": "B2"
+ },
+ {
+  "word": "belief",
+  "rank": 1456,
+  "band": "B2"
+ },
+ {
+  "word": "troop",
+  "rank": 1457,
+  "band": "B2"
+ },
+ {
+  "word": "technical",
+  "rank": 1458,
+  "band": "B2"
+ },
+ {
+  "word": "remind",
+  "rank": 1459,
+  "band": "B2"
+ },
+ {
+  "word": "arrangement",
+  "rank": 1460,
+  "band": "B2"
+ },
+ {
+  "word": "skin",
+  "rank": 1461,
+  "band": "B2"
+ },
+ {
+  "word": "prison",
+  "rank": 1462,
+  "band": "B2"
+ },
+ {
+  "word": "switch",
+  "rank": 1463,
+  "band": "B2"
+ },
+ {
+  "word": "acquire",
+  "rank": 1464,
+  "band": "B2"
+ },
+ {
+  "word": "corporate",
+  "rank": 1465,
+  "band": "B2"
+ },
+ {
+  "word": "fairly",
+  "rank": 1466,
+  "band": "B2"
+ },
+ {
+  "word": "wood",
+  "rank": 1467,
+  "band": "B2"
+ },
+ {
+  "word": "participate",
+  "rank": 1468,
+  "band": "B2"
+ },
+ {
+  "word": "tough",
+  "rank": 1469,
+  "band": "B2"
+ },
+ {
+  "word": "tear",
+  "rank": 1470,
+  "band": "B2"
+ },
+ {
+  "word": "representative",
+  "rank": 1471,
+  "band": "B2"
+ },
+ {
+  "word": "capacity",
+  "rank": 1472,
+  "band": "B2"
+ },
+ {
+  "word": "border",
+  "rank": 1473,
+  "band": "B2"
+ },
+ {
+  "word": "shake",
+  "rank": 1474,
+  "band": "B2"
+ },
+ {
+  "word": "assessment",
+  "rank": 1475,
+  "band": "B2"
+ },
+ {
+  "word": "shoe",
+  "rank": 1476,
+  "band": "B2"
+ },
+ {
+  "word": "ought",
+  "rank": 1477,
+  "band": "B2"
+ },
+ {
+  "word": "ad",
+  "rank": 1478,
+  "band": "B2"
+ },
+ {
+  "word": "fee",
+  "rank": 1479,
+  "band": "B2"
+ },
+ {
+  "word": "hall",
+  "rank": 1480,
+  "band": "B2"
+ },
+ {
+  "word": "regulation",
+  "rank": 1481,
+  "band": "B2"
+ },
+ {
+  "word": "escape",
+  "rank": 1482,
+  "band": "B2"
+ },
+ {
+  "word": "studio",
+  "rank": 1483,
+  "band": "B2"
+ },
+ {
+  "word": "proper",
+  "rank": 1484,
+  "band": "B2"
+ },
+ {
+  "word": "relax",
+  "rank": 1485,
+  "band": "B2"
+ },
+ {
+  "word": "tourist",
+  "rank": 1486,
+  "band": "B2"
+ },
+ {
+  "word": "component",
+  "rank": 1487,
+  "band": "B2"
+ },
+ {
+  "word": "afford",
+  "rank": 1488,
+  "band": "B2"
+ },
+ {
+  "word": "lawyer",
+  "rank": 1489,
+  "band": "B2"
+ },
+ {
+  "word": "suspect",
+  "rank": 1490,
+  "band": "B2"
+ },
+ {
+  "word": "cup",
+  "rank": 1491,
+  "band": "B2"
+ },
+ {
+  "word": "description",
+  "rank": 1492,
+  "band": "B2"
+ },
+ {
+  "word": "confidence",
+  "rank": 1493,
+  "band": "B2"
+ },
+ {
+  "word": "industrial",
+  "rank": 1494,
+  "band": "B2"
+ },
+ {
+  "word": "complain",
+  "rank": 1495,
+  "band": "B2"
+ },
+ {
+  "word": "perspective",
+  "rank": 1496,
+  "band": "B2"
+ },
+ {
+  "word": "error",
+  "rank": 1497,
+  "band": "B2"
+ },
+ {
+  "word": "arrest",
+  "rank": 1498,
+  "band": "B2"
+ },
+ {
+  "word": "assess",
+  "rank": 1499,
+  "band": "B2"
+ },
+ {
+  "word": "register",
+  "rank": 1500,
+  "band": "B2"
+ },
+ {
+  "word": "asset",
+  "rank": 1501,
+  "band": "B2"
+ },
+ {
+  "word": "signal",
+  "rank": 1502,
+  "band": "B2"
+ },
+ {
+  "word": "finger",
+  "rank": 1503,
+  "band": "B2"
+ },
+ {
+  "word": "relevant",
+  "rank": 1504,
+  "band": "B2"
+ },
+ {
+  "word": "explore",
+  "rank": 1505,
+  "band": "B2"
+ },
+ {
+  "word": "leadership",
+  "rank": 1506,
+  "band": "B2"
+ },
+ {
+  "word": "commitment",
+  "rank": 1507,
+  "band": "B2"
+ },
+ {
+  "word": "wake",
+  "rank": 1508,
+  "band": "B2"
+ },
+ {
+  "word": "necessarily",
+  "rank": 1509,
+  "band": "B2"
+ },
+ {
+  "word": "bright",
+  "rank": 1510,
+  "band": "B2"
+ },
+ {
+  "word": "frame",
+  "rank": 1511,
+  "band": "B2"
+ },
+ {
+  "word": "slowly",
+  "rank": 1512,
+  "band": "B2"
+ },
+ {
+  "word": "bond",
+  "rank": 1513,
+  "band": "B2"
+ },
+ {
+  "word": "hire",
+  "rank": 1514,
+  "band": "B2"
+ },
+ {
+  "word": "hole",
+  "rank": 1515,
+  "band": "B2"
+ },
+ {
+  "word": "tie",
+  "rank": 1516,
+  "band": "B2"
+ },
+ {
+  "word": "internal",
+  "rank": 1517,
+  "band": "B2"
+ },
+ {
+  "word": "chain",
+  "rank": 1518,
+  "band": "B2"
+ },
+ {
+  "word": "literature",
+  "rank": 1519,
+  "band": "B2"
+ },
+ {
+  "word": "victim",
+  "rank": 1520,
+  "band": "B2"
+ },
+ {
+  "word": "threaten",
+  "rank": 1521,
+  "band": "B2"
+ },
+ {
+  "word": "division",
+  "rank": 1522,
+  "band": "B2"
+ },
+ {
+  "word": "secure",
+  "rank": 1523,
+  "band": "B2"
+ },
+ {
+  "word": "amaze",
+  "rank": 1524,
+  "band": "B2"
+ },
+ {
+  "word": "device",
+  "rank": 1525,
+  "band": "B2"
+ },
+ {
+  "word": "birth",
+  "rank": 1526,
+  "band": "B2"
+ },
+ {
+  "word": "forest",
+  "rank": 1527,
+  "band": "B2"
+ },
+ {
+  "word": "label",
+  "rank": 1528,
+  "band": "B2"
+ },
+ {
+  "word": "root",
+  "rank": 1529,
+  "band": "B2"
+ },
+ {
+  "word": "factory",
+  "rank": 1530,
+  "band": "B2"
+ },
+ {
+  "word": "expense",
+  "rank": 1531,
+  "band": "B2"
+ },
+ {
+  "word": "channel",
+  "rank": 1532,
+  "band": "B2"
+ },
+ {
+  "word": "investigate",
+  "rank": 1533,
+  "band": "B2"
+ },
+ {
+  "word": "recommendation",
+  "rank": 1534,
+  "band": "B2"
+ },
+ {
+  "word": "rank",
+  "rank": 1535,
+  "band": "B2"
+ },
+ {
+  "word": "typical",
+  "rank": 1536,
+  "band": "B2"
+ },
+ {
+  "word": "west",
+  "rank": 1537,
+  "band": "B2"
+ },
+ {
+  "word": "friendly",
+  "rank": 1538,
+  "band": "B2"
+ },
+ {
+  "word": "resident",
+  "rank": 1539,
+  "band": "B2"
+ },
+ {
+  "word": "provision",
+  "rank": 1540,
+  "band": "B2"
+ },
+ {
+  "word": "concentrate",
+  "rank": 1541,
+  "band": "B2"
+ },
+ {
+  "word": "plenty",
+  "rank": 1542,
+  "band": "B2"
+ },
+ {
+  "word": "export",
+  "rank": 1543,
+  "band": "B2"
+ },
+ {
+  "word": "entirely",
+  "rank": 1544,
+  "band": "B2"
+ },
+ {
+  "word": "strongly",
+  "rank": 1545,
+  "band": "B2"
+ },
+ {
+  "word": "bridge",
+  "rank": 1546,
+  "band": "B2"
+ },
+ {
+  "word": "consist",
+  "rank": 1547,
+  "band": "B2"
+ },
+ {
+  "word": "graduate",
+  "rank": 1548,
+  "band": "B2"
+ },
+ {
+  "word": "brand",
+  "rank": 1549,
+  "band": "B2"
+ },
+ {
+  "word": "moral",
+  "rank": 1550,
+  "band": "B2"
+ },
+ {
+  "word": "insist",
+  "rank": 1551,
+  "band": "B2"
+ },
+ {
+  "word": "combination",
+  "rank": 1552,
+  "band": "B2"
+ },
+ {
+  "word": "abuse",
+  "rank": 1553,
+  "band": "B2"
+ },
+ {
+  "word": "ice",
+  "rank": 1554,
+  "band": "B2"
+ },
+ {
+  "word": "principal",
+  "rank": 1555,
+  "band": "B2"
+ },
+ {
+  "word": "master",
+  "rank": 1556,
+  "band": "B2"
+ },
+ {
+  "word": "definitely",
+  "rank": 1557,
+  "band": "B2"
+ },
+ {
+  "word": "session",
+  "rank": 1558,
+  "band": "B2"
+ },
+ {
+  "word": "grade",
+  "rank": 1559,
+  "band": "B2"
+ },
+ {
+  "word": "nevertheless",
+  "rank": 1560,
+  "band": "B2"
+ },
+ {
+  "word": "predict",
+  "rank": 1561,
+  "band": "B2"
+ },
+ {
+  "word": "previously",
+  "rank": 1562,
+  "band": "B2"
+ },
+ {
+  "word": "protection",
+  "rank": 1563,
+  "band": "B2"
+ },
+ {
+  "word": "largely",
+  "rank": 1564,
+  "band": "B2"
+ },
+ {
+  "word": "wed",
+  "rank": 1565,
+  "band": "B2"
+ },
+ {
+  "word": "rent",
+  "rank": 1566,
+  "band": "B2"
+ },
+ {
+  "word": "shot",
+  "rank": 1567,
+  "band": "B2"
+ },
+ {
+  "word": "appearance",
+  "rank": 1568,
+  "band": "B2"
+ },
+ {
+  "word": "reasonable",
+  "rank": 1569,
+  "band": "B2"
+ },
+ {
+  "word": "guarantee",
+  "rank": 1570,
+  "band": "B2"
+ },
+ {
+  "word": "till",
+  "rank": 1571,
+  "band": "B2"
+ },
+ {
+  "word": "theme",
+  "rank": 1572,
+  "band": "B2"
+ },
+ {
+  "word": "judgment",
+  "rank": 1573,
+  "band": "B2"
+ },
+ {
+  "word": "odd",
+  "rank": 1574,
+  "band": "B2"
+ },
+ {
+  "word": "approve",
+  "rank": 1575,
+  "band": "B2"
+ },
+ {
+  "word": "loan",
+  "rank": 1576,
+  "band": "B2"
+ },
+ {
+  "word": "definition",
+  "rank": 1577,
+  "band": "B2"
+ },
+ {
+  "word": "elect",
+  "rank": 1578,
+  "band": "B2"
+ },
+ {
+  "word": "atmosphere",
+  "rank": 1579,
+  "band": "B2"
+ },
+ {
+  "word": "farmer",
+  "rank": 1580,
+  "band": "B2"
+ },
+ {
+  "word": "comparison",
+  "rank": 1581,
+  "band": "B2"
+ },
+ {
+  "word": "characteristic",
+  "rank": 1582,
+  "band": "B2"
+ },
+ {
+  "word": "license",
+  "rank": 1583,
+  "band": "B2"
+ },
+ {
+  "word": "rely",
+  "rank": 1584,
+  "band": "B2"
+ },
+ {
+  "word": "narrow",
+  "rank": 1585,
+  "band": "B2"
+ },
+ {
+  "word": "succeed",
+  "rank": 1586,
+  "band": "B2"
+ },
+ {
+  "word": "identity",
+  "rank": 1587,
+  "band": "B2"
+ },
+ {
+  "word": "desk",
+  "rank": 1588,
+  "band": "B2"
+ },
+ {
+  "word": "permit",
+  "rank": 1589,
+  "band": "B2"
+ },
+ {
+  "word": "seriously",
+  "rank": 1590,
+  "band": "B2"
+ },
+ {
+  "word": "wild",
+  "rank": 1591,
+  "band": "B2"
+ },
+ {
+  "word": "empty",
+  "rank": 1592,
+  "band": "B2"
+ },
+ {
+  "word": "commission",
+  "rank": 1593,
+  "band": "B2"
+ },
+ {
+  "word": "unique",
+  "rank": 1594,
+  "band": "B2"
+ },
+ {
+  "word": "association",
+  "rank": 1595,
+  "band": "B2"
+ },
+ {
+  "word": "instrument",
+  "rank": 1596,
+  "band": "B2"
+ },
+ {
+  "word": "investor",
+  "rank": 1597,
+  "band": "B2"
+ },
+ {
+  "word": "practical",
+  "rank": 1598,
+  "band": "B2"
+ },
+ {
+  "word": "tea",
+  "rank": 1599,
+  "band": "B2"
+ },
+ {
+  "word": "lovely",
+  "rank": 1600,
+  "band": "B2"
+ },
+ {
+  "word": "soft",
+  "rank": 1601,
+  "band": "B2"
+ },
+ {
+  "word": "row",
+  "rank": 1602,
+  "band": "B2"
+ },
+ {
+  "word": "youth",
+  "rank": 1603,
+  "band": "B2"
+ },
+ {
+  "word": "lock",
+  "rank": 1604,
+  "band": "B2"
+ },
+ {
+  "word": "fuel",
+  "rank": 1605,
+  "band": "B2"
+ },
+ {
+  "word": "expectation",
+  "rank": 1606,
+  "band": "B2"
+ },
+ {
+  "word": "employment",
+  "rank": 1607,
+  "band": "B2"
+ },
+ {
+  "word": "celebrate",
+  "rank": 1608,
+  "band": "B2"
+ },
+ {
+  "word": "sexual",
+  "rank": 1609,
+  "band": "B2"
+ },
+ {
+  "word": "shoulder",
+  "rank": 1610,
+  "band": "B2"
+ },
+ {
+  "word": "breath",
+  "rank": 1611,
+  "band": "B2"
+ },
+ {
+  "word": "increasingly",
+  "rank": 1612,
+  "band": "B2"
+ },
+ {
+  "word": "import",
+  "rank": 1613,
+  "band": "B2"
+ },
+ {
+  "word": "bottle",
+  "rank": 1614,
+  "band": "B2"
+ },
+ {
+  "word": "ourselves",
+  "rank": 1615,
+  "band": "B2"
+ },
+ {
+  "word": "sheet",
+  "rank": 1616,
+  "band": "B2"
+ },
+ {
+  "word": "engine",
+  "rank": 1617,
+  "band": "B2"
+ },
+ {
+  "word": "cast",
+  "rank": 1618,
+  "band": "B2"
+ },
+ {
+  "word": "notion",
+  "rank": 1619,
+  "band": "B2"
+ },
+ {
+  "word": "conservative",
+  "rank": 1620,
+  "band": "B2"
+ },
+ {
+  "word": "journey",
+  "rank": 1621,
+  "band": "B2"
+ },
+ {
+  "word": "opposition",
+  "rank": 1622,
+  "band": "B2"
+ },
+ {
+  "word": "relief",
+  "rank": 1623,
+  "band": "B2"
+ },
+ {
+  "word": "debt",
+  "rank": 1624,
+  "band": "B2"
+ },
+ {
+  "word": "honor",
+  "rank": 1625,
+  "band": "B2"
+ },
+ {
+  "word": "outcome",
+  "rank": 1626,
+  "band": "B2"
+ },
+ {
+  "word": "blame",
+  "rank": 1627,
+  "band": "B2"
+ },
+ {
+  "word": "explanation",
+  "rank": 1628,
+  "band": "B2"
+ },
+ {
+  "word": "arise",
+  "rank": 1629,
+  "band": "B2"
+ },
+ {
+  "word": "musical",
+  "rank": 1630,
+  "band": "B2"
+ },
+ {
+  "word": "recover",
+  "rank": 1631,
+  "band": "B2"
+ },
+ {
+  "word": "dad",
+  "rank": 1632,
+  "band": "B2"
+ },
+ {
+  "word": "stretch",
+  "rank": 1633,
+  "band": "B2"
+ },
+ {
+  "word": "declare",
+  "rank": 1634,
+  "band": "B2"
+ },
+ {
+  "word": "retire",
+  "rank": 1635,
+  "band": "B2"
+ },
+ {
+  "word": "tiny",
+  "rank": 1636,
+  "band": "B2"
+ },
+ {
+  "word": "careful",
+  "rank": 1637,
+  "band": "B2"
+ },
+ {
+  "word": "suitable",
+  "rank": 1638,
+  "band": "B2"
+ },
+ {
+  "word": "native",
+  "rank": 1639,
+  "band": "B2"
+ },
+ {
+  "word": "fruit",
+  "rank": 1640,
+  "band": "B2"
+ },
+ {
+  "word": "analyze",
+  "rank": 1641,
+  "band": "B2"
+ },
+ {
+  "word": "witness",
+  "rank": 1642,
+  "band": "B2"
+ },
+ {
+  "word": "mail",
+  "rank": 1643,
+  "band": "B2"
+ },
+ {
+  "word": "terrible",
+  "rank": 1644,
+  "band": "B2"
+ },
+ {
+  "word": "researcher",
+  "rank": 1645,
+  "band": "B2"
+ },
+ {
+  "word": "ordinary",
+  "rank": 1646,
+  "band": "B2"
+ },
+ {
+  "word": "selection",
+  "rank": 1647,
+  "band": "B2"
+ },
+ {
+  "word": "anywhere",
+  "rank": 1648,
+  "band": "B2"
+ },
+ {
+  "word": "mental",
+  "rank": 1649,
+  "band": "B2"
+ },
+ {
+  "word": "participant",
+  "rank": 1650,
+  "band": "B2"
+ },
+ {
+  "word": "vision",
+  "rank": 1651,
+  "band": "B2"
+ },
+ {
+  "word": "personality",
+  "rank": 1652,
+  "band": "B2"
+ },
+ {
+  "word": "specifically",
+  "rank": 1653,
+  "band": "B2"
+ },
+ {
+  "word": "fat",
+  "rank": 1654,
+  "band": "B2"
+ },
+ {
+  "word": "entry",
+  "rank": 1655,
+  "band": "B2"
+ },
+ {
+  "word": "fellow",
+  "rank": 1656,
+  "band": "B2"
+ },
+ {
+  "word": "chemical",
+  "rank": 1657,
+  "band": "B2"
+ },
+ {
+  "word": "capture",
+  "rank": 1658,
+  "band": "B2"
+ },
+ {
+  "word": "tip",
+  "rank": 1659,
+  "band": "B2"
+ },
+ {
+  "word": "discount",
+  "rank": 1660,
+  "band": "B2"
+ },
+ {
+  "word": "peak",
+  "rank": 1661,
+  "band": "B2"
+ },
+ {
+  "word": "chairman",
+  "rank": 1662,
+  "band": "B2"
+ },
+ {
+  "word": "proportion",
+  "rank": 1663,
+  "band": "B2"
+ },
+ {
+  "word": "ear",
+  "rank": 1664,
+  "band": "B2"
+ },
+ {
+  "word": "disappear",
+  "rank": 1665,
+  "band": "B2"
+ },
+ {
+  "word": "shout",
+  "rank": 1666,
+  "band": "B2"
+ },
+ {
+  "word": "yard",
+  "rank": 1667,
+  "band": "B2"
+ },
+ {
+  "word": "constant",
+  "rank": 1668,
+  "band": "B2"
+ },
+ {
+  "word": "significantly",
+  "rank": 1669,
+  "band": "B2"
+ },
+ {
+  "word": "hill",
+  "rank": 1670,
+  "band": "B2"
+ },
+ {
+  "word": "considerable",
+  "rank": 1671,
+  "band": "B2"
+ },
+ {
+  "word": "instruction",
+  "rank": 1672,
+  "band": "B2"
+ },
+ {
+  "word": "intelligence",
+  "rank": 1673,
+  "band": "B2"
+ },
+ {
+  "word": "ideal",
+  "rank": 1674,
+  "band": "B2"
+ },
+ {
+  "word": "folk",
+  "rank": 1675,
+  "band": "B2"
+ },
+ {
+  "word": "surely",
+  "rank": 1676,
+  "band": "B2"
+ },
+ {
+  "word": "guard",
+  "rank": 1677,
+  "band": "B2"
+ },
+ {
+  "word": "cat",
+  "rank": 1678,
+  "band": "B2"
+ },
+ {
+  "word": "somewhat",
+  "rank": 1679,
+  "band": "B2"
+ },
+ {
+  "word": "kiss",
+  "rank": 1680,
+  "band": "B2"
+ },
+ {
+  "word": "presentation",
+  "rank": 1681,
+  "band": "B2"
+ },
+ {
+  "word": "joint",
+  "rank": 1682,
+  "band": "B2"
+ },
+ {
+  "word": "compete",
+  "rank": 1683,
+  "band": "B2"
+ },
+ {
+  "word": "poll",
+  "rank": 1684,
+  "band": "B2"
+ },
+ {
+  "word": "weak",
+  "rank": 1685,
+  "band": "B2"
+ },
+ {
+  "word": "faith",
+  "rank": 1686,
+  "band": "B2"
+ },
+ {
+  "word": "reduction",
+  "rank": 1687,
+  "band": "B2"
+ },
+ {
+  "word": "reserve",
+  "rank": 1688,
+  "band": "B2"
+ },
+ {
+  "word": "complaint",
+  "rank": 1689,
+  "band": "B2"
+ },
+ {
+  "word": "bore",
+  "rank": 1690,
+  "band": "B2"
+ },
+ {
+  "word": "mission",
+  "rank": 1691,
+  "band": "B2"
+ },
+ {
+  "word": "somehow",
+  "rank": 1692,
+  "band": "B2"
+ },
+ {
+  "word": "tone",
+  "rank": 1693,
+  "band": "B2"
+ },
+ {
+  "word": "neighborhood",
+  "rank": 1694,
+  "band": "B2"
+ },
+ {
+  "word": "passenger",
+  "rank": 1695,
+  "band": "B2"
+ },
+ {
+  "word": "justice",
+  "rank": 1696,
+  "band": "B2"
+ },
+ {
+  "word": "phase",
+  "rank": 1697,
+  "band": "B2"
+ },
+ {
+  "word": "thin",
+  "rank": 1698,
+  "band": "B2"
+ },
+ {
+  "word": "rush",
+  "rank": 1699,
+  "band": "B2"
+ },
+ {
+  "word": "formal",
+  "rank": 1700,
+  "band": "B2"
+ },
+ {
+  "word": "religion",
+  "rank": 1701,
+  "band": "B2"
+ },
+ {
+  "word": "employer",
+  "rank": 1702,
+  "band": "B2"
+ },
+ {
+  "word": "reject",
+  "rank": 1703,
+  "band": "B2"
+ },
+ {
+  "word": "latter",
+  "rank": 1704,
+  "band": "B2"
+ },
+ {
+  "word": "plate",
+  "rank": 1705,
+  "band": "B2"
+ },
+ {
+  "word": "ban",
+  "rank": 1706,
+  "band": "B2"
+ },
+ {
+  "word": "steal",
+  "rank": 1707,
+  "band": "B2"
+ },
+ {
+  "word": "protest",
+  "rank": 1708,
+  "band": "B2"
+ },
+ {
+  "word": "index",
+  "rank": 1709,
+  "band": "B2"
+ },
+ {
+  "word": "sad",
+  "rank": 1710,
+  "band": "B2"
+ },
+ {
+  "word": "frequently",
+  "rank": 1711,
+  "band": "B2"
+ },
+ {
+  "word": "circle",
+  "rank": 1712,
+  "band": "B2"
+ },
+ {
+  "word": "helpful",
+  "rank": 1713,
+  "band": "B2"
+ },
+ {
+  "word": "command",
+  "rank": 1714,
+  "band": "B2"
+ },
+ {
+  "word": "attractive",
+  "rank": 1715,
+  "band": "B2"
+ },
+ {
+  "word": "sick",
+  "rank": 1716,
+  "band": "B2"
+ },
+ {
+  "word": "impression",
+  "rank": 1717,
+  "band": "B2"
+ },
+ {
+  "word": "unable",
+  "rank": 1718,
+  "band": "B2"
+ },
+ {
+  "word": "joke",
+  "rank": 1719,
+  "band": "B2"
+ },
+ {
+  "word": "sky",
+  "rank": 1720,
+  "band": "B2"
+ },
+ {
+  "word": "column",
+  "rank": 1721,
+  "band": "B2"
+ },
+ {
+  "word": "electronic",
+  "rank": 1722,
+  "band": "B2"
+ },
+ {
+  "word": "impose",
+  "rank": 1723,
+  "band": "B2"
+ },
+ {
+  "word": "criminal",
+  "rank": 1724,
+  "band": "B2"
+ },
+ {
+  "word": "besides",
+  "rank": 1725,
+  "band": "B2"
+ },
+ {
+  "word": "properly",
+  "rank": 1726,
+  "band": "B2"
+ },
+ {
+  "word": "ancient",
+  "rank": 1727,
+  "band": "B2"
+ },
+ {
+  "word": "coast",
+  "rank": 1728,
+  "band": "B2"
+ },
+ {
+  "word": "ill",
+  "rank": 1729,
+  "band": "B2"
+ },
+ {
+  "word": "kick",
+  "rank": 1730,
+  "band": "B2"
+ },
+ {
+  "word": "closely",
+  "rank": 1731,
+  "band": "B2"
+ },
+ {
+  "word": "multiple",
+  "rank": 1732,
+  "band": "B2"
+ },
+ {
+  "word": "yield",
+  "rank": 1733,
+  "band": "B2"
+ },
+ {
+  "word": "via",
+  "rank": 1734,
+  "band": "B2"
+ },
+ {
+  "word": "legislation",
+  "rank": 1735,
+  "band": "B2"
+ },
+ {
+  "word": "county",
+  "rank": 1736,
+  "band": "B2"
+ },
+ {
+  "word": "unlike",
+  "rank": 1737,
+  "band": "B2"
+ },
+ {
+  "word": "mobile",
+  "rank": 1738,
+  "band": "B2"
+ },
+ {
+  "word": "assistant",
+  "rank": 1739,
+  "band": "B2"
+ },
+ {
+  "word": "implement",
+  "rank": 1740,
+  "band": "B2"
+ },
+ {
+  "word": "chart",
+  "rank": 1741,
+  "band": "B2"
+ },
+ {
+  "word": "attach",
+  "rank": 1742,
+  "band": "B2"
+ },
+ {
+  "word": "hell",
+  "rank": 1743,
+  "band": "B2"
+ },
+ {
+  "word": "everywhere",
+  "rank": 1744,
+  "band": "B2"
+ },
+ {
+  "word": "advise",
+  "rank": 1745,
+  "band": "B2"
+ },
+ {
+  "word": "household",
+  "rank": 1746,
+  "band": "B2"
+ },
+ {
+  "word": "acknowledge",
+  "rank": 1747,
+  "band": "B2"
+ },
+ {
+  "word": "reward",
+  "rank": 1748,
+  "band": "B2"
+ },
+ {
+  "word": "east",
+  "rank": 1749,
+  "band": "B2"
+ },
+ {
+  "word": "hat",
+  "rank": 1750,
+  "band": "B2"
+ },
+ {
+  "word": "academic",
+  "rank": 1751,
+  "band": "B2"
+ },
+ {
+  "word": "voter",
+  "rank": 1752,
+  "band": "B2"
+ },
+ {
+  "word": "meanwhile",
+  "rank": 1753,
+  "band": "B2"
+ },
+ {
+  "word": "furthermore",
+  "rank": 1754,
+  "band": "B2"
+ },
+ {
+  "word": "accuse",
+  "rank": 1755,
+  "band": "B2"
+ },
+ {
+  "word": "scientific",
+  "rank": 1756,
+  "band": "B2"
+ },
+ {
+  "word": "wage",
+  "rank": 1757,
+  "band": "B2"
+ },
+ {
+  "word": "absence",
+  "rank": 1758,
+  "band": "B2"
+ },
+ {
+  "word": "construct",
+  "rank": 1759,
+  "band": "B2"
+ },
+ {
+  "word": "remark",
+  "rank": 1760,
+  "band": "B2"
+ },
+ {
+  "word": "medicine",
+  "rank": 1761,
+  "band": "B2"
+ },
+ {
+  "word": "professor",
+  "rank": 1762,
+  "band": "B2"
+ },
+ {
+  "word": "rare",
+  "rank": 1763,
+  "band": "B2"
+ },
+ {
+  "word": "intention",
+  "rank": 1764,
+  "band": "B2"
+ },
+ {
+  "word": "dozen",
+  "rank": 1765,
+  "band": "B2"
+ },
+ {
+  "word": "settlement",
+  "rank": 1766,
+  "band": "B2"
+ },
+ {
+  "word": "gap",
+  "rank": 1767,
+  "band": "B2"
+ },
+ {
+  "word": "widely",
+  "rank": 1768,
+  "band": "B2"
+ },
+ {
+  "word": "minimum",
+  "rank": 1769,
+  "band": "B2"
+ },
+ {
+  "word": "northern",
+  "rank": 1770,
+  "band": "B2"
+ },
+ {
+  "word": "estate",
+  "rank": 1771,
+  "band": "B2"
+ },
+ {
+  "word": "equally",
+  "rank": 1772,
+  "band": "B2"
+ },
+ {
+  "word": "expose",
+  "rank": 1773,
+  "band": "B2"
+ },
+ {
+  "word": "alive",
+  "rank": 1774,
+  "band": "B2"
+ },
+ {
+  "word": "shut",
+  "rank": 1775,
+  "band": "B2"
+ },
+ {
+  "word": "victory",
+  "rank": 1776,
+  "band": "B2"
+ },
+ {
+  "word": "resolve",
+  "rank": 1777,
+  "band": "B2"
+ },
+ {
+  "word": "critic",
+  "rank": 1778,
+  "band": "B2"
+ },
+ {
+  "word": "variable",
+  "rank": 1779,
+  "band": "B2"
+ },
+ {
+  "word": "enormous",
+  "rank": 1780,
+  "band": "B2"
+ },
+ {
+  "word": "sweet",
+  "rank": 1781,
+  "band": "B2"
+ },
+ {
+  "word": "permanent",
+  "rank": 1782,
+  "band": "B2"
+ },
+ {
+  "word": "emotion",
+  "rank": 1783,
+  "band": "B2"
+ },
+ {
+  "word": "pursue",
+  "rank": 1784,
+  "band": "B2"
+ },
+ {
+  "word": "tall",
+  "rank": 1785,
+  "band": "B2"
+ },
+ {
+  "word": "urge",
+  "rank": 1786,
+  "band": "B2"
+ },
+ {
+  "word": "enemy",
+  "rank": 1787,
+  "band": "B2"
+ },
+ {
+  "word": "appoint",
+  "rank": 1788,
+  "band": "B2"
+ },
+ {
+  "word": "milk",
+  "rank": 1789,
+  "band": "B2"
+ },
+ {
+  "word": "talent",
+  "rank": 1790,
+  "band": "B2"
+ },
+ {
+  "word": "smell",
+  "rank": 1791,
+  "band": "B2"
+ },
+ {
+  "word": "prior",
+  "rank": 1792,
+  "band": "B2"
+ },
+ {
+  "word": "priority",
+  "rank": 1793,
+  "band": "B2"
+ },
+ {
+  "word": "online",
+  "rank": 1794,
+  "band": "B2"
+ },
+ {
+  "word": "phrase",
+  "rank": 1795,
+  "band": "B2"
+ },
+ {
+  "word": "pilot",
+  "rank": 1796,
+  "band": "B2"
+ },
+ {
+  "word": "stable",
+  "rank": 1797,
+  "band": "B2"
+ },
+ {
+  "word": "merely",
+  "rank": 1798,
+  "band": "B2"
+ },
+ {
+  "word": "resolution",
+  "rank": 1799,
+  "band": "B2"
+ },
+ {
+  "word": "communicate",
+  "rank": 1800,
+  "band": "B2"
+ },
+ {
+  "word": "injury",
+  "rank": 1801,
+  "band": "B2"
+ },
+ {
+  "word": "vast",
+  "rank": 1802,
+  "band": "B2"
+ },
+ {
+  "word": "exhibition",
+  "rank": 1803,
+  "band": "B2"
+ },
+ {
+  "word": "producer",
+  "rank": 1804,
+  "band": "B2"
+ },
+ {
+  "word": "regional",
+  "rank": 1805,
+  "band": "B2"
+ },
+ {
+  "word": "immediate",
+  "rank": 1806,
+  "band": "B2"
+ },
+ {
+  "word": "incident",
+  "rank": 1807,
+  "band": "B2"
+ },
+ {
+  "word": "childhood",
+  "rank": 1808,
+  "band": "B2"
+ },
+ {
+  "word": "draft",
+  "rank": 1809,
+  "band": "B2"
+ },
+ {
+  "word": "slip",
+  "rank": 1810,
+  "band": "B2"
+ },
+ {
+  "word": "accompany",
+  "rank": 1811,
+  "band": "B2"
+ },
+ {
+  "word": "politician",
+  "rank": 1812,
+  "band": "B2"
+ },
+ {
+  "word": "angry",
+  "rank": 1813,
+  "band": "B2"
+ },
+ {
+  "word": "knock",
+  "rank": 1814,
+  "band": "B2"
+ },
+ {
+  "word": "seed",
+  "rank": 1815,
+  "band": "B2"
+ },
+ {
+  "word": "salary",
+  "rank": 1816,
+  "band": "B2"
+ },
+ {
+  "word": "illustrate",
+  "rank": 1817,
+  "band": "B2"
+ },
+ {
+  "word": "imply",
+  "rank": 1818,
+  "band": "B2"
+ },
+ {
+  "word": "breakfast",
+  "rank": 1819,
+  "band": "B2"
+ },
+ {
+  "word": "temporary",
+  "rank": 1820,
+  "band": "B2"
+ },
+ {
+  "word": "liberal",
+  "rank": 1821,
+  "band": "B2"
+ },
+ {
+  "word": "lake",
+  "rank": 1822,
+  "band": "B2"
+ },
+ {
+  "word": "qualify",
+  "rank": 1823,
+  "band": "B2"
+ },
+ {
+  "word": "competitive",
+  "rank": 1824,
+  "band": "B2"
+ },
+ {
+  "word": "truly",
+  "rank": 1825,
+  "band": "B2"
+ },
+ {
+  "word": "hi",
+  "rank": 1826,
+  "band": "B2"
+ },
+ {
+  "word": "yellow",
+  "rank": 1827,
+  "band": "B2"
+ },
+ {
+  "word": "habit",
+  "rank": 1828,
+  "band": "B2"
+ },
+ {
+  "word": "disk",
+  "rank": 1829,
+  "band": "B2"
+ },
+ {
+  "word": "core",
+  "rank": 1830,
+  "band": "B2"
+ },
+ {
+  "word": "emotional",
+  "rank": 1831,
+  "band": "B2"
+ },
+ {
+  "word": "aircraft",
+  "rank": 1832,
+  "band": "B2"
+ },
+ {
+  "word": "self",
+  "rank": 1833,
+  "band": "B2"
+ },
+ {
+  "word": "metal",
+  "rank": 1834,
+  "band": "B2"
+ },
+ {
+  "word": "existence",
+  "rank": 1835,
+  "band": "B2"
+ },
+ {
+  "word": "bone",
+  "rank": 1836,
+  "band": "B2"
+ },
+ {
+  "word": "panel",
+  "rank": 1837,
+  "band": "B2"
+ },
+ {
+  "word": "prime",
+  "rank": 1838,
+  "band": "B2"
+ },
+ {
+  "word": "appointment",
+  "rank": 1839,
+  "band": "B2"
+ },
+ {
+  "word": "emphasize",
+  "rank": 1840,
+  "band": "B2"
+ },
+ {
+  "word": "maximum",
+  "rank": 1841,
+  "band": "B2"
+ },
+ {
+  "word": "effectively",
+  "rank": 1842,
+  "band": "B2"
+ },
+ {
+  "word": "elsewhere",
+  "rank": 1843,
+  "band": "B2"
+ },
+ {
+  "word": "bother",
+  "rank": 1844,
+  "band": "B2"
+ },
+ {
+  "word": "initiative",
+  "rank": 1845,
+  "band": "B2"
+ },
+ {
+  "word": "sharp",
+  "rank": 1846,
+  "band": "B2"
+ },
+ {
+  "word": "diet",
+  "rank": 1847,
+  "band": "B2"
+ },
+ {
+  "word": "motion",
+  "rank": 1848,
+  "band": "B2"
+ },
+ {
+  "word": "gray",
+  "rank": 1849,
+  "band": "B2"
+ },
+ {
+  "word": "plastic",
+  "rank": 1850,
+  "band": "B2"
+ },
+ {
+  "word": "complicate",
+  "rank": 1851,
+  "band": "B2"
+ },
+ {
+  "word": "discipline",
+  "rank": 1852,
+  "band": "B2"
+ },
+ {
+  "word": "disappoint",
+  "rank": 1853,
+  "band": "B2"
+ },
+ {
+  "word": "boss",
+  "rank": 1854,
+  "band": "B2"
+ },
+ {
+  "word": "assumption",
+  "rank": 1855,
+  "band": "B2"
+ },
+ {
+  "word": "freeze",
+  "rank": 1856,
+  "band": "B2"
+ },
+ {
+  "word": "extreme",
+  "rank": 1857,
+  "band": "B2"
+ },
+ {
+  "word": "passage",
+  "rank": 1858,
+  "band": "B2"
+ },
+ {
+  "word": "reputation",
+  "rank": 1859,
+  "band": "B2"
+ },
+ {
+  "word": "forth",
+  "rank": 1860,
+  "band": "B2"
+ },
+ {
+  "word": "negotiation",
+  "rank": 1861,
+  "band": "B2"
+ },
+ {
+  "word": "mechanism",
+  "rank": 1862,
+  "band": "B2"
+ },
+ {
+  "word": "coat",
+  "rank": 1863,
+  "band": "B2"
+ },
+ {
+  "word": "democracy",
+  "rank": 1864,
+  "band": "B2"
+ },
+ {
+  "word": "pocket",
+  "rank": 1865,
+  "band": "B2"
+ },
+ {
+  "word": "lucky",
+  "rank": 1866,
+  "band": "B2"
+ },
+ {
+  "word": "crash",
+  "rank": 1867,
+  "band": "B2"
+ },
+ {
+  "word": "observation",
+  "rank": 1868,
+  "band": "B2"
+ },
+ {
+  "word": "meat",
+  "rank": 1869,
+  "band": "B2"
+ },
+ {
+  "word": "concentration",
+  "rank": 1870,
+  "band": "B2"
+ },
+ {
+  "word": "implication",
+  "rank": 1871,
+  "band": "B2"
+ },
+ {
+  "word": "deserve",
+  "rank": 1872,
+  "band": "B2"
+ },
+ {
+  "word": "unusual",
+  "rank": 1873,
+  "band": "B2"
+ },
+ {
+  "word": "defend",
+  "rank": 1874,
+  "band": "B2"
+ },
+ {
+  "word": "classic",
+  "rank": 1875,
+  "band": "B2"
+ },
+ {
+  "word": "king",
+  "rank": 1876,
+  "band": "B2"
+ },
+ {
+  "word": "interaction",
+  "rank": 1877,
+  "band": "B2"
+ },
+ {
+  "word": "repair",
+  "rank": 1878,
+  "band": "B2"
+ },
+ {
+  "word": "collapse",
+  "rank": 1879,
+  "band": "B2"
+ },
+ {
+  "word": "borrow",
+  "rank": 1880,
+  "band": "B2"
+ },
+ {
+  "word": "fundamental",
+  "rank": 1881,
+  "band": "B2"
+ },
+ {
+  "word": "dish",
+  "rank": 1882,
+  "band": "B2"
+ },
+ {
+  "word": "abroad",
+  "rank": 1883,
+  "band": "B2"
+ },
+ {
+  "word": "soul",
+  "rank": 1884,
+  "band": "B2"
+ },
+ {
+  "word": "capable",
+  "rank": 1885,
+  "band": "B2"
+ },
+ {
+  "word": "defeat",
+  "rank": 1886,
+  "band": "B2"
+ },
+ {
+  "word": "presidential",
+  "rank": 1887,
+  "band": "B2"
+ },
+ {
+  "word": "perfectly",
+  "rank": 1888,
+  "band": "B2"
+ },
+ {
+  "word": "enhance",
+  "rank": 1889,
+  "band": "B2"
+ },
+ {
+  "word": "proud",
+  "rank": 1890,
+  "band": "B2"
+ },
+ {
+  "word": "emergency",
+  "rank": 1891,
+  "band": "B2"
+ },
+ {
+  "word": "educational",
+  "rank": 1892,
+  "band": "B2"
+ },
+ {
+  "word": "distinguish",
+  "rank": 1893,
+  "band": "B2"
+ },
+ {
+  "word": "substantial",
+  "rank": 1894,
+  "band": "B2"
+ },
+ {
+  "word": "nearby",
+  "rank": 1895,
+  "band": "B2"
+ },
+ {
+  "word": "manufacturer",
+  "rank": 1896,
+  "band": "B2"
+ },
+ {
+  "word": "slide",
+  "rank": 1897,
+  "band": "B2"
+ },
+ {
+  "word": "valuable",
+  "rank": 1898,
+  "band": "B2"
+ },
+ {
+  "word": "personally",
+  "rank": 1899,
+  "band": "B2"
+ },
+ {
+  "word": "breast",
+  "rank": 1900,
+  "band": "B2"
+ },
+ {
+  "word": "cope",
+  "rank": 1901,
+  "band": "B2"
+ },
+ {
+  "word": "approximately",
+  "rank": 1902,
+  "band": "B2"
+ },
+ {
+  "word": "accommodation",
+  "rank": 1903,
+  "band": "B2"
+ },
+ {
+  "word": "highlight",
+  "rank": 1904,
+  "band": "B2"
+ },
+ {
+  "word": "reporter",
+  "rank": 1905,
+  "band": "B2"
+ },
+ {
+  "word": "climate",
+  "rank": 1906,
+  "band": "B2"
+ },
+ {
+  "word": "shirt",
+  "rank": 1907,
+  "band": "B2"
+ },
+ {
+  "word": "exception",
+  "rank": 1908,
+  "band": "B2"
+ },
+ {
+  "word": "corporation",
+  "rank": 1909,
+  "band": "B2"
+ },
+ {
+  "word": "chip",
+  "rank": 1910,
+  "band": "B2"
+ },
+ {
+  "word": "winner",
+  "rank": 1911,
+  "band": "B2"
+ },
+ {
+  "word": "encounter",
+  "rank": 1912,
+  "band": "B2"
+ },
+ {
+  "word": "brown",
+  "rank": 1913,
+  "band": "B2"
+ },
+ {
+  "word": "breathe",
+  "rank": 1914,
+  "band": "B2"
+ },
+ {
+  "word": "excuse",
+  "rank": 1915,
+  "band": "B2"
+ },
+ {
+  "word": "partly",
+  "rank": 1916,
+  "band": "B2"
+ },
+ {
+  "word": "tennis",
+  "rank": 1917,
+  "band": "B2"
+ },
+ {
+  "word": "urban",
+  "rank": 1918,
+  "band": "B2"
+ },
+ {
+  "word": "confuse",
+  "rank": 1919,
+  "band": "B2"
+ },
+ {
+  "word": "southern",
+  "rank": 1920,
+  "band": "B2"
+ },
+ {
+  "word": "output",
+  "rank": 1921,
+  "band": "B2"
+ },
+ {
+  "word": "beauty",
+  "rank": 1922,
+  "band": "B2"
+ },
+ {
+  "word": "massive",
+  "rank": 1923,
+  "band": "B2"
+ },
+ {
+  "word": "install",
+  "rank": 1924,
+  "band": "B2"
+ },
+ {
+  "word": "calculate",
+  "rank": 1925,
+  "band": "B2"
+ },
+ {
+  "word": "mouse",
+  "rank": 1926,
+  "band": "B2"
+ },
+ {
+  "word": "mathematics",
+  "rank": 1927,
+  "band": "B2"
+ },
+ {
+  "word": "upper",
+  "rank": 1928,
+  "band": "B2"
+ },
+ {
+  "word": "creation",
+  "rank": 1929,
+  "band": "B2"
+ },
+ {
+  "word": "occupy",
+  "rank": 1930,
+  "band": "B2"
+ },
+ {
+  "word": "outline",
+  "rank": 1931,
+  "band": "B2"
+ },
+ {
+  "word": "sufficient",
+  "rank": 1932,
+  "band": "B2"
+ },
+ {
+  "word": "update",
+  "rank": 1933,
+  "band": "B2"
+ },
+ {
+  "word": "luck",
+  "rank": 1934,
+  "band": "B2"
+ },
+ {
+  "word": "preserve",
+  "rank": 1935,
+  "band": "B2"
+ },
+ {
+  "word": "split",
+  "rank": 1936,
+  "band": "B2"
+ },
+ {
+  "word": "swing",
+  "rank": 1937,
+  "band": "B2"
+ },
+ {
+  "word": "illness",
+  "rank": 1938,
+  "band": "B2"
+ },
+ {
+  "word": "journalist",
+  "rank": 1939,
+  "band": "B2"
+ },
+ {
+  "word": "sudden",
+  "rank": 1940,
+  "band": "B2"
+ },
+ {
+  "word": "advertisement",
+  "rank": 1941,
+  "band": "B2"
+ },
+ {
+  "word": "consistent",
+  "rank": 1942,
+  "band": "B2"
+ },
+ {
+  "word": "originally",
+  "rank": 1943,
+  "band": "B2"
+ },
+ {
+  "word": "aside",
+  "rank": 1944,
+  "band": "B2"
+ },
+ {
+  "word": "comfort",
+  "rank": 1945,
+  "band": "B2"
+ },
+ {
+  "word": "secondly",
+  "rank": 1946,
+  "band": "B2"
+ },
+ {
+  "word": "severe",
+  "rank": 1947,
+  "band": "B2"
+ },
+ {
+  "word": "gene",
+  "rank": 1948,
+  "band": "B2"
+ },
+ {
+  "word": "prospect",
+  "rank": 1949,
+  "band": "B2"
+ },
+ {
+  "word": "snow",
+  "rank": 1950,
+  "band": "B2"
+ },
+ {
+  "word": "plot",
+  "rank": 1951,
+  "band": "B2"
+ },
+ {
+  "word": "neck",
+  "rank": 1952,
+  "band": "B2"
+ },
+ {
+  "word": "criteria",
+  "rank": 1953,
+  "band": "B2"
+ },
+ {
+  "word": "primarily",
+  "rank": 1954,
+  "band": "B2"
+ },
+ {
+  "word": "integrate",
+  "rank": 1955,
+  "band": "B2"
+ },
+ {
+  "word": "criticism",
+  "rank": 1956,
+  "band": "B2"
+ },
+ {
+  "word": "convention",
+  "rank": 1957,
+  "band": "B2"
+ },
+ {
+  "word": "bet",
+  "rank": 1958,
+  "band": "B2"
+ },
+ {
+  "word": "retain",
+  "rank": 1959,
+  "band": "B2"
+ },
+ {
+  "word": "sequence",
+  "rank": 1960,
+  "band": "B2"
+ },
+ {
+  "word": "plain",
+  "rank": 1961,
+  "band": "B2"
+ },
+ {
+  "word": "volunteer",
+  "rank": 1962,
+  "band": "B2"
+ },
+ {
+  "word": "rural",
+  "rank": 1963,
+  "band": "B2"
+ },
+ {
+  "word": "calm",
+  "rank": 1964,
+  "band": "B2"
+ },
+ {
+  "word": "abandon",
+  "rank": 1965,
+  "band": "B2"
+ },
+ {
+  "word": "examination",
+  "rank": 1966,
+  "band": "B2"
+ },
+ {
+  "word": "silence",
+  "rank": 1967,
+  "band": "B2"
+ },
+ {
+  "word": "rapidly",
+  "rank": 1968,
+  "band": "B2"
+ },
+ {
+  "word": "efficient",
+  "rank": 1969,
+  "band": "B2"
+ },
+ {
+  "word": "revolution",
+  "rank": 1970,
+  "band": "B2"
+ },
+ {
+  "word": "delight",
+  "rank": 1971,
+  "band": "B2"
+ },
+ {
+  "word": "spell",
+  "rank": 1972,
+  "band": "B2"
+ },
+ {
+  "word": "premise",
+  "rank": 1973,
+  "band": "B2"
+ },
+ {
+  "word": "lean",
+  "rank": 1974,
+  "band": "B2"
+ },
+ {
+  "word": "dramatic",
+  "rank": 1975,
+  "band": "B2"
+ },
+ {
+  "word": "differ",
+  "rank": 1976,
+  "band": "B2"
+ },
+ {
+  "word": "grateful",
+  "rank": 1977,
+  "band": "B2"
+ },
+ {
+  "word": "protein",
+  "rank": 1978,
+  "band": "B2"
+ },
+ {
+  "word": "bike",
+  "rank": 1979,
+  "band": "B2"
+ },
+ {
+  "word": "distribute",
+  "rank": 1980,
+  "band": "B2"
+ },
+ {
+  "word": "intellectual",
+  "rank": 1981,
+  "band": "B2"
+ },
+ {
+  "word": "derive",
+  "rank": 1982,
+  "band": "B2"
+ },
+ {
+  "word": "crucial",
+  "rank": 1983,
+  "band": "B2"
+ },
+ {
+  "word": "unemployment",
+  "rank": 1984,
+  "band": "B2"
+ },
+ {
+  "word": "wheel",
+  "rank": 1985,
+  "band": "B2"
+ },
+ {
+  "word": "crop",
+  "rank": 1986,
+  "band": "B2"
+ },
+ {
+  "word": "minority",
+  "rank": 1987,
+  "band": "B2"
+ },
+ {
+  "word": "origin",
+  "rank": 1988,
+  "band": "B2"
+ },
+ {
+  "word": "interpretation",
+  "rank": 1989,
+  "band": "B2"
+ },
+ {
+  "word": "gentleman",
+  "rank": 1990,
+  "band": "B2"
+ },
+ {
+  "word": "drama",
+  "rank": 1991,
+  "band": "B2"
+ },
+ {
+  "word": "landscape",
+  "rank": 1992,
+  "band": "B2"
+ },
+ {
+  "word": "educate",
+  "rank": 1993,
+  "band": "B2"
+ },
+ {
+  "word": "toy",
+  "rank": 1994,
+  "band": "B2"
+ },
+ {
+  "word": "fault",
+  "rank": 1995,
+  "band": "B2"
+ },
+ {
+  "word": "exhibit",
+  "rank": 1996,
+  "band": "B2"
+ },
+ {
+  "word": "minor",
+  "rank": 1997,
+  "band": "B2"
+ },
+ {
+  "word": "hunt",
+  "rank": 1998,
+  "band": "B2"
+ },
+ {
+  "word": "storm",
+  "rank": 1999,
+  "band": "B2"
+ },
+ {
+  "word": "thick",
+  "rank": 2000,
+  "band": "B2"
+ },
+ {
+  "word": "achievement",
+  "rank": 2001,
+  "band": "B3"
+ },
+ {
+  "word": "negotiate",
+  "rank": 2002,
+  "band": "B3"
+ },
+ {
+  "word": "dominate",
+  "rank": 2003,
+  "band": "B3"
+ },
+ {
+  "word": "supplier",
+  "rank": 2004,
+  "band": "B3"
+ },
+ {
+  "word": "prize",
+  "rank": 2005,
+  "band": "B3"
+ },
+ {
+  "word": "typically",
+  "rank": 2006,
+  "band": "B3"
+ },
+ {
+  "word": "peer",
+  "rank": 2007,
+  "band": "B3"
+ },
+ {
+  "word": "pension",
+  "rank": 2008,
+  "band": "B3"
+ },
+ {
+  "word": "wing",
+  "rank": 2009,
+  "band": "B3"
+ },
+ {
+  "word": "acquisition",
+  "rank": 2010,
+  "band": "B3"
+ },
+ {
+  "word": "laughter",
+  "rank": 2011,
+  "band": "B3"
+ },
+ {
+  "word": "deeply",
+  "rank": 2012,
+  "band": "B3"
+ },
+ {
+  "word": "recognition",
+  "rank": 2013,
+  "band": "B3"
+ },
+ {
+  "word": "electricity",
+  "rank": 2014,
+  "band": "B3"
+ },
+ {
+  "word": "assistance",
+  "rank": 2015,
+  "band": "B3"
+ },
+ {
+  "word": "roof",
+  "rank": 2016,
+  "band": "B3"
+ },
+ {
+  "word": "retirement",
+  "rank": 2017,
+  "band": "B3"
+ },
+ {
+  "word": "respectively",
+  "rank": 2018,
+  "band": "B3"
+ },
+ {
+  "word": "variation",
+  "rank": 2019,
+  "band": "B3"
+ },
+ {
+  "word": "ultimately",
+  "rank": 2020,
+  "band": "B3"
+ },
+ {
+  "word": "proof",
+  "rank": 2021,
+  "band": "B3"
+ },
+ {
+  "word": "soil",
+  "rank": 2022,
+  "band": "B3"
+ },
+ {
+  "word": "smart",
+  "rank": 2023,
+  "band": "B3"
+ },
+ {
+  "word": "layer",
+  "rank": 2024,
+  "band": "B3"
+ },
+ {
+  "word": "upset",
+  "rank": 2025,
+  "band": "B3"
+ },
+ {
+  "word": "tooth",
+  "rank": 2026,
+  "band": "B3"
+ },
+ {
+  "word": "representation",
+  "rank": 2027,
+  "band": "B3"
+ },
+ {
+  "word": "preparation",
+  "rank": 2028,
+  "band": "B3"
+ },
+ {
+  "word": "dispute",
+  "rank": 2029,
+  "band": "B3"
+ },
+ {
+  "word": "agenda",
+  "rank": 2030,
+  "band": "B3"
+ },
+ {
+  "word": "emphasis",
+  "rank": 2031,
+  "band": "B3"
+ },
+ {
+  "word": "edition",
+  "rank": 2032,
+  "band": "B3"
+ },
+ {
+  "word": "silver",
+  "rank": 2033,
+  "band": "B3"
+ },
+ {
+  "word": "entertainment",
+  "rank": 2034,
+  "band": "B3"
+ },
+ {
+  "word": "honest",
+  "rank": 2035,
+  "band": "B3"
+ },
+ {
+  "word": "undertake",
+  "rank": 2036,
+  "band": "B3"
+ },
+ {
+  "word": "retail",
+  "rank": 2037,
+  "band": "B3"
+ },
+ {
+  "word": "wire",
+  "rank": 2038,
+  "band": "B3"
+ },
+ {
+  "word": "unlikely",
+  "rank": 2039,
+  "band": "B3"
+ },
+ {
+  "word": "gay",
+  "rank": 2040,
+  "band": "B3"
+ },
+ {
+  "word": "publication",
+  "rank": 2041,
+  "band": "B3"
+ },
+ {
+  "word": "slight",
+  "rank": 2042,
+  "band": "B3"
+ },
+ {
+  "word": "unknown",
+  "rank": 2043,
+  "band": "B3"
+ },
+ {
+  "word": "framework",
+  "rank": 2044,
+  "band": "B3"
+ },
+ {
+  "word": "zone",
+  "rank": 2045,
+  "band": "B3"
+ },
+ {
+  "word": "restrict",
+  "rank": 2046,
+  "band": "B3"
+ },
+ {
+  "word": "trace",
+  "rank": 2047,
+  "band": "B3"
+ },
+ {
+  "word": "inch",
+  "rank": 2048,
+  "band": "B3"
+ },
+ {
+  "word": "equivalent",
+  "rank": 2049,
+  "band": "B3"
+ },
+ {
+  "word": "solid",
+  "rank": 2050,
+  "band": "B3"
+ },
+ {
+  "word": "enterprise",
+  "rank": 2051,
+  "band": "B3"
+ },
+ {
+  "word": "elderly",
+  "rank": 2052,
+  "band": "B3"
+ },
+ {
+  "word": "owe",
+  "rank": 2053,
+  "band": "B3"
+ },
+ {
+  "word": "governor",
+  "rank": 2054,
+  "band": "B3"
+ },
+ {
+  "word": "uniform",
+  "rank": 2055,
+  "band": "B3"
+ },
+ {
+  "word": "port",
+  "rank": 2056,
+  "band": "B3"
+ },
+ {
+  "word": "pitch",
+  "rank": 2057,
+  "band": "B3"
+ },
+ {
+  "word": "arrival",
+  "rank": 2058,
+  "band": "B3"
+ },
+ {
+  "word": "contemporary",
+  "rank": 2059,
+  "band": "B3"
+ },
+ {
+  "word": "gate",
+  "rank": 2060,
+  "band": "B3"
+ },
+ {
+  "word": "ease",
+  "rank": 2061,
+  "band": "B3"
+ },
+ {
+  "word": "beer",
+  "rank": 2062,
+  "band": "B3"
+ },
+ {
+  "word": "specialist",
+  "rank": 2063,
+  "band": "B3"
+ },
+ {
+  "word": "assure",
+  "rank": 2064,
+  "band": "B3"
+ },
+ {
+  "word": "profile",
+  "rank": 2065,
+  "band": "B3"
+ },
+ {
+  "word": "mood",
+  "rank": 2066,
+  "band": "B3"
+ },
+ {
+  "word": "episode",
+  "rank": 2067,
+  "band": "B3"
+ },
+ {
+  "word": "crack",
+  "rank": 2068,
+  "band": "B3"
+ },
+ {
+  "word": "numerous",
+  "rank": 2069,
+  "band": "B3"
+ },
+ {
+  "word": "submit",
+  "rank": 2070,
+  "band": "B3"
+ },
+ {
+  "word": "symptom",
+  "rank": 2071,
+  "band": "B3"
+ },
+ {
+  "word": "virtually",
+  "rank": 2072,
+  "band": "B3"
+ },
+ {
+  "word": "era",
+  "rank": 2073,
+  "band": "B3"
+ },
+ {
+  "word": "coverage",
+  "rank": 2074,
+  "band": "B3"
+ },
+ {
+  "word": "tension",
+  "rank": 2075,
+  "band": "B3"
+ },
+ {
+  "word": "cable",
+  "rank": 2076,
+  "band": "B3"
+ },
+ {
+  "word": "sensitive",
+  "rank": 2077,
+  "band": "B3"
+ },
+ {
+  "word": "nervous",
+  "rank": 2078,
+  "band": "B3"
+ },
+ {
+  "word": "input",
+  "rank": 2079,
+  "band": "B3"
+ },
+ {
+  "word": "isolate",
+  "rank": 2080,
+  "band": "B3"
+ },
+ {
+  "word": "prisoner",
+  "rank": 2081,
+  "band": "B3"
+ },
+ {
+  "word": "eliminate",
+  "rank": 2082,
+  "band": "B3"
+ },
+ {
+  "word": "tight",
+  "rank": 2083,
+  "band": "B3"
+ },
+ {
+  "word": "wet",
+  "rank": 2084,
+  "band": "B3"
+ },
+ {
+  "word": "secondary",
+  "rank": 2085,
+  "band": "B3"
+ },
+ {
+  "word": "welfare",
+  "rank": 2086,
+  "band": "B3"
+ },
+ {
+  "word": "recruit",
+  "rank": 2087,
+  "band": "B3"
+ },
+ {
+  "word": "exclude",
+  "rank": 2088,
+  "band": "B3"
+ },
+ {
+  "word": "string",
+  "rank": 2089,
+  "band": "B3"
+ },
+ {
+  "word": "cloud",
+  "rank": 2090,
+  "band": "B3"
+ },
+ {
+  "word": "persuade",
+  "rank": 2091,
+  "band": "B3"
+ },
+ {
+  "word": "inspire",
+  "rank": 2092,
+  "band": "B3"
+ },
+ {
+  "word": "grand",
+  "rank": 2093,
+  "band": "B3"
+ },
+ {
+  "word": "hence",
+  "rank": 2094,
+  "band": "B3"
+ },
+ {
+  "word": "crew",
+  "rank": 2095,
+  "band": "B3"
+ },
+ {
+  "word": "phenomenon",
+  "rank": 2096,
+  "band": "B3"
+ },
+ {
+  "word": "pupil",
+  "rank": 2097,
+  "band": "B3"
+ },
+ {
+  "word": "FALSE",
+  "rank": 2098,
+  "band": "B3"
+ },
+ {
+  "word": "assist",
+  "rank": 2099,
+  "band": "B3"
+ },
+ {
+  "word": "restore",
+  "rank": 2100,
+  "band": "B3"
+ },
+ {
+  "word": "formula",
+  "rank": 2101,
+  "band": "B3"
+ },
+ {
+  "word": "alter",
+  "rank": 2102,
+  "band": "B3"
+ },
+ {
+  "word": "perceive",
+  "rank": 2103,
+  "band": "B3"
+ },
+ {
+  "word": "routine",
+  "rank": 2104,
+  "band": "B3"
+ },
+ {
+  "word": "sink",
+  "rank": 2105,
+  "band": "B3"
+ },
+ {
+  "word": "stare",
+  "rank": 2106,
+  "band": "B3"
+ },
+ {
+  "word": "anymore",
+  "rank": 2107,
+  "band": "B3"
+ },
+ {
+  "word": "hero",
+  "rank": 2108,
+  "band": "B3"
+ },
+ {
+  "word": "supporter",
+  "rank": 2109,
+  "band": "B3"
+ },
+ {
+  "word": "convert",
+  "rank": 2110,
+  "band": "B3"
+ },
+ {
+  "word": "steady",
+  "rank": 2111,
+  "band": "B3"
+ },
+ {
+  "word": "meter",
+  "rank": 2112,
+  "band": "B3"
+ },
+ {
+  "word": "truck",
+  "rank": 2113,
+  "band": "B3"
+ },
+ {
+  "word": "nose",
+  "rank": 2114,
+  "band": "B3"
+ },
+ {
+  "word": "beside",
+  "rank": 2115,
+  "band": "B3"
+ },
+ {
+  "word": "sail",
+  "rank": 2116,
+  "band": "B3"
+ },
+ {
+  "word": "disaster",
+  "rank": 2117,
+  "band": "B3"
+ },
+ {
+  "word": "pace",
+  "rank": 2118,
+  "band": "B3"
+ },
+ {
+  "word": "heavily",
+  "rank": 2119,
+  "band": "B3"
+ },
+ {
+  "word": "devote",
+  "rank": 2120,
+  "band": "B3"
+ },
+ {
+  "word": "terrorist",
+  "rank": 2121,
+  "band": "B3"
+ },
+ {
+  "word": "justify",
+  "rank": 2122,
+  "band": "B3"
+ },
+ {
+  "word": "vital",
+  "rank": 2123,
+  "band": "B3"
+ },
+ {
+  "word": "fascinate",
+  "rank": 2124,
+  "band": "B3"
+ },
+ {
+  "word": "external",
+  "rank": 2125,
+  "band": "B3"
+ },
+ {
+  "word": "spare",
+  "rank": 2126,
+  "band": "B3"
+ },
+ {
+  "word": "whenever",
+  "rank": 2127,
+  "band": "B3"
+ },
+ {
+  "word": "depression",
+  "rank": 2128,
+  "band": "B3"
+ },
+ {
+  "word": "guilty",
+  "rank": 2129,
+  "band": "B3"
+ },
+ {
+  "word": "underlie",
+  "rank": 2130,
+  "band": "B3"
+ },
+ {
+  "word": "mom",
+  "rank": 2131,
+  "band": "B3"
+ },
+ {
+  "word": "distinction",
+  "rank": 2132,
+  "band": "B3"
+ },
+ {
+  "word": "satisfaction",
+  "rank": 2133,
+  "band": "B3"
+ },
+ {
+  "word": "incorporate",
+  "rank": 2134,
+  "band": "B3"
+ },
+ {
+  "word": "pour",
+  "rank": 2135,
+  "band": "B3"
+ },
+ {
+  "word": "sweep",
+  "rank": 2136,
+  "band": "B3"
+ },
+ {
+  "word": "obligation",
+  "rank": 2137,
+  "band": "B3"
+ },
+ {
+  "word": "sir",
+  "rank": 2138,
+  "band": "B3"
+ },
+ {
+  "word": "evaluate",
+  "rank": 2139,
+  "band": "B3"
+ },
+ {
+  "word": "anger",
+  "rank": 2140,
+  "band": "B3"
+ },
+ {
+  "word": "pub",
+  "rank": 2141,
+  "band": "B3"
+ },
+ {
+  "word": "perception",
+  "rank": 2142,
+  "band": "B3"
+ },
+ {
+  "word": "naturally",
+  "rank": 2143,
+  "band": "B3"
+ },
+ {
+  "word": "currency",
+  "rank": 2144,
+  "band": "B3"
+ },
+ {
+  "word": "database",
+  "rank": 2145,
+  "band": "B3"
+ },
+ {
+  "word": "initially",
+  "rank": 2146,
+  "band": "B3"
+ },
+ {
+  "word": "territory",
+  "rank": 2147,
+  "band": "B3"
+ },
+ {
+  "word": "stream",
+  "rank": 2148,
+  "band": "B3"
+ },
+ {
+  "word": "rarely",
+  "rank": 2149,
+  "band": "B3"
+ },
+ {
+  "word": "height",
+  "rank": 2150,
+  "band": "B3"
+ },
+ {
+  "word": "apparent",
+  "rank": 2151,
+  "band": "B3"
+ },
+ {
+  "word": "western",
+  "rank": 2152,
+  "band": "B3"
+ },
+ {
+  "word": "expansion",
+  "rank": 2153,
+  "band": "B3"
+ },
+ {
+  "word": "constantly",
+  "rank": 2154,
+  "band": "B3"
+ },
+ {
+  "word": "muscle",
+  "rank": 2155,
+  "band": "B3"
+ },
+ {
+  "word": "scare",
+  "rank": 2156,
+  "band": "B3"
+ },
+ {
+  "word": "badly",
+  "rank": 2157,
+  "band": "B3"
+ },
+ {
+  "word": "everyday",
+  "rank": 2158,
+  "band": "B3"
+ },
+ {
+  "word": "boundary",
+  "rank": 2159,
+  "band": "B3"
+ },
+ {
+  "word": "ratio",
+  "rank": 2160,
+  "band": "B3"
+ },
+ {
+  "word": "essay",
+  "rank": 2161,
+  "band": "B3"
+ },
+ {
+  "word": "scream",
+  "rank": 2162,
+  "band": "B3"
+ },
+ {
+  "word": "withdraw",
+  "rank": 2163,
+  "band": "B3"
+ },
+ {
+  "word": "pollution",
+  "rank": 2164,
+  "band": "B3"
+ },
+ {
+  "word": "disorder",
+  "rank": 2165,
+  "band": "B3"
+ },
+ {
+  "word": "furniture",
+  "rank": 2166,
+  "band": "B3"
+ },
+ {
+  "word": "symbol",
+  "rank": 2167,
+  "band": "B3"
+ },
+ {
+  "word": "apartment",
+  "rank": 2168,
+  "band": "B3"
+ },
+ {
+  "word": "demonstration",
+  "rank": 2169,
+  "band": "B3"
+ },
+ {
+  "word": "analyst",
+  "rank": 2170,
+  "band": "B3"
+ },
+ {
+  "word": "platform",
+  "rank": 2171,
+  "band": "B3"
+ },
+ {
+  "word": "steel",
+  "rank": 2172,
+  "band": "B3"
+ },
+ {
+  "word": "cake",
+  "rank": 2173,
+  "band": "B3"
+ },
+ {
+  "word": "transform",
+  "rank": 2174,
+  "band": "B3"
+ },
+ {
+  "word": "wound",
+  "rank": 2175,
+  "band": "B3"
+ },
+ {
+  "word": "restriction",
+  "rank": 2176,
+  "band": "B3"
+ },
+ {
+  "word": "foundation",
+  "rank": 2177,
+  "band": "B3"
+ },
+ {
+  "word": "designer",
+  "rank": 2178,
+  "band": "B3"
+ },
+ {
+  "word": "strain",
+  "rank": 2179,
+  "band": "B3"
+ },
+ {
+  "word": "innovation",
+  "rank": 2180,
+  "band": "B3"
+ },
+ {
+  "word": "album",
+  "rank": 2181,
+  "band": "B3"
+ },
+ {
+  "word": "singer",
+  "rank": 2182,
+  "band": "B3"
+ },
+ {
+  "word": "trail",
+  "rank": 2183,
+  "band": "B3"
+ },
+ {
+  "word": "trap",
+  "rank": 2184,
+  "band": "B3"
+ },
+ {
+  "word": "loose",
+  "rank": 2185,
+  "band": "B3"
+ },
+ {
+  "word": "extension",
+  "rank": 2186,
+  "band": "B3"
+ },
+ {
+  "word": "wealth",
+  "rank": 2187,
+  "band": "B3"
+ },
+ {
+  "word": "gradually",
+  "rank": 2188,
+  "band": "B3"
+ },
+ {
+  "word": "tank",
+  "rank": 2189,
+  "band": "B3"
+ },
+ {
+  "word": "evil",
+  "rank": 2190,
+  "band": "B3"
+ },
+ {
+  "word": "remarkable",
+  "rank": 2191,
+  "band": "B3"
+ },
+ {
+  "word": "tune",
+  "rank": 2192,
+  "band": "B3"
+ },
+ {
+  "word": "grass",
+  "rank": 2193,
+  "band": "B3"
+ },
+ {
+  "word": "invitation",
+  "rank": 2194,
+  "band": "B3"
+ },
+ {
+  "word": "transition",
+  "rank": 2195,
+  "band": "B3"
+ },
+ {
+  "word": "frighten",
+  "rank": 2196,
+  "band": "B3"
+ },
+ {
+  "word": "bid",
+  "rank": 2197,
+  "band": "B3"
+ },
+ {
+  "word": "breed",
+  "rank": 2198,
+  "band": "B3"
+ },
+ {
+  "word": "extraordinary",
+  "rank": 2199,
+  "band": "B3"
+ },
+ {
+  "word": "brilliant",
+  "rank": 2200,
+  "band": "B3"
+ },
+ {
+  "word": "adviser",
+  "rank": 2201,
+  "band": "B3"
+ },
+ {
+  "word": "stem",
+  "rank": 2202,
+  "band": "B3"
+ },
+ {
+  "word": "reverse",
+  "rank": 2203,
+  "band": "B3"
+ },
+ {
+  "word": "mode",
+  "rank": 2204,
+  "band": "B3"
+ },
+ {
+  "word": "mirror",
+  "rank": 2205,
+  "band": "B3"
+ },
+ {
+  "word": "awful",
+  "rank": 2206,
+  "band": "B3"
+ },
+ {
+  "word": "pose",
+  "rank": 2207,
+  "band": "B3"
+ },
+ {
+  "word": "adjust",
+  "rank": 2208,
+  "band": "B3"
+ },
+ {
+  "word": "creative",
+  "rank": 2209,
+  "band": "B3"
+ },
+ {
+  "word": "nowadays",
+  "rank": 2210,
+  "band": "B3"
+ },
+ {
+  "word": "poem",
+  "rank": 2211,
+  "band": "B3"
+ },
+ {
+  "word": "agricultural",
+  "rank": 2212,
+  "band": "B3"
+ },
+ {
+  "word": "competitor",
+  "rank": 2213,
+  "band": "B3"
+ },
+ {
+  "word": "alcohol",
+  "rank": 2214,
+  "band": "B3"
+ },
+ {
+  "word": "festival",
+  "rank": 2215,
+  "band": "B3"
+ },
+ {
+  "word": "vegetable",
+  "rank": 2216,
+  "band": "B3"
+ },
+ {
+  "word": "van",
+  "rank": 2217,
+  "band": "B3"
+ },
+ {
+  "word": "confident",
+  "rank": 2218,
+  "band": "B3"
+ },
+ {
+  "word": "planet",
+  "rank": 2219,
+  "band": "B3"
+ },
+ {
+  "word": "curve",
+  "rank": 2220,
+  "band": "B3"
+ },
+ {
+  "word": "knee",
+  "rank": 2221,
+  "band": "B3"
+ },
+ {
+  "word": "overcome",
+  "rank": 2222,
+  "band": "B3"
+ },
+ {
+  "word": "web",
+  "rank": 2223,
+  "band": "B3"
+ },
+ {
+  "word": "depth",
+  "rank": 2224,
+  "band": "B3"
+ },
+ {
+  "word": "entrance",
+  "rank": 2225,
+  "band": "B3"
+ },
+ {
+  "word": "log",
+  "rank": 2226,
+  "band": "B3"
+ },
+ {
+  "word": "giant",
+  "rank": 2227,
+  "band": "B3"
+ },
+ {
+  "word": "god",
+  "rank": 2228,
+  "band": "B3"
+ },
+ {
+  "word": "portion",
+  "rank": 2229,
+  "band": "B3"
+ },
+ {
+  "word": "substance",
+  "rank": 2230,
+  "band": "B3"
+ },
+ {
+  "word": "extensive",
+  "rank": 2231,
+  "band": "B3"
+ },
+ {
+  "word": "interpret",
+  "rank": 2232,
+  "band": "B3"
+ },
+ {
+  "word": "independence",
+  "rank": 2233,
+  "band": "B3"
+ },
+ {
+  "word": "sugar",
+  "rank": 2234,
+  "band": "B3"
+ },
+ {
+  "word": "inner",
+  "rank": 2235,
+  "band": "B3"
+ },
+ {
+  "word": "harm",
+  "rank": 2236,
+  "band": "B3"
+ },
+ {
+  "word": "consult",
+  "rank": 2237,
+  "band": "B3"
+ },
+ {
+  "word": "pink",
+  "rank": 2238,
+  "band": "B3"
+ },
+ {
+  "word": "shadow",
+  "rank": 2239,
+  "band": "B3"
+ },
+ {
+  "word": "strip",
+  "rank": 2240,
+  "band": "B3"
+ },
+ {
+  "word": "smooth",
+  "rank": 2241,
+  "band": "B3"
+ },
+ {
+  "word": "intervention",
+  "rank": 2242,
+  "band": "B3"
+ },
+ {
+  "word": "impress",
+  "rank": 2243,
+  "band": "B3"
+ },
+ {
+  "word": "exam",
+  "rank": 2244,
+  "band": "B3"
+ },
+ {
+  "word": "vice",
+  "rank": 2245,
+  "band": "B3"
+ },
+ {
+  "word": "radical",
+  "rank": 2246,
+  "band": "B3"
+ },
+ {
+  "word": "similarly",
+  "rank": 2247,
+  "band": "B3"
+ },
+ {
+  "word": "behave",
+  "rank": 2248,
+  "band": "B3"
+ },
+ {
+  "word": "loud",
+  "rank": 2249,
+  "band": "B3"
+ },
+ {
+  "word": "dimension",
+  "rank": 2250,
+  "band": "B3"
+ },
+ {
+  "word": "subsequent",
+  "rank": 2251,
+  "band": "B3"
+ },
+ {
+  "word": "infection",
+  "rank": 2252,
+  "band": "B3"
+ },
+ {
+  "word": "jacket",
+  "rank": 2253,
+  "band": "B3"
+ },
+ {
+  "word": "efficiency",
+  "rank": 2254,
+  "band": "B3"
+ },
+ {
+  "word": "dirty",
+  "rank": 2255,
+  "band": "B3"
+ },
+ {
+  "word": "statistic",
+  "rank": 2256,
+  "band": "B3"
+ },
+ {
+  "word": "regularly",
+  "rank": 2257,
+  "band": "B3"
+ },
+ {
+  "word": "resort",
+  "rank": 2258,
+  "band": "B3"
+ },
+ {
+  "word": "iron",
+  "rank": 2259,
+  "band": "B3"
+ },
+ {
+  "word": "broadcast",
+  "rank": 2260,
+  "band": "B3"
+ },
+ {
+  "word": "membership",
+  "rank": 2261,
+  "band": "B3"
+ },
+ {
+  "word": "bread",
+  "rank": 2262,
+  "band": "B3"
+ },
+ {
+  "word": "blind",
+  "rank": 2263,
+  "band": "B3"
+ },
+ {
+  "word": "pure",
+  "rank": 2264,
+  "band": "B3"
+ },
+ {
+  "word": "bloody",
+  "rank": 2265,
+  "band": "B3"
+ },
+ {
+  "word": "ally",
+  "rank": 2266,
+  "band": "B3"
+ },
+ {
+  "word": "quantity",
+  "rank": 2267,
+  "band": "B3"
+ },
+ {
+  "word": "bend",
+  "rank": 2268,
+  "band": "B3"
+ },
+ {
+  "word": "mature",
+  "rank": 2269,
+  "band": "B3"
+ },
+ {
+  "word": "briefly",
+  "rank": 2270,
+  "band": "B3"
+ },
+ {
+  "word": "alarm",
+  "rank": 2271,
+  "band": "B3"
+ },
+ {
+  "word": "disturb",
+  "rank": 2272,
+  "band": "B3"
+ },
+ {
+  "word": "sustain",
+  "rank": 2273,
+  "band": "B3"
+ },
+ {
+  "word": "flood",
+  "rank": 2274,
+  "band": "B3"
+ },
+ {
+  "word": "poverty",
+  "rank": 2275,
+  "band": "B3"
+ },
+ {
+  "word": "crazy",
+  "rank": 2276,
+  "band": "B3"
+ },
+ {
+  "word": "cite",
+  "rank": 2277,
+  "band": "B3"
+ },
+ {
+  "word": "newly",
+  "rank": 2278,
+  "band": "B3"
+ },
+ {
+  "word": "parallel",
+  "rank": 2279,
+  "band": "B3"
+ },
+ {
+  "word": "gender",
+  "rank": 2280,
+  "band": "B3"
+ },
+ {
+  "word": "sponsor",
+  "rank": 2281,
+  "band": "B3"
+ },
+ {
+  "word": "boot",
+  "rank": 2282,
+  "band": "B3"
+ },
+ {
+  "word": "accurate",
+  "rank": 2283,
+  "band": "B3"
+ },
+ {
+  "word": "dealer",
+  "rank": 2284,
+  "band": "B3"
+ },
+ {
+  "word": "button",
+  "rank": 2285,
+  "band": "B3"
+ },
+ {
+  "word": "burden",
+  "rank": 2286,
+  "band": "B3"
+ },
+ {
+  "word": "desert",
+  "rank": 2287,
+  "band": "B3"
+ },
+ {
+  "word": "mate",
+  "rank": 2288,
+  "band": "B3"
+ },
+ {
+  "word": "occasionally",
+  "rank": 2289,
+  "band": "B3"
+ },
+ {
+  "word": "shareholder",
+  "rank": 2290,
+  "band": "B3"
+ },
+ {
+  "word": "bowl",
+  "rank": 2291,
+  "band": "B3"
+ },
+ {
+  "word": "discovery",
+  "rank": 2292,
+  "band": "B3"
+ },
+ {
+  "word": "resistance",
+  "rank": 2293,
+  "band": "B3"
+ },
+ {
+  "word": "bath",
+  "rank": 2294,
+  "band": "B3"
+ },
+ {
+  "word": "frequency",
+  "rank": 2295,
+  "band": "B3"
+ },
+ {
+  "word": "criticize",
+  "rank": 2296,
+  "band": "B3"
+ },
+ {
+  "word": "tap",
+  "rank": 2297,
+  "band": "B3"
+ },
+ {
+  "word": "philosophy",
+  "rank": 2298,
+  "band": "B3"
+ },
+ {
+  "word": "lip",
+  "rank": 2299,
+  "band": "B3"
+ },
+ {
+  "word": "attribute",
+  "rank": 2300,
+  "band": "B3"
+ },
+ {
+  "word": "apologize",
+  "rank": 2301,
+  "band": "B3"
+ },
+ {
+  "word": "approval",
+  "rank": 2302,
+  "band": "B3"
+ },
+ {
+  "word": "grab",
+  "rank": 2303,
+  "band": "B3"
+ },
+ {
+  "word": "entitle",
+  "rank": 2304,
+  "band": "B3"
+ },
+ {
+  "word": "lend",
+  "rank": 2305,
+  "band": "B3"
+ },
+ {
+  "word": "involvement",
+  "rank": 2306,
+  "band": "B3"
+ },
+ {
+  "word": "exposure",
+  "rank": 2307,
+  "band": "B3"
+ },
+ {
+  "word": "conventional",
+  "rank": 2308,
+  "band": "B3"
+ },
+ {
+  "word": "digital",
+  "rank": 2309,
+  "band": "B3"
+ },
+ {
+  "word": "translate",
+  "rank": 2310,
+  "band": "B3"
+ },
+ {
+  "word": "edit",
+  "rank": 2311,
+  "band": "B3"
+ },
+ {
+  "word": "formation",
+  "rank": 2312,
+  "band": "B3"
+ },
+ {
+  "word": "deposit",
+  "rank": 2313,
+  "band": "B3"
+ },
+ {
+  "word": "pleasant",
+  "rank": 2314,
+  "band": "B3"
+ },
+ {
+  "word": "overseas",
+  "rank": 2315,
+  "band": "B3"
+ },
+ {
+  "word": "advocate",
+  "rank": 2316,
+  "band": "B3"
+ },
+ {
+  "word": "establishment",
+  "rank": 2317,
+  "band": "B3"
+ },
+ {
+  "word": "summary",
+  "rank": 2318,
+  "band": "B3"
+ },
+ {
+  "word": "rough",
+  "rank": 2319,
+  "band": "B3"
+ },
+ {
+  "word": "pen",
+  "rank": 2320,
+  "band": "B3"
+ },
+ {
+  "word": "recovery",
+  "rank": 2321,
+  "band": "B3"
+ },
+ {
+  "word": "seal",
+  "rank": 2322,
+  "band": "B3"
+ },
+ {
+  "word": "tube",
+  "rank": 2323,
+  "band": "B3"
+ },
+ {
+  "word": "tower",
+  "rank": 2324,
+  "band": "B3"
+ },
+ {
+  "word": "characterize",
+  "rank": 2325,
+  "band": "B3"
+ },
+ {
+  "word": "specify",
+  "rank": 2326,
+  "band": "B3"
+ },
+ {
+  "word": "exact",
+  "rank": 2327,
+  "band": "B3"
+ },
+ {
+  "word": "spin",
+  "rank": 2328,
+  "band": "B3"
+ },
+ {
+  "word": "operator",
+  "rank": 2329,
+  "band": "B3"
+ },
+ {
+  "word": "infant",
+  "rank": 2330,
+  "band": "B3"
+ },
+ {
+  "word": "dig",
+  "rank": 2331,
+  "band": "B3"
+ },
+ {
+  "word": "drag",
+  "rank": 2332,
+  "band": "B3"
+ },
+ {
+  "word": "mount",
+  "rank": 2333,
+  "band": "B3"
+ },
+ {
+  "word": "wrap",
+  "rank": 2334,
+  "band": "B3"
+ },
+ {
+  "word": "anticipate",
+  "rank": 2335,
+  "band": "B3"
+ },
+ {
+  "word": "dependent",
+  "rank": 2336,
+  "band": "B3"
+ },
+ {
+  "word": "specialize",
+  "rank": 2337,
+  "band": "B3"
+ },
+ {
+  "word": "angle",
+  "rank": 2338,
+  "band": "B3"
+ },
+ {
+  "word": "chicken",
+  "rank": 2339,
+  "band": "B3"
+ },
+ {
+  "word": "anxiety",
+  "rank": 2340,
+  "band": "B3"
+ },
+ {
+  "word": "virus",
+  "rank": 2341,
+  "band": "B3"
+ },
+ {
+  "word": "precisely",
+  "rank": 2342,
+  "band": "B3"
+ },
+ {
+  "word": "rival",
+  "rank": 2343,
+  "band": "B3"
+ },
+ {
+  "word": "offense",
+  "rank": 2344,
+  "band": "B3"
+ },
+ {
+  "word": "detect",
+  "rank": 2345,
+  "band": "B3"
+ },
+ {
+  "word": "teenager",
+  "rank": 2346,
+  "band": "B3"
+ },
+ {
+  "word": "admire",
+  "rank": 2347,
+  "band": "B3"
+ },
+ {
+  "word": "moderate",
+  "rank": 2348,
+  "band": "B3"
+ },
+ {
+  "word": "surgery",
+  "rank": 2349,
+  "band": "B3"
+ },
+ {
+  "word": "musician",
+  "rank": 2350,
+  "band": "B3"
+ },
+ {
+  "word": "significance",
+  "rank": 2351,
+  "band": "B3"
+ },
+ {
+  "word": "shower",
+  "rank": 2352,
+  "band": "B3"
+ },
+ {
+  "word": "illegal",
+  "rank": 2353,
+  "band": "B3"
+ },
+ {
+  "word": "charity",
+  "rank": 2354,
+  "band": "B3"
+ },
+ {
+  "word": "universal",
+  "rank": 2355,
+  "band": "B3"
+ },
+ {
+  "word": "cigarette",
+  "rank": 2356,
+  "band": "B3"
+ },
+ {
+  "word": "constitute",
+  "rank": 2357,
+  "band": "B3"
+ },
+ {
+  "word": "adequate",
+  "rank": 2358,
+  "band": "B3"
+ },
+ {
+  "word": "consultant",
+  "rank": 2359,
+  "band": "B3"
+ },
+ {
+  "word": "historian",
+  "rank": 2360,
+  "band": "B3"
+ },
+ {
+  "word": "cousin",
+  "rank": 2361,
+  "band": "B3"
+ },
+ {
+  "word": "visual",
+  "rank": 2362,
+  "band": "B3"
+ },
+ {
+  "word": "stupid",
+  "rank": 2363,
+  "band": "B3"
+ },
+ {
+  "word": "keen",
+  "rank": 2364,
+  "band": "B3"
+ },
+ {
+  "word": "ethnic",
+  "rank": 2365,
+  "band": "B3"
+ },
+ {
+  "word": "twin",
+  "rank": 2366,
+  "band": "B3"
+ },
+ {
+  "word": "clinical",
+  "rank": 2367,
+  "band": "B3"
+ },
+ {
+  "word": "eastern",
+  "rank": 2368,
+  "band": "B3"
+ },
+ {
+  "word": "forecast",
+  "rank": 2369,
+  "band": "B3"
+ },
+ {
+  "word": "segment",
+  "rank": 2370,
+  "band": "B3"
+ },
+ {
+  "word": "custom",
+  "rank": 2371,
+  "band": "B3"
+ },
+ {
+  "word": "adapt",
+  "rank": 2372,
+  "band": "B3"
+ },
+ {
+  "word": "sand",
+  "rank": 2373,
+  "band": "B3"
+ },
+ {
+  "word": "cap",
+  "rank": 2374,
+  "band": "B3"
+ },
+ {
+  "word": "prompt",
+  "rank": 2375,
+  "band": "B3"
+ },
+ {
+  "word": "charm",
+  "rank": 2376,
+  "band": "B3"
+ },
+ {
+  "word": "react",
+  "rank": 2377,
+  "band": "B3"
+ },
+ {
+  "word": "lecture",
+  "rank": 2378,
+  "band": "B3"
+ },
+ {
+  "word": "venture",
+  "rank": 2379,
+  "band": "B3"
+ },
+ {
+  "word": "compound",
+  "rank": 2380,
+  "band": "B3"
+ },
+ {
+  "word": "rescue",
+  "rank": 2381,
+  "band": "B3"
+ },
+ {
+  "word": "mess",
+  "rank": 2382,
+  "band": "B3"
+ },
+ {
+  "word": "preference",
+  "rank": 2383,
+  "band": "B3"
+ },
+ {
+  "word": "comprehensive",
+  "rank": 2384,
+  "band": "B3"
+ },
+ {
+  "word": "incentive",
+  "rank": 2385,
+  "band": "B3"
+ },
+ {
+  "word": "league",
+  "rank": 2386,
+  "band": "B3"
+ },
+ {
+  "word": "dialog",
+  "rank": 2387,
+  "band": "B3"
+ },
+ {
+  "word": "cream",
+  "rank": 2388,
+  "band": "B3"
+ },
+ {
+  "word": "rapid",
+  "rank": 2389,
+  "band": "B3"
+ },
+ {
+  "word": "cancel",
+  "rank": 2390,
+  "band": "B3"
+ },
+ {
+  "word": "regret",
+  "rank": 2391,
+  "band": "B3"
+ },
+ {
+  "word": "dismiss",
+  "rank": 2392,
+  "band": "B3"
+ },
+ {
+  "word": "margin",
+  "rank": 2393,
+  "band": "B3"
+ },
+ {
+  "word": "beneath",
+  "rank": 2394,
+  "band": "B3"
+ },
+ {
+  "word": "opponent",
+  "rank": 2395,
+  "band": "B3"
+ },
+ {
+  "word": "resist",
+  "rank": 2396,
+  "band": "B3"
+ },
+ {
+  "word": "capability",
+  "rank": 2397,
+  "band": "B3"
+ },
+ {
+  "word": "absolute",
+  "rank": 2398,
+  "band": "B3"
+ },
+ {
+  "word": "correspond",
+  "rank": 2399,
+  "band": "B3"
+ },
+ {
+  "word": "stroke",
+  "rank": 2400,
+  "band": "B3"
+ },
+ {
+  "word": "dare",
+  "rank": 2401,
+  "band": "B3"
+ },
+ {
+  "word": "barrier",
+  "rank": 2402,
+  "band": "B3"
+ },
+ {
+  "word": "rid",
+  "rank": 2403,
+  "band": "B3"
+ },
+ {
+  "word": "divorce",
+  "rank": 2404,
+  "band": "B3"
+ },
+ {
+  "word": "ruin",
+  "rank": 2405,
+  "band": "B3"
+ },
+ {
+  "word": "bury",
+  "rank": 2406,
+  "band": "B3"
+ },
+ {
+  "word": "counsel",
+  "rank": 2407,
+  "band": "B3"
+ },
+ {
+  "word": "tendency",
+  "rank": 2408,
+  "band": "B3"
+ },
+ {
+  "word": "frequent",
+  "rank": 2409,
+  "band": "B3"
+ },
+ {
+  "word": "motor",
+  "rank": 2410,
+  "band": "B3"
+ },
+ {
+  "word": "survival",
+  "rank": 2411,
+  "band": "B3"
+ },
+ {
+  "word": "counter",
+  "rank": 2412,
+  "band": "B3"
+ },
+ {
+  "word": "possess",
+  "rank": 2413,
+  "band": "B3"
+ },
+ {
+  "word": "permission",
+  "rank": 2414,
+  "band": "B3"
+ },
+ {
+  "word": "valley",
+  "rank": 2415,
+  "band": "B3"
+ },
+ {
+  "word": "float",
+  "rank": 2416,
+  "band": "B3"
+ },
+ {
+  "word": "mad",
+  "rank": 2417,
+  "band": "B3"
+ },
+ {
+  "word": "greatly",
+  "rank": 2418,
+  "band": "B3"
+ },
+ {
+  "word": "visible",
+  "rank": 2419,
+  "band": "B3"
+ },
+ {
+  "word": "electric",
+  "rank": 2420,
+  "band": "B3"
+ },
+ {
+  "word": "impressive",
+  "rank": 2421,
+  "band": "B3"
+ },
+ {
+  "word": "evolution",
+  "rank": 2422,
+  "band": "B3"
+ },
+ {
+  "word": "awareness",
+  "rank": 2423,
+  "band": "B3"
+ },
+ {
+  "word": "violent",
+  "rank": 2424,
+  "band": "B3"
+ },
+ {
+  "word": "slave",
+  "rank": 2425,
+  "band": "B3"
+ },
+ {
+  "word": "wealthy",
+  "rank": 2426,
+  "band": "B3"
+ },
+ {
+  "word": "architecture",
+  "rank": 2427,
+  "band": "B3"
+ },
+ {
+  "word": "acceptable",
+  "rank": 2428,
+  "band": "B3"
+ },
+ {
+  "word": "journal",
+  "rank": 2429,
+  "band": "B3"
+ },
+ {
+  "word": "coal",
+  "rank": 2430,
+  "band": "B3"
+ },
+ {
+  "word": "measurement",
+  "rank": 2431,
+  "band": "B3"
+ },
+ {
+  "word": "random",
+  "rank": 2432,
+  "band": "B3"
+ },
+ {
+  "word": "successfully",
+  "rank": 2433,
+  "band": "B3"
+ },
+ {
+  "word": "depress",
+  "rank": 2434,
+  "band": "B3"
+ },
+ {
+  "word": "illustration",
+  "rank": 2435,
+  "band": "B3"
+ },
+ {
+  "word": "burst",
+  "rank": 2436,
+  "band": "B3"
+ },
+ {
+  "word": "privilege",
+  "rank": 2437,
+  "band": "B3"
+ },
+ {
+  "word": "buyer",
+  "rank": 2438,
+  "band": "B3"
+ },
+ {
+  "word": "mutual",
+  "rank": 2439,
+  "band": "B3"
+ },
+ {
+  "word": "rail",
+  "rank": 2440,
+  "band": "B3"
+ },
+ {
+  "word": "motivate",
+  "rank": 2441,
+  "band": "B3"
+ },
+ {
+  "word": "laboratory",
+  "rank": 2442,
+  "band": "B3"
+ },
+ {
+  "word": "mortgage",
+  "rank": 2443,
+  "band": "B3"
+ },
+ {
+  "word": "promotion",
+  "rank": 2444,
+  "band": "B3"
+ },
+ {
+  "word": "passion",
+  "rank": 2445,
+  "band": "B3"
+ },
+ {
+  "word": "champion",
+  "rank": 2446,
+  "band": "B3"
+ },
+ {
+  "word": "fulfill",
+  "rank": 2447,
+  "band": "B3"
+ },
+ {
+  "word": "dust",
+  "rank": 2448,
+  "band": "B3"
+ },
+ {
+  "word": "dedicate",
+  "rank": 2449,
+  "band": "B3"
+ },
+ {
+  "word": "roughly",
+  "rank": 2450,
+  "band": "B3"
+ },
+ {
+  "word": "skirt",
+  "rank": 2451,
+  "band": "B3"
+ },
+ {
+  "word": "province",
+  "rank": 2452,
+  "band": "B3"
+ },
+ {
+  "word": "march",
+  "rank": 2453,
+  "band": "B3"
+ },
+ {
+  "word": "evaluation",
+  "rank": 2454,
+  "band": "B3"
+ },
+ {
+  "word": "compromise",
+  "rank": 2455,
+  "band": "B3"
+ },
+ {
+  "word": "accomplish",
+  "rank": 2456,
+  "band": "B3"
+ },
+ {
+  "word": "weakness",
+  "rank": 2457,
+  "band": "B3"
+ },
+ {
+  "word": "announcement",
+  "rank": 2458,
+  "band": "B3"
+ },
+ {
+  "word": "salt",
+  "rank": 2459,
+  "band": "B3"
+ },
+ {
+  "word": "glance",
+  "rank": 2460,
+  "band": "B3"
+ },
+ {
+  "word": "opera",
+  "rank": 2461,
+  "band": "B3"
+ },
+ {
+  "word": "contest",
+  "rank": 2462,
+  "band": "B3"
+ },
+ {
+  "word": "brush",
+  "rank": 2463,
+  "band": "B3"
+ },
+ {
+  "word": "embarrass",
+  "rank": 2464,
+  "band": "B3"
+ },
+ {
+  "word": "gallery",
+  "rank": 2465,
+  "band": "B3"
+ },
+ {
+  "word": "genetic",
+  "rank": 2466,
+  "band": "B3"
+ },
+ {
+  "word": "aggressive",
+  "rank": 2467,
+  "band": "B3"
+ },
+ {
+  "word": "chest",
+  "rank": 2468,
+  "band": "B3"
+ },
+ {
+  "word": "format",
+  "rank": 2469,
+  "band": "B3"
+ },
+ {
+  "word": "literary",
+  "rank": 2470,
+  "band": "B3"
+ },
+ {
+  "word": "govern",
+  "rank": 2471,
+  "band": "B3"
+ },
+ {
+  "word": "embrace",
+  "rank": 2472,
+  "band": "B3"
+ },
+ {
+  "word": "praise",
+  "rank": 2473,
+  "band": "B3"
+ },
+ {
+  "word": "silent",
+  "rank": 2474,
+  "band": "B3"
+ },
+ {
+  "word": "pump",
+  "rank": 2475,
+  "band": "B3"
+ },
+ {
+  "word": "publisher",
+  "rank": 2476,
+  "band": "B3"
+ },
+ {
+  "word": "celebration",
+  "rank": 2477,
+  "band": "B3"
+ },
+ {
+  "word": "golf",
+  "rank": 2478,
+  "band": "B3"
+ },
+ {
+  "word": "compensation",
+  "rank": 2479,
+  "band": "B3"
+ },
+ {
+  "word": "classical",
+  "rank": 2480,
+  "band": "B3"
+ },
+ {
+  "word": "weigh",
+  "rank": 2481,
+  "band": "B3"
+ },
+ {
+  "word": "versus",
+  "rank": 2482,
+  "band": "B3"
+ },
+ {
+  "word": "deficit",
+  "rank": 2483,
+  "band": "B3"
+ },
+ {
+  "word": "modify",
+  "rank": 2484,
+  "band": "B3"
+ },
+ {
+  "word": "flash",
+  "rank": 2485,
+  "band": "B3"
+ },
+ {
+  "word": "friendship",
+  "rank": 2486,
+  "band": "B3"
+ },
+ {
+  "word": "profession",
+  "rank": 2487,
+  "band": "B3"
+ },
+ {
+  "word": "literally",
+  "rank": 2488,
+  "band": "B3"
+ },
+ {
+  "word": "equation",
+  "rank": 2489,
+  "band": "B3"
+ },
+ {
+  "word": "gesture",
+  "rank": 2490,
+  "band": "B3"
+ },
+ {
+  "word": "entertain",
+  "rank": 2491,
+  "band": "B3"
+ },
+ {
+  "word": "fantastic",
+  "rank": 2492,
+  "band": "B3"
+ },
+ {
+  "word": "assign",
+  "rank": 2493,
+  "band": "B3"
+ },
+ {
+  "word": "inflation",
+  "rank": 2494,
+  "band": "B3"
+ },
+ {
+  "word": "historic",
+  "rank": 2495,
+  "band": "B3"
+ },
+ {
+  "word": "injure",
+  "rank": 2496,
+  "band": "B3"
+ },
+ {
+  "word": "remote",
+  "rank": 2497,
+  "band": "B3"
+ },
+ {
+  "word": "therapy",
+  "rank": 2498,
+  "band": "B3"
+ },
+ {
+  "word": "orange",
+  "rank": 2499,
+  "band": "B3"
+ },
+ {
+  "word": "twist",
+  "rank": 2500,
+  "band": "B3"
+ },
+ {
+  "word": "personnel",
+  "rank": 2501,
+  "band": "B3"
+ },
+ {
+  "word": "imagination",
+  "rank": 2502,
+  "band": "B3"
+ },
+ {
+  "word": "disagree",
+  "rank": 2503,
+  "band": "B3"
+ },
+ {
+  "word": "throat",
+  "rank": 2504,
+  "band": "B3"
+ },
+ {
+  "word": "insight",
+  "rank": 2505,
+  "band": "B3"
+ },
+ {
+  "word": "tackle",
+  "rank": 2506,
+  "band": "B3"
+ },
+ {
+  "word": "forever",
+  "rank": 2507,
+  "band": "B3"
+ },
+ {
+  "word": "exceed",
+  "rank": 2508,
+  "band": "B3"
+ },
+ {
+  "word": "expenditure",
+  "rank": 2509,
+  "band": "B3"
+ },
+ {
+  "word": "joy",
+  "rank": 2510,
+  "band": "B3"
+ },
+ {
+  "word": "pregnant",
+  "rank": 2511,
+  "band": "B3"
+ },
+ {
+  "word": "reliable",
+  "rank": 2512,
+  "band": "B3"
+ },
+ {
+  "word": "gear",
+  "rank": 2513,
+  "band": "B3"
+ },
+ {
+  "word": "click",
+  "rank": 2514,
+  "band": "B3"
+ },
+ {
+  "word": "poet",
+  "rank": 2515,
+  "band": "B3"
+ },
+ {
+  "word": "fortune",
+  "rank": 2516,
+  "band": "B3"
+ },
+ {
+  "word": "ceremony",
+  "rank": 2517,
+  "band": "B3"
+ },
+ {
+  "word": "pile",
+  "rank": 2518,
+  "band": "B3"
+ },
+ {
+  "word": "pig",
+  "rank": 2519,
+  "band": "B3"
+ },
+ {
+  "word": "mixture",
+  "rank": 2520,
+  "band": "B3"
+ },
+ {
+  "word": "automatically",
+  "rank": 2521,
+  "band": "B3"
+ },
+ {
+  "word": "scholar",
+  "rank": 2522,
+  "band": "B3"
+ },
+ {
+  "word": "psychological",
+  "rank": 2523,
+  "band": "B3"
+ },
+ {
+  "word": "dramatically",
+  "rank": 2524,
+  "band": "B3"
+ },
+ {
+  "word": "stake",
+  "rank": 2525,
+  "band": "B3"
+ },
+ {
+  "word": "creature",
+  "rank": 2526,
+  "band": "B3"
+ },
+ {
+  "word": "partnership",
+  "rank": 2527,
+  "band": "B3"
+ },
+ {
+  "word": "participation",
+  "rank": 2528,
+  "band": "B3"
+ },
+ {
+  "word": "clause",
+  "rank": 2529,
+  "band": "B3"
+ },
+ {
+  "word": "penalty",
+  "rank": 2530,
+  "band": "B3"
+ },
+ {
+  "word": "chamber",
+  "rank": 2531,
+  "band": "B3"
+ },
+ {
+  "word": "fancy",
+  "rank": 2532,
+  "band": "B3"
+ },
+ {
+  "word": "poetry",
+  "rank": 2533,
+  "band": "B3"
+ },
+ {
+  "word": "chat",
+  "rank": 2534,
+  "band": "B3"
+ },
+ {
+  "word": "clothing",
+  "rank": 2535,
+  "band": "B3"
+ },
+ {
+  "word": "evolve",
+  "rank": 2536,
+  "band": "B3"
+ },
+ {
+  "word": "sake",
+  "rank": 2537,
+  "band": "B3"
+ },
+ {
+  "word": "shelf",
+  "rank": 2538,
+  "band": "B3"
+ },
+ {
+  "word": "boost",
+  "rank": 2539,
+  "band": "B3"
+ },
+ {
+  "word": "tail",
+  "rank": 2540,
+  "band": "B3"
+ },
+ {
+  "word": "possession",
+  "rank": 2541,
+  "band": "B3"
+ },
+ {
+  "word": "abortion",
+  "rank": 2542,
+  "band": "B3"
+ },
+ {
+  "word": "curious",
+  "rank": 2543,
+  "band": "B3"
+ },
+ {
+  "word": "wooden",
+  "rank": 2544,
+  "band": "B3"
+ },
+ {
+  "word": "boom",
+  "rank": 2545,
+  "band": "B3"
+ },
+ {
+  "word": "tale",
+  "rank": 2546,
+  "band": "B3"
+ },
+ {
+  "word": "democratic",
+  "rank": 2547,
+  "band": "B3"
+ },
+ {
+  "word": "maintenance",
+  "rank": 2548,
+  "band": "B3"
+ },
+ {
+  "word": "consequently",
+  "rank": 2549,
+  "band": "B3"
+ },
+ {
+  "word": "pot",
+  "rank": 2550,
+  "band": "B3"
+ },
+ {
+  "word": "cow",
+  "rank": 2551,
+  "band": "B3"
+ },
+ {
+  "word": "strengthen",
+  "rank": 2552,
+  "band": "B3"
+ },
+ {
+  "word": "whilst",
+  "rank": 2553,
+  "band": "B3"
+ },
+ {
+  "word": "constraint",
+  "rank": 2554,
+  "band": "B3"
+ },
+ {
+  "word": "fold",
+  "rank": 2555,
+  "band": "B3"
+ },
+ {
+  "word": "bin",
+  "rank": 2556,
+  "band": "B3"
+ },
+ {
+  "word": "undergo",
+  "rank": 2557,
+  "band": "B3"
+ },
+ {
+  "word": "potentially",
+  "rank": 2558,
+  "band": "B3"
+ },
+ {
+  "word": "scope",
+  "rank": 2559,
+  "band": "B3"
+ },
+ {
+  "word": "pretend",
+  "rank": 2560,
+  "band": "B3"
+ },
+ {
+  "word": "diversity",
+  "rank": 2561,
+  "band": "B3"
+ },
+ {
+  "word": "allege",
+  "rank": 2562,
+  "band": "B3"
+ },
+ {
+  "word": "pride",
+  "rank": 2563,
+  "band": "B3"
+ },
+ {
+  "word": "intense",
+  "rank": 2564,
+  "band": "B3"
+ },
+ {
+  "word": "inquiry",
+  "rank": 2565,
+  "band": "B3"
+ },
+ {
+  "word": "resign",
+  "rank": 2566,
+  "band": "B3"
+ },
+ {
+  "word": "craft",
+  "rank": 2567,
+  "band": "B3"
+ },
+ {
+  "word": "strict",
+  "rank": 2568,
+  "band": "B3"
+ },
+ {
+  "word": "concrete",
+  "rank": 2569,
+  "band": "B3"
+ },
+ {
+  "word": "shell",
+  "rank": 2570,
+  "band": "B3"
+ },
+ {
+  "word": "damn",
+  "rank": 2571,
+  "band": "B3"
+ },
+ {
+  "word": "distinct",
+  "rank": 2572,
+  "band": "B3"
+ },
+ {
+  "word": "humor",
+  "rank": 2573,
+  "band": "B3"
+ },
+ {
+  "word": "limitation",
+  "rank": 2574,
+  "band": "B3"
+ },
+ {
+  "word": "indication",
+  "rank": 2575,
+  "band": "B3"
+ },
+ {
+  "word": "stability",
+  "rank": 2576,
+  "band": "B3"
+ },
+ {
+  "word": "wise",
+  "rank": 2577,
+  "band": "B3"
+ },
+ {
+  "word": "neglect",
+  "rank": 2578,
+  "band": "B3"
+ },
+ {
+  "word": "compose",
+  "rank": 2579,
+  "band": "B3"
+ },
+ {
+  "word": "jail",
+  "rank": 2580,
+  "band": "B3"
+ },
+ {
+  "word": "shelter",
+  "rank": 2581,
+  "band": "B3"
+ },
+ {
+  "word": "mere",
+  "rank": 2582,
+  "band": "B3"
+ },
+ {
+  "word": "carbon",
+  "rank": 2583,
+  "band": "B3"
+ },
+ {
+  "word": "regulate",
+  "rank": 2584,
+  "band": "B3"
+ },
+ {
+  "word": "cheese",
+  "rank": 2585,
+  "band": "B3"
+ },
+ {
+  "word": "trigger",
+  "rank": 2586,
+  "band": "B3"
+ },
+ {
+  "word": "pipe",
+  "rank": 2587,
+  "band": "B3"
+ },
+ {
+  "word": "destruction",
+  "rank": 2588,
+  "band": "B3"
+ },
+ {
+  "word": "guitar",
+  "rank": 2589,
+  "band": "B3"
+ },
+ {
+  "word": "flag",
+  "rank": 2590,
+  "band": "B3"
+ },
+ {
+  "word": "piano",
+  "rank": 2591,
+  "band": "B3"
+ },
+ {
+  "word": "magic",
+  "rank": 2592,
+  "band": "B3"
+ },
+ {
+  "word": "mystery",
+  "rank": 2593,
+  "band": "B3"
+ },
+ {
+  "word": "ski",
+  "rank": 2594,
+  "band": "B3"
+ },
+ {
+  "word": "whisper",
+  "rank": 2595,
+  "band": "B3"
+ },
+ {
+  "word": "rear",
+  "rank": 2596,
+  "band": "B3"
+ },
+ {
+  "word": "menu",
+  "rank": 2597,
+  "band": "B3"
+ },
+ {
+  "word": "species",
+  "rank": 2598,
+  "band": "B3"
+ },
+ {
+  "word": "moon",
+  "rank": 2599,
+  "band": "B3"
+ },
+ {
+  "word": "presumably",
+  "rank": 2600,
+  "band": "B3"
+ },
+ {
+  "word": "bless",
+  "rank": 2601,
+  "band": "B3"
+ },
+ {
+  "word": "airline",
+  "rank": 2602,
+  "band": "B3"
+ },
+ {
+  "word": "amendment",
+  "rank": 2603,
+  "band": "B3"
+ },
+ {
+  "word": "grandmother",
+  "rank": 2604,
+  "band": "B3"
+ },
+ {
+  "word": "jury",
+  "rank": 2605,
+  "band": "B3"
+ },
+ {
+  "word": "cooperation",
+  "rank": 2606,
+  "band": "B3"
+ },
+ {
+  "word": "civilian",
+  "rank": 2607,
+  "band": "B3"
+ },
+ {
+  "word": "composition",
+  "rank": 2608,
+  "band": "B3"
+ },
+ {
+  "word": "coin",
+  "rank": 2609,
+  "band": "B3"
+ },
+ {
+  "word": "regardless",
+  "rank": 2610,
+  "band": "B3"
+ },
+ {
+  "word": "scan",
+  "rank": 2611,
+  "band": "B3"
+ },
+ {
+  "word": "bunch",
+  "rank": 2612,
+  "band": "B3"
+ },
+ {
+  "word": "racial",
+  "rank": 2613,
+  "band": "B3"
+ },
+ {
+  "word": "greet",
+  "rank": 2614,
+  "band": "B3"
+ },
+ {
+  "word": "hopefully",
+  "rank": 2615,
+  "band": "B3"
+ },
+ {
+  "word": "sanction",
+  "rank": 2616,
+  "band": "B3"
+ },
+ {
+  "word": "trick",
+  "rank": 2617,
+  "band": "B3"
+ },
+ {
+  "word": "paragraph",
+  "rank": 2618,
+  "band": "B3"
+ },
+ {
+  "word": "maker",
+  "rank": 2619,
+  "band": "B3"
+ },
+ {
+  "word": "chocolate",
+  "rank": 2620,
+  "band": "B3"
+ },
+ {
+  "word": "stimulate",
+  "rank": 2621,
+  "band": "B3"
+ },
+ {
+  "word": "belt",
+  "rank": 2622,
+  "band": "B3"
+ },
+ {
+  "word": "potato",
+  "rank": 2623,
+  "band": "B3"
+ },
+ {
+  "word": "narrative",
+  "rank": 2624,
+  "band": "B3"
+ },
+ {
+  "word": "tissue",
+  "rank": 2625,
+  "band": "B3"
+ },
+ {
+  "word": "barely",
+  "rank": 2626,
+  "band": "B3"
+ },
+ {
+  "word": "invent",
+  "rank": 2627,
+  "band": "B3"
+ },
+ {
+  "word": "tourism",
+  "rank": 2628,
+  "band": "B3"
+ },
+ {
+  "word": "pro",
+  "rank": 2629,
+  "band": "B3"
+ },
+ {
+  "word": "stair",
+  "rank": 2630,
+  "band": "B3"
+ },
+ {
+  "word": "hesitate",
+  "rank": 2631,
+  "band": "B3"
+ },
+ {
+  "word": "shine",
+  "rank": 2632,
+  "band": "B3"
+ },
+ {
+  "word": "motivation",
+  "rank": 2633,
+  "band": "B3"
+ },
+ {
+  "word": "romantic",
+  "rank": 2634,
+  "band": "B3"
+ },
+ {
+  "word": "firmly",
+  "rank": 2635,
+  "band": "B3"
+ },
+ {
+  "word": "interior",
+  "rank": 2636,
+  "band": "B3"
+ },
+ {
+  "word": "stomach",
+  "rank": 2637,
+  "band": "B3"
+ },
+ {
+  "word": "nowhere",
+  "rank": 2638,
+  "band": "B3"
+ },
+ {
+  "word": "pray",
+  "rank": 2639,
+  "band": "B3"
+ },
+ {
+  "word": "championship",
+  "rank": 2640,
+  "band": "B3"
+ },
+ {
+  "word": "servant",
+  "rank": 2641,
+  "band": "B3"
+ },
+ {
+  "word": "immigrant",
+  "rank": 2642,
+  "band": "B3"
+ },
+ {
+  "word": "excess",
+  "rank": 2643,
+  "band": "B3"
+ },
+ {
+  "word": "complexity",
+  "rank": 2644,
+  "band": "B3"
+ },
+ {
+  "word": "liability",
+  "rank": 2645,
+  "band": "B3"
+ },
+ {
+  "word": "surprisingly",
+  "rank": 2646,
+  "band": "B3"
+ },
+ {
+  "word": "extract",
+  "rank": 2647,
+  "band": "B3"
+ },
+ {
+  "word": "implementation",
+  "rank": 2648,
+  "band": "B3"
+ },
+ {
+  "word": "bias",
+  "rank": 2649,
+  "band": "B3"
+ },
+ {
+  "word": "differently",
+  "rank": 2650,
+  "band": "B3"
+ },
+ {
+  "word": "catalog",
+  "rank": 2651,
+  "band": "B3"
+ },
+ {
+  "word": "continuous",
+  "rank": 2652,
+  "band": "B3"
+ },
+ {
+  "word": "golden",
+  "rank": 2653,
+  "band": "B3"
+ },
+ {
+  "word": "stamp",
+  "rank": 2654,
+  "band": "B3"
+ },
+ {
+  "word": "guideline",
+  "rank": 2655,
+  "band": "B3"
+ },
+ {
+  "word": "envelope",
+  "rank": 2656,
+  "band": "B3"
+ },
+ {
+  "word": "knife",
+  "rank": 2657,
+  "band": "B3"
+ },
+ {
+  "word": "biological",
+  "rank": 2658,
+  "band": "B3"
+ },
+ {
+  "word": "consume",
+  "rank": 2659,
+  "band": "B3"
+ },
+ {
+  "word": "luxury",
+  "rank": 2660,
+  "band": "B3"
+ },
+ {
+  "word": "weekly",
+  "rank": 2661,
+  "band": "B3"
+ },
+ {
+  "word": "wherever",
+  "rank": 2662,
+  "band": "B3"
+ },
+ {
+  "word": "bite",
+  "rank": 2663,
+  "band": "B3"
+ },
+ {
+  "word": "printer",
+  "rank": 2664,
+  "band": "B3"
+ },
+ {
+  "word": "firstly",
+  "rank": 2665,
+  "band": "B3"
+ },
+ {
+  "word": "anxious",
+  "rank": 2666,
+  "band": "B3"
+ },
+ {
+  "word": "adventure",
+  "rank": 2667,
+  "band": "B3"
+ },
+ {
+  "word": "fence",
+  "rank": 2668,
+  "band": "B3"
+ },
+ {
+  "word": "exhaust",
+  "rank": 2669,
+  "band": "B3"
+ },
+ {
+  "word": "attraction",
+  "rank": 2670,
+  "band": "B3"
+ },
+ {
+  "word": "ocean",
+  "rank": 2671,
+  "band": "B3"
+ },
+ {
+  "word": "quietly",
+  "rank": 2672,
+  "band": "B3"
+ },
+ {
+  "word": "castle",
+  "rank": 2673,
+  "band": "B3"
+ },
+ {
+  "word": "veteran",
+  "rank": 2674,
+  "band": "B3"
+ },
+ {
+  "word": "reflection",
+  "rank": 2675,
+  "band": "B3"
+ },
+ {
+  "word": "nerve",
+  "rank": 2676,
+  "band": "B3"
+ },
+ {
+  "word": "determination",
+  "rank": 2677,
+  "band": "B3"
+ },
+ {
+  "word": "altogether",
+  "rank": 2678,
+  "band": "B3"
+ },
+ {
+  "word": "fiction",
+  "rank": 2679,
+  "band": "B3"
+ },
+ {
+  "word": "carpet",
+  "rank": 2680,
+  "band": "B3"
+ },
+ {
+  "word": "cluster",
+  "rank": 2681,
+  "band": "B3"
+ },
+ {
+  "word": "confusion",
+  "rank": 2682,
+  "band": "B3"
+ },
+ {
+  "word": "hurry",
+  "rank": 2683,
+  "band": "B3"
+ },
+ {
+  "word": "logic",
+  "rank": 2684,
+  "band": "B3"
+ },
+ {
+  "word": "controversial",
+  "rank": 2685,
+  "band": "B3"
+ },
+ {
+  "word": "raw",
+  "rank": 2686,
+  "band": "B3"
+ },
+ {
+  "word": "grammar",
+  "rank": 2687,
+  "band": "B3"
+ },
+ {
+  "word": "revise",
+  "rank": 2688,
+  "band": "B3"
+ },
+ {
+  "word": "hint",
+  "rank": 2689,
+  "band": "B3"
+ },
+ {
+  "word": "hook",
+  "rank": 2690,
+  "band": "B3"
+ },
+ {
+  "word": "bell",
+  "rank": 2691,
+  "band": "B3"
+ },
+ {
+  "word": "liquid",
+  "rank": 2692,
+  "band": "B3"
+ },
+ {
+  "word": "panic",
+  "rank": 2693,
+  "band": "B3"
+ },
+ {
+  "word": "uncle",
+  "rank": 2694,
+  "band": "B3"
+ },
+ {
+  "word": "rice",
+  "rank": 2695,
+  "band": "B3"
+ },
+ {
+  "word": "slope",
+  "rank": 2696,
+  "band": "B3"
+ },
+ {
+  "word": "happiness",
+  "rank": 2697,
+  "band": "B3"
+ },
+ {
+  "word": "genuine",
+  "rank": 2698,
+  "band": "B3"
+ },
+ {
+  "word": "vessel",
+  "rank": 2699,
+  "band": "B3"
+ },
+ {
+  "word": "verb",
+  "rank": 2700,
+  "band": "B3"
+ },
+ {
+  "word": "reckon",
+  "rank": 2701,
+  "band": "B3"
+ },
+ {
+  "word": "silly",
+  "rank": 2702,
+  "band": "B3"
+ },
+ {
+  "word": "transportation",
+  "rank": 2703,
+  "band": "B3"
+ },
+ {
+  "word": "harbor",
+  "rank": 2704,
+  "band": "B3"
+ },
+ {
+  "word": "comedy",
+  "rank": 2705,
+  "band": "B3"
+ },
+ {
+  "word": "chase",
+  "rank": 2706,
+  "band": "B3"
+ },
+ {
+  "word": "storage",
+  "rank": 2707,
+  "band": "B3"
+ },
+ {
+  "word": "universe",
+  "rank": 2708,
+  "band": "B3"
+ },
+ {
+  "word": "horrible",
+  "rank": 2709,
+  "band": "B3"
+ },
+ {
+  "word": "sheep",
+  "rank": 2710,
+  "band": "B3"
+ },
+ {
+  "word": "lover",
+  "rank": 2711,
+  "band": "B3"
+ },
+ {
+  "word": "rat",
+  "rank": 2712,
+  "band": "B3"
+ },
+ {
+  "word": "portrait",
+  "rank": 2713,
+  "band": "B3"
+ },
+ {
+  "word": "innocent",
+  "rank": 2714,
+  "band": "B3"
+ },
+ {
+  "word": "substitute",
+  "rank": 2715,
+  "band": "B3"
+ },
+ {
+  "word": "supplement",
+  "rank": 2716,
+  "band": "B3"
+ },
+ {
+  "word": "adjustment",
+  "rank": 2717,
+  "band": "B3"
+ },
+ {
+  "word": "reasonably",
+  "rank": 2718,
+  "band": "B3"
+ },
+ {
+  "word": "filter",
+  "rank": 2719,
+  "band": "B3"
+ },
+ {
+  "word": "flexible",
+  "rank": 2720,
+  "band": "B3"
+ },
+ {
+  "word": "abstract",
+  "rank": 2721,
+  "band": "B3"
+ },
+ {
+  "word": "tent",
+  "rank": 2722,
+  "band": "B3"
+ },
+ {
+  "word": "precise",
+  "rank": 2723,
+  "band": "B3"
+ },
+ {
+  "word": "distant",
+  "rank": 2724,
+  "band": "B3"
+ },
+ {
+  "word": "stranger",
+  "rank": 2725,
+  "band": "B3"
+ },
+ {
+  "word": "shade",
+  "rank": 2726,
+  "band": "B3"
+ },
+ {
+  "word": "grain",
+  "rank": 2727,
+  "band": "B3"
+ },
+ {
+  "word": "situate",
+  "rank": 2728,
+  "band": "B3"
+ },
+ {
+  "word": "summarize",
+  "rank": 2729,
+  "band": "B3"
+ },
+ {
+  "word": "leap",
+  "rank": 2730,
+  "band": "B3"
+ },
+ {
+  "word": "snap",
+  "rank": 2731,
+  "band": "B3"
+ },
+ {
+  "word": "probability",
+  "rank": 2732,
+  "band": "B3"
+ },
+ {
+  "word": "leather",
+  "rank": 2733,
+  "band": "B3"
+ },
+ {
+  "word": "uncertainty",
+  "rank": 2734,
+  "band": "B3"
+ },
+ {
+  "word": "swear",
+  "rank": 2735,
+  "band": "B3"
+ },
+ {
+  "word": "refugee",
+  "rank": 2736,
+  "band": "B3"
+ },
+ {
+  "word": "shore",
+  "rank": 2737,
+  "band": "B3"
+ },
+ {
+  "word": "monthly",
+  "rank": 2738,
+  "band": "B3"
+ },
+ {
+  "word": "comprise",
+  "rank": 2739,
+  "band": "B3"
+ },
+ {
+  "word": "stir",
+  "rank": 2740,
+  "band": "B3"
+ },
+ {
+  "word": "excitement",
+  "rank": 2741,
+  "band": "B3"
+ },
+ {
+  "word": "sigh",
+  "rank": 2742,
+  "band": "B3"
+ },
+ {
+  "word": "pregnancy",
+  "rank": 2743,
+  "band": "B3"
+ },
+ {
+  "word": "experimental",
+  "rank": 2744,
+  "band": "B3"
+ },
+ {
+  "word": "institutional",
+  "rank": 2745,
+  "band": "B3"
+ },
+ {
+  "word": "slice",
+  "rank": 2746,
+  "band": "B3"
+ },
+ {
+  "word": "wander",
+  "rank": 2747,
+  "band": "B3"
+ },
+ {
+  "word": "empire",
+  "rank": 2748,
+  "band": "B3"
+ },
+ {
+  "word": "subsequently",
+  "rank": 2749,
+  "band": "B3"
+ },
+ {
+  "word": "gentle",
+  "rank": 2750,
+  "band": "B3"
+ },
+ {
+  "word": "attendance",
+  "rank": 2751,
+  "band": "B3"
+ },
+ {
+  "word": "ownership",
+  "rank": 2752,
+  "band": "B3"
+ },
+ {
+  "word": "qualification",
+  "rank": 2753,
+  "band": "B3"
+ },
+ {
+  "word": "suspend",
+  "rank": 2754,
+  "band": "B3"
+ },
+ {
+  "word": "functional",
+  "rank": 2755,
+  "band": "B3"
+ },
+ {
+  "word": "voluntary",
+  "rank": 2756,
+  "band": "B3"
+ },
+ {
+  "word": "pale",
+  "rank": 2757,
+  "band": "B3"
+ },
+ {
+  "word": "stain",
+  "rank": 2758,
+  "band": "B3"
+ },
+ {
+  "word": "athlete",
+  "rank": 2759,
+  "band": "B3"
+ },
+ {
+  "word": "organic",
+  "rank": 2760,
+  "band": "B3"
+ },
+ {
+  "word": "tongue",
+  "rank": 2761,
+  "band": "B3"
+ },
+ {
+  "word": "server",
+  "rank": 2762,
+  "band": "B3"
+ },
+ {
+  "word": "structural",
+  "rank": 2763,
+  "band": "B3"
+ },
+ {
+  "word": "website",
+  "rank": 2764,
+  "band": "B3"
+ },
+ {
+  "word": "fool",
+  "rank": 2765,
+  "band": "B3"
+ },
+ {
+  "word": "alongside",
+  "rank": 2766,
+  "band": "B3"
+ },
+ {
+  "word": "unite",
+  "rank": 2767,
+  "band": "B3"
+ },
+ {
+  "word": "gently",
+  "rank": 2768,
+  "band": "B3"
+ },
+ {
+  "word": "compute",
+  "rank": 2769,
+  "band": "B3"
+ },
+ {
+  "word": "wipe",
+  "rank": 2770,
+  "band": "B3"
+ },
+ {
+  "word": "weird",
+  "rank": 2771,
+  "band": "B3"
+ },
+ {
+  "word": "gaze",
+  "rank": 2772,
+  "band": "B3"
+ },
+ {
+  "word": "fade",
+  "rank": 2773,
+  "band": "B3"
+ },
+ {
+  "word": "cough",
+  "rank": 2774,
+  "band": "B3"
+ },
+ {
+  "word": "hypothesis",
+  "rank": 2775,
+  "band": "B3"
+ },
+ {
+  "word": "royal",
+  "rank": 2776,
+  "band": "B3"
+ },
+ {
+  "word": "theoretical",
+  "rank": 2777,
+  "band": "B3"
+ },
+ {
+  "word": "curtain",
+  "rank": 2778,
+  "band": "B3"
+ },
+ {
+  "word": "mayor",
+  "rank": 2779,
+  "band": "B3"
+ },
+ {
+  "word": "darkness",
+  "rank": 2780,
+  "band": "B3"
+ },
+ {
+  "word": "aunt",
+  "rank": 2781,
+  "band": "B3"
+ },
+ {
+  "word": "tournament",
+  "rank": 2782,
+  "band": "B3"
+ },
+ {
+  "word": "registration",
+  "rank": 2783,
+  "band": "B3"
+ },
+ {
+  "word": "fragment",
+  "rank": 2784,
+  "band": "B3"
+ },
+ {
+  "word": "listener",
+  "rank": 2785,
+  "band": "B3"
+ },
+ {
+  "word": "immigration",
+  "rank": 2786,
+  "band": "B3"
+ },
+ {
+  "word": "tender",
+  "rank": 2787,
+  "band": "B3"
+ },
+ {
+  "word": "density",
+  "rank": 2788,
+  "band": "B3"
+ },
+ {
+  "word": "ugly",
+  "rank": 2789,
+  "band": "B3"
+ },
+ {
+  "word": "module",
+  "rank": 2790,
+  "band": "B3"
+ },
+ {
+  "word": "faithfully",
+  "rank": 2791,
+  "band": "B3"
+ },
+ {
+  "word": "autumn",
+  "rank": 2792,
+  "band": "B3"
+ },
+ {
+  "word": "cheek",
+  "rank": 2793,
+  "band": "B3"
+ },
+ {
+  "word": "attachment",
+  "rank": 2794,
+  "band": "B3"
+ },
+ {
+  "word": "holder",
+  "rank": 2795,
+  "band": "B3"
+ },
+ {
+  "word": "solar",
+  "rank": 2796,
+  "band": "B3"
+ },
+ {
+  "word": "grin",
+  "rank": 2797,
+  "band": "B3"
+ },
+ {
+  "word": "rose",
+  "rank": 2798,
+  "band": "B3"
+ },
+ {
+  "word": "noun",
+  "rank": 2799,
+  "band": "B3"
+ },
+ {
+  "word": "fortunate",
+  "rank": 2800,
+  "band": "B3"
+ },
+ {
+  "word": "alright",
+  "rank": 2801,
+  "band": "B3"
+ },
+ {
+  "word": "lazy",
+  "rank": 2802,
+  "band": "B3"
+ },
+ {
+  "word": "hello",
+  "rank": 2803,
+  "band": "B3"
+ },
+ {
+  "word": "hunger",
+  "rank": 2804,
+  "band": "B3"
+ },
+ {
+  "word": "insure",
+  "rank": 2805,
+  "band": "B3"
+ },
+ {
+  "word": "ashamed",
+  "rank": 2806,
+  "band": "B3"
+ },
+ {
+  "word": "found",
+  "rank": 2807,
+  "band": "B3"
+ },
+ {
+  "word": "blog",
+  "rank": 2808,
+  "band": "B3"
+ },
+ {
+  "word": "thirst",
+  "rank": 2809,
+  "band": "B3"
+ }
+]

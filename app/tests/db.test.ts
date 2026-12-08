@@ -1,0 +1,36 @@
+import 'fake-indexeddb/auto'
+import { describe, it, expect, beforeEach } from 'vitest'
+import { db, exportBackup, importBackup, getDueCards, getStreak } from '../src/lib/db'
+
+describe('db', () => {
+  beforeEach(async () => {
+    await Promise.all([db.cards.clear(), db.logs.clear(), db.kv.clear(), db.overrides.clear()])
+  })
+
+  it('queries due cards, calculates streak, and roundtrips backups', async () => {
+    const now = new Date(2026, 11, 8, 12, 0, 0)
+    await db.cards.put({
+      wordId: 'tsl-invoice',
+      status: 'learning',
+      fsrs: { lapses: 0 },
+      due: now.getTime() - 1000,
+      firstLearnedAt: now.getTime() - 86_400_000,
+      lastReviewedAt: now.getTime() - 86_400_000,
+      correct: 2,
+      wrong: 0,
+      source: 'learn',
+    })
+    await db.logs.bulkAdd([
+      { wordId: 'tsl-invoice', ts: now.getTime() - 86_400_000, mode: 'learn', exercise: 'cloze', correct: true },
+      { wordId: 'tsl-invoice', ts: now.getTime(), mode: 'srs', exercise: 'dictation', correct: true },
+    ])
+    expect(await getDueCards(now.getTime())).toHaveLength(1)
+    expect(await getStreak(now)).toBe(2)
+
+    const backup = await exportBackup()
+    await db.cards.clear()
+    await importBackup(backup)
+    expect(await db.cards.count()).toBe(1)
+    expect(await db.logs.count()).toBe(2)
+  })
+})

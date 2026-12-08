@@ -1,0 +1,347 @@
+[
+ {
+  "meaning_vi": "đánh giá cao",
+  "pos": "verb",
+  "word": "appreciate"
+ },
+ {
+  "meaning_vi": "trò đùa",
+  "pos": "noun",
+  "word": "joke"
+ },
+ {
+  "meaning_vi": "trình tự",
+  "pos": "noun",
+  "word": "sequence"
+ },
+ {
+  "meaning_vi": "trang trọng",
+  "pos": "adjective",
+  "word": "formal"
+ },
+ {
+  "meaning_vi": "cái tai",
+  "pos": "noun",
+  "word": "ear"
+ },
+ {
+  "meaning_vi": "hết sức",
+  "pos": "adverb",
+  "word": "highly"
+ },
+ {
+  "meaning_vi": "khoản nợ",
+  "pos": "noun",
+  "word": "debt"
+ },
+ {
+  "meaning_vi": "tầm nhìn",
+  "pos": "noun",
+  "word": "vision"
+ },
+ {
+  "meaning_vi": "con sông",
+  "pos": "noun",
+  "word": "river"
+ },
+ {
+  "meaning_vi": "bao gồm",
+  "pos": "verb",
+  "word": "consist"
+ },
+ {
+  "meaning_vi": "thừa nhận",
+  "pos": "verb",
+  "word": "acknowledge"
+ },
+ {
+  "meaning_vi": "đồng nghiệp",
+  "pos": "noun",
+  "word": "colleague"
+ },
+ {
+  "meaning_vi": "quy trình",
+  "pos": "noun",
+  "word": "procedure"
+ },
+ {
+  "meaning_vi": "rung lắc",
+  "pos": "verb",
+  "word": "shake"
+ },
+ {
+  "meaning_vi": "rượu vang",
+  "pos": "noun",
+  "word": "wine"
+ },
+ {
+  "meaning_vi": "dường như",
+  "pos": "adverb",
+  "word": "apparently"
+ },
+ {
+  "meaning_vi": "gen di truyền",
+  "pos": "noun",
+  "word": "gene"
+ },
+ {
+  "meaning_vi": "anh chàng",
+  "pos": "noun",
+  "word": "fellow"
+ },
+ {
+  "meaning_vi": "cái đĩa",
+  "pos": "noun",
+  "word": "plate"
+ },
+ {
+  "meaning_vi": "giao thông",
+  "pos": "noun",
+  "word": "traffic"
+ },
+ {
+  "meaning_vi": "chủ lao động",
+  "pos": "noun",
+  "word": "employer"
+ },
+ {
+  "meaning_vi": "tinh thần",
+  "pos": "noun",
+  "word": "spirit"
+ },
+ {
+  "meaning_vi": "nền dân chủ",
+  "pos": "noun",
+  "word": "democracy"
+ },
+ {
+  "meaning_vi": "kẻ thù",
+  "pos": "noun",
+  "word": "enemy"
+ },
+ {
+  "meaning_vi": "cụm từ",
+  "pos": "noun",
+  "word": "phrase"
+ },
+ {
+  "meaning_vi": "phụ thêm",
+  "pos": "adjective",
+  "word": "extra"
+ },
+ {
+  "meaning_vi": "bộ não",
+  "pos": "noun",
+  "word": "brain"
+ },
+ {
+  "meaning_vi": "một cách hiệu quả",
+  "pos": "adverb",
+  "word": "effectively"
+ },
+ {
+  "meaning_vi": "thuộc y khoa",
+  "pos": "adjective",
+  "word": "medical"
+ },
+ {
+  "meaning_vi": "thực sự",
+  "pos": "adverb",
+  "word": "truly"
+ },
+ {
+  "meaning_vi": "nhảy lên",
+  "pos": "verb",
+  "word": "jump"
+ },
+ {
+  "meaning_vi": "trói buộc",
+  "pos": "verb",
+  "word": "bind"
+ },
+ {
+  "meaning_vi": "chương sách",
+  "pos": "noun",
+  "word": "chapter"
+ },
+ {
+  "meaning_vi": "thời tiết",
+  "pos": "noun",
+  "word": "weather"
+ },
+ {
+  "meaning_vi": "bóng đá",
+  "pos": "noun",
+  "word": "football"
+ },
+ {
+  "meaning_vi": "chia tách",
+  "pos": "verb",
+  "word": "split"
+ },
+ {
+  "meaning_vi": "cuộc kiểm tra",
+  "pos": "noun",
+  "word": "examination"
+ },
+ {
+  "meaning_vi": "sự so sánh",
+  "pos": "noun",
+  "word": "comparison"
+ },
+ {
+  "meaning_vi": "có giá trị",
+  "pos": "adjective",
+  "word": "valuable"
+ },
+ {
+  "meaning_vi": "quận hạt",
+  "pos": "noun",
+  "word": "county"
+ },
+ {
+  "meaning_vi": "rõ ràng",
+  "pos": "adjective",
+  "word": "obvious"
+ },
+ {
+  "meaning_vi": "sống sót",
+  "pos": "verb",
+  "word": "survive"
+ },
+ {
+  "meaning_vi": "lời chỉ dẫn",
+  "pos": "noun",
+  "word": "instruction"
+ },
+ {
+  "meaning_vi": "chậm rãi",
+  "pos": "adverb",
+  "word": "slowly"
+ },
+ {
+  "meaning_vi": "phản đối",
+  "pos": "verb",
+  "word": "oppose"
+ },
+ {
+  "meaning_vi": "khí hậu",
+  "pos": "noun",
+  "word": "climate"
+ },
+ {
+  "meaning_vi": "đung đưa",
+  "pos": "verb",
+  "word": "swing"
+ },
+ {
+  "meaning_vi": "mẹo nhỏ",
+  "pos": "noun",
+  "word": "tip"
+ },
+ {
+  "meaning_vi": "xé rách",
+  "pos": "verb",
+  "word": "tear"
+ },
+ {
+  "meaning_vi": "cấp cho",
+  "pos": "verb",
+  "word": "grant"
+ },
+ {
+  "meaning_vi": "chứng minh",
+  "pos": "verb",
+  "word": "demonstrate"
+ },
+ {
+  "meaning_vi": "độc giả",
+  "pos": "noun",
+  "word": "reader"
+ },
+ {
+  "meaning_vi": "lặp lại",
+  "pos": "verb",
+  "word": "repeat"
+ },
+ {
+  "meaning_vi": "hiếm có",
+  "pos": "adjective",
+  "word": "rare"
+ },
+ {
+  "meaning_vi": "phê duyệt",
+  "pos": "verb",
+  "word": "approve"
+ },
+ {
+  "meaning_vi": "sự kết hợp",
+  "pos": "noun",
+  "word": "combination"
+ },
+ {
+  "meaning_vi": "ngắn gọn",
+  "pos": "adjective",
+  "word": "brief"
+ },
+ {
+  "meaning_vi": "một tá",
+  "pos": "noun",
+  "word": "dozen"
+ },
+ {
+  "meaning_vi": "trà",
+  "pos": "noun",
+  "word": "tea"
+ },
+ {
+  "meaning_vi": "cái miệng",
+  "pos": "noun",
+  "word": "mouth"
+ },
+ {
+  "meaning_vi": "thuộc phía nam",
+  "pos": "adjective",
+  "word": "southern"
+ },
+ {
+  "meaning_vi": "thiết thực",
+  "pos": "adjective",
+  "word": "practical"
+ },
+ {
+  "meaning_vi": "nhà khoa học",
+  "pos": "noun",
+  "word": "scientist"
+ },
+ {
+  "meaning_vi": "băng dính",
+  "pos": "noun",
+  "word": "tape"
+ },
+ {
+  "meaning_vi": "làm phấn khích",
+  "pos": "verb",
+  "word": "excite"
+ },
+ {
+  "meaning_vi": "sự phân chia",
+  "pos": "noun",
+  "word": "division"
+ },
+ {
+  "meaning_vi": "sự lãnh đạo",
+  "pos": "noun",
+  "word": "leadership"
+ },
+ {
+  "meaning_vi": "thái độ",
+  "pos": "noun",
+  "word": "attitude"
+ },
+ {
+  "meaning_vi": "còn sống",
+  "pos": "adjective",
+  "word": "alive"
+ }
+]

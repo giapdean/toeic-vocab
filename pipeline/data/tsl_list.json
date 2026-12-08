@@ -1,0 +1,8633 @@
+[
+ {
+  "word": "vacation",
+  "rank": 2,
+  "id": "tsl-vacation",
+  "band": "B4",
+  "def_seed": "a holiday or break from work"
+ },
+ {
+  "word": "client",
+  "rank": 3,
+  "id": "tsl-client",
+  "band": "B4",
+  "def_seed": "someone who pays for a service"
+ },
+ {
+  "word": "e-book",
+  "rank": 4,
+  "id": "tsl-e-book",
+  "band": "B4",
+  "def_seed": ""
+ },
+ {
+  "word": "airport",
+  "rank": 5,
+  "id": "tsl-airport",
+  "band": "B4",
+  "def_seed": "the place where you go to get on a plane"
+ },
+ {
+  "word": "memo",
+  "rank": 6,
+  "id": "tsl-memo",
+  "band": "B4",
+  "def_seed": "a written reminder to do somethng"
+ },
+ {
+  "word": "reservation",
+  "rank": 7,
+  "id": "tsl-reservation",
+  "band": "B4",
+  "def_seed": "to put something on hold for use later, e.g. car, hotel room"
+ },
+ {
+  "word": "logical",
+  "rank": 8,
+  "id": "tsl-logical",
+  "band": "B4",
+  "def_seed": "to do with reason"
+ },
+ {
+  "word": "fax",
+  "rank": 9,
+  "id": "tsl-fax",
+  "band": "B4",
+  "def_seed": "to send using a fax machine"
+ },
+ {
+  "word": "sincerely",
+  "rank": 11,
+  "id": "tsl-sincerely",
+  "band": "B4",
+  "def_seed": "with honesty"
+ },
+ {
+  "word": "sometime",
+  "rank": 12,
+  "id": "tsl-sometime",
+  "band": "B4",
+  "def_seed": "at some unknown point in time"
+ },
+ {
+  "word": "supervisor",
+  "rank": 13,
+  "id": "tsl-supervisor",
+  "band": "B4",
+  "def_seed": "the person who is in charge"
+ },
+ {
+  "word": "refund",
+  "rank": 14,
+  "id": "tsl-refund",
+  "band": "B4",
+  "def_seed": "give back money that has already been paid"
+ },
+ {
+  "word": "goods",
+  "rank": 15,
+  "id": "tsl-goods",
+  "band": "B4",
+  "def_seed": "resources or things bought or sold"
+ },
+ {
+  "word": "workshop",
+  "rank": 16,
+  "id": "tsl-workshop",
+  "band": "B4",
+  "def_seed": "a building or room where things are made or repaired"
+ },
+ {
+  "word": "downtown",
+  "rank": 17,
+  "id": "tsl-downtown",
+  "band": "B4",
+  "def_seed": "the business or central part of a city or town"
+ },
+ {
+  "word": "deadline",
+  "rank": 18,
+  "id": "tsl-deadline",
+  "band": "B4",
+  "def_seed": "when something must be finished"
+ },
+ {
+  "word": "invoice",
+  "rank": 19,
+  "id": "tsl-invoice",
+  "band": "B4",
+  "def_seed": "a written request for payment for the goods and services listed"
+ },
+ {
+  "word": "brochure",
+  "rank": 20,
+  "id": "tsl-brochure",
+  "band": "B4",
+  "def_seed": "a small paper book that gives information about a product or service"
+ },
+ {
+  "word": "noon",
+  "rank": 21,
+  "id": "tsl-noon",
+  "band": "B4",
+  "def_seed": "the middle of the day"
+ },
+ {
+  "word": "accountant",
+  "rank": 22,
+  "id": "tsl-accountant",
+  "band": "B4",
+  "def_seed": "a person responsible for the money in a business"
+ },
+ {
+  "word": "clerk",
+  "rank": 23,
+  "id": "tsl-clerk",
+  "band": "B4",
+  "def_seed": "someone who works at a counter"
+ },
+ {
+  "word": "lobby",
+  "rank": 24,
+  "id": "tsl-lobby",
+  "band": "B4",
+  "def_seed": "the main area of a hotel just inside the entrance"
+ },
+ {
+  "word": "publish",
+  "rank": 25,
+  "id": "tsl-publish",
+  "band": "B4",
+  "def_seed": "to print and distribute"
+ },
+ {
+  "word": "résumé",
+  "rank": 26,
+  "id": "tsl-resume",
+  "band": "B4",
+  "def_seed": ""
+ },
+ {
+  "word": "enclose",
+  "rank": 27,
+  "id": "tsl-enclose",
+  "band": "B4",
+  "def_seed": "to surround fully"
+ },
+ {
+  "word": "applicant",
+  "rank": 28,
+  "id": "tsl-applicant",
+  "band": "B4",
+  "def_seed": "a person who submits papers in order to do something, e.g. job applicant"
+ },
+ {
+  "word": "seminar",
+  "rank": 29,
+  "id": "tsl-seminar",
+  "band": "B4",
+  "def_seed": "a discussion session or class led by a teacher, or expert"
+ },
+ {
+  "word": "technician",
+  "rank": 30,
+  "id": "tsl-technician",
+  "band": "B4",
+  "def_seed": "someone who is trained with special skills to do practical work"
+ },
+ {
+  "word": "cloth",
+  "rank": 31,
+  "id": "tsl-cloth",
+  "band": "B4",
+  "def_seed": "a piece of thin material"
+ },
+ {
+  "word": "fare",
+  "rank": 32,
+  "id": "tsl-fare",
+  "band": "B4",
+  "def_seed": "the cost for a ride, e.g. bus, or taxi"
+ },
+ {
+  "word": "receipt",
+  "rank": 33,
+  "id": "tsl-receipt",
+  "band": "B4",
+  "def_seed": "proof of payment"
+ },
+ {
+  "word": "traveler",
+  "rank": 34,
+  "id": "tsl-traveler",
+  "band": "B4",
+  "def_seed": "a tourist or adventurer who visits many countries"
+ },
+ {
+  "word": "caller",
+  "rank": 35,
+  "id": "tsl-caller",
+  "band": "B4",
+  "def_seed": "the person that is phoning you"
+ },
+ {
+  "word": "subway",
+  "rank": 36,
+  "id": "tsl-subway",
+  "band": "B4",
+  "def_seed": "a tunnel under the road for people to walk through"
+ },
+ {
+  "word": "luggage",
+  "rank": 37,
+  "id": "tsl-luggage",
+  "band": "B4",
+  "def_seed": "Bags and cases that you carry your clothes in when you go on a journey"
+ },
+ {
+  "word": "shipment",
+  "rank": 38,
+  "id": "tsl-shipment",
+  "band": "B4",
+  "def_seed": "delivery of goods, e.g. carried by a large vehicle"
+ },
+ {
+  "word": "waiter",
+  "rank": 40,
+  "id": "tsl-waiter",
+  "band": "B4",
+  "def_seed": "a man whose job it is to bring meals to your table in a restaurant or cafe"
+ },
+ {
+  "word": "rental",
+  "rank": 41,
+  "id": "tsl-rental",
+  "band": "B4",
+  "def_seed": "the act of paying for the use of something (as an apartment or house or car)"
+ },
+ {
+  "word": "warranty",
+  "rank": 42,
+  "id": "tsl-warranty",
+  "band": "B4",
+  "def_seed": "the promise to repair or replace a product if it ceases to work properly"
+ },
+ {
+  "word": "cafeteria",
+  "rank": 43,
+  "id": "tsl-cafeteria",
+  "band": "B4",
+  "def_seed": "a restaurant where you serve yourself and pay a cashier"
+ },
+ {
+  "word": "chef",
+  "rank": 44,
+  "id": "tsl-chef",
+  "band": "B4",
+  "def_seed": "a person who cooks for a living"
+ },
+ {
+  "word": "elevator",
+  "rank": 45,
+  "id": "tsl-elevator",
+  "band": "B4",
+  "def_seed": "a machine that takes people to different floors in a building"
+ },
+ {
+  "word": "reception",
+  "rank": 46,
+  "id": "tsl-reception",
+  "band": "B4",
+  "def_seed": "the act of greeting people"
+ },
+ {
+  "word": "correctly",
+  "rank": 47,
+  "id": "tsl-correctly",
+  "band": "B4",
+  "def_seed": "to do something the right way"
+ },
+ {
+  "word": "lease",
+  "rank": 48,
+  "id": "tsl-lease",
+  "band": "B4",
+  "def_seed": "to rent"
+ },
+ {
+  "word": "bicycle",
+  "rank": 49,
+  "id": "tsl-bicycle",
+  "band": "B4",
+  "def_seed": "a vehicle with two wheels and pedals"
+ },
+ {
+  "word": "notify",
+  "rank": 50,
+  "id": "tsl-notify",
+  "band": "B4",
+  "def_seed": "officially tell someone some information"
+ },
+ {
+  "word": "preview",
+  "rank": 51,
+  "id": "tsl-preview",
+  "band": "B4",
+  "def_seed": "a chance to see something before it becomes generally available"
+ },
+ {
+  "word": "attendant",
+  "rank": 52,
+  "id": "tsl-attendant",
+  "band": "B4",
+  "def_seed": "someone who waits on or tends to the needs of another"
+ },
+ {
+  "word": "subscription",
+  "rank": 53,
+  "id": "tsl-subscription",
+  "band": "B4",
+  "def_seed": "the amount of money that you pay to receive a service or product regularly"
+ },
+ {
+  "word": "convenient",
+  "rank": 54,
+  "id": "tsl-convenient",
+  "band": "B4",
+  "def_seed": "to be easy to do"
+ },
+ {
+  "word": "manual",
+  "rank": 55,
+  "id": "tsl-manual",
+  "band": "B4",
+  "def_seed": "a book that explains how to do something"
+ },
+ {
+  "word": "clue",
+  "rank": 56,
+  "id": "tsl-clue",
+  "band": "B4",
+  "def_seed": "a hint, a tip"
+ },
+ {
+  "word": "garage",
+  "rank": 57,
+  "id": "tsl-garage",
+  "band": "B4",
+  "def_seed": "a place where you keep your car"
+ },
+ {
+  "word": "obtain",
+  "rank": 58,
+  "id": "tsl-obtain",
+  "band": "B4",
+  "def_seed": "to get"
+ },
+ {
+  "word": "oval",
+  "rank": 59,
+  "id": "tsl-oval",
+  "band": "B4",
+  "def_seed": "A shape that looks like an egg"
+ },
+ {
+  "word": "inventory",
+  "rank": 60,
+  "id": "tsl-inventory",
+  "band": "B4",
+  "def_seed": "detailed list of everything included"
+ },
+ {
+  "word": "outdoor",
+  "rank": 61,
+  "id": "tsl-outdoor",
+  "band": "B4",
+  "def_seed": "outside in the open air"
+ },
+ {
+  "word": "suitcase",
+  "rank": 62,
+  "id": "tsl-suitcase",
+  "band": "B4",
+  "def_seed": "A large bag like container for carrying clothes when traveling"
+ },
+ {
+  "word": "destination",
+  "rank": 63,
+  "id": "tsl-destination",
+  "band": "B4",
+  "def_seed": "the place you want to be at the end of a journey"
+ },
+ {
+  "word": "occupation",
+  "rank": 64,
+  "id": "tsl-occupation",
+  "band": "B4",
+  "def_seed": "profession or job"
+ },
+ {
+  "word": "postpone",
+  "rank": 65,
+  "id": "tsl-postpone",
+  "band": "B4",
+  "def_seed": "put off until a later time"
+ },
+ {
+  "word": "contradict",
+  "rank": 66,
+  "id": "tsl-contradict",
+  "band": "B4",
+  "def_seed": "to say the opposite of"
+ },
+ {
+  "word": "umbrella",
+  "rank": 67,
+  "id": "tsl-umbrella",
+  "band": "B4",
+  "def_seed": "something, like an organization, that covers a  similar range of things"
+ },
+ {
+  "word": "cellphone",
+  "rank": 69,
+  "id": "tsl-cellphone",
+  "band": "B4",
+  "def_seed": "phone that connects to the system by radio so that you can use it anywhere"
+ },
+ {
+  "word": "compact",
+  "rank": 70,
+  "id": "tsl-compact",
+  "band": "B4",
+  "def_seed": "tightly packed in a small size"
+ },
+ {
+  "word": "merchandise",
+  "rank": 71,
+  "id": "tsl-merchandise",
+  "band": "B4",
+  "def_seed": "goods for sale"
+ },
+ {
+  "word": "receptionist",
+  "rank": 72,
+  "id": "tsl-receptionist",
+  "band": "B4",
+  "def_seed": "someone who works at the front desk, e.g. secretary"
+ },
+ {
+  "word": "dentist",
+  "rank": 73,
+  "id": "tsl-dentist",
+  "band": "B4",
+  "def_seed": "a person who looks after your teeth for a living"
+ },
+ {
+  "word": "identification",
+  "rank": 74,
+  "id": "tsl-identification",
+  "band": "B4",
+  "def_seed": "a document that shows who a person is,  e.g. passport, driver's licence"
+ },
+ {
+  "word": "coupon",
+  "rank": 75,
+  "id": "tsl-coupon",
+  "band": "B4",
+  "def_seed": "a piece of paper that you can use to buy goods or to get them at a reduced price"
+ },
+ {
+  "word": "depart",
+  "rank": 76,
+  "id": "tsl-depart",
+  "band": "B4",
+  "def_seed": "to leave"
+ },
+ {
+  "word": "reschedule",
+  "rank": 77,
+  "id": "tsl-reschedule",
+  "band": "B4",
+  "def_seed": "to set a new time for something"
+ },
+ {
+  "word": "tactic",
+  "rank": 78,
+  "id": "tsl-tactic",
+  "band": "B4",
+  "def_seed": "like a plan or scheme"
+ },
+ {
+  "word": "renovation",
+  "rank": 79,
+  "id": "tsl-renovation",
+  "band": "B4",
+  "def_seed": "the process of being restored to a previous or better condition"
+ },
+ {
+  "word": "upgrade",
+  "rank": 80,
+  "id": "tsl-upgrade",
+  "band": "B4",
+  "def_seed": "to improve what was old or outdated"
+ },
+ {
+  "word": "precede",
+  "rank": 81,
+  "id": "tsl-precede",
+  "band": "B4",
+  "def_seed": "to happen before something else"
+ },
+ {
+  "word": "replacement",
+  "rank": 82,
+  "id": "tsl-replacement",
+  "band": "B4",
+  "def_seed": "to put something/someone in place of something/someone else"
+ },
+ {
+  "word": "dine",
+  "rank": 83,
+  "id": "tsl-dine",
+  "band": "B4",
+  "def_seed": "have supper; eat dinner"
+ },
+ {
+  "word": "passport",
+  "rank": 84,
+  "id": "tsl-passport",
+  "band": "B4",
+  "def_seed": "official document containing information about you, that allows you to enter other countries"
+ },
+ {
+  "word": "coworker",
+  "rank": 85,
+  "id": "tsl-coworker",
+  "band": "B4",
+  "def_seed": "a person that works with you in the same workplace"
+ },
+ {
+  "word": "upcoming",
+  "rank": 86,
+  "id": "tsl-upcoming",
+  "band": "B4",
+  "def_seed": "happening soon"
+ },
+ {
+  "word": "cabinet",
+  "rank": 87,
+  "id": "tsl-cabinet",
+  "band": "B4",
+  "def_seed": "a piece of furniture with shelves to store things"
+ },
+ {
+  "word": "appliance",
+  "rank": 88,
+  "id": "tsl-appliance",
+  "band": "B4",
+  "def_seed": "a machine or device that does a particular task"
+ },
+ {
+  "word": "explanatory",
+  "rank": 89,
+  "id": "tsl-explanatory",
+  "band": "B4",
+  "def_seed": "to explain or make clear"
+ },
+ {
+  "word": "instructor",
+  "rank": 90,
+  "id": "tsl-instructor",
+  "band": "B4",
+  "def_seed": "someon who teaches for a living"
+ },
+ {
+  "word": "keyboard",
+  "rank": 91,
+  "id": "tsl-keyboard",
+  "band": "B4",
+  "def_seed": "the part of computer that you type on"
+ },
+ {
+  "word": "media",
+  "rank": 92,
+  "id": "tsl-media",
+  "band": "B4",
+  "def_seed": "related to different forms of communication, e.g. radio, TV, newspapers etc."
+ },
+ {
+  "word": "supermarket",
+  "rank": 93,
+  "id": "tsl-supermarket",
+  "band": "B4",
+  "def_seed": "a large self-service store selling food and household items"
+ },
+ {
+  "word": "valid",
+  "rank": 94,
+  "id": "tsl-valid",
+  "band": "B4",
+  "def_seed": "just, fair, right"
+ },
+ {
+  "word": "admission",
+  "rank": 95,
+  "id": "tsl-admission",
+  "band": "B4",
+  "def_seed": "entrance into something"
+ },
+ {
+  "word": "laptop",
+  "rank": 96,
+  "id": "tsl-laptop",
+  "band": "B4",
+  "def_seed": "a computer small enough to carry and to use in your lap"
+ },
+ {
+  "word": "underline",
+  "rank": 97,
+  "id": "tsl-underline",
+  "band": "B4",
+  "def_seed": "to call attention to"
+ },
+ {
+  "word": "electrical",
+  "rank": 98,
+  "id": "tsl-electrical",
+  "band": "B4",
+  "def_seed": "to do with electricity"
+ },
+ {
+  "word": "airplane",
+  "rank": 99,
+  "id": "tsl-airplane",
+  "band": "B4",
+  "def_seed": "a powered vehicle that flys through the air to its destination"
+ },
+ {
+  "word": "assignment",
+  "rank": 100,
+  "id": "tsl-assignment",
+  "band": "B4",
+  "def_seed": "a project or task"
+ },
+ {
+  "word": "exit",
+  "rank": 101,
+  "id": "tsl-exit",
+  "band": "B4",
+  "def_seed": "to leave"
+ },
+ {
+  "word": "attendee",
+  "rank": 102,
+  "id": "tsl-attendee",
+  "band": "B4",
+  "def_seed": "someone present (at a meeting or event)"
+ },
+ {
+  "word": "cruise",
+  "rank": 103,
+  "id": "tsl-cruise",
+  "band": "B4",
+  "def_seed": "a long, relaxing holiday on a ship"
+ },
+ {
+  "word": "birthday",
+  "rank": 104,
+  "id": "tsl-birthday",
+  "band": "B4",
+  "def_seed": "the day in the year on which a person was born"
+ },
+ {
+  "word": "café",
+  "rank": 105,
+  "id": "tsl-cafe",
+  "band": "B4",
+  "def_seed": ""
+ },
+ {
+  "word": "mall",
+  "rank": 107,
+  "id": "tsl-mall",
+  "band": "B4",
+  "def_seed": "very large building containing lots of stores and restaurants"
+ },
+ {
+  "word": "medication",
+  "rank": 108,
+  "id": "tsl-medication",
+  "band": "B4",
+  "def_seed": "a substance used to make an illness or condition get better"
+ },
+ {
+  "word": "recycle",
+  "rank": 109,
+  "id": "tsl-recycle",
+  "band": "B4",
+  "def_seed": "to find another use for something that is going to be put in the trash"
+ },
+ {
+  "word": "renew",
+  "rank": 110,
+  "id": "tsl-renew",
+  "band": "B4",
+  "def_seed": "to make something new again"
+ },
+ {
+  "word": "tenant",
+  "rank": 111,
+  "id": "tsl-tenant",
+  "band": "B4",
+  "def_seed": "someone who pays rent for the use of property like land or rooms"
+ },
+ {
+  "word": "sandwich",
+  "rank": 112,
+  "id": "tsl-sandwich",
+  "band": "B4",
+  "def_seed": "two pieces of bread with a filling inside, e.g. meat or jam"
+ },
+ {
+  "word": "departure",
+  "rank": 113,
+  "id": "tsl-departure",
+  "band": "B4",
+  "def_seed": "the act of leaving"
+ },
+ {
+  "word": "mini",
+  "rank": 114,
+  "id": "tsl-mini",
+  "band": "B4",
+  "def_seed": "smaller than is usual for a particular type of thing"
+ },
+ {
+  "word": "fitness",
+  "rank": 115,
+  "id": "tsl-fitness",
+  "band": "B4",
+  "def_seed": "the state of being healthy"
+ },
+ {
+  "word": "inconvenience",
+  "rank": 116,
+  "id": "tsl-inconvenience",
+  "band": "B4",
+  "def_seed": "something that causes trouble or discomfort"
+ },
+ {
+  "word": "banquet",
+  "rank": 117,
+  "id": "tsl-banquet",
+  "band": "B4",
+  "def_seed": "a formal meal given for a lot of people"
+ },
+ {
+  "word": "closet",
+  "rank": 118,
+  "id": "tsl-closet",
+  "band": "B4",
+  "def_seed": "a small cupboard"
+ },
+ {
+  "word": "expire",
+  "rank": 121,
+  "id": "tsl-expire",
+  "band": "B4",
+  "def_seed": "Come to an end"
+ },
+ {
+  "word": "folder",
+  "rank": 122,
+  "id": "tsl-folder",
+  "band": "B4",
+  "def_seed": "a file or covering to keep papers in"
+ },
+ {
+  "word": "photocopy",
+  "rank": 123,
+  "id": "tsl-photocopy",
+  "band": "B4",
+  "def_seed": "an exact copy of a document made with a photographic machine"
+ },
+ {
+  "word": "renovate",
+  "rank": 124,
+  "id": "tsl-renovate",
+  "band": "B4",
+  "def_seed": "restore to a previous or better condition"
+ },
+ {
+  "word": "sunny",
+  "rank": 125,
+  "id": "tsl-sunny",
+  "band": "B4",
+  "def_seed": "a day with no clouds or rain just sunshine"
+ },
+ {
+  "word": "calendar",
+  "rank": 126,
+  "id": "tsl-calendar",
+  "band": "B4",
+  "def_seed": "something you hang on the wall that has the months of the year on it"
+ },
+ {
+  "word": "donation",
+  "rank": 127,
+  "id": "tsl-donation",
+  "band": "B4",
+  "def_seed": "the money that is given to a cause or charity"
+ },
+ {
+  "word": "feedback",
+  "rank": 128,
+  "id": "tsl-feedback",
+  "band": "B4",
+  "def_seed": "information given to the provider about how good or bad the goods or services were"
+ },
+ {
+  "word": "shortly",
+  "rank": 129,
+  "id": "tsl-shortly",
+  "band": "B4",
+  "def_seed": "very soon"
+ },
+ {
+  "word": "snack",
+  "rank": 130,
+  "id": "tsl-snack",
+  "band": "B4",
+  "def_seed": "Small amount of food eaten between meals"
+ },
+ {
+  "word": "warehouse",
+  "rank": 131,
+  "id": "tsl-warehouse",
+  "band": "B4",
+  "def_seed": "a building where a large number of things are stored while they are waiting to be sold"
+ },
+ {
+  "word": "copier",
+  "rank": 132,
+  "id": "tsl-copier",
+  "band": "B4",
+  "def_seed": "a machine that makes paper copies"
+ },
+ {
+  "word": "provider",
+  "rank": 133,
+  "id": "tsl-provider",
+  "band": "B4",
+  "def_seed": "someone who takes care of others with money, food, home"
+ },
+ {
+  "word": "beverage",
+  "rank": 134,
+  "id": "tsl-beverage",
+  "band": "B4",
+  "def_seed": "any liquid suitable for drinking"
+ },
+ {
+  "word": "hungry",
+  "rank": 135,
+  "id": "tsl-hungry",
+  "band": "B4",
+  "def_seed": "in need of food, needing to eat"
+ },
+ {
+  "word": "inspection",
+  "rank": 136,
+  "id": "tsl-inspection",
+  "band": "B4",
+  "def_seed": "a formal or official examination of something"
+ },
+ {
+  "word": "recipient",
+  "rank": 137,
+  "id": "tsl-recipient",
+  "band": "B4",
+  "def_seed": "the person who receives something"
+ },
+ {
+  "word": "aisle",
+  "rank": 138,
+  "id": "tsl-aisle",
+  "band": "B4",
+  "def_seed": "long narrow area for walking between rows of something"
+ },
+ {
+  "word": "inspect",
+  "rank": 139,
+  "id": "tsl-inspect",
+  "band": "B4",
+  "def_seed": "look over carefully"
+ },
+ {
+  "word": "mechanic",
+  "rank": 140,
+  "id": "tsl-mechanic",
+  "band": "B4",
+  "def_seed": "a person who fixes machinery for a living"
+ },
+ {
+  "word": "merger",
+  "rank": 141,
+  "id": "tsl-merger",
+  "band": "B4",
+  "def_seed": "when one company buys another company to create one big company"
+ },
+ {
+  "word": "soccer",
+  "rank": 142,
+  "id": "tsl-soccer",
+  "band": "B4",
+  "def_seed": "ball game played by two teams who try to score goals without handling the ball"
+ },
+ {
+  "word": "sweater",
+  "rank": 143,
+  "id": "tsl-sweater",
+  "band": "B4",
+  "def_seed": "a warm item of clothing worn over the arms and upper body, made of wool,"
+ },
+ {
+  "word": "ingredient",
+  "rank": 144,
+  "id": "tsl-ingredient",
+  "band": "B4",
+  "def_seed": "something listed in a recipe, e.g. flour, sugar"
+ },
+ {
+  "word": "rewrite",
+  "rank": 145,
+  "id": "tsl-rewrite",
+  "band": "B4",
+  "def_seed": "to write again differently"
+ },
+ {
+  "word": "itinerary",
+  "rank": 146,
+  "id": "tsl-itinerary",
+  "band": "B4",
+  "def_seed": "a detailed plan of what will happen on a journey"
+ },
+ {
+  "word": "workplace",
+  "rank": 147,
+  "id": "tsl-workplace",
+  "band": "B4",
+  "def_seed": "the location where you do your job"
+ },
+ {
+  "word": "architect",
+  "rank": 148,
+  "id": "tsl-architect",
+  "band": "B4",
+  "def_seed": "someone who designs buildings"
+ },
+ {
+  "word": "convenience",
+  "rank": 149,
+  "id": "tsl-convenience",
+  "band": "B4",
+  "def_seed": "the state of being easy"
+ },
+ {
+  "word": "eligible",
+  "rank": 150,
+  "id": "tsl-eligible",
+  "band": "B4",
+  "def_seed": "able to be chosen"
+ },
+ {
+  "word": "indoor",
+  "rank": 151,
+  "id": "tsl-indoor",
+  "band": "B4",
+  "def_seed": "inside a house or building"
+ },
+ {
+  "word": "baggage",
+  "rank": 152,
+  "id": "tsl-baggage",
+  "band": "B4",
+  "def_seed": "travel bags"
+ },
+ {
+  "word": "dial",
+  "rank": 153,
+  "id": "tsl-dial",
+  "band": "B4",
+  "def_seed": "to make a phone call by pressing the buttons"
+ },
+ {
+  "word": "container",
+  "rank": 154,
+  "id": "tsl-container",
+  "band": "B4",
+  "def_seed": "something that holds things"
+ },
+ {
+  "word": "drawer",
+  "rank": 155,
+  "id": "tsl-drawer",
+  "band": "B4",
+  "def_seed": "a sliding compartment you keep things in"
+ },
+ {
+  "word": "lab",
+  "rank": 156,
+  "id": "tsl-lab",
+  "band": "B4",
+  "def_seed": "where you do experiments"
+ },
+ {
+  "word": "submission",
+  "rank": 157,
+  "id": "tsl-submission",
+  "band": "B4",
+  "def_seed": "the act of formally delivering a document, for a decision to be made about it"
+ },
+ {
+  "word": "bulletin",
+  "rank": 158,
+  "id": "tsl-bulletin",
+  "band": "B4",
+  "def_seed": "a short news report"
+ },
+ {
+  "word": "certificate",
+  "rank": 159,
+  "id": "tsl-certificate",
+  "band": "B4",
+  "def_seed": "a piece of paper stating you did something"
+ },
+ {
+  "word": "gym",
+  "rank": 160,
+  "id": "tsl-gym",
+  "band": "B4",
+  "def_seed": "building with equipment you can use to exercise your body"
+ },
+ {
+  "word": "highway",
+  "rank": 161,
+  "id": "tsl-highway",
+  "band": "B4",
+  "def_seed": "a major road connecting cities"
+ },
+ {
+  "word": "respondent",
+  "rank": 162,
+  "id": "tsl-respondent",
+  "band": "B4",
+  "def_seed": "someone who replies to something"
+ },
+ {
+  "word": "jewelry",
+  "rank": 163,
+  "id": "tsl-jewelry",
+  "band": "B4",
+  "def_seed": "gold, silver, stones etc. you wear for decoration, e.g. necklace"
+ },
+ {
+  "word": "overtime",
+  "rank": 164,
+  "id": "tsl-overtime",
+  "band": "B4",
+  "def_seed": "work done in addition to regular working hours"
+ },
+ {
+  "word": "battery",
+  "rank": 165,
+  "id": "tsl-battery",
+  "band": "B4",
+  "def_seed": "something that produces electric energy"
+ },
+ {
+  "word": "donate",
+  "rank": 166,
+  "id": "tsl-donate",
+  "band": "B4",
+  "def_seed": "to give money to a cause or charity"
+ },
+ {
+  "word": "outstanding",
+  "rank": 167,
+  "id": "tsl-outstanding",
+  "band": "B4",
+  "def_seed": "not yet completed"
+ },
+ {
+  "word": "skim",
+  "rank": 168,
+  "id": "tsl-skim",
+  "band": "B4",
+  "def_seed": "to move quickly above the surface without touching it"
+ },
+ {
+  "word": "briefcase",
+  "rank": 169,
+  "id": "tsl-briefcase",
+  "band": "B4",
+  "def_seed": "a small case with a handle usually used for carrying business papers"
+ },
+ {
+  "word": "dessert",
+  "rank": 170,
+  "id": "tsl-dessert",
+  "band": "B4",
+  "def_seed": "sweet food you eat after your main meal"
+ },
+ {
+  "word": "impact",
+  "rank": 171,
+  "id": "tsl-impact",
+  "band": "B4",
+  "def_seed": "the effect one thing makes on another"
+ },
+ {
+  "word": "innovative",
+  "rank": 172,
+  "id": "tsl-innovative",
+  "band": "B4",
+  "def_seed": "to be creative and come up with new ideas"
+ },
+ {
+  "word": "inquire",
+  "rank": 173,
+  "id": "tsl-inquire",
+  "band": "B4",
+  "def_seed": "to ask about"
+ },
+ {
+  "word": "overnight",
+  "rank": 174,
+  "id": "tsl-overnight",
+  "band": "B4",
+  "def_seed": "from one day to the next"
+ },
+ {
+  "word": "venue",
+  "rank": 175,
+  "id": "tsl-venue",
+  "band": "B4",
+  "def_seed": "the place that an event is happening"
+ },
+ {
+  "word": "commuter",
+  "rank": 176,
+  "id": "tsl-commuter",
+  "band": "B4",
+  "def_seed": "someone who travels a long way to work and back"
+ },
+ {
+  "word": "logo",
+  "rank": 177,
+  "id": "tsl-logo",
+  "band": "B4",
+  "def_seed": "a small design used by a company as its symbol"
+ },
+ {
+  "word": "newsletter",
+  "rank": 178,
+  "id": "tsl-newsletter",
+  "band": "B4",
+  "def_seed": "report or open letter giving information of interest to a special group"
+ },
+ {
+  "word": "advisor",
+  "rank": 179,
+  "id": "tsl-advisor",
+  "band": "B4",
+  "def_seed": "someone who gives an opinion on what to do"
+ },
+ {
+  "word": "cartridge",
+  "rank": 180,
+  "id": "tsl-cartridge",
+  "band": "B4",
+  "def_seed": "a piece of the equipment that is a sealed unit, and that can be taken out and replaced"
+ },
+ {
+  "word": "cloudy",
+  "rank": 181,
+  "id": "tsl-cloudy",
+  "band": "B4",
+  "def_seed": "weather where the sky is filled with clouds"
+ },
+ {
+  "word": "photographer",
+  "rank": 182,
+  "id": "tsl-photographer",
+  "band": "B4",
+  "def_seed": "someone who takes pictures for a living"
+ },
+ {
+  "word": "shopper",
+  "rank": 183,
+  "id": "tsl-shopper",
+  "band": "B4",
+  "def_seed": "someone who buys things in a store"
+ },
+ {
+  "word": "tag",
+  "rank": 184,
+  "id": "tsl-tag",
+  "band": "B4",
+  "def_seed": "a label"
+ },
+ {
+  "word": "announcer",
+  "rank": 185,
+  "id": "tsl-announcer",
+  "band": "B4",
+  "def_seed": "someone who gives a message publicly"
+ },
+ {
+  "word": "aspect",
+  "rank": 186,
+  "id": "tsl-aspect",
+  "band": "B4",
+  "def_seed": "a part or a feature"
+ },
+ {
+  "word": "audit",
+  "rank": 187,
+  "id": "tsl-audit",
+  "band": "B4",
+  "def_seed": "to check something is correct, usually related to accounts in business"
+ },
+ {
+  "word": "contractor",
+  "rank": 188,
+  "id": "tsl-contractor",
+  "band": "B4",
+  "def_seed": "a builder"
+ },
+ {
+  "word": "download",
+  "rank": 189,
+  "id": "tsl-download",
+  "band": "B4",
+  "def_seed": "transfer a file or program onto your computer"
+ },
+ {
+  "word": "password",
+  "rank": 190,
+  "id": "tsl-password",
+  "band": "B4",
+  "def_seed": "a secret word or phrase needed to prove who you are"
+ },
+ {
+  "word": "prohibit",
+  "rank": 191,
+  "id": "tsl-prohibit",
+  "band": "B4",
+  "def_seed": "not allowed"
+ },
+ {
+  "word": "stadium",
+  "rank": 192,
+  "id": "tsl-stadium",
+  "band": "B4",
+  "def_seed": "sports ground surrounded by rows of seats where people go to watch events"
+ },
+ {
+  "word": "terminal",
+  "rank": 193,
+  "id": "tsl-terminal",
+  "band": "B4",
+  "def_seed": "the place where a transport line ends, like the final train station on the line"
+ },
+ {
+  "word": "weekday",
+  "rank": 194,
+  "id": "tsl-weekday",
+  "band": "B4",
+  "def_seed": "All the working days in a week, usually Monday to Friday"
+ },
+ {
+  "word": "bonus",
+  "rank": 195,
+  "id": "tsl-bonus",
+  "band": "B4",
+  "def_seed": "extra, usually in the form of money"
+ },
+ {
+  "word": "cart",
+  "rank": 196,
+  "id": "tsl-cart",
+  "band": "B4",
+  "def_seed": "a wagon or truck used to for transport"
+ },
+ {
+  "word": "delicious",
+  "rank": 197,
+  "id": "tsl-delicious",
+  "band": "B4",
+  "def_seed": "to taste good"
+ },
+ {
+  "word": "ink",
+  "rank": 198,
+  "id": "tsl-ink",
+  "band": "B4",
+  "def_seed": "liquid found in pens"
+ },
+ {
+  "word": "supervise",
+  "rank": 199,
+  "id": "tsl-supervise",
+  "band": "B4",
+  "def_seed": "to watch over and manage"
+ },
+ {
+  "word": "waitress",
+  "rank": 200,
+  "id": "tsl-waitress",
+  "band": "B4",
+  "def_seed": "a woman whose job it is to bring meals to your the table in a restaurant or cafe"
+ },
+ {
+  "word": "cleaner",
+  "rank": 201,
+  "id": "tsl-cleaner",
+  "band": "B4",
+  "def_seed": "someone who cleans  for a living"
+ },
+ {
+  "word": "developer",
+  "rank": 202,
+  "id": "tsl-developer",
+  "band": "B4",
+  "def_seed": "someone who designs and builds properties"
+ },
+ {
+  "word": "headquarter",
+  "rank": 203,
+  "id": "tsl-headquarter",
+  "band": "B4",
+  "def_seed": "the main office of an organization"
+ },
+ {
+  "word": "shuttle",
+  "rank": 204,
+  "id": "tsl-shuttle",
+  "band": "B4",
+  "def_seed": "travel back and forth between two points"
+ },
+ {
+  "word": "stationery",
+  "rank": 205,
+  "id": "tsl-stationery",
+  "band": "B4",
+  "def_seed": "any materials needed for writing and printing"
+ },
+ {
+  "word": "subscribe",
+  "rank": 206,
+  "id": "tsl-subscribe",
+  "band": "B4",
+  "def_seed": "to pay money to receive a service or product regularly"
+ },
+ {
+  "word": "alike",
+  "rank": 207,
+  "id": "tsl-alike",
+  "band": "B4",
+  "def_seed": "similar, almost the same"
+ },
+ {
+  "word": "flavor",
+  "rank": 208,
+  "id": "tsl-flavor",
+  "band": "B4",
+  "def_seed": "the taste of something, e.g. sweet, sour"
+ },
+ {
+  "word": "picnic",
+  "rank": 209,
+  "id": "tsl-picnic",
+  "band": "B4",
+  "def_seed": "a packed meal to take with you and eaten in the open air"
+ },
+ {
+  "word": "recipe",
+  "rank": 210,
+  "id": "tsl-recipe",
+  "band": "B4",
+  "def_seed": "directions for baking or cooking something"
+ },
+ {
+  "word": "refreshment",
+  "rank": 211,
+  "id": "tsl-refreshment",
+  "band": "B4",
+  "def_seed": "a small amount of food and drink served as a light meal"
+ },
+ {
+  "word": "administrative",
+  "rank": 212,
+  "id": "tsl-administrative",
+  "band": "B4",
+  "def_seed": "to do with the management of an office"
+ },
+ {
+  "word": "authorize",
+  "rank": 213,
+  "id": "tsl-authorize",
+  "band": "B4",
+  "def_seed": "to give permission for something"
+ },
+ {
+  "word": "commonly",
+  "rank": 214,
+  "id": "tsl-commonly",
+  "band": "B4",
+  "def_seed": "frequently, usually"
+ },
+ {
+  "word": "distribution",
+  "rank": 215,
+  "id": "tsl-distribution",
+  "band": "B4",
+  "def_seed": "the act of circulating things in a wide area"
+ },
+ {
+  "word": "sofa",
+  "rank": 216,
+  "id": "tsl-sofa",
+  "band": "B4",
+  "def_seed": "a long soft seat with a back, big enough for at least two people to sit on"
+ },
+ {
+  "word": "accommodate",
+  "rank": 217,
+  "id": "tsl-accommodate",
+  "band": "B4",
+  "def_seed": "to give something that is needed"
+ },
+ {
+  "word": "affordable",
+  "rank": 218,
+  "id": "tsl-affordable",
+  "band": "B4",
+  "def_seed": "not expensive, one is able to pay easily"
+ },
+ {
+  "word": "annoy",
+  "rank": 219,
+  "id": "tsl-annoy",
+  "band": "B4",
+  "def_seed": "to bother or irritate"
+ },
+ {
+  "word": "commute",
+  "rank": 220,
+  "id": "tsl-commute",
+  "band": "B4",
+  "def_seed": "to travel a long way to work and back"
+ },
+ {
+  "word": "coordinate",
+  "rank": 221,
+  "id": "tsl-coordinate",
+  "band": "B4",
+  "def_seed": "to organize or manage"
+ },
+ {
+  "word": "paperwork",
+  "rank": 222,
+  "id": "tsl-paperwork",
+  "band": "B4",
+  "def_seed": "the written work to do with any particular job"
+ },
+ {
+  "word": "quit",
+  "rank": 223,
+  "id": "tsl-quit",
+  "band": "B4",
+  "def_seed": "to stop doing something"
+ },
+ {
+  "word": "authority",
+  "rank": 224,
+  "id": "tsl-authority",
+  "band": "B4",
+  "def_seed": "the power to give orders and make decisions"
+ },
+ {
+  "word": "flu",
+  "rank": 225,
+  "id": "tsl-flu",
+  "band": "B4",
+  "def_seed": "illness that you catch from other people, that gives you a fever for a few days"
+ },
+ {
+  "word": "captain",
+  "rank": 226,
+  "id": "tsl-captain",
+  "band": "B4",
+  "def_seed": "the person in charge of a ship or airplane"
+ },
+ {
+  "word": "installation",
+  "rank": 227,
+  "id": "tsl-installation",
+  "band": "B4",
+  "def_seed": "the act of connecting or inputting something"
+ },
+ {
+  "word": "trainer",
+  "rank": 228,
+  "id": "tsl-trainer",
+  "band": "B4",
+  "def_seed": "one who teaches a person or animal to do something"
+ },
+ {
+  "word": "availability",
+  "rank": 229,
+  "id": "tsl-availability",
+  "band": "B4",
+  "def_seed": "Being present and able to be used"
+ },
+ {
+  "word": "bargain",
+  "rank": 230,
+  "id": "tsl-bargain",
+  "band": "B4",
+  "def_seed": "a good deal, a good price"
+ },
+ {
+  "word": "complimentary",
+  "rank": 231,
+  "id": "tsl-complimentary",
+  "band": "B4",
+  "def_seed": "it does not cost anything, it is free"
+ },
+ {
+  "word": "hike",
+  "rank": 232,
+  "id": "tsl-hike",
+  "band": "B4",
+  "def_seed": "walk a long way"
+ },
+ {
+  "word": "midnight",
+  "rank": 233,
+  "id": "tsl-midnight",
+  "band": "B4",
+  "def_seed": "12 o'clock at night"
+ },
+ {
+  "word": "productivity",
+  "rank": 234,
+  "id": "tsl-productivity",
+  "band": "B4",
+  "def_seed": "the amount of work done"
+ },
+ {
+  "word": "rainy",
+  "rank": 235,
+  "id": "tsl-rainy",
+  "band": "B4",
+  "def_seed": "water from the clouds, wet or showery"
+ },
+ {
+  "word": "relocate",
+  "rank": 236,
+  "id": "tsl-relocate",
+  "band": "B4",
+  "def_seed": "to move to a new location"
+ },
+ {
+  "word": "trainee",
+  "rank": 237,
+  "id": "tsl-trainee",
+  "band": "B4",
+  "def_seed": "someone who is learning on the job"
+ },
+ {
+  "word": "transaction",
+  "rank": 238,
+  "id": "tsl-transaction",
+  "band": "B4",
+  "def_seed": "an exchange between two people"
+ },
+ {
+  "word": "unhappy",
+  "rank": 239,
+  "id": "tsl-unhappy",
+  "band": "B4",
+  "def_seed": "feeling little or no joy"
+ },
+ {
+  "word": "verify",
+  "rank": 240,
+  "id": "tsl-verify",
+  "band": "B4",
+  "def_seed": "confirm the truth of"
+ },
+ {
+  "word": "automobile",
+  "rank": 241,
+  "id": "tsl-automobile",
+  "band": "B4",
+  "def_seed": "long name for 'car'"
+ },
+ {
+  "word": "courier",
+  "rank": 242,
+  "id": "tsl-courier",
+  "band": "B4",
+  "def_seed": "Person paid to carry and deliver documents"
+ },
+ {
+  "word": "incomplete",
+  "rank": 243,
+  "id": "tsl-incomplete",
+  "band": "B4",
+  "def_seed": "not yet finished"
+ },
+ {
+  "word": "questionnaire",
+  "rank": 244,
+  "id": "tsl-questionnaire",
+  "band": "B4",
+  "def_seed": "a set of questions to find out what people think about something"
+ },
+ {
+  "word": "baseball",
+  "rank": 245,
+  "id": "tsl-baseball",
+  "band": "B4",
+  "def_seed": "a sports game with a bat and ball"
+ },
+ {
+  "word": "dock",
+  "rank": 246,
+  "id": "tsl-dock",
+  "band": "B4",
+  "def_seed": "the place where boats get tied up"
+ },
+ {
+  "word": "lamp",
+  "rank": 247,
+  "id": "tsl-lamp",
+  "band": "B4",
+  "def_seed": "an artificial source of light"
+ },
+ {
+  "word": "lately",
+  "rank": 248,
+  "id": "tsl-lately",
+  "band": "B4",
+  "def_seed": "recently"
+ },
+ {
+  "word": "machinery",
+  "rank": 249,
+  "id": "tsl-machinery",
+  "band": "B4",
+  "def_seed": "tools, equipment"
+ },
+ {
+  "word": "presenter",
+  "rank": 250,
+  "id": "tsl-presenter",
+  "band": "B4",
+  "def_seed": "a person who shows and explains something to an audience"
+ },
+ {
+  "word": "seldom",
+  "rank": 251,
+  "id": "tsl-seldom",
+  "band": "B4",
+  "def_seed": "not very often"
+ },
+ {
+  "word": "signature",
+  "rank": 252,
+  "id": "tsl-signature",
+  "band": "B4",
+  "def_seed": "your name written in your own handwriting"
+ },
+ {
+  "word": "worldwide",
+  "rank": 253,
+  "id": "tsl-worldwide",
+  "band": "B4",
+  "def_seed": "Spanning or reaching across the whole earth"
+ },
+ {
+  "word": "carrier",
+  "rank": 254,
+  "id": "tsl-carrier",
+  "band": "B4",
+  "def_seed": "a person or thing that carries something"
+ },
+ {
+  "word": "designate",
+  "rank": 255,
+  "id": "tsl-designate",
+  "band": "B4",
+  "def_seed": "to name or select someone for something"
+ },
+ {
+  "word": "exclusive",
+  "rank": 256,
+  "id": "tsl-exclusive",
+  "band": "B4",
+  "def_seed": "only available to a certain group"
+ },
+ {
+  "word": "grocery",
+  "rank": 257,
+  "id": "tsl-grocery",
+  "band": "B4",
+  "def_seed": "a place that sells food items"
+ },
+ {
+  "word": "homework",
+  "rank": 258,
+  "id": "tsl-homework",
+  "band": "B4",
+  "def_seed": "the work a teacher gives to students to be done outside of school"
+ },
+ {
+  "word": "memorandum",
+  "rank": 259,
+  "id": "tsl-memorandum",
+  "band": "B4",
+  "def_seed": "A written note or message to remind you or someone else to do something"
+ },
+ {
+  "word": "photocopier",
+  "rank": 260,
+  "id": "tsl-photocopier",
+  "band": "B4",
+  "def_seed": "a machine that makes exact copies of documents"
+ },
+ {
+  "word": "suite",
+  "rank": 261,
+  "id": "tsl-suite",
+  "band": "B4",
+  "def_seed": "a set of connecting rooms, usually in a hotel"
+ },
+ {
+  "word": "thorough",
+  "rank": 262,
+  "id": "tsl-thorough",
+  "band": "B4",
+  "def_seed": "to be carefully and completely done, e.g. a thorough search"
+ },
+ {
+  "word": "bookstore",
+  "rank": 263,
+  "id": "tsl-bookstore",
+  "band": "B4",
+  "def_seed": "A place where you go to buy books"
+ },
+ {
+  "word": "cater",
+  "rank": 264,
+  "id": "tsl-cater",
+  "band": "B4",
+  "def_seed": "to make and deliver food"
+ },
+ {
+  "word": "dental",
+  "rank": 265,
+  "id": "tsl-dental",
+  "band": "B4",
+  "def_seed": "relating to teeth"
+ },
+ {
+  "word": "duration",
+  "rank": 266,
+  "id": "tsl-duration",
+  "band": "B4",
+  "def_seed": "how long something takes"
+ },
+ {
+  "word": "lounge",
+  "rank": 267,
+  "id": "tsl-lounge",
+  "band": "B4",
+  "def_seed": "a place to relax"
+ },
+ {
+  "word": "painter",
+  "rank": 268,
+  "id": "tsl-painter",
+  "band": "B4",
+  "def_seed": "an artist who paints"
+ },
+ {
+  "word": "patron",
+  "rank": 269,
+  "id": "tsl-patron",
+  "band": "B4",
+  "def_seed": "someone who gives support with time, money or effort"
+ },
+ {
+  "word": "prescription",
+  "rank": 270,
+  "id": "tsl-prescription",
+  "band": "B4",
+  "def_seed": "doctor's written order for medicine"
+ },
+ {
+  "word": "productive",
+  "rank": 271,
+  "id": "tsl-productive",
+  "band": "B4",
+  "def_seed": "useful or worthwhile, e.g. a productive meeting"
+ },
+ {
+  "word": "salad",
+  "rank": 272,
+  "id": "tsl-salad",
+  "band": "B4",
+  "def_seed": "food made of mainly leaves or lettuce and vegetables"
+ },
+ {
+  "word": "stack",
+  "rank": 273,
+  "id": "tsl-stack",
+  "band": "B4",
+  "def_seed": "a pile of things placed one on top of the other"
+ },
+ {
+  "word": "delegate",
+  "rank": 274,
+  "id": "tsl-delegate",
+  "band": "B4",
+  "def_seed": "to give others tasks to do"
+ },
+ {
+  "word": "salesperson",
+  "rank": 275,
+  "id": "tsl-salesperson",
+  "band": "B4",
+  "def_seed": "a man or woman whose job it is get people to buy things from their company"
+ },
+ {
+  "word": "calculator",
+  "rank": 276,
+  "id": "tsl-calculator",
+  "band": "B4",
+  "def_seed": "a device that does math for you"
+ },
+ {
+  "word": "completion",
+  "rank": 277,
+  "id": "tsl-completion",
+  "band": "B4",
+  "def_seed": "the end, the finishing point"
+ },
+ {
+  "word": "defect",
+  "rank": 278,
+  "id": "tsl-defect",
+  "band": "B4",
+  "def_seed": "something that is faulty"
+ },
+ {
+  "word": "garbage",
+  "rank": 279,
+  "id": "tsl-garbage",
+  "band": "B4",
+  "def_seed": "trash; something that is worthless"
+ },
+ {
+  "word": "omit",
+  "rank": 280,
+  "id": "tsl-omit",
+  "band": "B4",
+  "def_seed": "to leave out or not say"
+ },
+ {
+  "word": "spite",
+  "rank": 281,
+  "id": "tsl-spite",
+  "band": "B4",
+  "def_seed": "the desire to direct bad feeling towards someone"
+ },
+ {
+  "word": "bathroom",
+  "rank": 282,
+  "id": "tsl-bathroom",
+  "band": "B4",
+  "def_seed": "a room where there is a bath and/or a shower"
+ },
+ {
+  "word": "cab",
+  "rank": 283,
+  "id": "tsl-cab",
+  "band": "B4",
+  "def_seed": "taxi"
+ },
+ {
+  "word": "correspondence",
+  "rank": 284,
+  "id": "tsl-correspondence",
+  "band": "B4",
+  "def_seed": "communication by letter"
+ },
+ {
+  "word": "ladder",
+  "rank": 285,
+  "id": "tsl-ladder",
+  "band": "B4",
+  "def_seed": "something you use to climb up high"
+ },
+ {
+  "word": "photography",
+  "rank": 286,
+  "id": "tsl-photography",
+  "band": "B4",
+  "def_seed": "the art of taking pictures"
+ },
+ {
+  "word": "sculpture",
+  "rank": 287,
+  "id": "tsl-sculpture",
+  "band": "B4",
+  "def_seed": "a figure or statue"
+ },
+ {
+  "word": "anniversary",
+  "rank": 288,
+  "id": "tsl-anniversary",
+  "band": "B4",
+  "def_seed": "a date to remember"
+ },
+ {
+  "word": "buffet",
+  "rank": 289,
+  "id": "tsl-buffet",
+  "band": "B4",
+  "def_seed": "a meal consisting of a number of different dishes from which people serve themselves"
+ },
+ {
+  "word": "defective",
+  "rank": 290,
+  "id": "tsl-defective",
+  "band": "B4",
+  "def_seed": "when something is not working"
+ },
+ {
+  "word": "ice cream",
+  "rank": 291,
+  "id": "tsl-ice-cream",
+  "band": "B4",
+  "def_seed": "Frozen food made of cream, very sweet and good to eat"
+ },
+ {
+  "word": "leak",
+  "rank": 292,
+  "id": "tsl-leak",
+  "band": "B4",
+  "def_seed": "to drip water or other liquid"
+ },
+ {
+  "word": "occupancy",
+  "rank": 293,
+  "id": "tsl-occupancy",
+  "band": "B4",
+  "def_seed": "the state of living in a place"
+ },
+ {
+  "word": "proficiency",
+  "rank": 294,
+  "id": "tsl-proficiency",
+  "band": "B4",
+  "def_seed": "skill and experience"
+ },
+ {
+  "word": "renewal",
+  "rank": 295,
+  "id": "tsl-renewal",
+  "band": "B4",
+  "def_seed": "the act of making something new again"
+ },
+ {
+  "word": "urgent",
+  "rank": 296,
+  "id": "tsl-urgent",
+  "band": "B4",
+  "def_seed": "very important, needing attention now"
+ },
+ {
+  "word": "annually",
+  "rank": 297,
+  "id": "tsl-annually",
+  "band": "B4",
+  "def_seed": "every 12 months"
+ },
+ {
+  "word": "basketball",
+  "rank": 298,
+  "id": "tsl-basketball",
+  "band": "B4",
+  "def_seed": "a game played by two teams who try to score goals by throwing the ball"
+ },
+ {
+  "word": "delete",
+  "rank": 299,
+  "id": "tsl-delete",
+  "band": "B4",
+  "def_seed": "remove"
+ },
+ {
+  "word": "pet",
+  "rank": 301,
+  "id": "tsl-pet",
+  "band": "B4",
+  "def_seed": "an animal you keep in the house to play with"
+ },
+ {
+  "word": "textbook",
+  "rank": 302,
+  "id": "tsl-textbook",
+  "band": "B4",
+  "def_seed": "a book of facts to be used for the study of a particular subject"
+ },
+ {
+  "word": "accurately",
+  "rank": 303,
+  "id": "tsl-accurately",
+  "band": "B4",
+  "def_seed": "when something is done correctly"
+ },
+ {
+  "word": "cabin",
+  "rank": 304,
+  "id": "tsl-cabin",
+  "band": "B4",
+  "def_seed": "a small house in the forest"
+ },
+ {
+  "word": "conductor",
+  "rank": 305,
+  "id": "tsl-conductor",
+  "band": "B4",
+  "def_seed": "a person who leads"
+ },
+ {
+  "word": "inspector",
+  "rank": 306,
+  "id": "tsl-inspector",
+  "band": "B4",
+  "def_seed": "a high ranking police officer"
+ },
+ {
+  "word": "intern",
+  "rank": 307,
+  "id": "tsl-intern",
+  "band": "B4",
+  "def_seed": "a stuent or trainee who is doing a job, often without pay, to get work experience"
+ },
+ {
+  "word": "semester",
+  "rank": 308,
+  "id": "tsl-semester",
+  "band": "B4",
+  "def_seed": "one of two divisions of the school year"
+ },
+ {
+  "word": "confirmation",
+  "rank": 309,
+  "id": "tsl-confirmation",
+  "band": "B4",
+  "def_seed": "something that verifies something is true"
+ },
+ {
+  "word": "congratulation",
+  "rank": 310,
+  "id": "tsl-congratulation",
+  "band": "B4",
+  "def_seed": "the act of congratulating"
+ },
+ {
+  "word": "expertise",
+  "rank": 311,
+  "id": "tsl-expertise",
+  "band": "B4",
+  "def_seed": "excellent knowledge on something"
+ },
+ {
+  "word": "graph",
+  "rank": 312,
+  "id": "tsl-graph",
+  "band": "B4",
+  "def_seed": "an image that shows data"
+ },
+ {
+  "word": "utility",
+  "rank": 314,
+  "id": "tsl-utility",
+  "band": "B4",
+  "def_seed": "usefulness"
+ },
+ {
+  "word": "voucher",
+  "rank": 315,
+  "id": "tsl-voucher",
+  "band": "B4",
+  "def_seed": "a piece of paper that you can use to buy goods or to get them at a reduced price"
+ },
+ {
+  "word": "banker",
+  "rank": 316,
+  "id": "tsl-banker",
+  "band": "B4",
+  "def_seed": "someone who works for the bank"
+ },
+ {
+  "word": "behalf",
+  "rank": 317,
+  "id": "tsl-behalf",
+  "band": "B4",
+  "def_seed": "to speak or do something for someone else, e.g. on behalf of…"
+ },
+ {
+  "word": "minimize",
+  "rank": 318,
+  "id": "tsl-minimize",
+  "band": "B4",
+  "def_seed": "to make less important or smaller"
+ },
+ {
+  "word": "optional",
+  "rank": 319,
+  "id": "tsl-optional",
+  "band": "B4",
+  "def_seed": "a choice, something you do not have to do"
+ },
+ {
+  "word": "paycheck",
+  "rank": 320,
+  "id": "tsl-paycheck",
+  "band": "B4",
+  "def_seed": "the piece of paper that tells a worker how much they have earned"
+ },
+ {
+  "word": "polite",
+  "rank": 321,
+  "id": "tsl-polite",
+  "band": "B4",
+  "def_seed": "being kind to others"
+ },
+ {
+  "word": "protective",
+  "rank": 322,
+  "id": "tsl-protective",
+  "band": "B4",
+  "def_seed": "to want to keep safe"
+ },
+ {
+  "word": "seller",
+  "rank": 323,
+  "id": "tsl-seller",
+  "band": "B4",
+  "def_seed": "someone who promotes or exchanges goods or services for money"
+ },
+ {
+  "word": "sidewalk",
+  "rank": 324,
+  "id": "tsl-sidewalk",
+  "band": "B4",
+  "def_seed": "the area that runs alonside a road for people to walk on"
+ },
+ {
+  "word": "sightsee",
+  "rank": 325,
+  "id": "tsl-sightsee",
+  "band": "B4",
+  "def_seed": "go to visit places of interest"
+ },
+ {
+  "word": "soup",
+  "rank": 326,
+  "id": "tsl-soup",
+  "band": "B4",
+  "def_seed": "a liquid meal, usually hot"
+ },
+ {
+  "word": "transit",
+  "rank": 327,
+  "id": "tsl-transit",
+  "band": "B4",
+  "def_seed": "on the move from one place to another"
+ },
+ {
+  "word": "wallet",
+  "rank": 328,
+  "id": "tsl-wallet",
+  "band": "B4",
+  "def_seed": "a small case that can fit in a pocket, used by men to hold money  and credit cards"
+ },
+ {
+  "word": "cashier",
+  "rank": 329,
+  "id": "tsl-cashier",
+  "band": "B4",
+  "def_seed": "the person whose job it is to take the money you pay for goods or services"
+ },
+ {
+  "word": "casual",
+  "rank": 330,
+  "id": "tsl-casual",
+  "band": "B4",
+  "def_seed": "uncertain, unplanned"
+ },
+ {
+  "word": "drill",
+  "rank": 331,
+  "id": "tsl-drill",
+  "band": "B4",
+  "def_seed": "to bore a hole into something"
+ },
+ {
+  "word": "fountain",
+  "rank": 332,
+  "id": "tsl-fountain",
+  "band": "B4",
+  "def_seed": "a man-made spray of water that shoots upwards"
+ },
+ {
+  "word": "juice",
+  "rank": 333,
+  "id": "tsl-juice",
+  "band": "B4",
+  "def_seed": "the natural liquid from a plant or fruit"
+ },
+ {
+  "word": "lane",
+  "rank": 334,
+  "id": "tsl-lane",
+  "band": "B4",
+  "def_seed": "a narrow road"
+ },
+ {
+  "word": "popularity",
+  "rank": 335,
+  "id": "tsl-popularity",
+  "band": "B4",
+  "def_seed": "the state of being liked by many people"
+ },
+ {
+  "word": "poster",
+  "rank": 336,
+  "id": "tsl-poster",
+  "band": "B4",
+  "def_seed": "a large printed picture or notice to stick on a wall"
+ },
+ {
+  "word": "promptly",
+  "rank": 337,
+  "id": "tsl-promptly",
+  "band": "B4",
+  "def_seed": "done right away, immediately"
+ },
+ {
+  "word": "retailer",
+  "rank": 338,
+  "id": "tsl-retailer",
+  "band": "B4",
+  "def_seed": "a store that sells something"
+ },
+ {
+  "word": "vacancy",
+  "rank": 339,
+  "id": "tsl-vacancy",
+  "band": "B4",
+  "def_seed": "job or position that needs to be filled"
+ },
+ {
+  "word": "bench",
+  "rank": 340,
+  "id": "tsl-bench",
+  "band": "B4",
+  "def_seed": "a long, usually wooden, seat found mainly in parks"
+ },
+ {
+  "word": "cumulative",
+  "rank": 341,
+  "id": "tsl-cumulative",
+  "band": "B4",
+  "def_seed": "gets bigger by more and more being added to it"
+ },
+ {
+  "word": "directory",
+  "rank": 342,
+  "id": "tsl-directory",
+  "band": "B4",
+  "def_seed": "an alphabetical list of names and addresses"
+ },
+ {
+  "word": "disposal",
+  "rank": 343,
+  "id": "tsl-disposal",
+  "band": "B4",
+  "def_seed": "the act of getting rid of something"
+ },
+ {
+  "word": "housekeeper",
+  "rank": 344,
+  "id": "tsl-housekeeper",
+  "band": "B4",
+  "def_seed": "someone whose job it is to take care of and clean another person's house"
+ },
+ {
+  "word": "internship",
+  "rank": 345,
+  "id": "tsl-internship",
+  "band": "B4",
+  "def_seed": "a position or placement for someone to learn a job through work, sometimes without pay"
+ },
+ {
+  "word": "knowledgeable",
+  "rank": 346,
+  "id": "tsl-knowledgeable",
+  "band": "B4",
+  "def_seed": "to know much about a topic"
+ },
+ {
+  "word": "organizer",
+  "rank": 347,
+  "id": "tsl-organizer",
+  "band": "B4",
+  "def_seed": "someone who plans things for a living"
+ },
+ {
+  "word": "overdue",
+  "rank": 348,
+  "id": "tsl-overdue",
+  "band": "B4",
+  "def_seed": "past the date you should do something; late"
+ },
+ {
+  "word": "prediction",
+  "rank": 349,
+  "id": "tsl-prediction",
+  "band": "B4",
+  "def_seed": "a guess about the future"
+ },
+ {
+  "word": "subscriber",
+  "rank": 350,
+  "id": "tsl-subscriber",
+  "band": "B4",
+  "def_seed": "someone who pays money to receive a service or product regularly"
+ },
+ {
+  "word": "booklet",
+  "rank": 351,
+  "id": "tsl-booklet",
+  "band": "B4",
+  "def_seed": "a small book, leaflet, or brochure"
+ },
+ {
+  "word": "conditioner",
+  "rank": 352,
+  "id": "tsl-conditioner",
+  "band": "B4",
+  "def_seed": "shampoo-like substance used after washing hair"
+ },
+ {
+  "word": "enroll",
+  "rank": 353,
+  "id": "tsl-enroll",
+  "band": "B4",
+  "def_seed": "to register for something"
+ },
+ {
+  "word": "frustrate",
+  "rank": 354,
+  "id": "tsl-frustrate",
+  "band": "B4",
+  "def_seed": "to upset someone"
+ },
+ {
+  "word": "garment",
+  "rank": 355,
+  "id": "tsl-garment",
+  "band": "B4",
+  "def_seed": "something made of material that you can wear, like pants or a dress"
+ },
+ {
+  "word": "orientation",
+  "rank": 356,
+  "id": "tsl-orientation",
+  "band": "B4",
+  "def_seed": "something that makes you familiar with a place"
+ },
+ {
+  "word": "outlet",
+  "rank": 357,
+  "id": "tsl-outlet",
+  "band": "B4",
+  "def_seed": "a store that sells things at a discount"
+ },
+ {
+  "word": "packet",
+  "rank": 358,
+  "id": "tsl-packet",
+  "band": "B4",
+  "def_seed": "a small carton or package"
+ },
+ {
+  "word": "plumber",
+  "rank": 359,
+  "id": "tsl-plumber",
+  "band": "B4",
+  "def_seed": "someone connects and mends water pipes for a living"
+ },
+ {
+  "word": "specification",
+  "rank": 360,
+  "id": "tsl-specification",
+  "band": "B4",
+  "def_seed": "a special detail or necessity for something"
+ },
+ {
+  "word": "auto",
+  "rank": 361,
+  "id": "tsl-auto",
+  "band": "B4",
+  "def_seed": "car"
+ },
+ {
+  "word": "decorate",
+  "rank": 362,
+  "id": "tsl-decorate",
+  "band": "B4",
+  "def_seed": "make more attractive by adding ornament, colour, etc."
+ },
+ {
+  "word": "deduction",
+  "rank": 363,
+  "id": "tsl-deduction",
+  "band": "B4",
+  "def_seed": "the act of taking away, usually money"
+ },
+ {
+  "word": "definite",
+  "rank": 364,
+  "id": "tsl-definite",
+  "band": "B4",
+  "def_seed": "for certain, exact"
+ },
+ {
+  "word": "economical",
+  "rank": 365,
+  "id": "tsl-economical",
+  "band": "B4",
+  "def_seed": "of good value"
+ },
+ {
+  "word": "efficiently",
+  "rank": 366,
+  "id": "tsl-efficiently",
+  "band": "B4",
+  "def_seed": "to do something well in a little amount of time"
+ },
+ {
+  "word": "flyer",
+  "rank": 367,
+  "id": "tsl-flyer",
+  "band": "B4",
+  "def_seed": "brochure, leaflet"
+ },
+ {
+  "word": "franchise",
+  "rank": 368,
+  "id": "tsl-franchise",
+  "band": "B4",
+  "def_seed": "one of many branches of a business you buy, e.g.KFC"
+ },
+ {
+  "word": "generous",
+  "rank": 369,
+  "id": "tsl-generous",
+  "band": "B4",
+  "def_seed": "to give willingly and freely"
+ },
+ {
+  "word": "interrupt",
+  "rank": 370,
+  "id": "tsl-interrupt",
+  "band": "B4",
+  "def_seed": "to stop something or someone in the middle of something"
+ },
+ {
+  "word": "oven",
+  "rank": 371,
+  "id": "tsl-oven",
+  "band": "B4",
+  "def_seed": "kitchen appliance used for baking or roasting"
+ },
+ {
+  "word": "pant",
+  "rank": 372,
+  "id": "tsl-pant",
+  "band": "B4",
+  "def_seed": "take short sharp breaths through your mouth, noisily"
+ },
+ {
+  "word": "profitable",
+  "rank": 373,
+  "id": "tsl-profitable",
+  "band": "B4",
+  "def_seed": "able to make money"
+ },
+ {
+  "word": "refrigerator",
+  "rank": 374,
+  "id": "tsl-refrigerator",
+  "band": "B4",
+  "def_seed": "an electric box that cools food"
+ },
+ {
+  "word": "reimburse",
+  "rank": 375,
+  "id": "tsl-reimburse",
+  "band": "B4",
+  "def_seed": "give back the money for an expense that has been paid out"
+ },
+ {
+  "word": "showroom",
+  "rank": 376,
+  "id": "tsl-showroom",
+  "band": "B4",
+  "def_seed": "an area where goods for sale are set out so people can look at them"
+ },
+ {
+  "word": "vegetarian",
+  "rank": 377,
+  "id": "tsl-vegetarian",
+  "band": "B4",
+  "def_seed": "someone who does not eat meat or fish"
+ },
+ {
+  "word": "administrator",
+  "rank": 378,
+  "id": "tsl-administrator",
+  "band": "B4",
+  "def_seed": "the person who manages an office"
+ },
+ {
+  "word": "broker",
+  "rank": 379,
+  "id": "tsl-broker",
+  "band": "B4",
+  "def_seed": "someone who buys and sells thing for a percentage of sales"
+ },
+ {
+  "word": "cancellation",
+  "rank": 380,
+  "id": "tsl-cancellation",
+  "band": "B4",
+  "def_seed": "when something is not going to happen after all"
+ },
+ {
+  "word": "confidential",
+  "rank": 381,
+  "id": "tsl-confidential",
+  "band": "B4",
+  "def_seed": "something that needs to be kept secret"
+ },
+ {
+  "word": "jet",
+  "rank": 382,
+  "id": "tsl-jet",
+  "band": "B4",
+  "def_seed": "an airplane"
+ },
+ {
+  "word": "realistic",
+  "rank": 383,
+  "id": "tsl-realistic",
+  "band": "B4",
+  "def_seed": "to be reasonable or be close to real life"
+ },
+ {
+  "word": "thoroughly",
+  "rank": 384,
+  "id": "tsl-thoroughly",
+  "band": "B4",
+  "def_seed": "to do something carefully with attention to detail"
+ },
+ {
+  "word": "trash",
+  "rank": 385,
+  "id": "tsl-trash",
+  "band": "B4",
+  "def_seed": "garbage or waste; something worthless"
+ },
+ {
+  "word": "usage",
+  "rank": 386,
+  "id": "tsl-usage",
+  "band": "B4",
+  "def_seed": "the usual or customary way in which something is used"
+ },
+ {
+  "word": "windy",
+  "rank": 387,
+  "id": "tsl-windy",
+  "band": "B4",
+  "def_seed": "weather that is stormy or gusty"
+ },
+ {
+  "word": "automate",
+  "rank": 388,
+  "id": "tsl-automate",
+  "band": "B4",
+  "def_seed": "To make a process that does a task over and over again by machine"
+ },
+ {
+  "word": "ferry",
+  "rank": 389,
+  "id": "tsl-ferry",
+  "band": "B4",
+  "def_seed": "a big boat that carries people and cars"
+ },
+ {
+  "word": "finalize",
+  "rank": 390,
+  "id": "tsl-finalize",
+  "band": "B4",
+  "def_seed": "to make final"
+ },
+ {
+  "word": "incur",
+  "rank": 391,
+  "id": "tsl-incur",
+  "band": "B4",
+  "def_seed": "lay yourself open to something as a result of your actions"
+ },
+ {
+  "word": "instruct",
+  "rank": 392,
+  "id": "tsl-instruct",
+  "band": "B4",
+  "def_seed": "to teach"
+ },
+ {
+  "word": "loyal",
+  "rank": 393,
+  "id": "tsl-loyal",
+  "band": "B4",
+  "def_seed": "to stay true or faithful"
+ },
+ {
+  "word": "luncheon",
+  "rank": 394,
+  "id": "tsl-luncheon",
+  "band": "B4",
+  "def_seed": "a formal meal eaten in the middle of the day"
+ },
+ {
+  "word": "microphone",
+  "rank": 395,
+  "id": "tsl-microphone",
+  "band": "B4",
+  "def_seed": "device used by singers and public speakers to make their voice louder"
+ },
+ {
+  "word": "overview",
+  "rank": 396,
+  "id": "tsl-overview",
+  "band": "B4",
+  "def_seed": "a general summary of a subject"
+ },
+ {
+  "word": "projector",
+  "rank": 397,
+  "id": "tsl-projector",
+  "band": "B4",
+  "def_seed": "an optical instrument that projects an enlarged image onto a screen"
+ },
+ {
+  "word": "shortage",
+  "rank": 398,
+  "id": "tsl-shortage",
+  "band": "B4",
+  "def_seed": "a lack of something"
+ },
+ {
+  "word": "spacious",
+  "rank": 399,
+  "id": "tsl-spacious",
+  "band": "B4",
+  "def_seed": "lots of room or space"
+ },
+ {
+  "word": "accomplishment",
+  "rank": 400,
+  "id": "tsl-accomplishment",
+  "band": "B4",
+  "def_seed": "something you achieve"
+ },
+ {
+  "word": "accustom",
+  "rank": 401,
+  "id": "tsl-accustom",
+  "band": "B4",
+  "def_seed": "to get used to"
+ },
+ {
+  "word": "clinic",
+  "rank": 402,
+  "id": "tsl-clinic",
+  "band": "B4",
+  "def_seed": "a place you go when sick, like a mini-hospital"
+ },
+ {
+  "word": "desktop",
+  "rank": 403,
+  "id": "tsl-desktop",
+  "band": "B4",
+  "def_seed": "the working area of a computer screen when no programs are open"
+ },
+ {
+  "word": "jog",
+  "rank": 404,
+  "id": "tsl-jog",
+  "band": "B4",
+  "def_seed": "a gentle run"
+ },
+ {
+  "word": "leisure",
+  "rank": 405,
+  "id": "tsl-leisure",
+  "band": "B4",
+  "def_seed": "something for fun or relaxing"
+ },
+ {
+  "word": "nap",
+  "rank": 406,
+  "id": "tsl-nap",
+  "band": "B4",
+  "def_seed": "a short sleep, often taken during the daytime"
+ },
+ {
+  "word": "reinforce",
+  "rank": 407,
+  "id": "tsl-reinforce",
+  "band": "B4",
+  "def_seed": "to make stronger"
+ },
+ {
+  "word": "sender",
+  "rank": 408,
+  "id": "tsl-sender",
+  "band": "B4",
+  "def_seed": "someone who transmits a message"
+ },
+ {
+  "word": "vacuum",
+  "rank": 409,
+  "id": "tsl-vacuum",
+  "band": "B4",
+  "def_seed": "a completely empty space"
+ },
+ {
+  "word": "wireless",
+  "rank": 410,
+  "id": "tsl-wireless",
+  "band": "B4",
+  "def_seed": "a means of communication that uses radio waves instead of wires"
+ },
+ {
+  "word": "yearly",
+  "rank": 411,
+  "id": "tsl-yearly",
+  "band": "B4",
+  "def_seed": "happening every 12 months"
+ },
+ {
+  "word": "appreciation",
+  "rank": 412,
+  "id": "tsl-appreciation",
+  "band": "B4",
+  "def_seed": "to show thanks for something or someone"
+ },
+ {
+  "word": "cargo",
+  "rank": 413,
+  "id": "tsl-cargo",
+  "band": "B4",
+  "def_seed": "the things carried in the hold of an airplane or on a truck"
+ },
+ {
+  "word": "cooperate",
+  "rank": 414,
+  "id": "tsl-cooperate",
+  "band": "B4",
+  "def_seed": "to work together nicely"
+ },
+ {
+  "word": "distract",
+  "rank": 415,
+  "id": "tsl-distract",
+  "band": "B4",
+  "def_seed": "to take your focus away from something"
+ },
+ {
+  "word": "dividend",
+  "rank": 416,
+  "id": "tsl-dividend",
+  "band": "B4",
+  "def_seed": "money received as a bonus"
+ },
+ {
+  "word": "exemption",
+  "rank": 417,
+  "id": "tsl-exemption",
+  "band": "B4",
+  "def_seed": "an exception to the rule"
+ },
+ {
+  "word": "furnish",
+  "rank": 418,
+  "id": "tsl-furnish",
+  "band": "B4",
+  "def_seed": "to put furniture in"
+ },
+ {
+  "word": "hourly",
+  "rank": 419,
+  "id": "tsl-hourly",
+  "band": "B4",
+  "def_seed": "happens every 60 minutes"
+ },
+ {
+  "word": "laundry",
+  "rank": 420,
+  "id": "tsl-laundry",
+  "band": "B4",
+  "def_seed": "dirty clothes that need washing"
+ },
+ {
+  "word": "mandatory",
+  "rank": 421,
+  "id": "tsl-mandatory",
+  "band": "B5",
+  "def_seed": "something that has to be done"
+ },
+ {
+  "word": "mechanical",
+  "rank": 422,
+  "id": "tsl-mechanical",
+  "band": "B5",
+  "def_seed": "to do with machines"
+ },
+ {
+  "word": "pharmacy",
+  "rank": 423,
+  "id": "tsl-pharmacy",
+  "band": "B5",
+  "def_seed": "a store where medicines are prepared and sold"
+ },
+ {
+  "word": "promotional",
+  "rank": 424,
+  "id": "tsl-promotional",
+  "band": "B5",
+  "def_seed": "to do with encouraging sales"
+ },
+ {
+  "word": "quarterly",
+  "rank": 425,
+  "id": "tsl-quarterly",
+  "band": "B5",
+  "def_seed": "every 4 months"
+ },
+ {
+  "word": "residential",
+  "rank": 426,
+  "id": "tsl-residential",
+  "band": "B5",
+  "def_seed": "an area where people live"
+ },
+ {
+  "word": "scholarship",
+  "rank": 427,
+  "id": "tsl-scholarship",
+  "band": "B5",
+  "def_seed": "an amount of money given to an able student to help pay for their studies"
+ },
+ {
+  "word": "seeker",
+  "rank": 428,
+  "id": "tsl-seeker",
+  "band": "B5",
+  "def_seed": "someone looking for something"
+ },
+ {
+  "word": "temporarily",
+  "rank": 429,
+  "id": "tsl-temporarily",
+  "band": "B5",
+  "def_seed": "not for ever, for a short while"
+ },
+ {
+  "word": "towel",
+  "rank": 430,
+  "id": "tsl-towel",
+  "band": "B5",
+  "def_seed": "a big cloth used for drying after a shower or swim"
+ },
+ {
+  "word": "unattended",
+  "rank": 431,
+  "id": "tsl-unattended",
+  "band": "B5",
+  "def_seed": "when someone or something is not being watched"
+ },
+ {
+  "word": "accessible",
+  "rank": 432,
+  "id": "tsl-accessible",
+  "band": "B5",
+  "def_seed": "available, easy to reach"
+ },
+ {
+  "word": "afterward",
+  "rank": 433,
+  "id": "tsl-afterward",
+  "band": "B5",
+  "def_seed": "after an event or action"
+ },
+ {
+  "word": "apology",
+  "rank": 434,
+  "id": "tsl-apology",
+  "band": "B5",
+  "def_seed": "saying you are sorry for something"
+ },
+ {
+  "word": "assemble",
+  "rank": 435,
+  "id": "tsl-assemble",
+  "band": "B5",
+  "def_seed": "to gather people together"
+ },
+ {
+  "word": "automatic",
+  "rank": 436,
+  "id": "tsl-automatic",
+  "band": "B5",
+  "def_seed": "done without thinking"
+ },
+ {
+  "word": "boardroom",
+  "rank": 437,
+  "id": "tsl-boardroom",
+  "band": "B5",
+  "def_seed": "a room where the board of directors of a company hold meetings"
+ },
+ {
+  "word": "carpenter",
+  "rank": 438,
+  "id": "tsl-carpenter",
+  "band": "B5",
+  "def_seed": "a person makes and mends things made of wood for a liviing"
+ },
+ {
+  "word": "caterer",
+  "rank": 439,
+  "id": "tsl-caterer",
+  "band": "B5",
+  "def_seed": "the person who makes food and delivers it for a living"
+ },
+ {
+  "word": "classify",
+  "rank": 440,
+  "id": "tsl-classify",
+  "band": "B5",
+  "def_seed": "to put into a category"
+ },
+ {
+  "word": "consultation",
+  "rank": 441,
+  "id": "tsl-consultation",
+  "band": "B5",
+  "def_seed": "a meeting between two people"
+ },
+ {
+  "word": "durable",
+  "rank": 442,
+  "id": "tsl-durable",
+  "band": "B5",
+  "def_seed": "very long lasting"
+ },
+ {
+  "word": "glove",
+  "rank": 443,
+  "id": "tsl-glove",
+  "band": "B5",
+  "def_seed": "something you wear on your hand to keep warm"
+ },
+ {
+  "word": "hardware",
+  "rank": 444,
+  "id": "tsl-hardware",
+  "band": "B5",
+  "def_seed": "tools or equipment"
+ },
+ {
+  "word": "malfunction",
+  "rank": 445,
+  "id": "tsl-malfunction",
+  "band": "B5",
+  "def_seed": "a breakdown or failure in the system"
+ },
+ {
+  "word": "outdated",
+  "rank": 446,
+  "id": "tsl-outdated",
+  "band": "B5",
+  "def_seed": "to be older than"
+ },
+ {
+  "word": "patience",
+  "rank": 447,
+  "id": "tsl-patience",
+  "band": "B5",
+  "def_seed": "to accept suffering without getting angry"
+ },
+ {
+  "word": "postcard",
+  "rank": 448,
+  "id": "tsl-postcard",
+  "band": "B5",
+  "def_seed": "a card for sending messages by post without an envelope"
+ },
+ {
+  "word": "prospective",
+  "rank": 449,
+  "id": "tsl-prospective",
+  "band": "B5",
+  "def_seed": "possible in the future, e.g. prospective client"
+ },
+ {
+  "word": "revision",
+  "rank": 450,
+  "id": "tsl-revision",
+  "band": "B5",
+  "def_seed": "to change or rewrite something"
+ },
+ {
+  "word": "strictly",
+  "rank": 451,
+  "id": "tsl-strictly",
+  "band": "B5",
+  "def_seed": "in a strong manner, in a manner that follows the rules"
+ },
+ {
+  "word": "tomato",
+  "rank": 452,
+  "id": "tsl-tomato",
+  "band": "B5",
+  "def_seed": "a round red fruit, usually thought of as a vegetable"
+ },
+ {
+  "word": "tray",
+  "rank": 453,
+  "id": "tsl-tray",
+  "band": "B5",
+  "def_seed": "a flat plate used to carry things, usually coffee or tea"
+ },
+ {
+  "word": "vendor",
+  "rank": 454,
+  "id": "tsl-vendor",
+  "band": "B5",
+  "def_seed": "the person who is selling something"
+ },
+ {
+  "word": "withdrawal",
+  "rank": 455,
+  "id": "tsl-withdrawal",
+  "band": "B5",
+  "def_seed": "the act of taking something away or out of something, e.g. bank withdrawal"
+ },
+ {
+  "word": "anytime",
+  "rank": 456,
+  "id": "tsl-anytime",
+  "band": "B5",
+  "def_seed": "at a time you choose, it's not important when"
+ },
+ {
+  "word": "badge",
+  "rank": 457,
+  "id": "tsl-badge",
+  "band": "B5",
+  "def_seed": "a small piece of material with your name and details on that you wear to show who you are"
+ },
+ {
+  "word": "brake",
+  "rank": 458,
+  "id": "tsl-brake",
+  "band": "B5",
+  "def_seed": "to stop a vehicle by pressing a pedal"
+ },
+ {
+  "word": "calculation",
+  "rank": 459,
+  "id": "tsl-calculation",
+  "band": "B5",
+  "def_seed": "to add, subtract, multiply, divide etc."
+ },
+ {
+  "word": "coordinator",
+  "rank": 460,
+  "id": "tsl-coordinator",
+  "band": "B5",
+  "def_seed": "someone whose job is to organize things"
+ },
+ {
+  "word": "costly",
+  "rank": 461,
+  "id": "tsl-costly",
+  "band": "B5",
+  "def_seed": "to be expensive, to be of a high price"
+ },
+ {
+  "word": "equip",
+  "rank": 462,
+  "id": "tsl-equip",
+  "band": "B5",
+  "def_seed": "provide with abilities or tools"
+ },
+ {
+  "word": "excursion",
+  "rank": 463,
+  "id": "tsl-excursion",
+  "band": "B5",
+  "def_seed": "a journey taken for pleasure"
+ },
+ {
+  "word": "graphic",
+  "rank": 464,
+  "id": "tsl-graphic",
+  "band": "B5",
+  "def_seed": "to do with a picture or image"
+ },
+ {
+  "word": "inexperience",
+  "rank": 465,
+  "id": "tsl-inexperience",
+  "band": "B5",
+  "def_seed": "to not have much practice with something"
+ },
+ {
+  "word": "lengthy",
+  "rank": 466,
+  "id": "tsl-lengthy",
+  "band": "B5",
+  "def_seed": "long in time or size"
+ },
+ {
+  "word": "librarian",
+  "rank": 467,
+  "id": "tsl-librarian",
+  "band": "B5",
+  "def_seed": "a person who works with books in a library"
+ },
+ {
+  "word": "meantime",
+  "rank": 468,
+  "id": "tsl-meantime",
+  "band": "B5",
+  "def_seed": "the time between two events"
+ },
+ {
+  "word": "merge",
+  "rank": 469,
+  "id": "tsl-merge",
+  "band": "B5",
+  "def_seed": "to bring two things together to make one"
+ },
+ {
+  "word": "performer",
+  "rank": 470,
+  "id": "tsl-performer",
+  "band": "B5",
+  "def_seed": "an entertainer  like an actor or a singer"
+ },
+ {
+  "word": "pharmacist",
+  "rank": 471,
+  "id": "tsl-pharmacist",
+  "band": "B5",
+  "def_seed": "a person whose job it is to prepare medicines"
+ },
+ {
+  "word": "pizza",
+  "rank": 472,
+  "id": "tsl-pizza",
+  "band": "B5",
+  "def_seed": "a round piece of baked dough, covered with tomato, cheese and other ingredients"
+ },
+ {
+  "word": "resignation",
+  "rank": 473,
+  "id": "tsl-resignation",
+  "band": "B5",
+  "def_seed": "to quit one's job"
+ },
+ {
+  "word": "reviewer",
+  "rank": 474,
+  "id": "tsl-reviewer",
+  "band": "B5",
+  "def_seed": "someone who checks written work"
+ },
+ {
+  "word": "terminate",
+  "rank": 475,
+  "id": "tsl-terminate",
+  "band": "B5",
+  "def_seed": "bring to an end"
+ },
+ {
+  "word": "translation",
+  "rank": 476,
+  "id": "tsl-translation",
+  "band": "B5",
+  "def_seed": "something that is changed into another language"
+ },
+ {
+  "word": "unfamiliar",
+  "rank": 477,
+  "id": "tsl-unfamiliar",
+  "band": "B5",
+  "def_seed": "not well known"
+ },
+ {
+  "word": "actress",
+  "rank": 478,
+  "id": "tsl-actress",
+  "band": "B5",
+  "def_seed": "a female actor"
+ },
+ {
+  "word": "adjacent",
+  "rank": 479,
+  "id": "tsl-adjacent",
+  "band": "B5",
+  "def_seed": "next to, beside"
+ },
+ {
+  "word": "alternate",
+  "rank": 480,
+  "id": "tsl-alternate",
+  "band": "B5",
+  "def_seed": "another option"
+ },
+ {
+  "word": "congratulate",
+  "rank": 481,
+  "id": "tsl-congratulate",
+  "band": "B5",
+  "def_seed": "to tell someone 'good job' on a happy occasion"
+ },
+ {
+  "word": "escort",
+  "rank": 482,
+  "id": "tsl-escort",
+  "band": "B5",
+  "def_seed": "to go with someone"
+ },
+ {
+  "word": "inexpensive",
+  "rank": 483,
+  "id": "tsl-inexpensive",
+  "band": "B5",
+  "def_seed": "having a low price; cheap"
+ },
+ {
+  "word": "mask",
+  "rank": 484,
+  "id": "tsl-mask",
+  "band": "B5",
+  "def_seed": "something that covers your face"
+ },
+ {
+  "word": "purchaser",
+  "rank": 485,
+  "id": "tsl-purchaser",
+  "band": "B5",
+  "def_seed": "someone who buys things; buyer"
+ },
+ {
+  "word": "purse",
+  "rank": 486,
+  "id": "tsl-purse",
+  "band": "B5",
+  "def_seed": "a small bag women use to carry personal items"
+ },
+ {
+  "word": "realtor",
+  "rank": 487,
+  "id": "tsl-realtor",
+  "band": "B5",
+  "def_seed": "a person who sells, rents out or manages property for a living"
+ },
+ {
+  "word": "rearrange",
+  "rank": 488,
+  "id": "tsl-rearrange",
+  "band": "B5",
+  "def_seed": "to put into a new order"
+ },
+ {
+  "word": "reopen",
+  "rank": 489,
+  "id": "tsl-reopen",
+  "band": "B5",
+  "def_seed": "to open again"
+ },
+ {
+  "word": "soap",
+  "rank": 490,
+  "id": "tsl-soap",
+  "band": "B5",
+  "def_seed": "a block of material used for washing or cleaning"
+ },
+ {
+  "word": "spokesperson",
+  "rank": 491,
+  "id": "tsl-spokesperson",
+  "band": "B5",
+  "def_seed": "one man or woman who speaks officially for the rest of the group"
+ },
+ {
+  "word": "superior",
+  "rank": 492,
+  "id": "tsl-superior",
+  "band": "B5",
+  "def_seed": "the leader, someone higher than you in rank"
+ },
+ {
+  "word": "airfare",
+  "rank": 493,
+  "id": "tsl-airfare",
+  "band": "B5",
+  "def_seed": "the amount of money charged for traveling by airplane"
+ },
+ {
+  "word": "bake",
+  "rank": 494,
+  "id": "tsl-bake",
+  "band": "B5",
+  "def_seed": "to cook things inside the oven"
+ },
+ {
+  "word": "businessperson",
+  "rank": 495,
+  "id": "tsl-businessperson",
+  "band": "B5",
+  "def_seed": "a person who works in commercial or industrial business, especially an owner or executive"
+ },
+ {
+  "word": "considerably",
+  "rank": 496,
+  "id": "tsl-considerably",
+  "band": "B5",
+  "def_seed": "to a large degree"
+ },
+ {
+  "word": "faulty",
+  "rank": 497,
+  "id": "tsl-faulty",
+  "band": "B5",
+  "def_seed": "broken, not perfect"
+ },
+ {
+  "word": "hobby",
+  "rank": 498,
+  "id": "tsl-hobby",
+  "band": "B5",
+  "def_seed": "something you do in your spare time for fun"
+ },
+ {
+  "word": "informal",
+  "rank": 499,
+  "id": "tsl-informal",
+  "band": "B5",
+  "def_seed": "relaxed, casual - often used to describe clothes or an event"
+ },
+ {
+  "word": "kilometer",
+  "rank": 500,
+  "id": "tsl-kilometer",
+  "band": "B5",
+  "def_seed": "a metric unit of length equal to 1000 meters"
+ },
+ {
+  "word": "lawn",
+  "rank": 501,
+  "id": "tsl-lawn",
+  "band": "B5",
+  "def_seed": "the grassy area in your garden"
+ },
+ {
+  "word": "microscope",
+  "rank": 502,
+  "id": "tsl-microscope",
+  "band": "B5",
+  "def_seed": "a device that makes very small things look bigger so you can study them closer"
+ },
+ {
+  "word": "mislead",
+  "rank": 503,
+  "id": "tsl-mislead",
+  "band": "B5",
+  "def_seed": "to lead someone in the wrong direction or give someone wrong directions"
+ },
+ {
+  "word": "misplace",
+  "rank": 504,
+  "id": "tsl-misplace",
+  "band": "B5",
+  "def_seed": "forget where you have put it"
+ },
+ {
+  "word": "newsstand",
+  "rank": 505,
+  "id": "tsl-newsstand",
+  "band": "B5",
+  "def_seed": "a small structure where newspapers and magazines are sold"
+ },
+ {
+  "word": "overhead",
+  "rank": 506,
+  "id": "tsl-overhead",
+  "band": "B5",
+  "def_seed": "the fixed cost of a business, e.g. rent"
+ },
+ {
+  "word": "portfolio",
+  "rank": 507,
+  "id": "tsl-portfolio",
+  "band": "B5",
+  "def_seed": "a collection of investments that someone owns"
+ },
+ {
+  "word": "rack",
+  "rank": 508,
+  "id": "tsl-rack",
+  "band": "B5",
+  "def_seed": "a stand or shelf to put things on"
+ },
+ {
+  "word": "remodel",
+  "rank": 509,
+  "id": "tsl-remodel",
+  "band": "B5",
+  "def_seed": "change or alter nearly everything to make it look different"
+ },
+ {
+  "word": "statistics",
+  "rank": 510,
+  "id": "tsl-statistics",
+  "band": "B5",
+  "def_seed": "math related to data collection"
+ },
+ {
+  "word": "tunnel",
+  "rank": 511,
+  "id": "tsl-tunnel",
+  "band": "B5",
+  "def_seed": "a hole one can travel through"
+ },
+ {
+  "word": "unlimited",
+  "rank": 512,
+  "id": "tsl-unlimited",
+  "band": "B5",
+  "def_seed": "without end"
+ },
+ {
+  "word": "vitamin",
+  "rank": 513,
+  "id": "tsl-vitamin",
+  "band": "B5",
+  "def_seed": "a natural substance found in food and drink that your body needs to be healthy"
+ },
+ {
+  "word": "zoo",
+  "rank": 514,
+  "id": "tsl-zoo",
+  "band": "B5",
+  "def_seed": "a park where many different types of live animals are kept"
+ },
+ {
+  "word": "alert",
+  "rank": 515,
+  "id": "tsl-alert",
+  "band": "B5",
+  "def_seed": "wide awake, aware"
+ },
+ {
+  "word": "auditorium",
+  "rank": 516,
+  "id": "tsl-auditorium",
+  "band": "B5",
+  "def_seed": "the area of a theater or concert hall where the audience sits"
+ },
+ {
+  "word": "celebrity",
+  "rank": 517,
+  "id": "tsl-celebrity",
+  "band": "B5",
+  "def_seed": "someone famous"
+ },
+ {
+  "word": "deduct",
+  "rank": 518,
+  "id": "tsl-deduct",
+  "band": "B5",
+  "def_seed": "to minus or take away"
+ },
+ {
+  "word": "disruption",
+  "rank": 519,
+  "id": "tsl-disruption",
+  "band": "B5",
+  "def_seed": "the act of interrupting and causing chaos"
+ },
+ {
+  "word": "electrician",
+  "rank": 520,
+  "id": "tsl-electrician",
+  "band": "B5",
+  "def_seed": "a person who installs or repairs electrical or telephone lines"
+ },
+ {
+  "word": "enthusiastic",
+  "rank": 521,
+  "id": "tsl-enthusiastic",
+  "band": "B5",
+  "def_seed": "to show excitement for something"
+ },
+ {
+  "word": "graduation",
+  "rank": 522,
+  "id": "tsl-graduation",
+  "band": "B5",
+  "def_seed": "the ceremony upon finishing a degree or program"
+ },
+ {
+  "word": "icy",
+  "rank": 523,
+  "id": "tsl-icy",
+  "band": "B5",
+  "def_seed": "made of ice"
+ },
+ {
+  "word": "irregular",
+  "rank": 524,
+  "id": "tsl-irregular",
+  "band": "B5",
+  "def_seed": "occuring at unexpected times"
+ },
+ {
+  "word": "login",
+  "rank": 525,
+  "id": "tsl-login",
+  "band": "B5",
+  "def_seed": "to enter a computer website account"
+ },
+ {
+  "word": "managerial",
+  "rank": 526,
+  "id": "tsl-managerial",
+  "band": "B5",
+  "def_seed": "to do with management or supervision"
+ },
+ {
+  "word": "mineral",
+  "rank": 527,
+  "id": "tsl-mineral",
+  "band": "B5",
+  "def_seed": "a type of substance found in nature"
+ },
+ {
+  "word": "motorcycle",
+  "rank": 528,
+  "id": "tsl-motorcycle",
+  "band": "B5",
+  "def_seed": "a motor vehicle with two wheels and a strong frame"
+ },
+ {
+  "word": "necessity",
+  "rank": 529,
+  "id": "tsl-necessity",
+  "band": "B5",
+  "def_seed": "something which you need"
+ },
+ {
+  "word": "planner",
+  "rank": 530,
+  "id": "tsl-planner",
+  "band": "B5",
+  "def_seed": "a person who makes plans"
+ },
+ {
+  "word": "programmer",
+  "rank": 531,
+  "id": "tsl-programmer",
+  "band": "B5",
+  "def_seed": "a person who designs and writes and tests computer programs"
+ },
+ {
+  "word": "proofread",
+  "rank": 532,
+  "id": "tsl-proofread",
+  "band": "B5",
+  "def_seed": "read for errors"
+ },
+ {
+  "word": "recruiter",
+  "rank": 533,
+  "id": "tsl-recruiter",
+  "band": "B5",
+  "def_seed": "a person who hires people for businesses"
+ },
+ {
+  "word": "remainder",
+  "rank": 534,
+  "id": "tsl-remainder",
+  "band": "B5",
+  "def_seed": "what is left over"
+ },
+ {
+  "word": "statue",
+  "rank": 535,
+  "id": "tsl-statue",
+  "band": "B5",
+  "def_seed": "a work of art, usually a model of a person or animal, made from hard material"
+ },
+ {
+  "word": "steadily",
+  "rank": 536,
+  "id": "tsl-steadily",
+  "band": "B5",
+  "def_seed": "in a slow and even manner"
+ },
+ {
+  "word": "stockholder",
+  "rank": 537,
+  "id": "tsl-stockholder",
+  "band": "B5",
+  "def_seed": "someone who holds shares of stock in a corporation"
+ },
+ {
+  "word": "vacant",
+  "rank": 538,
+  "id": "tsl-vacant",
+  "band": "B5",
+  "def_seed": "empty"
+ },
+ {
+  "word": "accessory",
+  "rank": 539,
+  "id": "tsl-accessory",
+  "band": "B5",
+  "def_seed": "partner in crime"
+ },
+ {
+  "word": "assembly",
+  "rank": 540,
+  "id": "tsl-assembly",
+  "band": "B5",
+  "def_seed": "when people are gathered together"
+ },
+ {
+  "word": "basket",
+  "rank": 541,
+  "id": "tsl-basket",
+  "band": "B5",
+  "def_seed": "a container made of pieces of wood"
+ },
+ {
+  "word": "certification",
+  "rank": 542,
+  "id": "tsl-certification",
+  "band": "B5",
+  "def_seed": "written proof that you did something or that something is good enough"
+ },
+ {
+  "word": "closure",
+  "rank": 543,
+  "id": "tsl-closure",
+  "band": "B5",
+  "def_seed": "when something is closed for good"
+ },
+ {
+  "word": "dislike",
+  "rank": 544,
+  "id": "tsl-dislike",
+  "band": "B5",
+  "def_seed": "to not like, hate"
+ },
+ {
+  "word": "downstairs",
+  "rank": 545,
+  "id": "tsl-downstairs",
+  "band": "B5",
+  "def_seed": "on a lower floor of a building"
+ },
+ {
+  "word": "expiration",
+  "rank": 546,
+  "id": "tsl-expiration",
+  "band": "B5",
+  "def_seed": "the end of a period of time"
+ },
+ {
+  "word": "headache",
+  "rank": 547,
+  "id": "tsl-headache",
+  "band": "B5",
+  "def_seed": "pain in the head"
+ },
+ {
+  "word": "jam",
+  "rank": 548,
+  "id": "tsl-jam",
+  "band": "B5",
+  "def_seed": "push down hard"
+ },
+ {
+  "word": "nail",
+  "rank": 549,
+  "id": "tsl-nail",
+  "band": "B5",
+  "def_seed": "a long, thin piece of metal used to hold pieces of wood together banged in with a hammer"
+ },
+ {
+  "word": "optimistic",
+  "rank": 550,
+  "id": "tsl-optimistic",
+  "band": "B5",
+  "def_seed": "being positive about the future"
+ },
+ {
+  "word": "pedestrian",
+  "rank": 551,
+  "id": "tsl-pedestrian",
+  "band": "B5",
+  "def_seed": "a person who is walking on the street"
+ },
+ {
+  "word": "projection",
+  "rank": 552,
+  "id": "tsl-projection",
+  "band": "B5",
+  "def_seed": "a guess about future events, e.g. sales or income"
+ },
+ {
+  "word": "sleeve",
+  "rank": 553,
+  "id": "tsl-sleeve",
+  "band": "B5",
+  "def_seed": "the part of a garment that covers some, or all, of the arm"
+ },
+ {
+  "word": "suburb",
+  "rank": 554,
+  "id": "tsl-suburb",
+  "band": "B5",
+  "def_seed": "living area outside the city"
+ },
+ {
+  "word": "takeover",
+  "rank": 555,
+  "id": "tsl-takeover",
+  "band": "B5",
+  "def_seed": "the buying out of one company by another"
+ },
+ {
+  "word": "unsure",
+  "rank": 556,
+  "id": "tsl-unsure",
+  "band": "B5",
+  "def_seed": "not certain or sure"
+ },
+ {
+  "word": "upstairs",
+  "rank": 557,
+  "id": "tsl-upstairs",
+  "band": "B5",
+  "def_seed": "on a higher level of the building"
+ },
+ {
+  "word": "verbal",
+  "rank": 558,
+  "id": "tsl-verbal",
+  "band": "B5",
+  "def_seed": "spoken"
+ },
+ {
+  "word": "visa",
+  "rank": 559,
+  "id": "tsl-visa",
+  "band": "B5",
+  "def_seed": "travel permit that allows you to enter a particular country for a period of time"
+ },
+ {
+  "word": "wildlife",
+  "rank": 560,
+  "id": "tsl-wildlife",
+  "band": "B5",
+  "def_seed": "animals and plants that live in the natural world"
+ },
+ {
+  "word": "workforce",
+  "rank": 561,
+  "id": "tsl-workforce",
+  "band": "B5",
+  "def_seed": "all the people that a company employs"
+ },
+ {
+  "word": "absent",
+  "rank": 562,
+  "id": "tsl-absent",
+  "band": "B5",
+  "def_seed": "missing, not present"
+ },
+ {
+  "word": "accumulate",
+  "rank": 563,
+  "id": "tsl-accumulate",
+  "band": "B5",
+  "def_seed": "to slowly get more and more of something, e.g. wealth"
+ },
+ {
+  "word": "appraisal",
+  "rank": 564,
+  "id": "tsl-appraisal",
+  "band": "B5",
+  "def_seed": "an evaluation"
+ },
+ {
+  "word": "apprentice",
+  "rank": 565,
+  "id": "tsl-apprentice",
+  "band": "B5",
+  "def_seed": "someone who is learning a trade by working with an expert"
+ },
+ {
+  "word": "businessman",
+  "rank": 566,
+  "id": "tsl-businessman",
+  "band": "B5",
+  "def_seed": "a man who works in commercial or industrial business, especially an owner or executive"
+ },
+ {
+  "word": "ceiling",
+  "rank": 567,
+  "id": "tsl-ceiling",
+  "band": "B5",
+  "def_seed": "the thing that covers the room up high"
+ },
+ {
+  "word": "colorful",
+  "rank": 568,
+  "id": "tsl-colorful",
+  "band": "B5",
+  "def_seed": "having many different colors"
+ },
+ {
+  "word": "compensate",
+  "rank": 569,
+  "id": "tsl-compensate",
+  "band": "B5",
+  "def_seed": "to give money for a service"
+ },
+ {
+  "word": "costume",
+  "rank": 570,
+  "id": "tsl-costume",
+  "band": "B5",
+  "def_seed": "something unusual you dress up in, e.g. for Hallowe'en"
+ },
+ {
+  "word": "editorial",
+  "rank": 571,
+  "id": "tsl-editorial",
+  "band": "B5",
+  "def_seed": "a newspaper article written by the editor"
+ },
+ {
+  "word": "effectiveness",
+  "rank": 572,
+  "id": "tsl-effectiveness",
+  "band": "B5",
+  "def_seed": "the state of working properly or as expected"
+ },
+ {
+  "word": "facilitate",
+  "rank": 573,
+  "id": "tsl-facilitate",
+  "band": "B5",
+  "def_seed": "to help or make easier"
+ },
+ {
+  "word": "firefighter",
+  "rank": 574,
+  "id": "tsl-firefighter",
+  "band": "B5",
+  "def_seed": "someone whose job it is to put out fires or save people from dangerous situations"
+ },
+ {
+  "word": "gasoline",
+  "rank": 575,
+  "id": "tsl-gasoline",
+  "band": "B5",
+  "def_seed": "fuel used in most motor vehicles"
+ },
+ {
+  "word": "inappropriate",
+  "rank": 576,
+  "id": "tsl-inappropriate",
+  "band": "B5",
+  "def_seed": "not suitable for use in a given situation"
+ },
+ {
+  "word": "internet",
+  "rank": 577,
+  "id": "tsl-internet",
+  "band": "B5",
+  "def_seed": "the information highway, the worldwide web"
+ },
+ {
+  "word": "landlord",
+  "rank": 578,
+  "id": "tsl-landlord",
+  "band": "B5",
+  "def_seed": "the person who owns the place you rent"
+ },
+ {
+  "word": "layout",
+  "rank": 579,
+  "id": "tsl-layout",
+  "band": "B5",
+  "def_seed": "the plan of how it is set out"
+ },
+ {
+  "word": "lunchtime",
+  "rank": 580,
+  "id": "tsl-lunchtime",
+  "band": "B5",
+  "def_seed": "The usual time for eating the midday meal"
+ },
+ {
+  "word": "payroll",
+  "rank": 581,
+  "id": "tsl-payroll",
+  "band": "B5",
+  "def_seed": "the total amount of money paid in wages"
+ },
+ {
+  "word": "pharmaceutical",
+  "rank": 582,
+  "id": "tsl-pharmaceutical",
+  "band": "B5",
+  "def_seed": "relating to the preparation and making of medicine"
+ },
+ {
+  "word": "plausible",
+  "rank": 583,
+  "id": "tsl-plausible",
+  "band": "B5",
+  "def_seed": "it sounds like it could be true"
+ },
+ {
+  "word": "premium",
+  "rank": 584,
+  "id": "tsl-premium",
+  "band": "B5",
+  "def_seed": "an extra payment added to the cost"
+ },
+ {
+  "word": "safely",
+  "rank": 585,
+  "id": "tsl-safely",
+  "band": "B5",
+  "def_seed": "in a way that is not dangerous"
+ },
+ {
+  "word": "simplify",
+  "rank": 586,
+  "id": "tsl-simplify",
+  "band": "B5",
+  "def_seed": "make easier to understand"
+ },
+ {
+  "word": "specialty",
+  "rank": 587,
+  "id": "tsl-specialty",
+  "band": "B5",
+  "def_seed": "something you are very good at"
+ },
+ {
+  "word": "tech",
+  "rank": 588,
+  "id": "tsl-tech",
+  "band": "B5",
+  "def_seed": "short form of the word 'technology'"
+ },
+ {
+  "word": "unexpected",
+  "rank": 589,
+  "id": "tsl-unexpected",
+  "band": "B5",
+  "def_seed": "to be a surprise"
+ },
+ {
+  "word": "unspecified",
+  "rank": 590,
+  "id": "tsl-unspecified",
+  "band": "B5",
+  "def_seed": "not clearly marked or known"
+ },
+ {
+  "word": "adhere",
+  "rank": 591,
+  "id": "tsl-adhere",
+  "band": "B5",
+  "def_seed": "to stay with or follow , e.g. adhere to rules"
+ },
+ {
+  "word": "bankrupt",
+  "rank": 592,
+  "id": "tsl-bankrupt",
+  "band": "B5",
+  "def_seed": "to have no more money"
+ },
+ {
+  "word": "caution",
+  "rank": 593,
+  "id": "tsl-caution",
+  "band": "B5",
+  "def_seed": "a warning to be careful"
+ },
+ {
+  "word": "clip",
+  "rank": 594,
+  "id": "tsl-clip",
+  "band": "B5",
+  "def_seed": "to cut short, snip"
+ },
+ {
+  "word": "comply",
+  "rank": 595,
+  "id": "tsl-comply",
+  "band": "B5",
+  "def_seed": "to obey a rule"
+ },
+ {
+  "word": "diner",
+  "rank": 596,
+  "id": "tsl-diner",
+  "band": "B5",
+  "def_seed": "a small, informal restaurant"
+ },
+ {
+  "word": "duplicate",
+  "rank": 597,
+  "id": "tsl-duplicate",
+  "band": "B5",
+  "def_seed": "make an exact copy"
+ },
+ {
+  "word": "eager",
+  "rank": 598,
+  "id": "tsl-eager",
+  "band": "B5",
+  "def_seed": "to be excited to help or do something"
+ },
+ {
+  "word": "economist",
+  "rank": 599,
+  "id": "tsl-economist",
+  "band": "B5",
+  "def_seed": "an expert in the science of economics"
+ },
+ {
+  "word": "embassy",
+  "rank": 600,
+  "id": "tsl-embassy",
+  "band": "B5",
+  "def_seed": "the office of an ambassador"
+ },
+ {
+  "word": "fasten",
+  "rank": 601,
+  "id": "tsl-fasten",
+  "band": "B5",
+  "def_seed": "fix together firmly"
+ },
+ {
+  "word": "harmful",
+  "rank": 602,
+  "id": "tsl-harmful",
+  "band": "B5",
+  "def_seed": "damaging, hurtful"
+ },
+ {
+  "word": "informative",
+  "rank": 603,
+  "id": "tsl-informative",
+  "band": "B5",
+  "def_seed": "tells you a lot of useful facts about somethiing"
+ },
+ {
+  "word": "institute",
+  "rank": 604,
+  "id": "tsl-institute",
+  "band": "B5",
+  "def_seed": "like a school or college"
+ },
+ {
+  "word": "kit",
+  "rank": 605,
+  "id": "tsl-kit",
+  "band": "B5",
+  "def_seed": "a box of tools or equipment"
+ },
+ {
+  "word": "locally",
+  "rank": 606,
+  "id": "tsl-locally",
+  "band": "B5",
+  "def_seed": "in a specific area"
+ },
+ {
+  "word": "mentor",
+  "rank": 607,
+  "id": "tsl-mentor",
+  "band": "B5",
+  "def_seed": "personal advisor or teacher"
+ },
+ {
+  "word": "nominate",
+  "rank": 608,
+  "id": "tsl-nominate",
+  "band": "B5",
+  "def_seed": "to suggest someone for to do or be something"
+ },
+ {
+  "word": "opt",
+  "rank": 609,
+  "id": "tsl-opt",
+  "band": "B5",
+  "def_seed": "to make a choice"
+ },
+ {
+  "word": "parade",
+  "rank": 610,
+  "id": "tsl-parade",
+  "band": "B5",
+  "def_seed": "walk or march"
+ },
+ {
+  "word": "physician",
+  "rank": 611,
+  "id": "tsl-physician",
+  "band": "B5",
+  "def_seed": "A doctor of medicine"
+ },
+ {
+  "word": "polish",
+  "rank": 612,
+  "id": "tsl-polish",
+  "band": "B5",
+  "def_seed": "to make something shine with a cloth"
+ },
+ {
+  "word": "postage",
+  "rank": 613,
+  "id": "tsl-postage",
+  "band": "B5",
+  "def_seed": "the charge for mailing something"
+ },
+ {
+  "word": "recreational",
+  "rank": 614,
+  "id": "tsl-recreational",
+  "band": "B5",
+  "def_seed": "what you do for relaxation in your free time"
+ },
+ {
+  "word": "rehearse",
+  "rank": 615,
+  "id": "tsl-rehearse",
+  "band": "B5",
+  "def_seed": "practise so that you get better at doing it"
+ },
+ {
+  "word": "removal",
+  "rank": 616,
+  "id": "tsl-removal",
+  "band": "B5",
+  "def_seed": "to take away and put in another place"
+ },
+ {
+  "word": "satisfactory",
+  "rank": 617,
+  "id": "tsl-satisfactory",
+  "band": "B5",
+  "def_seed": "acceptable"
+ },
+ {
+  "word": "seasonal",
+  "rank": 618,
+  "id": "tsl-seasonal",
+  "band": "B5",
+  "def_seed": "happening at a certain time of the year only"
+ },
+ {
+  "word": "separately",
+  "rank": 619,
+  "id": "tsl-separately",
+  "band": "B5",
+  "def_seed": "to do things one at a time, not together"
+ },
+ {
+  "word": "turnover",
+  "rank": 620,
+  "id": "tsl-turnover",
+  "band": "B5",
+  "def_seed": "the amount of money that a business makes in an amount of time"
+ },
+ {
+  "word": "unnecessary",
+  "rank": 621,
+  "id": "tsl-unnecessary",
+  "band": "B5",
+  "def_seed": "not needed"
+ },
+ {
+  "word": "accordingly",
+  "rank": 622,
+  "id": "tsl-accordingly",
+  "band": "B5",
+  "def_seed": "therefore, so"
+ },
+ {
+  "word": "apple",
+  "rank": 623,
+  "id": "tsl-apple",
+  "band": "B5",
+  "def_seed": "a type of fruit from trees that is green, red, or yellow"
+ },
+ {
+  "word": "applicable",
+  "rank": 624,
+  "id": "tsl-applicable",
+  "band": "B5",
+  "def_seed": "relating to"
+ },
+ {
+  "word": "auction",
+  "rank": 625,
+  "id": "tsl-auction",
+  "band": "B5",
+  "def_seed": "where things are sold to highest payer"
+ },
+ {
+  "word": "balcony",
+  "rank": 626,
+  "id": "tsl-balcony",
+  "band": "B5",
+  "def_seed": "a small floor area with a wall or fence round it that is joined to the outside of a building"
+ },
+ {
+  "word": "basement",
+  "rank": 627,
+  "id": "tsl-basement",
+  "band": "B5",
+  "def_seed": "the level under the ground floor"
+ },
+ {
+  "word": "beforehand",
+  "rank": 628,
+  "id": "tsl-beforehand",
+  "band": "B5",
+  "def_seed": "earlier in time"
+ },
+ {
+  "word": "culinary",
+  "rank": 629,
+  "id": "tsl-culinary",
+  "band": "B5",
+  "def_seed": "relating to cooking"
+ },
+ {
+  "word": "documentary",
+  "rank": 630,
+  "id": "tsl-documentary",
+  "band": "B5",
+  "def_seed": "a film about a real life or event"
+ },
+ {
+  "word": "downturn",
+  "rank": 631,
+  "id": "tsl-downturn",
+  "band": "B5",
+  "def_seed": "a drop in the success of a business or the economy"
+ },
+ {
+  "word": "earthquake",
+  "rank": 632,
+  "id": "tsl-earthquake",
+  "band": "B5",
+  "def_seed": "when the ground shakes due to the natural movement of rocks underground"
+ },
+ {
+  "word": "elegant",
+  "rank": 633,
+  "id": "tsl-elegant",
+  "band": "B5",
+  "def_seed": "fine or beautiful"
+ },
+ {
+  "word": "excessive",
+  "rank": 634,
+  "id": "tsl-excessive",
+  "band": "B5",
+  "def_seed": "way too much of something"
+ },
+ {
+  "word": "generic",
+  "rank": 635,
+  "id": "tsl-generic",
+  "band": "B5",
+  "def_seed": "general"
+ },
+ {
+  "word": "jazz",
+  "rank": 636,
+  "id": "tsl-jazz",
+  "band": "B5",
+  "def_seed": "a kind of music"
+ },
+ {
+  "word": "lifetime",
+  "rank": 637,
+  "id": "tsl-lifetime",
+  "band": "B5",
+  "def_seed": "The time between when a person is born and when they die"
+ },
+ {
+  "word": "massage",
+  "rank": 638,
+  "id": "tsl-massage",
+  "band": "B5",
+  "def_seed": "rub the body in a special way that makes it feel better"
+ },
+ {
+  "word": "maximize",
+  "rank": 639,
+  "id": "tsl-maximize",
+  "band": "B5",
+  "def_seed": "to make use of as much as possible"
+ },
+ {
+  "word": "mild",
+  "rank": 640,
+  "id": "tsl-mild",
+  "band": "B5",
+  "def_seed": "soft, gentle, not strong in nature"
+ },
+ {
+  "word": "ongoing",
+  "rank": 641,
+  "id": "tsl-ongoing",
+  "band": "B5",
+  "def_seed": "still happening"
+ },
+ {
+  "word": "periodically",
+  "rank": 642,
+  "id": "tsl-periodically",
+  "band": "B5",
+  "def_seed": "every so often, at regular times"
+ },
+ {
+  "word": "pie",
+  "rank": 643,
+  "id": "tsl-pie",
+  "band": "B5",
+  "def_seed": "round, covered pastrywith a filling like cherry or apple"
+ },
+ {
+  "word": "plug",
+  "rank": 644,
+  "id": "tsl-plug",
+  "band": "B5",
+  "def_seed": "to fill in a hole"
+ },
+ {
+  "word": "recruitment",
+  "rank": 645,
+  "id": "tsl-recruitment",
+  "band": "B5",
+  "def_seed": "the act of hiring people for businesses"
+ },
+ {
+  "word": "referee",
+  "rank": 646,
+  "id": "tsl-referee",
+  "band": "B5",
+  "def_seed": "the person who oversees something to make sure that the rules are followed"
+ },
+ {
+  "word": "referral",
+  "rank": 647,
+  "id": "tsl-referral",
+  "band": "B5",
+  "def_seed": "the recommendation of someone or something"
+ },
+ {
+  "word": "renown",
+  "rank": 648,
+  "id": "tsl-renown",
+  "band": "B5",
+  "def_seed": "the state of being well known"
+ },
+ {
+  "word": "runner",
+  "rank": 649,
+  "id": "tsl-runner",
+  "band": "B5",
+  "def_seed": "someone who travels on foot by running"
+ },
+ {
+  "word": "sock",
+  "rank": 650,
+  "id": "tsl-sock",
+  "band": "B5",
+  "def_seed": "something you wear on your foot to keep you warm"
+ },
+ {
+  "word": "spam",
+  "rank": 651,
+  "id": "tsl-spam",
+  "band": "B5",
+  "def_seed": "unwanted e-mail, usually of a commercial nature sent out in bulk"
+ },
+ {
+  "word": "surf",
+  "rank": 652,
+  "id": "tsl-surf",
+  "band": "B5",
+  "def_seed": "move from one website to another on the internet"
+ },
+ {
+  "word": "timetable",
+  "rank": 653,
+  "id": "tsl-timetable",
+  "band": "B5",
+  "def_seed": "a list of events and when they are going to happen"
+ },
+ {
+  "word": "vase",
+  "rank": 654,
+  "id": "tsl-vase",
+  "band": "B5",
+  "def_seed": "a jug or urn to put cut flowers in, to make a room look pretty"
+ },
+ {
+  "word": "aboard",
+  "rank": 655,
+  "id": "tsl-aboard",
+  "band": "B5",
+  "def_seed": "on or in a moving vehicle, e.g. aboard the boat"
+ },
+ {
+  "word": "advancement",
+  "rank": 656,
+  "id": "tsl-advancement",
+  "band": "B5",
+  "def_seed": "gradual move forward"
+ },
+ {
+  "word": "advertiser",
+  "rank": 657,
+  "id": "tsl-advertiser",
+  "band": "B5",
+  "def_seed": "someone who is selling something through media"
+ },
+ {
+  "word": "alternatively",
+  "rank": 658,
+  "id": "tsl-alternatively",
+  "band": "B5",
+  "def_seed": "another option"
+ },
+ {
+  "word": "amuse",
+  "rank": 659,
+  "id": "tsl-amuse",
+  "band": "B5",
+  "def_seed": "to entertain"
+ },
+ {
+  "word": "attorney",
+  "rank": 660,
+  "id": "tsl-attorney",
+  "band": "B5",
+  "def_seed": "lawyer"
+ },
+ {
+  "word": "authorization",
+  "rank": 661,
+  "id": "tsl-authorization",
+  "band": "B5",
+  "def_seed": "the permission given to do something"
+ },
+ {
+  "word": "campus",
+  "rank": 662,
+  "id": "tsl-campus",
+  "band": "B5",
+  "def_seed": "place where university buildings are"
+ },
+ {
+  "word": "candy",
+  "rank": 663,
+  "id": "tsl-candy",
+  "band": "B5",
+  "def_seed": "a very sweet food, made from sugar and other things, that is good to eat"
+ },
+ {
+  "word": "certify",
+  "rank": 664,
+  "id": "tsl-certify",
+  "band": "B5",
+  "def_seed": "to state something is real or correct"
+ },
+ {
+  "word": "checkout",
+  "rank": 665,
+  "id": "tsl-checkout",
+  "band": "B5",
+  "def_seed": "the latest time that you must vacate a hotel room"
+ },
+ {
+  "word": "chemistry",
+  "rank": 666,
+  "id": "tsl-chemistry",
+  "band": "B5",
+  "def_seed": "the study of chemicals"
+ },
+ {
+  "word": "circulation",
+  "rank": 667,
+  "id": "tsl-circulation",
+  "band": "B5",
+  "def_seed": "to distribute in a wide area, e.g. newspaper"
+ },
+ {
+  "word": "concierge",
+  "rank": 668,
+  "id": "tsl-concierge",
+  "band": "B5",
+  "def_seed": "the person in a hotel whose job it is to arrange things for the guests"
+ },
+ {
+  "word": "consent",
+  "rank": 669,
+  "id": "tsl-consent",
+  "band": "B5",
+  "def_seed": "to give permission"
+ },
+ {
+  "word": "consistently",
+  "rank": 670,
+  "id": "tsl-consistently",
+  "band": "B5",
+  "def_seed": "doing something the same way every time"
+ },
+ {
+  "word": "cookie",
+  "rank": 671,
+  "id": "tsl-cookie",
+  "band": "B5",
+  "def_seed": "a small, flat, round, dry, sweet cake-like snack"
+ },
+ {
+  "word": "deck",
+  "rank": 672,
+  "id": "tsl-deck",
+  "band": "B5",
+  "def_seed": "like a patio or terrace"
+ },
+ {
+  "word": "descriptive",
+  "rank": 673,
+  "id": "tsl-descriptive",
+  "band": "B5",
+  "def_seed": "something that tells you more about it"
+ },
+ {
+  "word": "detach",
+  "rank": 674,
+  "id": "tsl-detach",
+  "band": "B5",
+  "def_seed": "to remove from something"
+ },
+ {
+  "word": "documentation",
+  "rank": 675,
+  "id": "tsl-documentation",
+  "band": "B5",
+  "def_seed": "the act of showing proof in writing"
+ },
+ {
+  "word": "entrepreneur",
+  "rank": 676,
+  "id": "tsl-entrepreneur",
+  "band": "B5",
+  "def_seed": "a business person who starts companies"
+ },
+ {
+  "word": "exceptional",
+  "rank": 677,
+  "id": "tsl-exceptional",
+  "band": "B5",
+  "def_seed": "beyond excellent"
+ },
+ {
+  "word": "familiarize",
+  "rank": 678,
+  "id": "tsl-familiarize",
+  "band": "B5",
+  "def_seed": "to get to know better"
+ },
+ {
+  "word": "hotline",
+  "rank": 679,
+  "id": "tsl-hotline",
+  "band": "B5",
+  "def_seed": "telephone line that gives direct, fast access"
+ },
+ {
+  "word": "intonation",
+  "rank": 680,
+  "id": "tsl-intonation",
+  "band": "B5",
+  "def_seed": "the rise and fall of the voice when speaking"
+ },
+ {
+  "word": "invention",
+  "rank": 681,
+  "id": "tsl-invention",
+  "band": "B5",
+  "def_seed": "the idea or creation of something new"
+ },
+ {
+  "word": "irritate",
+  "rank": 682,
+  "id": "tsl-irritate",
+  "band": "B5",
+  "def_seed": "to bother"
+ },
+ {
+  "word": "locker",
+  "rank": 683,
+  "id": "tsl-locker",
+  "band": "B5",
+  "def_seed": "a small cupboard  you can store personal items in securely for a period of time"
+ },
+ {
+  "word": "overlook",
+  "rank": 684,
+  "id": "tsl-overlook",
+  "band": "B5",
+  "def_seed": "to ignore, to not notice"
+ },
+ {
+  "word": "patent",
+  "rank": 685,
+  "id": "tsl-patent",
+  "band": "B5",
+  "def_seed": "the right to be the only one who is allowed to make a thing"
+ },
+ {
+  "word": "payable",
+  "rank": 686,
+  "id": "tsl-payable",
+  "band": "B5",
+  "def_seed": "an amount of money due"
+ },
+ {
+  "word": "preliminary",
+  "rank": 687,
+  "id": "tsl-preliminary",
+  "band": "B5",
+  "def_seed": "The first action that comes before a more important one"
+ },
+ {
+  "word": "salesman",
+  "rank": 688,
+  "id": "tsl-salesman",
+  "band": "B5",
+  "def_seed": "a man whose job it is to get people to buy things from his company"
+ },
+ {
+  "word": "sauna",
+  "rank": 689,
+  "id": "tsl-sauna",
+  "band": "B5",
+  "def_seed": "a Finnish steam bath; steam is produced by pouring water over heated rocks"
+ },
+ {
+  "word": "smoothly",
+  "rank": 690,
+  "id": "tsl-smoothly",
+  "band": "B5",
+  "def_seed": "to do something easily with no trouble"
+ },
+ {
+  "word": "sunshine",
+  "rank": 691,
+  "id": "tsl-sunshine",
+  "band": "B5",
+  "def_seed": "the warmth and light of the sun"
+ },
+ {
+  "word": "tow",
+  "rank": 692,
+  "id": "tsl-tow",
+  "band": "B5",
+  "def_seed": "pull something along"
+ },
+ {
+  "word": "translator",
+  "rank": 693,
+  "id": "tsl-translator",
+  "band": "B5",
+  "def_seed": "the person who changes something into another language"
+ },
+ {
+  "word": "tuition",
+  "rank": 694,
+  "id": "tsl-tuition",
+  "band": "B5",
+  "def_seed": "the sum of money charged for teaching by a college or university"
+ },
+ {
+  "word": "unavailable",
+  "rank": 695,
+  "id": "tsl-unavailable",
+  "band": "B5",
+  "def_seed": "not ready for use"
+ },
+ {
+  "word": "violation",
+  "rank": 696,
+  "id": "tsl-violation",
+  "band": "B5",
+  "def_seed": "the act of breaking a rule or law"
+ },
+ {
+  "word": "webpage",
+  "rank": 697,
+  "id": "tsl-webpage",
+  "band": "B5",
+  "def_seed": "information shown on the screen of an internet website about a particular subject"
+ },
+ {
+  "word": "acceptance",
+  "rank": 698,
+  "id": "tsl-acceptance",
+  "band": "B5",
+  "def_seed": "state of being okay with something or someone"
+ },
+ {
+  "word": "allocate",
+  "rank": 699,
+  "id": "tsl-allocate",
+  "band": "B5",
+  "def_seed": "to assign (usually people or money) to something"
+ },
+ {
+  "word": "ambitious",
+  "rank": 700,
+  "id": "tsl-ambitious",
+  "band": "B5",
+  "def_seed": "hard-working, wanting to achieve much"
+ },
+ {
+  "word": "appendix",
+  "rank": 701,
+  "id": "tsl-appendix",
+  "band": "B5",
+  "def_seed": "an extra bit of information at the end of a book or document"
+ },
+ {
+  "word": "booth",
+  "rank": 702,
+  "id": "tsl-booth",
+  "band": "B5",
+  "def_seed": "an enclosed space like a cubicle, stall or stand"
+ },
+ {
+  "word": "clarify",
+  "rank": 703,
+  "id": "tsl-clarify",
+  "band": "B5",
+  "def_seed": "to explain or make clear"
+ },
+ {
+  "word": "classmate",
+  "rank": 704,
+  "id": "tsl-classmate",
+  "band": "B5",
+  "def_seed": "Someone studying in your class with you"
+ },
+ {
+  "word": "compile",
+  "rank": 705,
+  "id": "tsl-compile",
+  "band": "B5",
+  "def_seed": "to collect or gather data"
+ },
+ {
+  "word": "correction",
+  "rank": 706,
+  "id": "tsl-correction",
+  "band": "B5",
+  "def_seed": "the act of making something right"
+ },
+ {
+  "word": "customize",
+  "rank": 707,
+  "id": "tsl-customize",
+  "band": "B5",
+  "def_seed": "make or change something to suit the customer's  particular needs"
+ },
+ {
+  "word": "dedication",
+  "rank": 708,
+  "id": "tsl-dedication",
+  "band": "B5",
+  "def_seed": "the act of being faithful to someone or something"
+ },
+ {
+  "word": "diagnose",
+  "rank": 709,
+  "id": "tsl-diagnose",
+  "band": "B5",
+  "def_seed": "to figure out what is wrong"
+ },
+ {
+  "word": "discontinue",
+  "rank": 710,
+  "id": "tsl-discontinue",
+  "band": "B5",
+  "def_seed": "stop doing it"
+ },
+ {
+  "word": "dishwasher",
+  "rank": 711,
+  "id": "tsl-dishwasher",
+  "band": "B5",
+  "def_seed": "a machine that cleans dirty dishes"
+ },
+ {
+  "word": "drought",
+  "rank": 712,
+  "id": "tsl-drought",
+  "band": "B5",
+  "def_seed": "a period of time when there is very little rainfall"
+ },
+ {
+  "word": "economize",
+  "rank": 713,
+  "id": "tsl-economize",
+  "band": "B5",
+  "def_seed": "to save money, avoid waste"
+ },
+ {
+  "word": "entrée",
+  "rank": 714,
+  "id": "tsl-entree",
+  "band": "B5",
+  "def_seed": ""
+ },
+ {
+  "word": "firework",
+  "rank": 715,
+  "id": "tsl-firework",
+  "band": "B5",
+  "def_seed": "a small stick-like object that, when lit with a flame, goes off with a bang and flashes of colored light"
+ },
+ {
+  "word": "freight",
+  "rank": 716,
+  "id": "tsl-freight",
+  "band": "B5",
+  "def_seed": "goods that are transported from one place to another"
+ },
+ {
+  "word": "fry",
+  "rank": 717,
+  "id": "tsl-fry",
+  "band": "B5",
+  "def_seed": "to cook in a pan"
+ },
+ {
+  "word": "gallon",
+  "rank": 718,
+  "id": "tsl-gallon",
+  "band": "B5",
+  "def_seed": "a type of measurement equal to 3.78 liters"
+ },
+ {
+  "word": "gardener",
+  "rank": 719,
+  "id": "tsl-gardener",
+  "band": "B5",
+  "def_seed": "a person who works with plants and flowers for a living"
+ },
+ {
+  "word": "ideally",
+  "rank": 720,
+  "id": "tsl-ideally",
+  "band": "B5",
+  "def_seed": "in a perfect world"
+ },
+ {
+  "word": "inclusive",
+  "rank": 721,
+  "id": "tsl-inclusive",
+  "band": "B5",
+  "def_seed": "includes everything"
+ },
+ {
+  "word": "insufficient",
+  "rank": 722,
+  "id": "tsl-insufficient",
+  "band": "B5",
+  "def_seed": "not enough"
+ },
+ {
+  "word": "introductory",
+  "rank": 723,
+  "id": "tsl-introductory",
+  "band": "B5",
+  "def_seed": "something that comes before the main event, e.g. introductory speech"
+ },
+ {
+  "word": "junk",
+  "rank": 724,
+  "id": "tsl-junk",
+  "band": "B5",
+  "def_seed": "useless item; trash"
+ },
+ {
+  "word": "ma'am",
+  "rank": 725,
+  "id": "tsl-ma-am",
+  "band": "B5",
+  "def_seed": "short for 'madam', a polite way to address a woman"
+ },
+ {
+  "word": "mileage",
+  "rank": 726,
+  "id": "tsl-mileage",
+  "band": "B5",
+  "def_seed": "distance travelled in miles"
+ },
+ {
+  "word": "noisy",
+  "rank": 727,
+  "id": "tsl-noisy",
+  "band": "B5",
+  "def_seed": "too loud"
+ },
+ {
+  "word": "pan",
+  "rank": 728,
+  "id": "tsl-pan",
+  "band": "B5",
+  "def_seed": "a flat, round cooking container used for frying"
+ },
+ {
+  "word": "parcel",
+  "rank": 729,
+  "id": "tsl-parcel",
+  "band": "B5",
+  "def_seed": "something wrapped in paper so that it can be sent, or delivered somewhere"
+ },
+ {
+  "word": "pasta",
+  "rank": 730,
+  "id": "tsl-pasta",
+  "band": "B5",
+  "def_seed": "shaped and dried dough, made from flour and water, often used in Italian cooking"
+ },
+ {
+  "word": "periodical",
+  "rank": 731,
+  "id": "tsl-periodical",
+  "band": "B5",
+  "def_seed": "a magazine made and available on a regular basis"
+ },
+ {
+  "word": "pill",
+  "rank": 732,
+  "id": "tsl-pill",
+  "band": "B5",
+  "def_seed": "medicine in the form of a capsule that you swallow"
+ },
+ {
+  "word": "portable",
+  "rank": 733,
+  "id": "tsl-portable",
+  "band": "B5",
+  "def_seed": "something that is small and easy to carry"
+ },
+ {
+  "word": "punctual",
+  "rank": 734,
+  "id": "tsl-punctual",
+  "band": "B5",
+  "def_seed": "arriving on time"
+ },
+ {
+  "word": "recreation",
+  "rank": 735,
+  "id": "tsl-recreation",
+  "band": "B5",
+  "def_seed": "leisure"
+ },
+ {
+  "word": "relieve",
+  "rank": 736,
+  "id": "tsl-relieve",
+  "band": "B5",
+  "def_seed": "to take something away from someone"
+ },
+ {
+  "word": "reminder",
+  "rank": 737,
+  "id": "tsl-reminder",
+  "band": "B5",
+  "def_seed": "something that makes you remember something"
+ },
+ {
+  "word": "rumor",
+  "rank": 738,
+  "id": "tsl-rumor",
+  "band": "B5",
+  "def_seed": "something said by people but not necessarily true"
+ },
+ {
+  "word": "scarf",
+  "rank": 739,
+  "id": "tsl-scarf",
+  "band": "B5",
+  "def_seed": "a long, narrow piece of material you wear round your neck to keep you warm"
+ },
+ {
+  "word": "seaside",
+  "rank": 740,
+  "id": "tsl-seaside",
+  "band": "B5",
+  "def_seed": "a place right by the ocean where people can go to relax and have fun"
+ },
+ {
+  "word": "shorten",
+  "rank": 741,
+  "id": "tsl-shorten",
+  "band": "B5",
+  "def_seed": "to make smaller in length"
+ },
+ {
+  "word": "specially",
+  "rank": 742,
+  "id": "tsl-specially",
+  "band": "B5",
+  "def_seed": "in particular"
+ },
+ {
+  "word": "spill",
+  "rank": 743,
+  "id": "tsl-spill",
+  "band": "B5",
+  "def_seed": "to accidentally empty a container, e.g. spill a glass of milk"
+ },
+ {
+  "word": "spouse",
+  "rank": 744,
+  "id": "tsl-spouse",
+  "band": "B5",
+  "def_seed": "the person you are married to"
+ },
+ {
+  "word": "subtract",
+  "rank": 745,
+  "id": "tsl-subtract",
+  "band": "B5",
+  "def_seed": "take away from"
+ },
+ {
+  "word": "tablet",
+  "rank": 746,
+  "id": "tsl-tablet",
+  "band": "B5",
+  "def_seed": "a small flat solid cake of some substance"
+ },
+ {
+  "word": "ton",
+  "rank": 747,
+  "id": "tsl-ton",
+  "band": "B5",
+  "def_seed": "a measurement equalling 2000 pounds"
+ },
+ {
+  "word": "vend",
+  "rank": 748,
+  "id": "tsl-vend",
+  "band": "B5",
+  "def_seed": "To offer something for sale or to sell something"
+ },
+ {
+  "word": "yoga",
+  "rank": 749,
+  "id": "tsl-yoga",
+  "band": "B5",
+  "def_seed": "a system of exercise to give control over your mind and body"
+ },
+ {
+  "word": "accent",
+  "rank": 750,
+  "id": "tsl-accent",
+  "band": "B5",
+  "def_seed": "special manner of oral expression"
+ },
+ {
+  "word": "advisory",
+  "rank": 751,
+  "id": "tsl-advisory",
+  "band": "B5",
+  "def_seed": "related to giving advice or an opinion on what to do"
+ },
+ {
+  "word": "asleep",
+  "rank": 752,
+  "id": "tsl-asleep",
+  "band": "B5",
+  "def_seed": "not awake, in sleep"
+ },
+ {
+  "word": "authentic",
+  "rank": 753,
+  "id": "tsl-authentic",
+  "band": "B5",
+  "def_seed": "real, not fake"
+ },
+ {
+  "word": "bakery",
+  "rank": 754,
+  "id": "tsl-bakery",
+  "band": "B5",
+  "def_seed": "a place where baked goods (breads and cakes and pastries) are made and sold"
+ },
+ {
+  "word": "carton",
+  "rank": 755,
+  "id": "tsl-carton",
+  "band": "B5",
+  "def_seed": "a box made of cardboard or plastic in which things like milk and juice are sold"
+ },
+ {
+  "word": "compartment",
+  "rank": 756,
+  "id": "tsl-compartment",
+  "band": "B5",
+  "def_seed": "a part of a closed area that has been separated from a bigger one"
+ },
+ {
+  "word": "compatible",
+  "rank": 757,
+  "id": "tsl-compatible",
+  "band": "B5",
+  "def_seed": "to go well with"
+ },
+ {
+  "word": "consumption",
+  "rank": 758,
+  "id": "tsl-consumption",
+  "band": "B5",
+  "def_seed": "the act of eating"
+ },
+ {
+  "word": "conveniently",
+  "rank": 759,
+  "id": "tsl-conveniently",
+  "band": "B5",
+  "def_seed": "in a manner that is easy"
+ },
+ {
+  "word": "cosmetic",
+  "rank": 760,
+  "id": "tsl-cosmetic",
+  "band": "B5",
+  "def_seed": "makes something look better without changing it too much"
+ },
+ {
+  "word": "courtesy",
+  "rank": 761,
+  "id": "tsl-courtesy",
+  "band": "B5",
+  "def_seed": "a kindness to someone"
+ },
+ {
+  "word": "creativity",
+  "rank": 762,
+  "id": "tsl-creativity",
+  "band": "B5",
+  "def_seed": "the state of having talent and imagination"
+ },
+ {
+  "word": "disagreement",
+  "rank": 763,
+  "id": "tsl-disagreement",
+  "band": "B5",
+  "def_seed": "the act of having a difference of opinion"
+ },
+ {
+  "word": "disappointment",
+  "rank": 764,
+  "id": "tsl-disappointment",
+  "band": "B5",
+  "def_seed": "what is felt when someone does not fulfill your expectations"
+ },
+ {
+  "word": "dissatisfy",
+  "rank": 765,
+  "id": "tsl-dissatisfy",
+  "band": "B5",
+  "def_seed": "to make someone not pleased with what you have done"
+ },
+ {
+  "word": "enjoyable",
+  "rank": 766,
+  "id": "tsl-enjoyable",
+  "band": "B5",
+  "def_seed": "not boring, fun"
+ },
+ {
+  "word": "faculty",
+  "rank": 767,
+  "id": "tsl-faculty",
+  "band": "B5",
+  "def_seed": "an instructor or professor at university"
+ },
+ {
+  "word": "favorable",
+  "rank": 768,
+  "id": "tsl-favorable",
+  "band": "B5",
+  "def_seed": "to be seen as good or positive"
+ },
+ {
+  "word": "foreman",
+  "rank": 769,
+  "id": "tsl-foreman",
+  "band": "B5",
+  "def_seed": "Senior worker who controls other workers"
+ },
+ {
+  "word": "forum",
+  "rank": 770,
+  "id": "tsl-forum",
+  "band": "B5",
+  "def_seed": "a place for open discussion"
+ },
+ {
+  "word": "founder",
+  "rank": 771,
+  "id": "tsl-founder",
+  "band": "B5",
+  "def_seed": "someone who starts a business or organization"
+ },
+ {
+  "word": "fundraise",
+  "rank": 772,
+  "id": "tsl-fundraise",
+  "band": "B5",
+  "def_seed": "to get money from people for a partular project"
+ },
+ {
+  "word": "graphics",
+  "rank": 773,
+  "id": "tsl-graphics",
+  "band": "B5",
+  "def_seed": "images or pictures"
+ },
+ {
+  "word": "handy",
+  "rank": 774,
+  "id": "tsl-handy",
+  "band": "B5",
+  "def_seed": "useful"
+ },
+ {
+  "word": "hazardous",
+  "rank": 775,
+  "id": "tsl-hazardous",
+  "band": "B5",
+  "def_seed": "to be dangerous"
+ },
+ {
+  "word": "healthcare",
+  "rank": 776,
+  "id": "tsl-healthcare",
+  "band": "B5",
+  "def_seed": "the business of providing medical services to a community or individuals"
+ },
+ {
+  "word": "humidity",
+  "rank": 777,
+  "id": "tsl-humidity",
+  "band": "B5",
+  "def_seed": "how much dampness their is in the air"
+ },
+ {
+  "word": "influential",
+  "rank": 778,
+  "id": "tsl-influential",
+  "band": "B5",
+  "def_seed": "powerful"
+ },
+ {
+  "word": "nationwide",
+  "rank": 779,
+  "id": "tsl-nationwide",
+  "band": "B5",
+  "def_seed": "all across the country"
+ },
+ {
+  "word": "pad",
+  "rank": 780,
+  "id": "tsl-pad",
+  "band": "B5",
+  "def_seed": "many sheets of paper glued together for writing"
+ },
+ {
+  "word": "placement",
+  "rank": 782,
+  "id": "tsl-placement",
+  "band": "B5",
+  "def_seed": "the act of placing someone in a job or the location of something"
+ },
+ {
+  "word": "postal",
+  "rank": 783,
+  "id": "tsl-postal",
+  "band": "B5",
+  "def_seed": "of or relating to the system for delivering mail"
+ },
+ {
+  "word": "publicity",
+  "rank": 784,
+  "id": "tsl-publicity",
+  "band": "B5",
+  "def_seed": "the  advertising message to let people know about a product or event"
+ },
+ {
+  "word": "renter",
+  "rank": 785,
+  "id": "tsl-renter",
+  "band": "B5",
+  "def_seed": "someone who pays money to have the use of something for a period of time"
+ },
+ {
+  "word": "repairperson",
+  "rank": 786,
+  "id": "tsl-repairperson",
+  "band": "B5",
+  "def_seed": "Person whose job it is to fixe things when they are broken"
+ },
+ {
+  "word": "repeatedly",
+  "rank": 787,
+  "id": "tsl-repeatedly",
+  "band": "B5",
+  "def_seed": "many times"
+ },
+ {
+  "word": "restroom",
+  "rank": 788,
+  "id": "tsl-restroom",
+  "band": "B5",
+  "def_seed": "room in a building which contains one or more toilets for public use"
+ },
+ {
+  "word": "silently",
+  "rank": 789,
+  "id": "tsl-silently",
+  "band": "B5",
+  "def_seed": "in a quiet manner"
+ },
+ {
+  "word": "spa",
+  "rank": 790,
+  "id": "tsl-spa",
+  "band": "B5",
+  "def_seed": "a place you can go to relax and  improve your health, or how you look"
+ },
+ {
+  "word": "spreadsheet",
+  "rank": 791,
+  "id": "tsl-spreadsheet",
+  "band": "B5",
+  "def_seed": "a computer program worksheet or table that you enter information onto"
+ },
+ {
+  "word": "stapler",
+  "rank": 792,
+  "id": "tsl-stapler",
+  "band": "B5",
+  "def_seed": "a small device used to fix papers together with a small thin piece of wire called a staple"
+ },
+ {
+  "word": "streamline",
+  "rank": 793,
+  "id": "tsl-streamline",
+  "band": "B5",
+  "def_seed": "make smoother and more efficient"
+ },
+ {
+  "word": "substantially",
+  "rank": 794,
+  "id": "tsl-substantially",
+  "band": "B5",
+  "def_seed": "a great deal, amount"
+ },
+ {
+  "word": "teller",
+  "rank": 795,
+  "id": "tsl-teller",
+  "band": "B5",
+  "def_seed": "person who works in a bank, who pays out and takes in money"
+ },
+ {
+  "word": "tidy",
+  "rank": 796,
+  "id": "tsl-tidy",
+  "band": "B5",
+  "def_seed": "put things in their correct place"
+ },
+ {
+  "word": "toll",
+  "rank": 797,
+  "id": "tsl-toll",
+  "band": "B5",
+  "def_seed": "a small cost or fee you pay to use a service"
+ },
+ {
+  "word": "toner",
+  "rank": 798,
+  "id": "tsl-toner",
+  "band": "B5",
+  "def_seed": "the ink in the computer or printer"
+ },
+ {
+  "word": "urgently",
+  "rank": 799,
+  "id": "tsl-urgently",
+  "band": "B5",
+  "def_seed": "to do something right away"
+ },
+ {
+  "word": "walkway",
+  "rank": 800,
+  "id": "tsl-walkway",
+  "band": "B5",
+  "def_seed": "a connecting passage or path for pedestrians to move along"
+ },
+ {
+  "word": "absorb",
+  "rank": 801,
+  "id": "tsl-absorb",
+  "band": "B5",
+  "def_seed": "to take in or soak up"
+ },
+ {
+  "word": "administer",
+  "rank": 802,
+  "id": "tsl-administer",
+  "band": "B5",
+  "def_seed": "to manage an office"
+ },
+ {
+  "word": "ample",
+  "rank": 803,
+  "id": "tsl-ample",
+  "band": "B5",
+  "def_seed": "more than enough of"
+ },
+ {
+  "word": "antique",
+  "rank": 804,
+  "id": "tsl-antique",
+  "band": "B5",
+  "def_seed": "very old item, usually furniture or jewellery"
+ },
+ {
+  "word": "bean",
+  "rank": 805,
+  "id": "tsl-bean",
+  "band": "B5",
+  "def_seed": "a long thin green vegetable"
+ },
+ {
+  "word": "browse",
+  "rank": 806,
+  "id": "tsl-browse",
+  "band": "B5",
+  "def_seed": "look or leaf through casually, like looking through a book without really reading it"
+ },
+ {
+  "word": "careless",
+  "rank": 808,
+  "id": "tsl-careless",
+  "band": "B5",
+  "def_seed": "to do something with little care or attention"
+ },
+ {
+  "word": "collector",
+  "rank": 809,
+  "id": "tsl-collector",
+  "band": "B5",
+  "def_seed": "someone who buys and keeps old things"
+ },
+ {
+  "word": "conform",
+  "rank": 810,
+  "id": "tsl-conform",
+  "band": "B5",
+  "def_seed": "to be like others"
+ },
+ {
+  "word": "congestion",
+  "rank": 811,
+  "id": "tsl-congestion",
+  "band": "B5",
+  "def_seed": "a blockage; something that blocks it up"
+ },
+ {
+  "word": "contradiction",
+  "rank": 812,
+  "id": "tsl-contradiction",
+  "band": "B5",
+  "def_seed": "the opposite of something"
+ },
+ {
+  "word": "contrary",
+  "rank": 813,
+  "id": "tsl-contrary",
+  "band": "B5",
+  "def_seed": "opposite to"
+ },
+ {
+  "word": "diploma",
+  "rank": 814,
+  "id": "tsl-diploma",
+  "band": "B5",
+  "def_seed": "a document certifying the successful completion of a course of study"
+ },
+ {
+  "word": "distributor",
+  "rank": 815,
+  "id": "tsl-distributor",
+  "band": "B5",
+  "def_seed": "someone who sells or sends things to different areas"
+ },
+ {
+  "word": "dive",
+  "rank": 816,
+  "id": "tsl-dive",
+  "band": "B5",
+  "def_seed": "jump in or swim under water"
+ },
+ {
+  "word": "energetic",
+  "rank": 817,
+  "id": "tsl-energetic",
+  "band": "B5",
+  "def_seed": "to be lively, full of energy"
+ },
+ {
+  "word": "environmentally",
+  "rank": 818,
+  "id": "tsl-environmentally",
+  "band": "B5",
+  "def_seed": "related to natural surroundings"
+ },
+ {
+  "word": "escalator",
+  "rank": 819,
+  "id": "tsl-escalator",
+  "band": "B5",
+  "def_seed": "a moving stairway"
+ },
+ {
+  "word": "exotic",
+  "rank": 820,
+  "id": "tsl-exotic",
+  "band": "B5",
+  "def_seed": "from another country"
+ },
+ {
+  "word": "fabric",
+  "rank": 821,
+  "id": "tsl-fabric",
+  "band": "B5",
+  "def_seed": "material, cloth"
+ },
+ {
+  "word": "guidance",
+  "rank": 823,
+  "id": "tsl-guidance",
+  "band": "B5",
+  "def_seed": "the act of showing the way"
+ },
+ {
+  "word": "gum",
+  "rank": 824,
+  "id": "tsl-gum",
+  "band": "B5",
+  "def_seed": "stubstance that can be used to stick things together"
+ },
+ {
+  "word": "hesitant",
+  "rank": 825,
+  "id": "tsl-hesitant",
+  "band": "B5",
+  "def_seed": "hold back from acting because you are uncertain or undecided"
+ },
+ {
+  "word": "indicator",
+  "rank": 826,
+  "id": "tsl-indicator",
+  "band": "B5",
+  "def_seed": "a signal or a warning"
+ },
+ {
+  "word": "individually",
+  "rank": 827,
+  "id": "tsl-individually",
+  "band": "B5",
+  "def_seed": "apart from others"
+ },
+ {
+  "word": "junior",
+  "rank": 828,
+  "id": "tsl-junior",
+  "band": "B5",
+  "def_seed": "younger, lower in rank"
+ },
+ {
+  "word": "lifestyle",
+  "rank": 829,
+  "id": "tsl-lifestyle",
+  "band": "B5",
+  "def_seed": "the way that you live; the things that you usually do"
+ },
+ {
+  "word": "likewise",
+  "rank": 830,
+  "id": "tsl-likewise",
+  "band": "B5",
+  "def_seed": "in the same way"
+ },
+ {
+  "word": "morale",
+  "rank": 831,
+  "id": "tsl-morale",
+  "band": "B5",
+  "def_seed": "the confidence in how a group of people all feel, usually at a difficult time"
+ },
+ {
+  "word": "orchestra",
+  "rank": 832,
+  "id": "tsl-orchestra",
+  "band": "B5",
+  "def_seed": "many musicians with different instruments playing one musical piece"
+ },
+ {
+  "word": "organizational",
+  "rank": 833,
+  "id": "tsl-organizational",
+  "band": "B5",
+  "def_seed": "to do with planning and managing"
+ },
+ {
+  "word": "outlook",
+  "rank": 834,
+  "id": "tsl-outlook",
+  "band": "B5",
+  "def_seed": "a view point"
+ },
+ {
+  "word": "physics",
+  "rank": 835,
+  "id": "tsl-physics",
+  "band": "B6",
+  "def_seed": "the science of how things  like heat and light work"
+ },
+ {
+  "word": "pole",
+  "rank": 836,
+  "id": "tsl-pole",
+  "band": "B6",
+  "def_seed": "a long, thin stick or post"
+ },
+ {
+  "word": "puzzle",
+  "rank": 837,
+  "id": "tsl-puzzle",
+  "band": "B6",
+  "def_seed": "something you do not understand"
+ },
+ {
+  "word": "snowy",
+  "rank": 839,
+  "id": "tsl-snowy",
+  "band": "B6",
+  "def_seed": "cold weather with snow falling"
+ },
+ {
+  "word": "steak",
+  "rank": 840,
+  "id": "tsl-steak",
+  "band": "B6",
+  "def_seed": "a big piece of meat or fish"
+ },
+ {
+  "word": "sticker",
+  "rank": 841,
+  "id": "tsl-sticker",
+  "band": "B6",
+  "def_seed": "a label with glue on the back"
+ },
+ {
+  "word": "telecommunication",
+  "rank": 842,
+  "id": "tsl-telecommunication",
+  "band": "B6",
+  "def_seed": "exchanging audio, visual or digital information at a distance, electronically"
+ },
+ {
+  "word": "timely",
+  "rank": 843,
+  "id": "tsl-timely",
+  "band": "B6",
+  "def_seed": "to happen at the right time or good time"
+ },
+ {
+  "word": "uncomfortable",
+  "rank": 844,
+  "id": "tsl-uncomfortable",
+  "band": "B6",
+  "def_seed": "not pleased or happy with a situation or thing"
+ },
+ {
+  "word": "amenity",
+  "rank": 845,
+  "id": "tsl-amenity",
+  "band": "B6",
+  "def_seed": "Something, like a swimming pool in a town, that makes life more comfortable and enjoyable."
+ },
+ {
+  "word": "approximate",
+  "rank": 846,
+  "id": "tsl-approximate",
+  "band": "B6",
+  "def_seed": "to give a general number as a guess"
+ },
+ {
+  "word": "await",
+  "rank": 847,
+  "id": "tsl-await",
+  "band": "B6",
+  "def_seed": "to wait for, or expect, something to happen"
+ },
+ {
+  "word": "barbecue",
+  "rank": 848,
+  "id": "tsl-barbecue",
+  "band": "B6",
+  "def_seed": "meal that has been cooked on a grill, outdoors"
+ },
+ {
+  "word": "beginner",
+  "rank": 849,
+  "id": "tsl-beginner",
+  "band": "B6",
+  "def_seed": "to be new at something"
+ },
+ {
+  "word": "biology",
+  "rank": 850,
+  "id": "tsl-biology",
+  "band": "B6",
+  "def_seed": "the study of nature"
+ },
+ {
+  "word": "blanket",
+  "rank": 851,
+  "id": "tsl-blanket",
+  "band": "B6",
+  "def_seed": "a large piece of cloth used to cover someone or something"
+ },
+ {
+  "word": "chairperson",
+  "rank": 852,
+  "id": "tsl-chairperson",
+  "band": "B6",
+  "def_seed": "the person in charge of a meeting"
+ },
+ {
+  "word": "charitable",
+  "rank": 853,
+  "id": "tsl-charitable",
+  "band": "B6",
+  "def_seed": "giving free money or help of some kind to someone who needs it"
+ },
+ {
+  "word": "checkup",
+  "rank": 854,
+  "id": "tsl-checkup",
+  "band": "B6",
+  "def_seed": "a test to see that all is as it should be"
+ },
+ {
+  "word": "cooler",
+  "rank": 855,
+  "id": "tsl-cooler",
+  "band": "B6",
+  "def_seed": "a box (filled with ice) that keeps drinks cold"
+ },
+ {
+  "word": "crane",
+  "rank": 856,
+  "id": "tsl-crane",
+  "band": "B6",
+  "def_seed": "a machine used to move and lift heavy things"
+ },
+ {
+  "word": "dealership",
+  "rank": 857,
+  "id": "tsl-dealership",
+  "band": "B6",
+  "def_seed": "a business that can buy and sell certain things"
+ },
+ {
+  "word": "dependable",
+  "rank": 858,
+  "id": "tsl-dependable",
+  "band": "B6",
+  "def_seed": "reliable, trustworthy"
+ },
+ {
+  "word": "disconnect",
+  "rank": 859,
+  "id": "tsl-disconnect",
+  "band": "B6",
+  "def_seed": "cut off or detach"
+ },
+ {
+  "word": "dispose",
+  "rank": 860,
+  "id": "tsl-dispose",
+  "band": "B6",
+  "def_seed": "to get rid of something"
+ },
+ {
+  "word": "disrupt",
+  "rank": 861,
+  "id": "tsl-disrupt",
+  "band": "B6",
+  "def_seed": "to interrupt and cause chaos"
+ },
+ {
+  "word": "dynamic",
+  "rank": 862,
+  "id": "tsl-dynamic",
+  "band": "B6",
+  "def_seed": "energetic"
+ },
+ {
+  "word": "enthusiastically",
+  "rank": 863,
+  "id": "tsl-enthusiastically",
+  "band": "B6",
+  "def_seed": "to do something with excitement and energy"
+ },
+ {
+  "word": "freelance",
+  "rank": 864,
+  "id": "tsl-freelance",
+  "band": "B6",
+  "def_seed": "working for yourself, not for an employer"
+ },
+ {
+  "word": "grill",
+  "rank": 865,
+  "id": "tsl-grill",
+  "band": "B6",
+  "def_seed": "like a barbeque, something you cook on"
+ },
+ {
+  "word": "habitual",
+  "rank": 866,
+  "id": "tsl-habitual",
+  "band": "B6",
+  "def_seed": "regular, what you always do"
+ },
+ {
+  "word": "internationally",
+  "rank": 867,
+  "id": "tsl-internationally",
+  "band": "B6",
+  "def_seed": "around the world"
+ },
+ {
+  "word": "invaluable",
+  "rank": 868,
+  "id": "tsl-invaluable",
+  "band": "B6",
+  "def_seed": "to be of great worth"
+ },
+ {
+  "word": "messenger",
+  "rank": 869,
+  "id": "tsl-messenger",
+  "band": "B6",
+  "def_seed": "person who carries a piece of information to someone else"
+ },
+ {
+  "word": "paperback",
+  "rank": 870,
+  "id": "tsl-paperback",
+  "band": "B6",
+  "def_seed": "a book that has a cover made of paper"
+ },
+ {
+  "word": "rebate",
+  "rank": 871,
+  "id": "tsl-rebate",
+  "band": "B6",
+  "def_seed": "an amount of money given back to you as part of the deal when you buy goods or services"
+ },
+ {
+  "word": "recur",
+  "rank": 872,
+  "id": "tsl-recur",
+  "band": "B6",
+  "def_seed": "happens again"
+ },
+ {
+  "word": "reproduce",
+  "rank": 873,
+  "id": "tsl-reproduce",
+  "band": "B6",
+  "def_seed": "to make one or more copies of something"
+ },
+ {
+  "word": "spray",
+  "rank": 874,
+  "id": "tsl-spray",
+  "band": "B6",
+  "def_seed": "to send tiny drops of liquid into the air"
+ },
+ {
+  "word": "staple",
+  "rank": 875,
+  "id": "tsl-staple",
+  "band": "B6",
+  "def_seed": "short thin piece of wire  that is punched through sheets of paper to fasten them together"
+ },
+ {
+  "word": "strategic",
+  "rank": 876,
+  "id": "tsl-strategic",
+  "band": "B6",
+  "def_seed": "in a way carefully thought about"
+ },
+ {
+  "word": "stripe",
+  "rank": 877,
+  "id": "tsl-stripe",
+  "band": "B6",
+  "def_seed": "a line or band of a different color"
+ },
+ {
+  "word": "teen",
+  "rank": 878,
+  "id": "tsl-teen",
+  "band": "B6",
+  "def_seed": "someone aged between the ages of thirteen and nineteen"
+ },
+ {
+  "word": "tempt",
+  "rank": 879,
+  "id": "tsl-tempt",
+  "band": "B6",
+  "def_seed": "to try to get someone to do something they should not"
+ },
+ {
+  "word": "timer",
+  "rank": 880,
+  "id": "tsl-timer",
+  "band": "B6",
+  "def_seed": "something that counts seconds and minutes"
+ },
+ {
+  "word": "unload",
+  "rank": 881,
+  "id": "tsl-unload",
+  "band": "B6",
+  "def_seed": "to remove something (usually from a truck)"
+ },
+ {
+  "word": "unusually",
+  "rank": 882,
+  "id": "tsl-unusually",
+  "band": "B6",
+  "def_seed": "not normal or usual"
+ },
+ {
+  "word": "vacate",
+  "rank": 883,
+  "id": "tsl-vacate",
+  "band": "B6",
+  "def_seed": "leave empty; move out of"
+ },
+ {
+  "word": "whale",
+  "rank": 884,
+  "id": "tsl-whale",
+  "band": "B6",
+  "def_seed": "a large mamal that lives in the sea"
+ },
+ {
+  "word": "wisely",
+  "rank": 885,
+  "id": "tsl-wisely",
+  "band": "B6",
+  "def_seed": "to do something that is the right thing to do"
+ },
+ {
+  "word": "amateur",
+  "rank": 886,
+  "id": "tsl-amateur",
+  "band": "B6",
+  "def_seed": "a beginner, not a professional, done for pleasure not for pay"
+ },
+ {
+  "word": "ambassador",
+  "rank": 887,
+  "id": "tsl-ambassador",
+  "band": "B6",
+  "def_seed": "somebody who represents somehting, usually a country"
+ },
+ {
+  "word": "anew",
+  "rank": 888,
+  "id": "tsl-anew",
+  "band": "B6",
+  "def_seed": "starting over again, a fresh start"
+ },
+ {
+  "word": "architectural",
+  "rank": 889,
+  "id": "tsl-architectural",
+  "band": "B6",
+  "def_seed": "to do with the design of buildings"
+ },
+ {
+  "word": "attain",
+  "rank": 890,
+  "id": "tsl-attain",
+  "band": "B6",
+  "def_seed": "to get or achieve"
+ },
+ {
+  "word": "balloon",
+  "rank": 891,
+  "id": "tsl-balloon",
+  "band": "B6",
+  "def_seed": "a colorful round object made of rubber that is filled with air"
+ },
+ {
+  "word": "blueprint",
+  "rank": 892,
+  "id": "tsl-blueprint",
+  "band": "B6",
+  "def_seed": "a drawing or plan to show what the finished thing will look like"
+ },
+ {
+  "word": "bug",
+  "rank": 893,
+  "id": "tsl-bug",
+  "band": "B6",
+  "def_seed": "an insect"
+ },
+ {
+  "word": "cautious",
+  "rank": 894,
+  "id": "tsl-cautious",
+  "band": "B6",
+  "def_seed": "to be careful"
+ },
+ {
+  "word": "circuit",
+  "rank": 895,
+  "id": "tsl-circuit",
+  "band": "B6",
+  "def_seed": "a set path you move along"
+ },
+ {
+  "word": "clap",
+  "rank": 896,
+  "id": "tsl-clap",
+  "band": "B6",
+  "def_seed": "hitting your hands together to make a noise to show you enjoyed something"
+ },
+ {
+  "word": "commerce",
+  "rank": 897,
+  "id": "tsl-commerce",
+  "band": "B6",
+  "def_seed": "trade, business, industry"
+ },
+ {
+  "word": "convey",
+  "rank": 898,
+  "id": "tsl-convey",
+  "band": "B6",
+  "def_seed": "to give a message to someone"
+ },
+ {
+  "word": "cord",
+  "rank": 899,
+  "id": "tsl-cord",
+  "band": "B6",
+  "def_seed": "electric cable"
+ },
+ {
+  "word": "counselor",
+  "rank": 900,
+  "id": "tsl-counselor",
+  "band": "B6",
+  "def_seed": "someone who helps people with problems for a living"
+ },
+ {
+  "word": "debit",
+  "rank": 901,
+  "id": "tsl-debit",
+  "band": "B6",
+  "def_seed": "a record of an amount of money taken out of an account"
+ },
+ {
+  "word": "delicate",
+  "rank": 902,
+  "id": "tsl-delicate",
+  "band": "B6",
+  "def_seed": "need to handle with care"
+ },
+ {
+  "word": "dependence",
+  "rank": 903,
+  "id": "tsl-dependence",
+  "band": "B6",
+  "def_seed": "the state of needing someone"
+ },
+ {
+  "word": "distraction",
+  "rank": 904,
+  "id": "tsl-distraction",
+  "band": "B6",
+  "def_seed": "the act of taking your focus away from something"
+ },
+ {
+  "word": "downsize",
+  "rank": 905,
+  "id": "tsl-downsize",
+  "band": "B6",
+  "def_seed": "reduce in size or number"
+ },
+ {
+  "word": "elephant",
+  "rank": 906,
+  "id": "tsl-elephant",
+  "band": "B6",
+  "def_seed": "a large animal with a long trunk and big ears found in Africa and Asia"
+ },
+ {
+  "word": "enthusiasm",
+  "rank": 907,
+  "id": "tsl-enthusiasm",
+  "band": "B6",
+  "def_seed": "the act of being excited about something"
+ },
+ {
+  "word": "enthusiast",
+  "rank": 908,
+  "id": "tsl-enthusiast",
+  "band": "B6",
+  "def_seed": "a person who is crazy about something, e.g. a sports enthusiast"
+ },
+ {
+  "word": "evident",
+  "rank": 909,
+  "id": "tsl-evident",
+  "band": "B6",
+  "def_seed": "to be clear or obvious"
+ },
+ {
+  "word": "flexibility",
+  "rank": 910,
+  "id": "tsl-flexibility",
+  "band": "B6",
+  "def_seed": "the ability to adapt or change easily"
+ },
+ {
+  "word": "flextime",
+  "rank": 911,
+  "id": "tsl-flextime",
+  "band": "B6",
+  "def_seed": "there is a choice about when to start and finish working a set number of hours"
+ },
+ {
+  "word": "fortunately",
+  "rank": 912,
+  "id": "tsl-fortunately",
+  "band": "B6",
+  "def_seed": "happily, luckily"
+ },
+ {
+  "word": "freighter",
+  "rank": 913,
+  "id": "tsl-freighter",
+  "band": "B6",
+  "def_seed": "a large ship that is used to transport goods"
+ },
+ {
+  "word": "generator",
+  "rank": 914,
+  "id": "tsl-generator",
+  "band": "B6",
+  "def_seed": "a machine that makes electricity"
+ },
+ {
+  "word": "hallway",
+  "rank": 915,
+  "id": "tsl-hallway",
+  "band": "B6",
+  "def_seed": "a passage or corridor that other rooms open out of"
+ },
+ {
+  "word": "hamburger",
+  "rank": 916,
+  "id": "tsl-hamburger",
+  "band": "B6",
+  "def_seed": "a flat round cake of minced beef that is fried and then eaten in a bread roll"
+ },
+ {
+  "word": "hazard",
+  "rank": 917,
+  "id": "tsl-hazard",
+  "band": "B6",
+  "def_seed": "something that is dangerous"
+ },
+ {
+  "word": "homeowner",
+  "rank": 918,
+  "id": "tsl-homeowner",
+  "band": "B6",
+  "def_seed": "someone who owns the house that they live in"
+ },
+ {
+  "word": "imperative",
+  "rank": 919,
+  "id": "tsl-imperative",
+  "band": "B6",
+  "def_seed": "very important and urgent"
+ },
+ {
+  "word": "inflate",
+  "rank": 920,
+  "id": "tsl-inflate",
+  "band": "B6",
+  "def_seed": "to make bigger"
+ },
+ {
+  "word": "insert",
+  "rank": 921,
+  "id": "tsl-insert",
+  "band": "B6",
+  "def_seed": "to put into or add into"
+ },
+ {
+  "word": "lecturer",
+  "rank": 922,
+  "id": "tsl-lecturer",
+  "band": "B6",
+  "def_seed": "an instructor or professor"
+ },
+ {
+  "word": "meaningful",
+  "rank": 923,
+  "id": "tsl-meaningful",
+  "band": "B6",
+  "def_seed": "to have a meaning or purpose"
+ },
+ {
+  "word": "memorize",
+  "rank": 924,
+  "id": "tsl-memorize",
+  "band": "B6",
+  "def_seed": "to learn and remember things"
+ },
+ {
+  "word": "merchant",
+  "rank": 925,
+  "id": "tsl-merchant",
+  "band": "B6",
+  "def_seed": "a person who sells things for a living"
+ },
+ {
+  "word": "modification",
+  "rank": 926,
+  "id": "tsl-modification",
+  "band": "B6",
+  "def_seed": "a change made on something"
+ },
+ {
+  "word": "occupant",
+  "rank": 927,
+  "id": "tsl-occupant",
+  "band": "B6",
+  "def_seed": "a person who lives in a place, e.g. renter, tenant"
+ },
+ {
+  "word": "overcharge",
+  "rank": 928,
+  "id": "tsl-overcharge",
+  "band": "B6",
+  "def_seed": "to ask for too much money for goods or service"
+ },
+ {
+  "word": "oversee",
+  "rank": 929,
+  "id": "tsl-oversee",
+  "band": "B6",
+  "def_seed": "to supervise"
+ },
+ {
+  "word": "petition",
+  "rank": 930,
+  "id": "tsl-petition",
+  "band": "B6",
+  "def_seed": "a demand for a particular action, usually signed by a lot of people"
+ },
+ {
+  "word": "pillow",
+  "rank": 931,
+  "id": "tsl-pillow",
+  "band": "B6",
+  "def_seed": "soft cushion to rest your head on when you go to bed"
+ },
+ {
+  "word": "popcorn",
+  "rank": 932,
+  "id": "tsl-popcorn",
+  "band": "B6",
+  "def_seed": "grains of maize that have been heated up until they explode; good to eat as a snack"
+ },
+ {
+  "word": "pottery",
+  "rank": 933,
+  "id": "tsl-pottery",
+  "band": "B6",
+  "def_seed": "earthenware, stoneware, ceramics"
+ },
+ {
+  "word": "professionally",
+  "rank": 934,
+  "id": "tsl-professionally",
+  "band": "B6",
+  "def_seed": "to do with your work or job"
+ },
+ {
+  "word": "publicize",
+  "rank": 935,
+  "id": "tsl-publicize",
+  "band": "B6",
+  "def_seed": "make known generally"
+ },
+ {
+  "word": "ray",
+  "rank": 936,
+  "id": "tsl-ray",
+  "band": "B6",
+  "def_seed": "a beam of light from the sun"
+ },
+ {
+  "word": "redecorate",
+  "rank": 937,
+  "id": "tsl-redecorate",
+  "band": "B6",
+  "def_seed": "to redo the inside of a house with new colors and furniture"
+ },
+ {
+  "word": "refinery",
+  "rank": 938,
+  "id": "tsl-refinery",
+  "band": "B6",
+  "def_seed": "a factory where raw materials are taken to be made pure"
+ },
+ {
+  "word": "refresh",
+  "rank": 939,
+  "id": "tsl-refresh",
+  "band": "B6",
+  "def_seed": "to put new life or energy into"
+ },
+ {
+  "word": "refundable",
+  "rank": 940,
+  "id": "tsl-refundable",
+  "band": "B6",
+  "def_seed": "money that can be returned if you change your mind about a purchase"
+ },
+ {
+  "word": "reimbursement",
+  "rank": 941,
+  "id": "tsl-reimbursement",
+  "band": "B6",
+  "def_seed": "the money that is given to cover the cost of an expense that has been paid out"
+ },
+ {
+  "word": "reliability",
+  "rank": 942,
+  "id": "tsl-reliability",
+  "band": "B6",
+  "def_seed": "the state of being trustworthy"
+ },
+ {
+  "word": "reluctant",
+  "rank": 943,
+  "id": "tsl-reluctant",
+  "band": "B6",
+  "def_seed": "not very willing to do something"
+ },
+ {
+  "word": "sewer",
+  "rank": 944,
+  "id": "tsl-sewer",
+  "band": "B6",
+  "def_seed": "the pipes that carry water and waste away from toilets"
+ },
+ {
+  "word": "skate",
+  "rank": 945,
+  "id": "tsl-skate",
+  "band": "B6",
+  "def_seed": "glide over the surface as if you are sliding on ice"
+ },
+ {
+  "word": "skateboard",
+  "rank": 946,
+  "id": "tsl-skateboard",
+  "band": "B6",
+  "def_seed": "a flat board with small wheels on the bottom that you move by pushing on the ground with one foot"
+ },
+ {
+  "word": "sleepy",
+  "rank": 947,
+  "id": "tsl-sleepy",
+  "band": "B6",
+  "def_seed": "tired, ready for bed"
+ },
+ {
+  "word": "tailor",
+  "rank": 948,
+  "id": "tsl-tailor",
+  "band": "B6",
+  "def_seed": "adjust something to fit a specific need or market"
+ },
+ {
+  "word": "termination",
+  "rank": 949,
+  "id": "tsl-termination",
+  "band": "B6",
+  "def_seed": "the  end of something"
+ },
+ {
+  "word": "theft",
+  "rank": 950,
+  "id": "tsl-theft",
+  "band": "B6",
+  "def_seed": "the taking and keeping of something that does not belong to you"
+ },
+ {
+  "word": "thunderstorm",
+  "rank": 951,
+  "id": "tsl-thunderstorm",
+  "band": "B6",
+  "def_seed": "an extreme weather condition with rain, wind, thunder and lightening"
+ },
+ {
+  "word": "transmission",
+  "rank": 952,
+  "id": "tsl-transmission",
+  "band": "B6",
+  "def_seed": "the message sent from one to another"
+ },
+ {
+  "word": "transmit",
+  "rank": 953,
+  "id": "tsl-transmit",
+  "band": "B6",
+  "def_seed": "to send a message to someone"
+ },
+ {
+  "word": "unused",
+  "rank": 954,
+  "id": "tsl-unused",
+  "band": "B6",
+  "def_seed": "not yet put into use"
+ },
+ {
+  "word": "waive",
+  "rank": 955,
+  "id": "tsl-waive",
+  "band": "B6",
+  "def_seed": "to give up or do without"
+ },
+ {
+  "word": "activate",
+  "rank": 957,
+  "id": "tsl-activate",
+  "band": "B6",
+  "def_seed": "to start or begin something"
+ },
+ {
+  "word": "additionally",
+  "rank": 958,
+  "id": "tsl-additionally",
+  "band": "B6",
+  "def_seed": "furthermore, also"
+ },
+ {
+  "word": "affirmative",
+  "rank": 959,
+  "id": "tsl-affirmative",
+  "band": "B6",
+  "def_seed": "positive, meaning 'yes'"
+ },
+ {
+  "word": "baker",
+  "rank": 960,
+  "id": "tsl-baker",
+  "band": "B6",
+  "def_seed": "someone who bakes for a living"
+ },
+ {
+  "word": "brainstorm",
+  "rank": 961,
+  "id": "tsl-brainstorm",
+  "band": "B6",
+  "def_seed": "a group discussion to come up with a lot of ideas very quickly"
+ },
+ {
+  "word": "cage",
+  "rank": 962,
+  "id": "tsl-cage",
+  "band": "B6",
+  "def_seed": "a box-like crate usually made of steel"
+ },
+ {
+  "word": "cinema",
+  "rank": 963,
+  "id": "tsl-cinema",
+  "band": "B6",
+  "def_seed": "a movie theatre"
+ },
+ {
+  "word": "collaboration",
+  "rank": 964,
+  "id": "tsl-collaboration",
+  "band": "B6",
+  "def_seed": "the act of working together"
+ },
+ {
+  "word": "condominium",
+  "rank": 965,
+  "id": "tsl-condominium",
+  "band": "B6",
+  "def_seed": "a building that has lots of apartments in it, all owned and lived in by different people"
+ },
+ {
+  "word": "consecutive",
+  "rank": 966,
+  "id": "tsl-consecutive",
+  "band": "B6",
+  "def_seed": "following one after the other"
+ },
+ {
+  "word": "cordless",
+  "rank": 967,
+  "id": "tsl-cordless",
+  "band": "B6",
+  "def_seed": "no electric cable needed"
+ },
+ {
+  "word": "deluxe",
+  "rank": 968,
+  "id": "tsl-deluxe",
+  "band": "B6",
+  "def_seed": "rich and superior in quality"
+ },
+ {
+  "word": "desirable",
+  "rank": 969,
+  "id": "tsl-desirable",
+  "band": "B6",
+  "def_seed": "worth having or wanting"
+ },
+ {
+  "word": "discrepancy",
+  "rank": 970,
+  "id": "tsl-discrepancy",
+  "band": "B6",
+  "def_seed": "an unexpected difference between two things that needs to be explained"
+ },
+ {
+  "word": "dispatch",
+  "rank": 971,
+  "id": "tsl-dispatch",
+  "band": "B6",
+  "def_seed": "to send out"
+ },
+ {
+  "word": "drawback",
+  "rank": 972,
+  "id": "tsl-drawback",
+  "band": "B6",
+  "def_seed": "the downside of something"
+ },
+ {
+  "word": "dull",
+  "rank": 973,
+  "id": "tsl-dull",
+  "band": "B6",
+  "def_seed": "boring; not exciting"
+ },
+ {
+  "word": "economically",
+  "rank": 974,
+  "id": "tsl-economically",
+  "band": "B6",
+  "def_seed": "related to use of income and money"
+ },
+ {
+  "word": "evenly",
+  "rank": 975,
+  "id": "tsl-evenly",
+  "band": "B6",
+  "def_seed": "in equal ways"
+ },
+ {
+  "word": "excellence",
+  "rank": 976,
+  "id": "tsl-excellence",
+  "band": "B6",
+  "def_seed": "the state of being very, very good"
+ },
+ {
+  "word": "exclusively",
+  "rank": 977,
+  "id": "tsl-exclusively",
+  "band": "B6",
+  "def_seed": "offered only to a certain group"
+ },
+ {
+  "word": "farewell",
+  "rank": 978,
+  "id": "tsl-farewell",
+  "band": "B6",
+  "def_seed": "goodbye"
+ },
+ {
+  "word": "fatigue",
+  "rank": 979,
+  "id": "tsl-fatigue",
+  "band": "B6",
+  "def_seed": "what you feel when you are very, very tired"
+ },
+ {
+  "word": "fiscal",
+  "rank": 980,
+  "id": "tsl-fiscal",
+  "band": "B6",
+  "def_seed": "to do with money"
+ },
+ {
+  "word": "fleet",
+  "rank": 981,
+  "id": "tsl-fleet",
+  "band": "B6",
+  "def_seed": "a group of ships travelling together"
+ },
+ {
+  "word": "flour",
+  "rank": 982,
+  "id": "tsl-flour",
+  "band": "B6",
+  "def_seed": "white powder from wheat used in baking"
+ },
+ {
+  "word": "fog",
+  "rank": 983,
+  "id": "tsl-fog",
+  "band": "B6",
+  "def_seed": "a cloud of white filled with small water droplets"
+ },
+ {
+  "word": "formally",
+  "rank": 984,
+  "id": "tsl-formally",
+  "band": "B6",
+  "def_seed": "officially"
+ },
+ {
+  "word": "gram",
+  "rank": 985,
+  "id": "tsl-gram",
+  "band": "B6",
+  "def_seed": "a small measurement of weight"
+ },
+ {
+  "word": "handbook",
+  "rank": 986,
+  "id": "tsl-handbook",
+  "band": "B6",
+  "def_seed": "a book that gives intructions on how to do something"
+ },
+ {
+  "word": "headphone",
+  "rank": 987,
+  "id": "tsl-headphone",
+  "band": "B6",
+  "def_seed": "a set of small speakers that fit into each ear so that only you can hear the sound"
+ },
+ {
+  "word": "heater",
+  "rank": 988,
+  "id": "tsl-heater",
+  "band": "B6",
+  "def_seed": "something that warms a room"
+ },
+ {
+  "word": "helmet",
+  "rank": 989,
+  "id": "tsl-helmet",
+  "band": "B6",
+  "def_seed": "something you wear to protect your head"
+ },
+ {
+  "word": "hiker",
+  "rank": 990,
+  "id": "tsl-hiker",
+  "band": "B6",
+  "def_seed": "someone who likes to go for long walks in their leisure time"
+ },
+ {
+  "word": "homeless",
+  "rank": 991,
+  "id": "tsl-homeless",
+  "band": "B6",
+  "def_seed": "to be without a place to live"
+ },
+ {
+  "word": "lighter",
+  "rank": 992,
+  "id": "tsl-lighter",
+  "band": "B6",
+  "def_seed": "not as heavy as"
+ },
+ {
+  "word": "loudly",
+  "rank": 993,
+  "id": "tsl-loudly",
+  "band": "B6",
+  "def_seed": "in a manner that is not quiet"
+ },
+ {
+  "word": "loyalty",
+  "rank": 994,
+  "id": "tsl-loyalty",
+  "band": "B6",
+  "def_seed": "the act of being faithful to someone or something"
+ },
+ {
+  "word": "microwave",
+  "rank": 995,
+  "id": "tsl-microwave",
+  "band": "B6",
+  "def_seed": "kitchen appliance that cooks food quickly"
+ },
+ {
+  "word": "neat",
+  "rank": 997,
+  "id": "tsl-neat",
+  "band": "B6",
+  "def_seed": "tidy, clean"
+ },
+ {
+  "word": "nomination",
+  "rank": 998,
+  "id": "tsl-nomination",
+  "band": "B6",
+  "def_seed": "the state of being suggested for something"
+ },
+ {
+  "word": "officially",
+  "rank": 999,
+  "id": "tsl-officially",
+  "band": "B6",
+  "def_seed": "done by the government or office in charge"
+ },
+ {
+  "word": "outfit",
+  "rank": 1000,
+  "id": "tsl-outfit",
+  "band": "B6",
+  "def_seed": "a set of clothes like a uniform"
+ },
+ {
+  "word": "pastry",
+  "rank": 1001,
+  "id": "tsl-pastry",
+  "band": "B6",
+  "def_seed": "a food made of flour, fat and water and baked with other food inside it"
+ },
+ {
+  "word": "personalize",
+  "rank": 1002,
+  "id": "tsl-personalize",
+  "band": "B6",
+  "def_seed": "change something so that it is tailored to a particular person's needs"
+ },
+ {
+  "word": "poorly",
+  "rank": 1003,
+  "id": "tsl-poorly",
+  "band": "B6",
+  "def_seed": "Badly; not enough; not sufficient"
+ },
+ {
+  "word": "prestigious",
+  "rank": 1004,
+  "id": "tsl-prestigious",
+  "band": "B6",
+  "def_seed": "very important and well thought of"
+ },
+ {
+  "word": "purser",
+  "rank": 1005,
+  "id": "tsl-purser",
+  "band": "B6",
+  "def_seed": "an officer aboard a ship who keeps accounts and attends to the passengers' needs"
+ },
+ {
+  "word": "reassure",
+  "rank": 1006,
+  "id": "tsl-reassure",
+  "band": "B6",
+  "def_seed": "to make someone feel certain of something"
+ },
+ {
+  "word": "resume",
+  "rank": 1007,
+  "id": "tsl-resume-2",
+  "band": "B6",
+  "def_seed": "to continue or start again"
+ },
+ {
+  "word": "reunion",
+  "rank": 1008,
+  "id": "tsl-reunion",
+  "band": "B6",
+  "def_seed": "when people get together to meet up after not meeting for a long time"
+ },
+ {
+  "word": "revolutionize",
+  "rank": 1009,
+  "id": "tsl-revolutionize",
+  "band": "B6",
+  "def_seed": "to make a new, big change in society"
+ },
+ {
+  "word": "seafood",
+  "rank": 1010,
+  "id": "tsl-seafood",
+  "band": "B6",
+  "def_seed": "things you can eat as food that live in the sea"
+ },
+ {
+  "word": "signify",
+  "rank": 1011,
+  "id": "tsl-signify",
+  "band": "B6",
+  "def_seed": "shows a sign that it has an important meaning"
+ },
+ {
+  "word": "slot",
+  "rank": 1012,
+  "id": "tsl-slot",
+  "band": "B6",
+  "def_seed": "a narrow opening"
+ },
+ {
+  "word": "steer",
+  "rank": 1013,
+  "id": "tsl-steer",
+  "band": "B6",
+  "def_seed": "guide the direction of"
+ },
+ {
+  "word": "sue",
+  "rank": 1014,
+  "id": "tsl-sue",
+  "band": "B6",
+  "def_seed": "To take legal action against someone"
+ },
+ {
+  "word": "superb",
+  "rank": 1015,
+  "id": "tsl-superb",
+  "band": "B6",
+  "def_seed": "very good"
+ },
+ {
+  "word": "traditionally",
+  "rank": 1016,
+  "id": "tsl-traditionally",
+  "band": "B6",
+  "def_seed": "to do things the way they used to be done"
+ },
+ {
+  "word": "tremendous",
+  "rank": 1017,
+  "id": "tsl-tremendous",
+  "band": "B6",
+  "def_seed": "extraordinary or excellent"
+ },
+ {
+  "word": "underway",
+  "rank": 1018,
+  "id": "tsl-underway",
+  "band": "B6",
+  "def_seed": "happening now"
+ },
+ {
+  "word": "unpleasant",
+  "rank": 1019,
+  "id": "tsl-unpleasant",
+  "band": "B6",
+  "def_seed": "not nice, not comfortable"
+ },
+ {
+  "word": "violin",
+  "rank": 1020,
+  "id": "tsl-violin",
+  "band": "B6",
+  "def_seed": "small wooden instrument with four strings for making music"
+ },
+ {
+  "word": "ward",
+  "rank": 1021,
+  "id": "tsl-ward",
+  "band": "B6",
+  "def_seed": "an electoral district, a small area within which the people can all vote for the same thing"
+ },
+ {
+  "word": "worthwhile",
+  "rank": 1022,
+  "id": "tsl-worthwhile",
+  "band": "B6",
+  "def_seed": "useful; there is some value to it"
+ },
+ {
+  "word": "adapter",
+  "rank": 1023,
+  "id": "tsl-adapter",
+  "band": "B6",
+  "def_seed": "something that connects to something to make it usable"
+ },
+ {
+  "word": "advisable",
+  "rank": 1024,
+  "id": "tsl-advisable",
+  "band": "B6",
+  "def_seed": "something one should do, or is good to do"
+ },
+ {
+  "word": "archive",
+  "rank": 1025,
+  "id": "tsl-archive",
+  "band": "B6",
+  "def_seed": "a place where documents are kept for a long time"
+ },
+ {
+  "word": "artistic",
+  "rank": 1026,
+  "id": "tsl-artistic",
+  "band": "B6",
+  "def_seed": "to be creative, good at art"
+ },
+ {
+  "word": "assurance",
+  "rank": 1027,
+  "id": "tsl-assurance",
+  "band": "B6",
+  "def_seed": "certainty or full confidence"
+ },
+ {
+  "word": "athletic",
+  "rank": 1028,
+  "id": "tsl-athletic",
+  "band": "B6",
+  "def_seed": "to do with sports"
+ },
+ {
+  "word": "attire",
+  "rank": 1029,
+  "id": "tsl-attire",
+  "band": "B6",
+  "def_seed": "clothing"
+ },
+ {
+  "word": "auditor",
+  "rank": 1030,
+  "id": "tsl-auditor",
+  "band": "B6",
+  "def_seed": "a person who checks to make sure things are correct"
+ },
+ {
+  "word": "bankruptcy",
+  "rank": 1031,
+  "id": "tsl-bankruptcy",
+  "band": "B6",
+  "def_seed": "the act of having no more money to pay bills"
+ },
+ {
+  "word": "bulk",
+  "rank": 1032,
+  "id": "tsl-bulk",
+  "band": "B6",
+  "def_seed": "in big amount"
+ },
+ {
+  "word": "butter",
+  "rank": 1033,
+  "id": "tsl-butter",
+  "band": "B6",
+  "def_seed": "a kind of soft spread for bread, made from cow's milk"
+ },
+ {
+  "word": "centimeter",
+  "rank": 1034,
+  "id": "tsl-centimeter",
+  "band": "B6",
+  "def_seed": "a form of measurement,  e.g. there are 100 cm in a meter"
+ },
+ {
+  "word": "circulate",
+  "rank": 1035,
+  "id": "tsl-circulate",
+  "band": "B6",
+  "def_seed": "to move around in a circle"
+ },
+ {
+  "word": "comb",
+  "rank": 1036,
+  "id": "tsl-comb",
+  "band": "B6",
+  "def_seed": "make smooth by getting the knots out of"
+ },
+ {
+  "word": "comfortably",
+  "rank": 1037,
+  "id": "tsl-comfortably",
+  "band": "B6",
+  "def_seed": "to do something easily"
+ },
+ {
+  "word": "compliance",
+  "rank": 1038,
+  "id": "tsl-compliance",
+  "band": "B6",
+  "def_seed": "the act of obeying rules"
+ },
+ {
+  "word": "contraction",
+  "rank": 1039,
+  "id": "tsl-contraction",
+  "band": "B6",
+  "def_seed": "a tightening or squeezing movement"
+ },
+ {
+  "word": "cookbook",
+  "rank": 1040,
+  "id": "tsl-cookbook",
+  "band": "B6",
+  "def_seed": "a book that gives directions  on how to prepare and cook food"
+ },
+ {
+  "word": "cushion",
+  "rank": 1041,
+  "id": "tsl-cushion",
+  "band": "B6",
+  "def_seed": "a pad to make something more comfortable"
+ },
+ {
+  "word": "dose",
+  "rank": 1042,
+  "id": "tsl-dose",
+  "band": "B6",
+  "def_seed": "the amount of medicine taken at one time"
+ },
+ {
+  "word": "drum",
+  "rank": 1043,
+  "id": "tsl-drum",
+  "band": "B6",
+  "def_seed": "a musical instrument you hit with wooden sticks"
+ },
+ {
+  "word": "embed",
+  "rank": 1044,
+  "id": "tsl-embed",
+  "band": "B6",
+  "def_seed": "to push something deep inside something else"
+ },
+ {
+  "word": "evacuate",
+  "rank": 1045,
+  "id": "tsl-evacuate",
+  "band": "B6",
+  "def_seed": "to make people leave an area"
+ },
+ {
+  "word": "expedite",
+  "rank": 1046,
+  "id": "tsl-expedite",
+  "band": "B6",
+  "def_seed": "speed up the progress of"
+ },
+ {
+  "word": "extinguisher",
+  "rank": 1047,
+  "id": "tsl-extinguisher",
+  "band": "B6",
+  "def_seed": "Device used to put out fires"
+ },
+ {
+  "word": "familiarity",
+  "rank": 1048,
+  "id": "tsl-familiarity",
+  "band": "B6",
+  "def_seed": "the state of being used to, or comfortable with something"
+ },
+ {
+  "word": "flaw",
+  "rank": 1049,
+  "id": "tsl-flaw",
+  "band": "B6",
+  "def_seed": "something that is faulty in otherwise perfect person/thing"
+ },
+ {
+  "word": "fluctuate",
+  "rank": 1050,
+  "id": "tsl-fluctuate",
+  "band": "B6",
+  "def_seed": "comes and goes stronger and weaker"
+ },
+ {
+  "word": "fluent",
+  "rank": 1051,
+  "id": "tsl-fluent",
+  "band": "B6",
+  "def_seed": "able to speak a language easily and with confidence"
+ },
+ {
+  "word": "honestly",
+  "rank": 1052,
+  "id": "tsl-honestly",
+  "band": "B6",
+  "def_seed": "really, truly"
+ },
+ {
+  "word": "housekeep",
+  "rank": 1053,
+  "id": "tsl-housekeep",
+  "band": "B6",
+  "def_seed": "take care of all business related to a household"
+ },
+ {
+  "word": "hurricane",
+  "rank": 1054,
+  "id": "tsl-hurricane",
+  "band": "B6",
+  "def_seed": "a strong often deadly storm that begins over the water"
+ },
+ {
+  "word": "hygiene",
+  "rank": 1055,
+  "id": "tsl-hygiene",
+  "band": "B6",
+  "def_seed": "how you keep yourself and your surroundings clean and so that you stay healthy"
+ },
+ {
+  "word": "integral",
+  "rank": 1056,
+  "id": "tsl-integral",
+  "band": "B6",
+  "def_seed": "very important, necessary as part of the whole thing"
+ },
+ {
+  "word": "interactive",
+  "rank": 1057,
+  "id": "tsl-interactive",
+  "band": "B6",
+  "def_seed": "to engage with others"
+ },
+ {
+  "word": "interfere",
+  "rank": 1058,
+  "id": "tsl-interfere",
+  "band": "B6",
+  "def_seed": "to take part in something that is not your business"
+ },
+ {
+  "word": "kilogram",
+  "rank": 1059,
+  "id": "tsl-kilogram",
+  "band": "B6",
+  "def_seed": "a unit of weight; one kilogram is about the same weight as 2.2 pounds"
+ },
+ {
+  "word": "layoff",
+  "rank": 1060,
+  "id": "tsl-layoff",
+  "band": "B6",
+  "def_seed": "the act of ending a worker's job because there is not enough work, or not enough money to pay for it"
+ },
+ {
+  "word": "lightweight",
+  "rank": 1061,
+  "id": "tsl-lightweight",
+  "band": "B6",
+  "def_seed": "someone or something that is not heavy"
+ },
+ {
+  "word": "merit",
+  "rank": 1062,
+  "id": "tsl-merit",
+  "band": "B6",
+  "def_seed": "to deserve praise"
+ },
+ {
+  "word": "necklace",
+  "rank": 1063,
+  "id": "tsl-necklace",
+  "band": "B6",
+  "def_seed": "a piece of jewelery, or decoration, worn around the neck"
+ },
+ {
+  "word": "needy",
+  "rank": 1064,
+  "id": "tsl-needy",
+  "band": "B6",
+  "def_seed": "people who are poor and do not have enough to live on"
+ },
+ {
+  "word": "overpay",
+  "rank": 1065,
+  "id": "tsl-overpay",
+  "band": "B6",
+  "def_seed": "to hand over too much money"
+ },
+ {
+  "word": "pamphlet",
+  "rank": 1066,
+  "id": "tsl-pamphlet",
+  "band": "B6",
+  "def_seed": "a small paper leaflet or booklet  that tells you about a single subject"
+ },
+ {
+  "word": "partial",
+  "rank": 1067,
+  "id": "tsl-partial",
+  "band": "B6",
+  "def_seed": "to be a part of something whole"
+ },
+ {
+  "word": "penalize",
+  "rank": 1068,
+  "id": "tsl-penalize",
+  "band": "B6",
+  "def_seed": "to punish someone"
+ },
+ {
+  "word": "pollute",
+  "rank": 1069,
+  "id": "tsl-pollute",
+  "band": "B6",
+  "def_seed": "to make the environment dirty"
+ },
+ {
+  "word": "prescribe",
+  "rank": 1070,
+  "id": "tsl-prescribe",
+  "band": "B6",
+  "def_seed": "to formally tell someone what to do"
+ },
+ {
+  "word": "probable",
+  "rank": 1071,
+  "id": "tsl-probable",
+  "band": "B6",
+  "def_seed": "possible, but not certain to be or become true or real"
+ },
+ {
+  "word": "prominent",
+  "rank": 1072,
+  "id": "tsl-prominent",
+  "band": "B6",
+  "def_seed": "important, significant"
+ },
+ {
+  "word": "rainfall",
+  "rank": 1073,
+  "id": "tsl-rainfall",
+  "band": "B6",
+  "def_seed": "Water that falls from the clouds in the sky, in little drops"
+ },
+ {
+  "word": "relocation",
+  "rank": 1074,
+  "id": "tsl-relocation",
+  "band": "B6",
+  "def_seed": "the act of moving something to a new location"
+ },
+ {
+  "word": "residence",
+  "rank": 1075,
+  "id": "tsl-residence",
+  "band": "B6",
+  "def_seed": "the house or place you live"
+ },
+ {
+  "word": "retrieve",
+  "rank": 1076,
+  "id": "tsl-retrieve",
+  "band": "B6",
+  "def_seed": "to go and get something back"
+ },
+ {
+  "word": "rider",
+  "rank": 1077,
+  "id": "tsl-rider",
+  "band": "B6",
+  "def_seed": "someone who uses an animal or a bicycle or motorcycle for transport"
+ },
+ {
+  "word": "rubber",
+  "rank": 1078,
+  "id": "tsl-rubber",
+  "band": "B6",
+  "def_seed": "the stretchy material that elastic bands are made of"
+ },
+ {
+  "word": "rug",
+  "rank": 1079,
+  "id": "tsl-rug",
+  "band": "B6",
+  "def_seed": "a small loose floor covering"
+ },
+ {
+  "word": "salespeople",
+  "rank": 1080,
+  "id": "tsl-salespeople",
+  "band": "B6",
+  "def_seed": "men and women whose job it is get people to buy things from their company"
+ },
+ {
+  "word": "sharply",
+  "rank": 1081,
+  "id": "tsl-sharply",
+  "band": "B6",
+  "def_seed": "harshly"
+ },
+ {
+  "word": "similarity",
+  "rank": 1082,
+  "id": "tsl-similarity",
+  "band": "B6",
+  "def_seed": "the state of being almost the same"
+ },
+ {
+  "word": "someday",
+  "rank": 1083,
+  "id": "tsl-someday",
+  "band": "B6",
+  "def_seed": "At some unspecified time in the future"
+ },
+ {
+  "word": "spectator",
+  "rank": 1084,
+  "id": "tsl-spectator",
+  "band": "B6",
+  "def_seed": "a person who watches something happening"
+ },
+ {
+  "word": "stereo",
+  "rank": 1085,
+  "id": "tsl-stereo",
+  "band": "B6",
+  "def_seed": "a device that plays sound through two or more speakers"
+ },
+ {
+  "word": "storeroom",
+  "rank": 1086,
+  "id": "tsl-storeroom",
+  "band": "B6",
+  "def_seed": "a room where things can be kept when they are not being used"
+ },
+ {
+  "word": "subsidize",
+  "rank": 1087,
+  "id": "tsl-subsidize",
+  "band": "B6",
+  "def_seed": "to give financial help"
+ },
+ {
+  "word": "suspicious",
+  "rank": 1088,
+  "id": "tsl-suspicious",
+  "band": "B6",
+  "def_seed": "the feeling that something is not right"
+ },
+ {
+  "word": "tasty",
+  "rank": 1089,
+  "id": "tsl-tasty",
+  "band": "B6",
+  "def_seed": "delicious"
+ },
+ {
+  "word": "terrific",
+  "rank": 1090,
+  "id": "tsl-terrific",
+  "band": "B6",
+  "def_seed": "very great or wonderful"
+ },
+ {
+  "word": "underground",
+  "rank": 1091,
+  "id": "tsl-underground",
+  "band": "B6",
+  "def_seed": "below the surface"
+ },
+ {
+  "word": "unpaid",
+  "rank": 1092,
+  "id": "tsl-unpaid",
+  "band": "B6",
+  "def_seed": "working for no money"
+ },
+ {
+  "word": "volleyball",
+  "rank": 1093,
+  "id": "tsl-volleyball",
+  "band": "B6",
+  "def_seed": "a ballgame for two teams who try to hit a large ball backwards and forwards across a central net"
+ },
+ {
+  "word": "wheelchair",
+  "rank": 1094,
+  "id": "tsl-wheelchair",
+  "band": "B6",
+  "def_seed": "a seat, that has wheels, that allows a person who cannot walk to move about"
+ },
+ {
+  "word": "whoever",
+  "rank": 1095,
+  "id": "tsl-whoever",
+  "band": "B6",
+  "def_seed": "anyone who"
+ },
+ {
+  "word": "wool",
+  "rank": 1096,
+  "id": "tsl-wool",
+  "band": "B6",
+  "def_seed": "the fur of sheep"
+ },
+ {
+  "word": "wrinkle",
+  "rank": 1097,
+  "id": "tsl-wrinkle",
+  "band": "B6",
+  "def_seed": "a crease or fold"
+ },
+ {
+  "word": "accuracy",
+  "rank": 1098,
+  "id": "tsl-accuracy",
+  "band": "B6",
+  "def_seed": "the state of being exact and correct"
+ },
+ {
+  "word": "anyhow",
+  "rank": 1099,
+  "id": "tsl-anyhow",
+  "band": "B6",
+  "def_seed": "anyway, besides"
+ },
+ {
+  "word": "appetizer",
+  "rank": 1100,
+  "id": "tsl-appetizer",
+  "band": "B6",
+  "def_seed": "small amount of food eaten before the main meal"
+ },
+ {
+  "word": "arc",
+  "rank": 1101,
+  "id": "tsl-arc",
+  "band": "B6",
+  "def_seed": "a curved line, like part of a circle"
+ },
+ {
+  "word": "audition",
+  "rank": 1102,
+  "id": "tsl-audition",
+  "band": "B6",
+  "def_seed": "a try out done by a performer to test whether they have the skills to do the job"
+ },
+ {
+  "word": "backpack",
+  "rank": 1103,
+  "id": "tsl-backpack",
+  "band": "B6",
+  "def_seed": "a bag with shoulder straps worn on the back"
+ },
+ {
+  "word": "ballroom",
+  "rank": 1104,
+  "id": "tsl-ballroom",
+  "band": "B6",
+  "def_seed": "large room used mainly for dancing"
+ },
+ {
+  "word": "beneficial",
+  "rank": 1105,
+  "id": "tsl-beneficial",
+  "band": "B6",
+  "def_seed": "good for you, positive effect"
+ },
+ {
+  "word": "biography",
+  "rank": 1106,
+  "id": "tsl-biography",
+  "band": "B6",
+  "def_seed": "someone's life story"
+ },
+ {
+  "word": "bound",
+  "rank": 1107,
+  "id": "tsl-bound",
+  "band": "B6",
+  "def_seed": "wrap around with something, so as to cover or enclose"
+ },
+ {
+  "word": "broom",
+  "rank": 1108,
+  "id": "tsl-broom",
+  "band": "B6",
+  "def_seed": "a brush with a long handle used for sweeping the dirt from the floor"
+ },
+ {
+  "word": "cheeseburger",
+  "rank": 1109,
+  "id": "tsl-cheeseburger",
+  "band": "B6",
+  "def_seed": "a hamburger with melted cheese on it"
+ },
+ {
+  "word": "chilly",
+  "rank": 1110,
+  "id": "tsl-chilly",
+  "band": "B6",
+  "def_seed": "when the weather is cold and causing you to shiver"
+ },
+ {
+  "word": "circus",
+  "rank": 1111,
+  "id": "tsl-circus",
+  "band": "B6",
+  "def_seed": "a showy or noisy performance"
+ },
+ {
+  "word": "compliment",
+  "rank": 1112,
+  "id": "tsl-compliment",
+  "band": "B6",
+  "def_seed": "saying something nice about someone"
+ },
+ {
+  "word": "consignment",
+  "rank": 1113,
+  "id": "tsl-consignment",
+  "band": "B6",
+  "def_seed": "a shipment of goods for  delivery"
+ },
+ {
+  "word": "continental",
+  "rank": 1114,
+  "id": "tsl-continental",
+  "band": "B6",
+  "def_seed": "to do with the mainland"
+ },
+ {
+  "word": "copyright",
+  "rank": 1115,
+  "id": "tsl-copyright",
+  "band": "B6",
+  "def_seed": "when you cannot copy work"
+ },
+ {
+  "word": "countryside",
+  "rank": 1116,
+  "id": "tsl-countryside",
+  "band": "B6",
+  "def_seed": "land outside of cities and towns, that does not have buildings on it"
+ },
+ {
+  "word": "demolish",
+  "rank": 1117,
+  "id": "tsl-demolish",
+  "band": "B6",
+  "def_seed": "knock down; completely destroy"
+ },
+ {
+  "word": "departmental",
+  "rank": 1118,
+  "id": "tsl-departmental",
+  "band": "B6",
+  "def_seed": "to do with a specific area or unit in an organization"
+ },
+ {
+  "word": "desperate",
+  "rank": 1119,
+  "id": "tsl-desperate",
+  "band": "B6",
+  "def_seed": "to be in urgent need of something"
+ },
+ {
+  "word": "devastate",
+  "rank": 1120,
+  "id": "tsl-devastate",
+  "band": "B6",
+  "def_seed": "to destroy completely"
+ },
+ {
+  "word": "diagnostic",
+  "rank": 1121,
+  "id": "tsl-diagnostic",
+  "band": "B6",
+  "def_seed": "how you solve problems by working out what is wrong"
+ },
+ {
+  "word": "diagram",
+  "rank": 1122,
+  "id": "tsl-diagram",
+  "band": "B6",
+  "def_seed": "a drawing explaining something"
+ },
+ {
+  "word": "diamond",
+  "rank": 1123,
+  "id": "tsl-diamond",
+  "band": "B6",
+  "def_seed": "a very valuable gem"
+ },
+ {
+  "word": "disable",
+  "rank": 1124,
+  "id": "tsl-disable",
+  "band": "B6",
+  "def_seed": "to make something not work"
+ },
+ {
+  "word": "disgust",
+  "rank": 1125,
+  "id": "tsl-disgust",
+  "band": "B6",
+  "def_seed": "strong feelings of dislike"
+ },
+ {
+  "word": "donut",
+  "rank": 1126,
+  "id": "tsl-donut",
+  "band": "B6",
+  "def_seed": "small, fried, very sweet piece of dough covered in sugar and good to eat"
+ },
+ {
+  "word": "doorman",
+  "rank": 1127,
+  "id": "tsl-doorman",
+  "band": "B6",
+  "def_seed": "Someone whose job it is to stand at entrance to a hotel to let people go in and out"
+ },
+ {
+  "word": "electronically",
+  "rank": 1128,
+  "id": "tsl-electronically",
+  "band": "B6",
+  "def_seed": "to do something using electronics"
+ },
+ {
+  "word": "elevate",
+  "rank": 1129,
+  "id": "tsl-elevate",
+  "band": "B6",
+  "def_seed": "to raise or make higher"
+ },
+ {
+  "word": "engagement",
+  "rank": 1130,
+  "id": "tsl-engagement",
+  "band": "B6",
+  "def_seed": "the act of participating in something"
+ },
+ {
+  "word": "enrollment",
+  "rank": 1131,
+  "id": "tsl-enrollment",
+  "band": "B6",
+  "def_seed": "the act of registering for something"
+ },
+ {
+  "word": "forbid",
+  "rank": 1133,
+  "id": "tsl-forbid",
+  "band": "B6",
+  "def_seed": "to not allow"
+ },
+ {
+  "word": "fork",
+  "rank": 1134,
+  "id": "tsl-fork",
+  "band": "B6",
+  "def_seed": "eating utensil"
+ },
+ {
+  "word": "foster",
+  "rank": 1135,
+  "id": "tsl-foster",
+  "band": "B6",
+  "def_seed": "to promote or bring about"
+ },
+ {
+  "word": "getaway",
+  "rank": 1136,
+  "id": "tsl-getaway",
+  "band": "B6",
+  "def_seed": "escape or leave very quickly"
+ },
+ {
+  "word": "gossip",
+  "rank": 1137,
+  "id": "tsl-gossip",
+  "band": "B6",
+  "def_seed": "to talk about someone behind his/her back"
+ },
+ {
+  "word": "hacker",
+  "rank": 1138,
+  "id": "tsl-hacker",
+  "band": "B6",
+  "def_seed": "someone who gains access to a computer system without permission"
+ },
+ {
+  "word": "hardworking",
+  "rank": 1139,
+  "id": "tsl-hardworking",
+  "band": "B6",
+  "def_seed": "always puts a lot of effort into the task or job"
+ },
+ {
+  "word": "impatient",
+  "rank": 1140,
+  "id": "tsl-impatient",
+  "band": "B6",
+  "def_seed": "in a hurry, not calm"
+ },
+ {
+  "word": "indirect",
+  "rank": 1141,
+  "id": "tsl-indirect",
+  "band": "B6",
+  "def_seed": "not in a straight way"
+ },
+ {
+  "word": "interpreter",
+  "rank": 1142,
+  "id": "tsl-interpreter",
+  "band": "B6",
+  "def_seed": "someone who translates from one language to another"
+ },
+ {
+  "word": "intersection",
+  "rank": 1143,
+  "id": "tsl-intersection",
+  "band": "B6",
+  "def_seed": "where two paths cross each other"
+ },
+ {
+  "word": "irrelevant",
+  "rank": 1144,
+  "id": "tsl-irrelevant",
+  "band": "B6",
+  "def_seed": "not related to the topic, not important"
+ },
+ {
+  "word": "jeans",
+  "rank": 1145,
+  "id": "tsl-jeans",
+  "band": "B6",
+  "def_seed": "pants made from denim"
+ },
+ {
+  "word": "journalism",
+  "rank": 1146,
+  "id": "tsl-journalism",
+  "band": "B6",
+  "def_seed": "the reporting of news"
+ },
+ {
+  "word": "letterhead",
+  "rank": 1147,
+  "id": "tsl-letterhead",
+  "band": "B6",
+  "def_seed": "the printing at the top of a letter that tells you the name and details of the company sending it"
+ },
+ {
+  "word": "lifeguard",
+  "rank": 1148,
+  "id": "tsl-lifeguard",
+  "band": "B6",
+  "def_seed": "the person whose job it is to keep people safe at the beach or at  pool"
+ },
+ {
+  "word": "modem",
+  "rank": 1149,
+  "id": "tsl-modem",
+  "band": "B6",
+  "def_seed": "a device that lets you send information from one computer to another"
+ },
+ {
+  "word": "monument",
+  "rank": 1150,
+  "id": "tsl-monument",
+  "band": "B6",
+  "def_seed": "something built to honor someone"
+ },
+ {
+  "word": "mosquito",
+  "rank": 1151,
+  "id": "tsl-mosquito",
+  "band": "B6",
+  "def_seed": "a small winged insect that bites"
+ },
+ {
+  "word": "obligate",
+  "rank": 1152,
+  "id": "tsl-obligate",
+  "band": "B6",
+  "def_seed": "to have to do"
+ },
+ {
+  "word": "oblige",
+  "rank": 1153,
+  "id": "tsl-oblige",
+  "band": "B6",
+  "def_seed": "to make someone have to do something"
+ },
+ {
+  "word": "occurrence",
+  "rank": 1154,
+  "id": "tsl-occurrence",
+  "band": "B6",
+  "def_seed": "something that happens"
+ },
+ {
+  "word": "operational",
+  "rank": 1155,
+  "id": "tsl-operational",
+  "band": "B6",
+  "def_seed": "in working order"
+ },
+ {
+  "word": "outage",
+  "rank": 1156,
+  "id": "tsl-outage",
+  "band": "B6",
+  "def_seed": "a failure in the power system so that there is no electricity available"
+ },
+ {
+  "word": "overcrowd",
+  "rank": 1157,
+  "id": "tsl-overcrowd",
+  "band": "B6",
+  "def_seed": "too many people in too small a space"
+ },
+ {
+  "word": "paralegal",
+  "rank": 1158,
+  "id": "tsl-paralegal",
+  "band": "B6",
+  "def_seed": "someone who works in a law company but who has not trained as a lawyer"
+ },
+ {
+  "word": "partially",
+  "rank": 1159,
+  "id": "tsl-partially",
+  "band": "B6",
+  "def_seed": "In part; in some degree; not wholly"
+ },
+ {
+  "word": "pepper",
+  "rank": 1160,
+  "id": "tsl-pepper",
+  "band": "B6",
+  "def_seed": "a strong spice (black or white)"
+ },
+ {
+  "word": "permanently",
+  "rank": 1161,
+  "id": "tsl-permanently",
+  "band": "B6",
+  "def_seed": "for ever"
+ },
+ {
+  "word": "plow",
+  "rank": 1162,
+  "id": "tsl-plow",
+  "band": "B6",
+  "def_seed": "to force your way through something"
+ },
+ {
+  "word": "query",
+  "rank": 1163,
+  "id": "tsl-query",
+  "band": "B6",
+  "def_seed": "question, inquire"
+ },
+ {
+  "word": "railway",
+  "rank": 1164,
+  "id": "tsl-railway",
+  "band": "B6",
+  "def_seed": "transport system of tracks ,stations and trains"
+ },
+ {
+  "word": "raincoat",
+  "rank": 1165,
+  "id": "tsl-raincoat",
+  "band": "B6",
+  "def_seed": "a water-resistant coat"
+ },
+ {
+  "word": "reconsider",
+  "rank": 1166,
+  "id": "tsl-reconsider",
+  "band": "B6",
+  "def_seed": "to think something over again"
+ },
+ {
+  "word": "redesign",
+  "rank": 1167,
+  "id": "tsl-redesign",
+  "band": "B6",
+  "def_seed": "change or improve the plan of how a thing is made"
+ },
+ {
+  "word": "rehearsal",
+  "rank": 1168,
+  "id": "tsl-rehearsal",
+  "band": "B6",
+  "def_seed": "a practice session in preparation for a public performance"
+ },
+ {
+  "word": "relaxation",
+  "rank": 1169,
+  "id": "tsl-relaxation",
+  "band": "B6",
+  "def_seed": "the act of resting"
+ },
+ {
+  "word": "repetition",
+  "rank": 1170,
+  "id": "tsl-repetition",
+  "band": "B6",
+  "def_seed": "to do something over and over again"
+ },
+ {
+  "word": "retreat",
+  "rank": 1171,
+  "id": "tsl-retreat",
+  "band": "B6",
+  "def_seed": "to move back or withdraw from a place"
+ },
+ {
+  "word": "salon",
+  "rank": 1172,
+  "id": "tsl-salon",
+  "band": "B6",
+  "def_seed": "a store where you can get a particular service, like getting your hair styled"
+ },
+ {
+  "word": "satellite",
+  "rank": 1173,
+  "id": "tsl-satellite",
+  "band": "B6",
+  "def_seed": "another branch of an office elsewhere"
+ },
+ {
+  "word": "scenery",
+  "rank": 1174,
+  "id": "tsl-scenery",
+  "band": "B6",
+  "def_seed": "the view of natural surroundings"
+ },
+ {
+  "word": "serial",
+  "rank": 1175,
+  "id": "tsl-serial",
+  "band": "B6",
+  "def_seed": "ongoing, happening more than once in a particular order"
+ },
+ {
+  "word": "sew",
+  "rank": 1176,
+  "id": "tsl-sew",
+  "band": "B6",
+  "def_seed": "to use a needle and thread"
+ },
+ {
+  "word": "sketch",
+  "rank": 1177,
+  "id": "tsl-sketch",
+  "band": "B6",
+  "def_seed": "a simple, quickly made drawing"
+ },
+ {
+  "word": "smartphone",
+  "rank": 1178,
+  "id": "tsl-smartphone",
+  "band": "B6",
+  "def_seed": ""
+ },
+ {
+  "word": "soar",
+  "rank": 1179,
+  "id": "tsl-soar",
+  "band": "B6",
+  "def_seed": "fly quickly up into the air"
+ },
+ {
+  "word": "stimulus",
+  "rank": 1180,
+  "id": "tsl-stimulus",
+  "band": "B6",
+  "def_seed": "the reason or prompt that causes something to happen"
+ },
+ {
+  "word": "stockbroker",
+  "rank": 1181,
+  "id": "tsl-stockbroker",
+  "band": "B6",
+  "def_seed": "an agent whose job it is to buy and sell stocks and bonds"
+ },
+ {
+  "word": "tablecloth",
+  "rank": 1182,
+  "id": "tsl-tablecloth",
+  "band": "B6",
+  "def_seed": "a cover for a table"
+ },
+ {
+  "word": "thirsty",
+  "rank": 1183,
+  "id": "tsl-thirsty",
+  "band": "B6",
+  "def_seed": "in need of water"
+ },
+ {
+  "word": "thrill",
+  "rank": 1184,
+  "id": "tsl-thrill",
+  "band": "B6",
+  "def_seed": "excitement"
+ },
+ {
+  "word": "tile",
+  "rank": 1185,
+  "id": "tsl-tile",
+  "band": "B6",
+  "def_seed": "a thin slab of material, often made of clay, used for covering roofs and floors"
+ },
+ {
+  "word": "toiletry",
+  "rank": 1186,
+  "id": "tsl-toiletry",
+  "band": "B6",
+  "def_seed": "articles used for washing and taking care of your body"
+ },
+ {
+  "word": "trademark",
+  "rank": 1187,
+  "id": "tsl-trademark",
+  "band": "B6",
+  "def_seed": "the trade or brand name"
+ },
+ {
+  "word": "tropical",
+  "rank": 1188,
+  "id": "tsl-tropical",
+  "band": "B6",
+  "def_seed": "hot and humid like the climate near the equator"
+ },
+ {
+  "word": "tuna",
+  "rank": 1189,
+  "id": "tsl-tuna",
+  "band": "B6",
+  "def_seed": "a type of fish that lives in the sea, and is good to eat"
+ },
+ {
+  "word": "unemployed",
+  "rank": 1190,
+  "id": "tsl-unemployed",
+  "band": "B6",
+  "def_seed": "having no job"
+ },
+ {
+  "word": "validate",
+  "rank": 1191,
+  "id": "tsl-validate",
+  "band": "B6",
+  "def_seed": "to confirm that something is acceptable"
+ },
+ {
+  "word": "vanilla",
+  "rank": 1192,
+  "id": "tsl-vanilla",
+  "band": "B6",
+  "def_seed": "a flavoring used in ice cream and other sweet foods to make them taste good"
+ },
+ {
+  "word": "willingness",
+  "rank": 1193,
+  "id": "tsl-willingness",
+  "band": "B6",
+  "def_seed": "being happy to do something"
+ },
+ {
+  "word": "wristwatch",
+  "rank": 1194,
+  "id": "tsl-wristwatch",
+  "band": "B6",
+  "def_seed": "a small device for telling the time that you wear on your lower arm"
+ },
+ {
+  "word": "abide",
+  "rank": 1195,
+  "id": "tsl-abide",
+  "band": "B6",
+  "def_seed": "put up with"
+ },
+ {
+  "word": "actively",
+  "rank": 1196,
+  "id": "tsl-actively",
+  "band": "B6",
+  "def_seed": "in a way that takes effort and action"
+ },
+ {
+  "word": "allergy",
+  "rank": 1197,
+  "id": "tsl-allergy",
+  "band": "B6",
+  "def_seed": "condition that means you get ill if you come into contact with a particular material"
+ },
+ {
+  "word": "apprehensive",
+  "rank": 1198,
+  "id": "tsl-apprehensive",
+  "band": "B6",
+  "def_seed": "uneasy, worried"
+ },
+ {
+  "word": "automotive",
+  "rank": 1199,
+  "id": "tsl-automotive",
+  "band": "B6",
+  "def_seed": "of or relating to motor vehicles"
+ },
+ {
+  "word": "bacteria",
+  "rank": 1200,
+  "id": "tsl-bacteria",
+  "band": "B6",
+  "def_seed": "small microbes that often make you sick"
+ },
+ {
+  "word": "broaden",
+  "rank": 1201,
+  "id": "tsl-broaden",
+  "band": "B6",
+  "def_seed": "to widen"
+ },
+ {
+  "word": "bulb",
+  "rank": 1202,
+  "id": "tsl-bulb",
+  "band": "B6",
+  "def_seed": "the shape of a teardrop, e.g. light bulb"
+ },
+ {
+  "word": "by-law",
+  "rank": 1203,
+  "id": "tsl-by-law",
+  "band": "B6",
+  "def_seed": ""
+ },
+ {
+  "word": "cheer",
+  "rank": 1204,
+  "id": "tsl-cheer",
+  "band": "B6",
+  "def_seed": "to cheer on, shout encouragement"
+ },
+ {
+  "word": "complication",
+  "rank": 1205,
+  "id": "tsl-complication",
+  "band": "B6",
+  "def_seed": "the act of making something more difficult"
+ },
+ {
+  "word": "considerate",
+  "rank": 1206,
+  "id": "tsl-considerate",
+  "band": "B6",
+  "def_seed": "showing concern for the rights and feelings of others"
+ },
+ {
+  "word": "daytime",
+  "rank": 1207,
+  "id": "tsl-daytime",
+  "band": "B6",
+  "def_seed": "The time between when the sun rises and when it  goes down; not nightime"
+ },
+ {
+  "word": "decoration",
+  "rank": 1208,
+  "id": "tsl-decoration",
+  "band": "B6",
+  "def_seed": "the act of decorating something (in the hope of making it more attractive)"
+ },
+ {
+  "word": "discard",
+  "rank": 1209,
+  "id": "tsl-discard",
+  "band": "B6",
+  "def_seed": "to throw away"
+ },
+ {
+  "word": "drastically",
+  "rank": 1210,
+  "id": "tsl-drastically",
+  "band": "B6",
+  "def_seed": "very seriously"
+ },
+ {
+  "word": "erase",
+  "rank": 1211,
+  "id": "tsl-erase",
+  "band": "B6",
+  "def_seed": "to remove or delete"
+ },
+ {
+  "word": "explorer",
+  "rank": 1212,
+  "id": "tsl-explorer",
+  "band": "B6",
+  "def_seed": "a person who travels to unknown places"
+ },
+ {
+  "word": "factual",
+  "rank": 1213,
+  "id": "tsl-factual",
+  "band": "B6",
+  "def_seed": "based on true information"
+ },
+ {
+  "word": "fixture",
+  "rank": 1214,
+  "id": "tsl-fixture",
+  "band": "B6",
+  "def_seed": "a piece of equipment, like a bath, that is permanently fixed to a building"
+ },
+ {
+  "word": "footwear",
+  "rank": 1215,
+  "id": "tsl-footwear",
+  "band": "B6",
+  "def_seed": "something you wear on your feet, such as shoes or boots"
+ },
+ {
+  "word": "genre",
+  "rank": 1216,
+  "id": "tsl-genre",
+  "band": "B6",
+  "def_seed": "type of art, literature, or film, e.g. romance"
+ },
+ {
+  "word": "gymnasium",
+  "rank": 1217,
+  "id": "tsl-gymnasium",
+  "band": "B6",
+  "def_seed": "building with equipment you can use to exercise your body"
+ },
+ {
+  "word": "hereby",
+  "rank": 1218,
+  "id": "tsl-hereby",
+  "band": "B6",
+  "def_seed": "a formal way of saying 'as a result of this'"
+ },
+ {
+  "word": "hesitation",
+  "rank": 1219,
+  "id": "tsl-hesitation",
+  "band": "B6",
+  "def_seed": "the act of pausing uncertainly"
+ },
+ {
+  "word": "homemade",
+  "rank": 1220,
+  "id": "tsl-homemade",
+  "band": "B6",
+  "def_seed": "not bought from a store; made at home"
+ },
+ {
+  "word": "hospitality",
+  "rank": 1221,
+  "id": "tsl-hospitality",
+  "band": "B6",
+  "def_seed": "welcoming, friendly behavior  you show to visitors or guests"
+ },
+ {
+  "word": "incoming",
+  "rank": 1222,
+  "id": "tsl-incoming",
+  "band": "B6",
+  "def_seed": "just arriving"
+ },
+ {
+  "word": "induction",
+  "rank": 1223,
+  "id": "tsl-induction",
+  "band": "B6",
+  "def_seed": "the act of being introduced into"
+ },
+ {
+  "word": "inspiration",
+  "rank": 1224,
+  "id": "tsl-inspiration",
+  "band": "B6",
+  "def_seed": "the thing or person that encourages you to do something"
+ },
+ {
+  "word": "intently",
+  "rank": 1225,
+  "id": "tsl-intently",
+  "band": "B6",
+  "def_seed": "concentrate closely"
+ },
+ {
+  "word": "mower",
+  "rank": 1226,
+  "id": "tsl-mower",
+  "band": "B6",
+  "def_seed": "machine used to cut grass"
+ },
+ {
+  "word": "nutrition",
+  "rank": 1227,
+  "id": "tsl-nutrition",
+  "band": "B6",
+  "def_seed": "the study of food and health"
+ },
+ {
+  "word": "sedan",
+  "rank": 1229,
+  "id": "tsl-sedan",
+  "band": "B6",
+  "def_seed": "a type of car that has seats for four people"
+ },
+ {
+  "word": "sunscreen",
+  "rank": 1230,
+  "id": "tsl-sunscreen",
+  "band": "B6",
+  "def_seed": "a cream spread on the skin that protects your skin from the sun"
+ },
+ {
+  "word": "wellness",
+  "rank": 1231,
+  "id": "tsl-wellness",
+  "band": "B6",
+  "def_seed": "State of being healthy; not ill"
+ },
+ {
+  "word": "workbook",
+  "rank": 1232,
+  "id": "tsl-workbook",
+  "band": "B6",
+  "def_seed": "a file containing information about a particular subject, and relatated problems to be solved by the student"
+ },
+ {
+  "word": "bookcase",
+  "rank": 1233,
+  "id": "tsl-bookcase",
+  "band": "B6",
+  "def_seed": "a piece of furniture with shelves for storing books"
+ },
+ {
+  "word": "cleanliness",
+  "rank": 1234,
+  "id": "tsl-cleanliness",
+  "band": "B6",
+  "def_seed": "state of being not dirty, clean"
+ },
+ {
+  "word": "contestant",
+  "rank": 1235,
+  "id": "tsl-contestant",
+  "band": "B6",
+  "def_seed": "someone who is part of a contest"
+ },
+ {
+  "word": "ethics",
+  "rank": 1236,
+  "id": "tsl-ethics",
+  "band": "B6",
+  "def_seed": "morals or belief system"
+ },
+ {
+  "word": "healthful",
+  "rank": 1237,
+  "id": "tsl-healthful",
+  "band": "B6",
+  "def_seed": "helping to keep well in body and mind"
+ },
+ {
+  "word": "inefficient",
+  "rank": 1238,
+  "id": "tsl-inefficient",
+  "band": "B6",
+  "def_seed": "not working well or quickly"
+ },
+ {
+  "word": "liter",
+  "rank": 1239,
+  "id": "tsl-liter",
+  "band": "B6",
+  "def_seed": "a unit  of measurement for liquids"
+ },
+ {
+  "word": "recession",
+  "rank": 1240,
+  "id": "tsl-recession",
+  "band": "B6",
+  "def_seed": "a less successful time in the economy"
+ },
+ {
+  "word": "timeline",
+  "rank": 1241,
+  "id": "tsl-timeline",
+  "band": "B6",
+  "def_seed": "a series of related events arranged in the order they happen, and displayed in a row"
+ },
+ {
+  "word": "unreliable",
+  "rank": 1242,
+  "id": "tsl-unreliable",
+  "band": "B6",
+  "def_seed": "not trustworthy"
+ },
+ {
+  "word": "acclaim",
+  "rank": 1243,
+  "id": "tsl-acclaim",
+  "band": "B6",
+  "def_seed": "approval and great praise"
+ },
+ {
+  "word": "chronic",
+  "rank": 1244,
+  "id": "tsl-chronic",
+  "band": "B6",
+  "def_seed": "for a long time"
+ },
+ {
+  "word": "deteriorate",
+  "rank": 1245,
+  "id": "tsl-deteriorate",
+  "band": "B6",
+  "def_seed": "to become worse in state"
+ },
+ {
+  "word": "resemble",
+  "rank": 1246,
+  "id": "tsl-resemble",
+  "band": "B6",
+  "def_seed": "to look like, similar to"
+ },
+ {
+  "word": "unauthorized",
+  "rank": 1247,
+  "id": "tsl-unauthorized",
+  "band": "B6",
+  "def_seed": "without official permission"
+ },
+ {
+  "word": "violate",
+  "rank": 1248,
+  "id": "tsl-violate",
+  "band": "B6",
+  "def_seed": "to break the rule or law"
+ },
+ {
+  "word": "unplug",
+  "rank": 1249,
+  "id": "tsl-unplug",
+  "band": "B6",
+  "def_seed": "to pull out an electrical cord from its socket"
+ },
+ {
+  "word": "videoconference",
+  "rank": 1250,
+  "id": "tsl-videoconference",
+  "band": "B6",
+  "def_seed": "meeting carried out over the internet"
+ }
+]

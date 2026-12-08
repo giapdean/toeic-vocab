@@ -1,0 +1,1296 @@
+[
+ {
+  "collocations": [
+   "direct contradiction",
+   "apparent contradiction",
+   "in contradiction to"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a difference between two statements or facts that cannot both be true",
+  "examples": [
+   {
+    "en": "There is a clear contradiction between his story and the report.",
+    "target": "contradiction",
+    "vi": "Có một sự mâu thuẫn rõ ràng giữa câu chuyện của anh ấy và bản báo cáo."
+   },
+   {
+    "en": "The auditor noticed a contradiction in the quarterly financial statements submitted yesterday.",
+    "target": "contradiction",
+    "vi": "Kiểm toán viên nhận thấy một sự mâu thuẫn trong các báo cáo tài chính quý nộp hôm qua."
+   }
+  ],
+  "id": "tsl-contradiction",
+  "image_query": "two businesspeople arguing pointing different directions",
+  "ipa": "/ˌkɑːntrəˈdɪkʃən/",
+  "meaning_vi": "sự mâu thuẫn",
+  "meaning_vi_extra": "điều trái ngược",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "contradiction",
+  "word_family": [
+   "contradict (v)",
+   "contradictory (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "contrary to",
+   "on the contrary",
+   "contrary opinion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "completely different from or opposite to something else",
+  "examples": [
+   {
+    "en": "The weather today is contrary to what the forecast predicted.",
+    "target": "contrary",
+    "vi": "Thời tiết hôm nay trái ngược với những gì dự báo đã đưa ra."
+   },
+   {
+    "en": "Contrary to expectations, sales increased steadily during the first quarter.",
+    "target": "Contrary",
+    "vi": "Trái với kỳ vọng, doanh số đã tăng đều đặn trong quý đầu tiên."
+   }
+  ],
+  "id": "tsl-contrary",
+  "image_query": "person walking opposite direction crowd",
+  "ipa": "/ˈkɑːntreri/",
+  "meaning_vi": "trái ngược",
+  "meaning_vi_extra": "điều trái lại",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "contrary",
+  "word_family": [
+   "contrarily (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "high school diploma",
+   "earn a diploma",
+   "college diploma"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an official document showing someone has completed a course of study",
+  "examples": [
+   {
+    "en": "She hung her university diploma on the office wall.",
+    "target": "diploma",
+    "vi": "Cô ấy treo bằng tốt nghiệp đại học trên tường văn phòng."
+   },
+   {
+    "en": "Applicants must submit a copy of their diploma along with their resume.",
+    "target": "diploma",
+    "vi": "Ứng viên phải nộp bản sao bằng tốt nghiệp cùng với sơ yếu lý lịch."
+   }
+  ],
+  "id": "tsl-diploma",
+  "image_query": "rolled graduation diploma ribbon",
+  "ipa": "/dɪˈploʊmə/",
+  "meaning_vi": "bằng tốt nghiệp",
+  "meaning_vi_extra": "chứng chỉ",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "diploma",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "authorized distributor",
+   "exclusive distributor",
+   "wholesale distributor"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a company or person that supplies goods to stores or businesses",
+  "examples": [
+   {
+    "en": "Our local distributor delivers fresh drinks to nearby cafes every morning.",
+    "target": "distributor",
+    "vi": "Nhà phân phối địa phương của chúng tôi giao đồ uống tươi đến các quán cà phê gần đó mỗi sáng."
+   },
+   {
+    "en": "We signed an exclusive contract with a major European electronics distributor.",
+    "target": "distributor",
+    "vi": "Chúng tôi đã ký hợp đồng độc quyền với một nhà phân phối điện tử lớn ở châu Âu."
+   }
+  ],
+  "id": "tsl-distributor",
+  "image_query": "warehouse worker loading delivery truck",
+  "ipa": "/dɪˈstrɪbjətər/",
+  "meaning_vi": "nhà phân phối",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "distributor",
+  "word_family": [
+   "distribute (v)",
+   "distribution (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "scuba dive",
+   "take a dive",
+   "dive into"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "to jump headfirst into water or drop quickly in value",
+  "examples": [
+   {
+    "en": "Tourists love to dive into the clear blue water near the island.",
+    "target": "dive",
+    "vi": "Du khách thích lặn xuống làn nước xanh trong gần hòn đảo."
+   },
+   {
+    "en": "Company shares began to dive after the disappointing earnings report was released.",
+    "target": "dive",
+    "vi": "Cổ phiếu công ty bắt đầu giảm mạnh sau khi báo cáo thu nhập đáng thất vọng được công bố."
+   }
+  ],
+  "id": "tsl-dive",
+  "image_query": "swimmer diving into pool water",
+  "ipa": "/daɪv/",
+  "meaning_vi": "lặn",
+  "meaning_vi_extra": "lao xuống; giảm mạnh",
+  "pos": "verb",
+  "topic": "Everyday Life",
+  "word": "dive",
+  "word_family": [
+   "diver (n)",
+   "diving (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "energetic leader",
+   "energetic approach",
+   "energetic staff"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "full of energy, enthusiasm, and active movement",
+  "examples": [
+   {
+    "en": "The tour guide kept the group happy with her energetic personality.",
+    "target": "energetic",
+    "vi": "Hướng dẫn viên du lịch khiến cả đoàn vui vẻ nhờ tính cách tràn đầy năng lượng của cô ấy."
+   },
+   {
+    "en": "Our sales team needs energetic candidates who enjoy meeting new clients daily.",
+    "target": "energetic",
+    "vi": "Đội ngũ bán hàng của chúng tôi cần những ứng viên năng động thích gặp gỡ khách hàng mới mỗi ngày."
+   }
+  ],
+  "id": "tsl-energetic",
+  "image_query": "happy business team celebrating office",
+  "ipa": "/ˌenərˈdʒetɪk/",
+  "meaning_vi": "tràn đầy năng lượng",
+  "meaning_vi_extra": "năng động; nhiệt huyết",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "energetic",
+  "word_family": [
+   "energy (n)",
+   "energetically (adv)",
+   "energize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "environmentally friendly",
+   "environmentally safe",
+   "environmentally responsible"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a way that relates to or protects the natural environment",
+  "examples": [
+   {
+    "en": "This brand makes environmentally safe cleaning products for home use.",
+    "target": "environmentally",
+    "vi": "Thương hiệu này sản xuất các sản phẩm tẩy rửa an toàn về mặt môi trường để dùng trong gia đình."
+   },
+   {
+    "en": "The factory adopted environmentally friendly packaging to reduce plastic waste this year.",
+    "target": "environmentally",
+    "vi": "Nhà máy đã áp dụng bao bì thân thiện với môi trường để giảm rác thải nhựa trong năm nay."
+   }
+  ],
+  "id": "tsl-environmentally",
+  "image_query": "solar panels green field trees",
+  "ipa": "/ɪnˌvaɪrənˈmentəli/",
+  "meaning_vi": "về mặt môi trường",
+  "meaning_vi_extra": "thân thiện với môi trường",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "environmentally",
+  "word_family": [
+   "environment (n)",
+   "environmental (adj)",
+   "environmentalist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "take the escalator",
+   "escalator repair",
+   "up the escalator"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a moving staircase that carries people between floors of a building",
+  "examples": [
+   {
+    "en": "Take the escalator to the second floor to find the bookstore.",
+    "target": "escalator",
+    "vi": "Hãy đi thang cuốn lên tầng hai để tìm hiệu sách."
+   },
+   {
+    "en": "A technician is repairing the main escalator near the shopping mall entrance.",
+    "target": "escalator",
+    "vi": "Một kỹ thuật viên đang sửa thang cuốn chính gần lối vào trung tâm thương mại."
+   }
+  ],
+  "id": "tsl-escalator",
+  "image_query": "people riding shopping mall escalator",
+  "ipa": "/ˈeskəleɪtər/",
+  "meaning_vi": "thang cuốn",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "escalator",
+  "word_family": [
+   "escalate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "exotic destinations",
+   "exotic fruit",
+   "exotic plants"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "unusual and exciting because it comes from a distant foreign country",
+  "examples": [
+   {
+    "en": "The restaurant serves exotic fruits imported from tropical islands.",
+    "target": "exotic",
+    "vi": "Nhà hàng phục vụ các loại trái cây ngoại lai nhập khẩu từ các hòn đảo nhiệt đới."
+   },
+   {
+    "en": "Many travelers book luxury cruises to visit exotic destinations across Asia.",
+    "target": "exotic",
+    "vi": "Nhiều du khách đặt du thuyền hạng sang để tham quan những điểm đến kỳ thú khắp châu Á."
+   }
+  ],
+  "id": "tsl-exotic",
+  "image_query": "colorful tropical birds rainforest",
+  "ipa": "/ɪɡˈzɑːtɪk/",
+  "meaning_vi": "kỳ lạ và thu hút",
+  "meaning_vi_extra": "ngoại lai; từ nước ngoài",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "exotic",
+  "word_family": [
+   "exotically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "cotton fabric",
+   "fabric sample",
+   "durable fabric"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "cloth or woven material used for making clothes and curtains",
+  "examples": [
+   {
+    "en": "This jacket is made from a soft, waterproof fabric.",
+    "target": "fabric",
+    "vi": "Chiếc áo khoác này được làm từ một loại vải mềm và chống nước."
+   },
+   {
+    "en": "The textile supplier sent several fabric samples to our design department.",
+    "target": "fabric",
+    "vi": "Nhà cung cấp dệt may đã gửi vài mẫu vải đến phòng thiết kế của chúng tôi."
+   }
+  ],
+  "id": "tsl-fabric",
+  "image_query": "colorful rolls textile fabric shop",
+  "ipa": "/ˈfæbrɪk/",
+  "meaning_vi": "vải",
+  "meaning_vi_extra": "chất liệu vải",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "fabric",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "under the guidance of",
+   "career guidance",
+   "provide guidance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "help or advice given to someone about how to do something",
+  "examples": [
+   {
+    "en": "New interns receive daily guidance from their team leader.",
+    "target": "guidance",
+    "vi": "Các thực tập sinh mới nhận được sự hướng dẫn hằng ngày từ trưởng nhóm."
+   },
+   {
+    "en": "Under the director's guidance, the department completed the software upgrade ahead of schedule.",
+    "target": "guidance",
+    "vi": "Dưới sự hướng dẫn của giám đốc, phòng ban đã hoàn thành nâng cấp phần mềm trước tiến độ."
+   }
+  ],
+  "id": "tsl-guidance",
+  "image_query": "mentor helping colleague laptop office",
+  "ipa": "/ˈɡaɪdəns/",
+  "meaning_vi": "sự hướng dẫn",
+  "meaning_vi_extra": "lời khuyên; chỉ dẫn",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "guidance",
+  "word_family": [
+   "guide (v)",
+   "guide (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "chewing gum",
+   "bubble gum",
+   "gum disease"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a sweet chewy candy or a sticky substance used for sticking things",
+  "examples": [
+   {
+    "en": "Please throw your chewing gum into the trash bin outside.",
+    "target": "gum",
+    "vi": "Vui lòng bỏ kẹo cao su của bạn vào thùng rác bên ngoài."
+   },
+   {
+    "en": "The dentist recommended a special toothpaste to keep patients' gums healthy.",
+    "target": "gums",
+    "vi": "Nha sĩ đã khuyên dùng loại kem đánh răng đặc biệt để giữ cho nướu của bệnh nhân khỏe mạnh."
+   }
+  ],
+  "id": "tsl-gum",
+  "image_query": "pink bubble gum candy",
+  "ipa": "/ɡʌm/",
+  "meaning_vi": "kẹo cao su",
+  "meaning_vi_extra": "nướu răng; chất keo",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "gum",
+  "word_family": [
+   "gummy (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "hesitant to",
+   "hesitant about",
+   "seem hesitant"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "uncertain and slow to act or speak because you feel unsure",
+  "examples": [
+   {
+    "en": "He seemed hesitant to ask questions during the first meeting.",
+    "target": "hesitant",
+    "vi": "Anh ấy có vẻ ngần ngại đặt câu hỏi trong cuộc họp đầu tiên."
+   },
+   {
+    "en": "Investors remain hesitant about funding the project until market conditions stabilize.",
+    "target": "hesitant",
+    "vi": "Các nhà đầu tư vẫn còn do dự về việc rót vốn cho dự án cho đến khi thị trường ổn định."
+   }
+  ],
+  "id": "tsl-hesitant",
+  "image_query": "woman thinking uncertain looking away",
+  "ipa": "/ˈhezɪtənt/",
+  "meaning_vi": "do dự",
+  "meaning_vi_extra": "ngần ngại; lưỡng lự",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "hesitant",
+  "word_family": [
+   "hesitate (v)",
+   "hesitation (n)",
+   "hesitantly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "economic indicator",
+   "key indicator",
+   "performance indicator"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a sign, measurement, or device that shows the state of something",
+  "examples": [
+   {
+    "en": "The red battery indicator light shows that the laptop needs charging.",
+    "target": "indicator",
+    "vi": "Đèn báo pin màu đỏ cho thấy máy tính xách tay cần được sạc."
+   },
+   {
+    "en": "Consumer spending is a key economic indicator closely watched by financial analysts.",
+    "target": "indicator",
+    "vi": "Chi tiêu của người tiêu dùng là một chỉ số kinh tế quan trọng được các nhà phân tích tài chính theo dõi sát sao."
+   }
+  ],
+  "id": "tsl-indicator",
+  "image_query": "car dashboard fuel gauge indicator",
+  "ipa": "/ˈɪndɪkeɪtər/",
+  "meaning_vi": "chỉ số",
+  "meaning_vi_extra": "dấu hiệu; đèn báo",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "indicator",
+  "word_family": [
+   "indicate (v)",
+   "indication (n)",
+   "indicative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "wrapped individually",
+   "priced individually",
+   "speak individually"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "one by one or separately rather than as a group",
+  "examples": [
+   {
+    "en": "Each glass item is wrapped individually before being placed in the box.",
+    "target": "individually",
+    "vi": "Mỗi món đồ thủy tinh được bọc riêng lẻ trước khi đặt vào hộp."
+   },
+   {
+    "en": "The manager met with every team member individually to review annual goals.",
+    "target": "individually",
+    "vi": "Người quản lý đã gặp riêng từng thành viên trong nhóm để xem xét mục tiêu hằng năm."
+   }
+  ],
+  "id": "tsl-individually",
+  "image_query": "individually wrapped pastries bakery box",
+  "ipa": "/ˌɪndɪˈvɪdʒuəli/",
+  "meaning_vi": "từng cái một",
+  "meaning_vi_extra": "riêng lẻ; cá nhân",
+  "pos": "adverb",
+  "topic": "Manufacturing & Logistics",
+  "word": "individually",
+  "word_family": [
+   "individual (adj)",
+   "individual (n)",
+   "individualize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "junior staff",
+   "junior position",
+   "junior partner"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "having a lower rank or less experience in an organization",
+  "examples": [
+   {
+    "en": "She started her career as a junior accountant at a small firm.",
+    "target": "junior",
+    "vi": "Cô ấy bắt đầu sự nghiệp với vị trí kế toán viên mới vào nghề tại một công ty nhỏ."
+   },
+   {
+    "en": "Senior engineers will mentor three junior staff members throughout this quarter.",
+    "target": "junior",
+    "vi": "Các kỹ sư cấp cao sẽ hướng dẫn ba nhân viên cấp dưới trong suốt quý này."
+   }
+  ],
+  "id": "tsl-junior",
+  "image_query": "young office employee working desk",
+  "ipa": "/ˈdʒuːniər/",
+  "meaning_vi": "cấp dưới",
+  "meaning_vi_extra": "mới vào nghề; nhỏ tuổi hơn",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "junior",
+  "word_family": [
+   "junior (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "healthy lifestyle",
+   "active lifestyle",
+   "lifestyle choice"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the typical way a person or group lives and spends time",
+  "examples": [
+   {
+    "en": "Regular exercise and fresh food support a healthy lifestyle.",
+    "target": "lifestyle",
+    "vi": "Tập thể dục đều đặn và thực phẩm tươi sống giúp duy trì lối sống lành mạnh."
+   },
+   {
+    "en": "Our new fitness center attracts busy professionals seeking a more active lifestyle.",
+    "target": "lifestyle",
+    "vi": "Trung tâm thể hình mới của chúng tôi thu hút những người đi làm bận rộn đang tìm kiếm lối sống năng động hơn."
+   }
+  ],
+  "id": "tsl-lifestyle",
+  "image_query": "person jogging park morning sun",
+  "ipa": "/ˈlaɪfstaɪl/",
+  "meaning_vi": "lối sống",
+  "meaning_vi_extra": "phong cách sống",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "lifestyle",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "do likewise",
+   "likewise important",
+   "react likewise"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in the same way or manner; also",
+  "examples": [
+   {
+    "en": "She thanked the host warmly, and her guests did likewise.",
+    "target": "likewise",
+    "vi": "Cô ấy cảm ơn chủ nhà nồng nhiệt, và các vị khách của cô cũng làm như vậy."
+   },
+   {
+    "en": "Tokyo office sales grew rapidly; likewise, the Seoul branch exceeded its target.",
+    "target": "likewise",
+    "vi": "Doanh số văn phòng Tokyo tăng nhanh; tương tự, chi nhánh Seoul cũng vượt mục tiêu đề ra."
+   }
+  ],
+  "id": "tsl-likewise",
+  "image_query": "two colleagues matching laptops office",
+  "ipa": "/ˈlaɪkwaɪz/",
+  "meaning_vi": "tương tự như vậy",
+  "meaning_vi_extra": "cũng thế",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "likewise",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "boost morale",
+   "employee morale",
+   "high morale"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the level of confidence and positive feelings shared by a group",
+  "examples": [
+   {
+    "en": "A friendly workplace helps keep employee morale high every day.",
+    "target": "morale",
+    "vi": "Một môi trường làm việc thân thiện giúp giữ tinh thần nhân viên luôn cao mỗi ngày."
+   },
+   {
+    "en": "Management organized a weekend retreat to boost staff morale after the merger.",
+    "target": "morale",
+    "vi": "Ban lãnh đạo đã tổ chức một chuyến nghỉ dưỡng cuối tuần để nâng cao tinh thần nhân viên sau vụ sáp nhập."
+   }
+  ],
+  "id": "tsl-morale",
+  "image_query": "office coworkers smiling cheering meeting",
+  "ipa": "/məˈræl/",
+  "meaning_vi": "tinh thần làm việc",
+  "meaning_vi_extra": "nhuệ khí; tâm trạng chung",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "morale",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "symphony orchestra",
+   "orchestra seats",
+   "orchestra conductor"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a large group of musicians playing classical instruments together",
+  "examples": [
+   {
+    "en": "The city orchestra will perform Beethoven's music this Saturday night.",
+    "target": "orchestra",
+    "vi": "Dàn nhạc giao hưởng thành phố sẽ biểu diễn nhạc của Beethoven vào tối thứ Bảy này."
+   },
+   {
+    "en": "Corporate sponsors funded the national orchestra for its upcoming international concert tour.",
+    "target": "orchestra",
+    "vi": "Các nhà tài trợ doanh nghiệp đã tài trợ cho dàn nhạc quốc gia trong chuyến lưu diễn quốc tế sắp tới."
+   }
+  ],
+  "id": "tsl-orchestra",
+  "image_query": "symphony orchestra musicians playing stage",
+  "ipa": "/ˈɔːrkɪstrə/",
+  "meaning_vi": "dàn nhạc giao hưởng",
+  "meaning_vi_extra": "dàn nhạc",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "orchestra",
+  "word_family": [
+   "orchestral (adj)",
+   "orchestrate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "organizational skills",
+   "organizational structure",
+   "organizational chart"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to how a company or event is arranged and managed",
+  "examples": [
+   {
+    "en": "Good organizational skills help assistants manage busy daily schedules.",
+    "target": "organizational",
+    "vi": "Kỹ năng tổ chức tốt giúp các trợ lý quản lý lịch trình hằng ngày bận rộn."
+   },
+   {
+    "en": "The company announced several organizational changes to improve communication between departments.",
+    "target": "organizational",
+    "vi": "Công ty đã thông báo một số thay đổi về mặt tổ chức nhằm cải thiện giao tiếp giữa các phòng ban."
+   }
+  ],
+  "id": "tsl-organizational",
+  "image_query": "whiteboard flowchart business planning office",
+  "ipa": "/ˌɔːrɡənəˈzeɪʃənəl/",
+  "meaning_vi": "thuộc về tổ chức",
+  "meaning_vi_extra": "có tính tổ chức",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "organizational",
+  "word_family": [
+   "organize (v)",
+   "organization (n)",
+   "organizer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "economic outlook",
+   "positive outlook",
+   "future outlook"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person's attitude toward life or the likely future of something",
+  "examples": [
+   {
+    "en": "Having a positive outlook makes solving daily problems much easier.",
+    "target": "outlook",
+    "vi": "Có quan điểm tích cực giúp việc giải quyết các vấn đề hằng ngày trở nên dễ dàng hơn nhiều."
+   },
+   {
+    "en": "Economists published an optimistic outlook for global trade growth next year.",
+    "target": "outlook",
+    "vi": "Các nhà kinh tế đã công bố một triển vọng lạc quan cho tăng trưởng thương mại toàn cầu năm tới."
+   }
+  ],
+  "id": "tsl-outlook",
+  "image_query": "businessperson looking out city window",
+  "ipa": "/ˈaʊtlʊk/",
+  "meaning_vi": "triển vọng",
+  "meaning_vi_extra": "quan điểm; góc nhìn",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "outlook",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "applied physics",
+   "laws of physics",
+   "physics professor"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the science that studies matter, energy, heat, light, and motion",
+  "examples": [
+   {
+    "en": "He studied physics at university before becoming a research engineer.",
+    "target": "physics",
+    "vi": "Anh ấy học vật lý ở đại học trước khi trở thành kỹ sư nghiên cứu."
+   },
+   {
+    "en": "Advances in applied physics enabled our laboratory to develop faster optical sensors.",
+    "target": "physics",
+    "vi": "Những tiến bộ trong vật lý ứng dụng đã giúp phòng thí nghiệm của chúng tôi phát triển các cảm biến quang học nhanh hơn."
+   }
+  ],
+  "id": "tsl-physics",
+  "image_query": "scientist laser optics physics laboratory",
+  "ipa": "/ˈfɪzɪks/",
+  "meaning_vi": "vật lý học",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "physics",
+  "word_family": [
+   "physical (adj)",
+   "physicist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "utility pole",
+   "flag pole",
+   "tent pole"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a long, thin piece of wood or metal standing upright",
+  "examples": [
+   {
+    "en": "The worker attached a bright warning sign to the metal pole.",
+    "target": "pole",
+    "vi": "Người công nhân gắn một biển cảnh báo sáng màu lên chiếc cột kim loại."
+   },
+   {
+    "en": "Strong winds damaged several utility poles along the highway last night.",
+    "target": "poles",
+    "vi": "Gió mạnh đã làm hư hại một số cột điện dọc đường cao tốc đêm qua."
+   }
+  ],
+  "id": "tsl-pole",
+  "image_query": "street lamp utility pole sidewalk",
+  "ipa": "/poʊl/",
+  "meaning_vi": "cái cột",
+  "meaning_vi_extra": "cây sào; địa cực",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "pole",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "jigsaw puzzle",
+   "solve a puzzle",
+   "crossword puzzle"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a game or problem that is difficult to solve or understand",
+  "examples": [
+   {
+    "en": "The children spent the rainy afternoon finishing a jigsaw puzzle.",
+    "target": "puzzle",
+    "vi": "Bọn trẻ dành cả buổi chiều mưa để hoàn thành trò chơi ghép hình."
+   },
+   {
+    "en": "Determining why shipping costs rose suddenly remains a puzzle for analysts.",
+    "target": "puzzle",
+    "vi": "Việc xác định lý do chi phí vận chuyển tăng đột ngột vẫn là một điều khó hiểu đối với các nhà phân tích."
+   }
+  ],
+  "id": "tsl-puzzle",
+  "image_query": "hands putting jigsaw puzzle pieces",
+  "ipa": "/ˈpʌzəl/",
+  "meaning_vi": "trò chơi ghép hình",
+  "meaning_vi_extra": "câu đố; điều khó hiểu",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "puzzle",
+  "word_family": [
+   "puzzle (v)",
+   "puzzled (adj)",
+   "puzzling (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "snowy weather",
+   "snowy road",
+   "snowy day"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "covered with snow or having a lot of falling snow",
+  "examples": [
+   {
+    "en": "Drivers should slow down on snowy mountain roads in winter.",
+    "target": "snowy",
+    "vi": "Tài xế nên giảm tốc độ trên những con đường núi có tuyết rơi vào mùa đông."
+   },
+   {
+    "en": "Several morning flights were delayed due to snowy conditions at the airport.",
+    "target": "snowy",
+    "vi": "Một số chuyến bay buổi sáng đã bị hoãn do thời tiết có tuyết tại sân bay."
+   }
+  ],
+  "id": "tsl-snowy",
+  "image_query": "snowy street winter falling snow",
+  "ipa": "/ˈsnoʊi/",
+  "meaning_vi": "có tuyết rơi",
+  "meaning_vi_extra": "phủ đầy tuyết",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "snowy",
+  "word_family": [
+   "snow (n)",
+   "snow (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "grilled steak",
+   "steak dinner",
+   "medium-rare steak"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a thick flat piece of beef or fish cooked by grilling",
+  "examples": [
+   {
+    "en": "I ordered a grilled steak with roasted vegetables for dinner.",
+    "target": "steak",
+    "vi": "Tôi đã gọi một phần bít tết nướng cùng rau củ nướng cho bữa tối."
+   },
+   {
+    "en": "The downtown restaurant is famous among business travelers for its tender steaks.",
+    "target": "steaks",
+    "vi": "Nhà hàng ở trung tâm thành phố nổi tiếng với khách công tác nhờ món bít tết mềm ngon."
+   }
+  ],
+  "id": "tsl-steak",
+  "image_query": "grilled beef steak plate restaurant",
+  "ipa": "/steɪk/",
+  "meaning_vi": "bít tết",
+  "meaning_vi_extra": "miếng thịt nướng",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "steak",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "price sticker",
+   "barcode sticker",
+   "warning sticker"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a small piece of paper or plastic with glue on the back",
+  "examples": [
+   {
+    "en": "Every notebook on the shelf has a yellow price sticker.",
+    "target": "sticker",
+    "vi": "Mỗi cuốn sổ trên kệ đều có một nhãn dán giá màu vàng."
+   },
+   {
+    "en": "Warehouse clerks attach barcode stickers to all incoming packages before storage.",
+    "target": "stickers",
+    "vi": "Nhân viên kho dán nhãn mã vạch lên tất cả các kiện hàng nhập về trước khi lưu kho."
+   }
+  ],
+  "id": "tsl-sticker",
+  "image_query": "price tag sticker product box",
+  "ipa": "/ˈstɪkər/",
+  "meaning_vi": "nhãn dán",
+  "meaning_vi_extra": "hình dán",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "sticker",
+  "word_family": [
+   "stick (v)",
+   "sticky (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "telecommunication network",
+   "telecommunication services",
+   "telecommunication company"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the technology of sending voice, video, or data over long distances",
+  "examples": [
+   {
+    "en": "Modern telecommunication lets families talk clearly across different continents.",
+    "target": "telecommunication",
+    "vi": "Viễn thông hiện đại giúp các gia đình trò chuyện rõ ràng giữa các châu lục khác nhau."
+   },
+   {
+    "en": "The telecommunication firm plans to expand its fiber-optic network next quarter.",
+    "target": "telecommunication",
+    "vi": "Công ty viễn thông dự định mở rộng mạng cáp quang vào quý tới."
+   }
+  ],
+  "id": "tsl-telecommunication",
+  "image_query": "cell phone communication tower sky",
+  "ipa": "/ˌtelɪkəˌmjuːnɪˈkeɪʃən/",
+  "meaning_vi": "viễn thông",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "telecommunication",
+  "word_family": [
+   "telecommunications (n)",
+   "communicate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "timely manner",
+   "timely delivery",
+   "timely reminder"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "happening at the best or most useful time",
+  "examples": [
+   {
+    "en": "Thank you for your timely reply to my email this morning.",
+    "target": "timely",
+    "vi": "Cảm ơn bạn đã phản hồi kịp thời email của tôi sáng nay."
+   },
+   {
+    "en": "Timely delivery of raw materials is essential for keeping factory production running.",
+    "target": "Timely",
+    "vi": "Việc giao nguyên liệu thô kịp thời là thiết yếu để duy trì hoạt động sản xuất của nhà máy."
+   }
+  ],
+  "id": "tsl-timely",
+  "image_query": "courier delivering package on time",
+  "ipa": "/ˈtaɪmli/",
+  "meaning_vi": "kịp thời",
+  "meaning_vi_extra": "đúng lúc",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "timely",
+  "word_family": [
+   "time (n)",
+   "timeliness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "feel uncomfortable",
+   "uncomfortable chair",
+   "uncomfortable situation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "causing physical pain, worry, or an unpleasant feeling",
+  "examples": [
+   {
+    "en": "These old office chairs feel very uncomfortable during long meetings.",
+    "target": "uncomfortable",
+    "vi": "Những chiếc ghế văn phòng cũ này tạo cảm giác rất không thoải mái trong các cuộc họp dài."
+   },
+   {
+    "en": "Several passengers complained about the uncomfortable seating on the overnight train.",
+    "target": "uncomfortable",
+    "vi": "Một số hành khách đã phàn nàn về chỗ ngồi không thoải mái trên chuyến tàu đêm."
+   }
+  ],
+  "id": "tsl-uncomfortable",
+  "image_query": "office worker rubbing back pain chair",
+  "ipa": "/ʌnˈkʌmftərbəl/",
+  "meaning_vi": "không thoải mái",
+  "meaning_vi_extra": "khó chịu; bất tiện",
+  "pos": "adjective",
+  "topic": "Everyday Life",
+  "word": "uncomfortable",
+  "word_family": [
+   "comfort (n)",
+   "comfortable (adj)",
+   "uncomfortably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "modern amenities",
+   "hotel amenities",
+   "local amenity"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a useful feature or service that makes a place more pleasant",
+  "examples": [
+   {
+    "en": "The new apartment building offers a gym as a free amenity.",
+    "target": "amenity",
+    "vi": "Tòa chung cư mới cung cấp phòng tập thể dục như một tiện nghi miễn phí."
+   },
+   {
+    "en": "Business travelers choose this hotel for its modern amenities and central location.",
+    "target": "amenities",
+    "vi": "Khách đi công tác chọn khách sạn này vì tiện nghi hiện đại và vị trí trung tâm."
+   }
+  ],
+  "id": "tsl-amenity",
+  "image_query": "luxury hotel swimming pool lounge",
+  "ipa": "/əˈmenəti/",
+  "meaning_vi": "tiện nghi",
+  "meaning_vi_extra": "tiện ích",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "amenity",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "approximate cost",
+   "approximate time",
+   "approximate number"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "close to the exact number or amount, though not completely exact",
+  "examples": [
+   {
+    "en": "The approximate travel time from the station is twenty minutes.",
+    "target": "approximate",
+    "vi": "Thời gian di chuyển xấp xỉ từ nhà ga là hai mươi phút."
+   },
+   {
+    "en": "Please provide an approximate cost estimate before we approve the renovation budget.",
+    "target": "approximate",
+    "vi": "Vui lòng cung cấp bản ước tính chi phí xấp xỉ trước khi chúng tôi phê duyệt ngân sách sửa chữa."
+   }
+  ],
+  "id": "tsl-approximate",
+  "image_query": "accountant calculating budget numbers desk",
+  "ipa": "/əˈprɑːksɪmət/",
+  "meaning_vi": "xấp xỉ",
+  "meaning_vi_extra": "gần đúng; ước chừng",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "approximate",
+  "word_family": [
+   "approximately (adv)",
+   "approximate (v)",
+   "approximation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "await approval",
+   "await reply",
+   "eagerly await"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to wait for something to happen or arrive",
+  "examples": [
+   {
+    "en": "Passengers patiently await the arrival of the afternoon express train.",
+    "target": "await",
+    "vi": "Hành khách kiên nhẫn chờ đợi chuyến tàu tốc hành buổi chiều đến."
+   },
+   {
+    "en": "We are currently awaiting final approval from the legal department before signing.",
+    "target": "awaiting",
+    "vi": "Hiện chúng tôi đang chờ phê duyệt cuối cùng từ phòng pháp chế trước khi ký kết."
+   }
+  ],
+  "id": "tsl-await",
+  "image_query": "traveler sitting airport gate waiting",
+  "ipa": "/əˈweɪt/",
+  "meaning_vi": "chờ đợi",
+  "meaning_vi_extra": "đợi",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "await",
+  "word_family": [
+   "wait (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "company barbecue",
+   "barbecue grill",
+   "host a barbecue"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an outdoor meal or party where food is cooked on a grill",
+  "examples": [
+   {
+    "en": "Our neighbors invited everyone to a backyard barbecue on Sunday.",
+    "target": "barbecue",
+    "vi": "Hàng xóm đã mời mọi người đến dự tiệc nướng ngoài trời ở sân sau vào Chủ nhật."
+   },
+   {
+    "en": "The company hosted a summer barbecue to celebrate its record sales quarter.",
+    "target": "barbecue",
+    "vi": "Công ty đã tổ chức một buổi tiệc nướng mùa hè để ăn mừng quý có doanh số kỷ lục."
+   }
+  ],
+  "id": "tsl-barbecue",
+  "image_query": "grilling meat outdoor barbecue party",
+  "ipa": "/ˈbɑːrbɪkjuː/",
+  "meaning_vi": "tiệc nướng ngoài trời",
+  "meaning_vi_extra": "thịt nướng; bếp nướng",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "barbecue",
+  "word_family": [
+   "barbecue (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "complete beginner",
+   "beginner level",
+   "beginner course"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person who has just started learning or doing something",
+  "examples": [
+   {
+    "en": "This Spanish class is designed specifically for absolute beginners.",
+    "target": "beginners",
+    "vi": "Lớp học tiếng Tây Ban Nha này được thiết kế riêng cho những người hoàn toàn mới bắt đầu."
+   },
+   {
+    "en": "Our software workshop includes a beginner guide for newly hired office assistants.",
+    "target": "beginner",
+    "vi": "Hội thảo phần mềm của chúng tôi có tài liệu hướng dẫn cho người mới dành cho trợ lý văn phòng mới tuyển."
+   }
+  ],
+  "id": "tsl-beginner",
+  "image_query": "person learning guitar music class",
+  "ipa": "/bɪˈɡɪnər/",
+  "meaning_vi": "người mới bắt đầu",
+  "meaning_vi_extra": "người mới học",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "beginner",
+  "word_family": [
+   "begin (v)",
+   "beginning (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "marine biology",
+   "molecular biology",
+   "biology lab"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the scientific study of living things such as plants and animals",
+  "examples": [
+   {
+    "en": "She teaches biology at a local college near downtown.",
+    "target": "biology",
+    "vi": "Cô ấy dạy môn sinh học tại một trường cao đẳng địa phương gần trung tâm thành phố."
+   },
+   {
+    "en": "Our medical research team hired two specialists with degrees in molecular biology.",
+    "target": "biology",
+    "vi": "Nhóm nghiên cứu y khoa của chúng tôi đã tuyển hai chuyên gia có bằng sinh học phân tử."
+   }
+  ],
+  "id": "tsl-biology",
+  "image_query": "scientist looking microscope biology lab",
+  "ipa": "/baɪˈɑːlədʒi/",
+  "meaning_vi": "sinh học",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "biology",
+  "word_family": [
+   "biological (adj)",
+   "biologist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "warm blanket",
+   "wool blanket",
+   "extra blanket"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a large warm piece of cloth used to cover someone in bed",
+  "examples": [
+   {
+    "en": "The hotel provides an extra wool blanket inside the closet.",
+    "target": "blanket",
+    "vi": "Khách sạn có cung cấp thêm một chiếc chăn len bên trong tủ quần áo."
+   },
+   {
+    "en": "Flight attendants handed out warm blankets to passengers before the overnight flight.",
+    "target": "blankets",
+    "vi": "Tiếp viên hàng không đã phát chăn ấm cho hành khách trước chuyến bay đêm."
+   }
+  ],
+  "id": "tsl-blanket",
+  "image_query": "folded warm wool blanket bed",
+  "ipa": "/ˈblæŋkɪt/",
+  "meaning_vi": "cái chăn",
+  "meaning_vi_extra": "tấm mền",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "blanket",
+  "word_family": [
+   "blanket (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "committee chairperson",
+   "board chairperson",
+   "serve as chairperson"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "the person who leads and controls a meeting or committee",
+  "examples": [
+   {
+    "en": "The chairperson opened the meeting promptly at nine o'clock.",
+    "target": "chairperson",
+    "vi": "Chủ tọa đã khai mạc cuộc họp đúng chín giờ."
+   },
+   {
+    "en": "As committee chairperson, Ms. Lin prepares the agenda for every board meeting.",
+    "target": "chairperson",
+    "vi": "Với tư cách chủ tịch ủy ban, bà Lin chuẩn bị chương trình nghị sự cho mỗi cuộc họp hội đồng quản trị."
+   }
+  ],
+  "id": "tsl-chairperson",
+  "image_query": "business leader speaking boardroom meeting",
+  "ipa": "/ˈtʃerpɜːrsən/",
+  "meaning_vi": "chủ tọa",
+  "meaning_vi_extra": "chủ tịch hội đồng",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "chairperson",
+  "word_family": [
+   "chair (v)",
+   "chairmanship (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "charitable organization",
+   "charitable donation",
+   "charitable event"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "giving money, food, or help freely to people in need",
+  "examples": [
+   {
+    "en": "Many residents donate old clothes to local charitable groups.",
+    "target": "charitable",
+    "vi": "Nhiều cư dân quyên góp quần áo cũ cho các tổ chức từ thiện địa phương."
+   },
+   {
+    "en": "The corporation makes annual charitable contributions to support regional education programs.",
+    "target": "charitable",
+    "vi": "Tập đoàn thực hiện các khoản đóng góp từ thiện hằng năm để hỗ trợ các chương trình giáo dục khu vực."
+   }
+  ],
+  "id": "tsl-charitable",
+  "image_query": "volunteers packing charity donation boxes",
+  "ipa": "/ˈtʃærətəbəl/",
+  "meaning_vi": "từ thiện",
+  "meaning_vi_extra": "nhân ái; làm phúc",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "charitable",
+  "word_family": [
+   "charity (n)",
+   "charitably (adv)"
+  ]
+ }
+]

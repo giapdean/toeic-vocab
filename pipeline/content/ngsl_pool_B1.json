@@ -1,0 +1,327 @@
+[
+ {
+  "meaning_vi": "sự đa dạng",
+  "pos": "noun",
+  "word": "variety"
+ },
+ {
+  "meaning_vi": "thêm vào",
+  "pos": "verb",
+  "word": "add"
+ },
+ {
+  "meaning_vi": "sớm",
+  "pos": "adverb",
+  "word": "soon"
+ },
+ {
+  "meaning_vi": "hoàn chỉnh",
+  "pos": "adjective",
+  "word": "complete"
+ },
+ {
+  "meaning_vi": "tập trung",
+  "pos": "verb",
+  "word": "focus"
+ },
+ {
+  "meaning_vi": "phần còn lại",
+  "pos": "noun",
+  "word": "rest"
+ },
+ {
+  "meaning_vi": "sự kiện",
+  "pos": "noun",
+  "word": "event"
+ },
+ {
+  "meaning_vi": "tổng quát",
+  "pos": "adjective",
+  "word": "general"
+ },
+ {
+  "meaning_vi": "đại lý",
+  "pos": "noun",
+  "word": "agent"
+ },
+ {
+  "meaning_vi": "xanh dương",
+  "pos": "adjective",
+  "word": "blue"
+ },
+ {
+  "meaning_vi": "loại",
+  "pos": "noun",
+  "word": "type"
+ },
+ {
+  "meaning_vi": "tài nguyên",
+  "pos": "noun",
+  "word": "resource"
+ },
+ {
+  "meaning_vi": "cuộc đua",
+  "pos": "noun",
+  "word": "race"
+ },
+ {
+  "meaning_vi": "bài kiểm tra",
+  "pos": "noun",
+  "word": "test"
+ },
+ {
+  "meaning_vi": "quá khứ",
+  "pos": "noun",
+  "word": "past"
+ },
+ {
+  "meaning_vi": "tự do",
+  "pos": "adjective",
+  "word": "free"
+ },
+ {
+  "meaning_vi": "danh sách",
+  "pos": "noun",
+  "word": "list"
+ },
+ {
+  "meaning_vi": "tự nhiên",
+  "pos": "adjective",
+  "word": "natural"
+ },
+ {
+  "meaning_vi": "phản ánh",
+  "pos": "verb",
+  "word": "reflect"
+ },
+ {
+  "meaning_vi": "cơ sở",
+  "pos": "noun",
+  "word": "base"
+ },
+ {
+  "meaning_vi": "sự nghi ngờ",
+  "pos": "noun",
+  "word": "doubt"
+ },
+ {
+  "meaning_vi": "du lịch",
+  "pos": "verb",
+  "word": "travel"
+ },
+ {
+  "meaning_vi": "tảng đá",
+  "pos": "noun",
+  "word": "rock"
+ },
+ {
+  "meaning_vi": "sự thiếu hụt",
+  "pos": "noun",
+  "word": "lack"
+ },
+ {
+  "meaning_vi": "do đó",
+  "pos": "adverb",
+  "word": "therefore"
+ },
+ {
+  "meaning_vi": "khách sạn",
+  "pos": "noun",
+  "word": "hotel"
+ },
+ {
+  "meaning_vi": "bảo vệ",
+  "pos": "verb",
+  "word": "protect"
+ },
+ {
+  "meaning_vi": "giảm",
+  "pos": "verb",
+  "word": "reduce"
+ },
+ {
+  "meaning_vi": "câu chuyện",
+  "pos": "noun",
+  "word": "story"
+ },
+ {
+  "meaning_vi": "cô gái",
+  "pos": "noun",
+  "word": "girl"
+ },
+ {
+  "meaning_vi": "riêng tư",
+  "pos": "adjective",
+  "word": "private"
+ },
+ {
+  "meaning_vi": "có sẵn",
+  "pos": "adjective",
+  "word": "available"
+ },
+ {
+  "meaning_vi": "cơ hội",
+  "pos": "noun",
+  "word": "opportunity"
+ },
+ {
+  "meaning_vi": "tài chính",
+  "pos": "adjective",
+  "word": "financial"
+ },
+ {
+  "meaning_vi": "chính trị",
+  "pos": "adjective",
+  "word": "political"
+ },
+ {
+  "meaning_vi": "phương tiện",
+  "pos": "noun",
+  "word": "medium"
+ },
+ {
+  "meaning_vi": "chính sách",
+  "pos": "noun",
+  "word": "policy"
+ },
+ {
+  "meaning_vi": "cấu trúc",
+  "pos": "noun",
+  "word": "structure"
+ },
+ {
+  "meaning_vi": "trang giấy",
+  "pos": "noun",
+  "word": "page"
+ },
+ {
+  "meaning_vi": "hữu ích",
+  "pos": "adjective",
+  "word": "useful"
+ },
+ {
+  "meaning_vi": "nhu cầu",
+  "pos": "noun",
+  "word": "demand"
+ },
+ {
+  "meaning_vi": "bản ghi",
+  "pos": "noun",
+  "word": "record"
+ },
+ {
+  "meaning_vi": "liên kết",
+  "pos": "noun",
+  "word": "link"
+ },
+ {
+  "meaning_vi": "sự vận hành",
+  "pos": "noun",
+  "word": "operation"
+ },
+ {
+  "meaning_vi": "con trai",
+  "pos": "noun",
+  "word": "son"
+ },
+ {
+  "meaning_vi": "đạt tới",
+  "pos": "verb",
+  "word": "reach"
+ },
+ {
+  "meaning_vi": "phong cách",
+  "pos": "noun",
+  "word": "style"
+ },
+ {
+  "meaning_vi": "sự liên lạc",
+  "pos": "noun",
+  "word": "contact"
+ },
+ {
+  "meaning_vi": "duy trì",
+  "pos": "verb",
+  "word": "maintain"
+ },
+ {
+  "meaning_vi": "chính xác",
+  "pos": "adverb",
+  "word": "exactly"
+ },
+ {
+  "meaning_vi": "trung tâm",
+  "pos": "adjective",
+  "word": "central"
+ },
+ {
+  "meaning_vi": "giáo viên",
+  "pos": "noun",
+  "word": "teacher"
+ },
+ {
+  "meaning_vi": "lực lượng",
+  "pos": "noun",
+  "word": "force"
+ },
+ {
+  "meaning_vi": "ứng viên",
+  "pos": "noun",
+  "word": "candidate"
+ },
+ {
+  "meaning_vi": "giết",
+  "pos": "verb",
+  "word": "kill"
+ },
+ {
+  "meaning_vi": "nhà lãnh đạo",
+  "pos": "noun",
+  "word": "leader"
+ },
+ {
+  "meaning_vi": "xã hội",
+  "pos": "adjective",
+  "word": "social"
+ },
+ {
+  "meaning_vi": "chờ đợi",
+  "pos": "verb",
+  "word": "wait"
+ },
+ {
+  "meaning_vi": "cuộc thảo luận",
+  "pos": "noun",
+  "word": "discussion"
+ },
+ {
+  "meaning_vi": "mở rộng",
+  "pos": "verb",
+  "word": "extend"
+ },
+ {
+  "meaning_vi": "công nhân",
+  "pos": "noun",
+  "word": "worker"
+ },
+ {
+  "meaning_vi": "buổi tối",
+  "pos": "noun",
+  "word": "evening"
+ },
+ {
+  "meaning_vi": "chứa đựng",
+  "pos": "verb",
+  "word": "contain"
+ },
+ {
+  "meaning_vi": "cặp đôi",
+  "pos": "noun",
+  "word": "couple"
+ },
+ {
+  "meaning_vi": "hình dạng",
+  "pos": "noun",
+  "word": "shape"
+ }
+]

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+pipeline/.venv/
+pipeline/.env
+pipeline/cache/
+pipeline/models/
+__pycache__/
+*.wav
+pipeline/*.mp3
