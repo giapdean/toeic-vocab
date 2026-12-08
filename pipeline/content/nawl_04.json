@@ -1,0 +1,1298 @@
+[
+ {
+  "collocations": [
+   "bilingual dictionary",
+   "online dictionary",
+   "look up in a dictionary"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A book or online resource listing words with their meanings and spellings.",
+  "examples": [
+   {
+    "en": "Please check the spelling of that word in the dictionary.",
+    "target": "dictionary",
+    "vi": "Vui lòng kiểm tra chính tả của từ đó trong từ điển."
+   },
+   {
+    "en": "Our company provides a bilingual business dictionary for all new translators.",
+    "target": "dictionary",
+    "vi": "Công ty chúng tôi cung cấp từ điển kinh doanh song ngữ cho tất cả biên dịch viên mới."
+   }
+  ],
+  "id": "nawl-dictionary",
+  "image_query": "open dictionary book on wooden desk",
+  "ipa": "/ˈdɪkʃəˌnɛri/",
+  "meaning_vi": "từ điển",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "dictionary",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "rapid acceleration",
+   "economic acceleration",
+   "acceleration in growth"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An increase in the speed, rate, or progress of something.",
+  "examples": [
+   {
+    "en": "The new sports car offers smooth acceleration on the highway.",
+    "target": "acceleration",
+    "vi": "Mẫu xe thể thao mới mang lại khả năng tăng tốc mượt mà trên đường cao tốc."
+   },
+   {
+    "en": "Management expects an acceleration in sales growth during the fourth quarter.",
+    "target": "acceleration",
+    "vi": "Ban giám đốc kỳ vọng sự tăng tốc trong tăng trưởng doanh số vào quý tư."
+   }
+  ],
+  "id": "nawl-acceleration",
+  "image_query": "car speedometer needle rising fast",
+  "ipa": "/əkˌsɛləˈreɪʃən/",
+  "meaning_vi": "sự tăng tốc",
+  "meaning_vi_extra": "gia tốc; sự đẩy nhanh",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "acceleration",
+  "word_family": [
+   "accelerate (v)",
+   "accelerator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "single strand",
+   "cotton strand",
+   "strands of wire"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A single thin length of thread, fiber, hair, or wire.",
+  "examples": [
+   {
+    "en": "The worker tied each thin strand of wire carefully together.",
+    "target": "strand",
+    "vi": "Người công nhân buộc cẩn thận từng sợi dây mảnh lại với nhau."
+   },
+   {
+    "en": "Our textile factory inspects every cotton strand before weaving the fabric.",
+    "target": "strand",
+    "vi": "Nhà máy dệt của chúng tôi kiểm tra từng sợi bông trước khi dệt vải."
+   }
+  ],
+  "id": "nawl-strand",
+  "image_query": "close up twisted rope strands",
+  "ipa": "/strænd/",
+  "meaning_vi": "sợi dây",
+  "meaning_vi_extra": "bờ biển; yếu tố",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "strand",
+  "word_family": [
+   "stranded (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "ancient philosopher",
+   "modern philosopher",
+   "moral philosopher"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person who studies or writes about fundamental ideas and truth.",
+  "examples": [
+   {
+    "en": "That famous philosopher wrote several popular books about human happiness.",
+    "target": "philosopher",
+    "vi": "Vị triết gia nổi tiếng đó đã viết nhiều cuốn sách phổ biến về hạnh phúc con người."
+   },
+   {
+    "en": "The keynote speaker quoted an ancient philosopher during the leadership seminar.",
+    "target": "philosopher",
+    "vi": "Diễn giả chính đã trích dẫn lời của một triết gia cổ đại trong hội thảo lãnh đạo."
+   }
+  ],
+  "id": "nawl-philosopher",
+  "image_query": "marble statue of ancient Greek thinker",
+  "ipa": "/fəˈlɑsəfər/",
+  "meaning_vi": "triết gia",
+  "meaning_vi_extra": "nhà triết học",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "philosopher",
+  "word_family": [
+   "philosophy (n)",
+   "philosophical (adj)",
+   "philosophically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "specific wavelength",
+   "light wavelength",
+   "on the same wavelength"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The distance between two waves of light, sound, or energy.",
+  "examples": [
+   {
+    "en": "This medical sensor measures light at a specific wavelength.",
+    "target": "wavelength",
+    "vi": "Cảm biến y tế này đo ánh sáng ở một bước sóng cụ thể."
+   },
+   {
+    "en": "Our engineering team calibrated the laser to a shorter optical wavelength.",
+    "target": "wavelength",
+    "vi": "Đội ngũ kỹ sư của chúng tôi đã hiệu chỉnh tia laser sang bước sóng quang học ngắn hơn."
+   }
+  ],
+  "id": "nawl-wavelength",
+  "image_query": "colorful light spectrum waves science lab",
+  "ipa": "/ˈweɪvˌlɛŋθ/",
+  "meaning_vi": "bước sóng",
+  "meaning_vi_extra": "cùng suy nghĩ",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "wavelength",
+  "word_family": [
+   "wave (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "within the realm of",
+   "realm of possibility",
+   "digital realm"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A particular area of activity, interest, knowledge, or rule.",
+  "examples": [
+   {
+    "en": "Online shopping has changed the realm of modern retail.",
+    "target": "realm",
+    "vi": "Mua sắm trực tuyến đã làm thay đổi lĩnh vực bán lẻ hiện đại."
+   },
+   {
+    "en": "Artificial intelligence is expanding rapidly within the realm of customer service.",
+    "target": "realm",
+    "vi": "Trí tuệ nhân tạo đang mở rộng nhanh chóng trong lĩnh vực dịch vụ khách hàng."
+   }
+  ],
+  "id": "nawl-realm",
+  "image_query": "business person looking at futuristic hologram",
+  "ipa": "/rɛlm/",
+  "meaning_vi": "lĩnh vực",
+  "meaning_vi_extra": "vương quốc",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "realm",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "data replication",
+   "exact replication",
+   "database replication"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The process of making an exact copy of something.",
+  "examples": [
+   {
+    "en": "The system performs automatic data replication every night at midnight.",
+    "target": "replication",
+    "vi": "Hệ thống thực hiện sao chép dữ liệu tự động vào lúc nửa đêm hằng ngày."
+   },
+   {
+    "en": "Database replication ensures our branch offices always have updated client records.",
+    "target": "replication",
+    "vi": "Việc sao chép cơ sở dữ liệu đảm bảo các văn phòng chi nhánh luôn có hồ sơ khách hàng mới nhất."
+   }
+  ],
+  "id": "nawl-replication",
+  "image_query": "server room data backup computers",
+  "ipa": "/ˌrɛpləˈkeɪʃən/",
+  "meaning_vi": "sự sao chép",
+  "meaning_vi_extra": "sự nhân bản; sự lặp lại",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "replication",
+  "word_family": [
+   "replicate (v)",
+   "replica (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "wash basin",
+   "bathroom basin",
+   "ceramic basin"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A bowl-shaped sink used for washing hands or holding water.",
+  "examples": [
+   {
+    "en": "Please turn off the faucet above the bathroom basin.",
+    "target": "basin",
+    "vi": "Vui lòng tắt vòi nước phía trên bồn rửa phòng tắm."
+   },
+   {
+    "en": "The hotel renovated every guest suite with a modern ceramic wash basin.",
+    "target": "basin",
+    "vi": "Khách sạn đã cải tạo mọi phòng hạng sang với bồn rửa bằng gốm hiện đại."
+   }
+  ],
+  "id": "nawl-basin",
+  "image_query": "modern white bathroom sink basin",
+  "ipa": "/ˈbeɪsən/",
+  "meaning_vi": "bồn rửa",
+  "meaning_vi_extra": "lưu vực; chậu",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "basin",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "interestingly enough",
+   "quite interestingly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that attracts attention or causes curiosity.",
+  "examples": [
+   {
+    "en": "Interestingly, most customers preferred the smaller package over the large one.",
+    "target": "Interestingly",
+    "vi": "Thú vị thay, hầu hết khách hàng lại thích gói nhỏ hơn so với gói lớn."
+   },
+   {
+    "en": "Interestingly, our survey showed higher employee satisfaction among remote workers.",
+    "target": "Interestingly",
+    "vi": "Thú vị thay, khảo sát của chúng tôi cho thấy mức độ hài lòng cao hơn ở nhân viên làm việc từ xa."
+   }
+  ],
+  "id": "nawl-interestingly",
+  "image_query": "coworkers surprised smiling looking at chart",
+  "ipa": "/ˈɪntrəstɪŋli/",
+  "meaning_vi": "thú vị thay",
+  "meaning_vi_extra": "đáng chú ý là",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "interestingly",
+  "word_family": [
+   "interest (n)",
+   "interesting (adj)",
+   "interested (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "training curriculum",
+   "core curriculum",
+   "school curriculum"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The group of subjects or courses taught in a school or program.",
+  "examples": [
+   {
+    "en": "The business school updated its accounting curriculum this fall.",
+    "target": "curriculum",
+    "vi": "Trường kinh doanh đã cập nhật chương trình học kế toán vào mùa thu này."
+   },
+   {
+    "en": "Our training department designed a new curriculum for incoming sales representatives.",
+    "target": "curriculum",
+    "vi": "Phòng đào tạo của chúng tôi đã thiết kế một chương trình học mới cho nhân viên kinh doanh mới vào."
+   }
+  ],
+  "id": "nawl-curriculum",
+  "image_query": "teacher presenting course plan on whiteboard",
+  "ipa": "/kəˈrɪkjələm/",
+  "meaning_vi": "chương trình học",
+  "meaning_vi_extra": "giáo trình",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "curriculum",
+  "word_family": [
+   "curricular (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "job displacement",
+   "water displacement",
+   "temporary displacement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The act of forcing something or someone out of its usual place.",
+  "examples": [
+   {
+    "en": "The construction project caused the temporary displacement of local residents.",
+    "target": "displacement",
+    "vi": "Dự án xây dựng đã gây ra sự di dời tạm thời cho cư dân địa phương."
+   },
+   {
+    "en": "Automation led to the displacement of several manual assembly line jobs.",
+    "target": "displacement",
+    "vi": "Tự động hóa đã dẫn đến sự thay thế một số công việc lắp ráp thủ công trên dây chuyền."
+   }
+  ],
+  "id": "nawl-displacement",
+  "image_query": "workers moving boxes out of office",
+  "ipa": "/dɪsˈpleɪsmənt/",
+  "meaning_vi": "sự thay thế",
+  "meaning_vi_extra": "sự di dời; lượng giãn nước",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "displacement",
+  "word_family": [
+   "displace (v)",
+   "displaced (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "coherent strategy",
+   "coherent plan",
+   "coherent explanation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Logical, clear, and well-organized so people can easily understand it.",
+  "examples": [
+   {
+    "en": "She wrote a clear and coherent summary of the meeting.",
+    "target": "coherent",
+    "vi": "Cô ấy đã viết một bản tóm tắt cuộc họp rõ ràng và mạch lạc."
+   },
+   {
+    "en": "The marketing director presented a coherent strategy for entering Asian markets.",
+    "target": "coherent",
+    "vi": "Giám đốc tiếp thị đã trình bày một chiến lược mạch lạc để thâm nhập thị trường châu Á."
+   }
+  ],
+  "id": "nawl-coherent",
+  "image_query": "businesswoman presenting organized slides meeting",
+  "ipa": "/koʊˈhɪrənt/",
+  "meaning_vi": "mạch lạc",
+  "meaning_vi_extra": "chặt chẽ; nhất quán",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "coherent",
+  "word_family": [
+   "coherence (n)",
+   "coherently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "ancient civilization",
+   "modern civilization",
+   "human civilization"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A well-organized human society with advanced culture, laws, and cities.",
+  "examples": [
+   {
+    "en": "The museum exhibition explores daily life in an ancient civilization.",
+    "target": "civilization",
+    "vi": "Triển lãm bảo tàng khám phá đời sống hằng ngày trong một nền văn minh cổ đại."
+   },
+   {
+    "en": "Tourists visited the historic ruins left behind by a Mayan civilization.",
+    "target": "civilization",
+    "vi": "Du khách đã tham quan những tàn tích lịch sử do nền văn minh Maya để lại."
+   }
+  ],
+  "id": "nawl-civilization",
+  "image_query": "ancient stone temple ruins tourist site",
+  "ipa": "/ˌsɪvələˈzeɪʃən/",
+  "meaning_vi": "nền văn minh",
+  "meaning_vi_extra": "xã hội phát triển",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "civilization",
+  "word_family": [
+   "civilize (v)",
+   "civilized (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "bacterial infection",
+   "bacterial growth",
+   "bacterial contamination"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to or caused by tiny single-celled organisms called bacteria.",
+  "examples": [
+   {
+    "en": "The doctor prescribed medicine to treat a mild bacterial infection.",
+    "target": "bacterial",
+    "vi": "Bác sĩ đã kê đơn thuốc để điều trị một ca nhiễm trùng do vi khuẩn nhẹ."
+   },
+   {
+    "en": "Strict kitchen sanitation prevents bacterial contamination in our food processing plant.",
+    "target": "bacterial",
+    "vi": "Vệ sinh nhà bếp nghiêm ngặt ngăn ngừa sự nhiễm khuẩn trong nhà máy chế biến thực phẩm của chúng tôi."
+   }
+  ],
+  "id": "nawl-bacterial",
+  "image_query": "scientist looking through laboratory microscope",
+  "ipa": "/bækˈtɪriəl/",
+  "meaning_vi": "thuộc vi khuẩn",
+  "meaning_vi_extra": "do vi khuẩn gây ra",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "bacterial",
+  "word_family": [
+   "bacteria (n)",
+   "bacterium (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "exponential growth",
+   "exponential increase",
+   "exponential rate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Growing or increasing more and more rapidly over time.",
+  "examples": [
+   {
+    "en": "The city saw exponential growth in bicycle commuters last year.",
+    "target": "exponential",
+    "vi": "Thành phố đã chứng kiến sự tăng trưởng theo cấp số nhân về số người đi làm bằng xe đạp năm ngoái."
+   },
+   {
+    "en": "Cloud storage demand has experienced exponential expansion across global enterprises.",
+    "target": "exponential",
+    "vi": "Nhu cầu lưu trữ đám mây đã trải qua sự mở rộng theo cấp số nhân trên các doanh nghiệp toàn cầu."
+   }
+  ],
+  "id": "nawl-exponential",
+  "image_query": "upward steep financial growth chart",
+  "ipa": "/ˌɛkspəˈnɛnʃəl/",
+  "meaning_vi": "theo cấp số nhân",
+  "meaning_vi_extra": "tăng vọt",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "exponential",
+  "word_family": [
+   "exponentially (adv)",
+   "exponent (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "career progression",
+   "natural progression",
+   "steady progression"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A gradual movement or development from one stage to the next.",
+  "examples": [
+   {
+    "en": "The coach praised the steady progression of the young athletes.",
+    "target": "progression",
+    "vi": "Huấn luyện viên khen ngợi sự tiến bộ ổn định của các vận động viên trẻ."
+   },
+   {
+    "en": "Our company offers a clear career progression from analyst to manager.",
+    "target": "progression",
+    "vi": "Công ty chúng tôi cung cấp lộ trình thăng tiến nghề nghiệp rõ ràng từ chuyên viên phân tích lên quản lý."
+   }
+  ],
+  "id": "nawl-progression",
+  "image_query": "person climbing stairs toward bright window",
+  "ipa": "/prəˈɡrɛʃən/",
+  "meaning_vi": "sự tiến triển",
+  "meaning_vi_extra": "sự thăng tiến; chuỗi tiếp nối",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "progression",
+  "word_family": [
+   "progress (n)",
+   "progress (v)",
+   "progressive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "gas cylinder",
+   "hydraulic cylinder",
+   "metal cylinder"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A solid or hollow tube-shaped object with circular ends.",
+  "examples": [
+   {
+    "en": "The technician replaced the empty gas cylinder in the kitchen.",
+    "target": "cylinder",
+    "vi": "Kỹ thuật viên đã thay bình gas rỗng trong nhà bếp."
+   },
+   {
+    "en": "Each steel cylinder must pass pressure testing before leaving our warehouse.",
+    "target": "cylinder",
+    "vi": "Mỗi bình thép hình trụ phải vượt qua bài kiểm tra áp suất trước khi rời kho của chúng tôi."
+   }
+  ],
+  "id": "nawl-cylinder",
+  "image_query": "metal gas cylinders in warehouse",
+  "ipa": "/ˈsɪləndər/",
+  "meaning_vi": "hình trụ",
+  "meaning_vi_extra": "xi-lanh; bình trụ",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "cylinder",
+  "word_family": [
+   "cylindrical (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "low sodium",
+   "sodium content",
+   "sodium intake"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A silver-white chemical element found naturally in common table salt.",
+  "examples": [
+   {
+    "en": "This canned soup contains less sodium than the regular brand.",
+    "target": "sodium",
+    "vi": "Món súp đóng hộp này chứa ít natri hơn nhãn hiệu thông thường."
+   },
+   {
+    "en": "Our restaurant offers reduced sodium options for health-conscious business travelers.",
+    "target": "sodium",
+    "vi": "Nhà hàng của chúng tôi cung cấp các lựa chọn giảm natri cho khách công tác quan tâm đến sức khỏe."
+   }
+  ],
+  "id": "nawl-sodium",
+  "image_query": "nutrition facts food label salt",
+  "ipa": "/ˈsoʊdiəm/",
+  "meaning_vi": "natri",
+  "meaning_vi_extra": "muối natri",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "sodium",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "predominantly used",
+   "predominantly composed of",
+   "predominantly located"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Mainly or for the most part.",
+  "examples": [
+   {
+    "en": "The seaside resort attracts tourists predominantly during the summer months.",
+    "target": "predominantly",
+    "vi": "Khu nghỉ dưỡng ven biển thu hút khách du lịch chủ yếu trong những tháng mùa hè."
+   },
+   {
+    "en": "Our consulting firm serves clients predominantly in the financial services sector.",
+    "target": "predominantly",
+    "vi": "Công ty tư vấn của chúng tôi phục vụ khách hàng chủ yếu trong lĩnh vực dịch vụ tài chính."
+   }
+  ],
+  "id": "nawl-predominantly",
+  "image_query": "crowd of business commuters city street",
+  "ipa": "/prɪˈdɑmənəntli/",
+  "meaning_vi": "chủ yếu",
+  "meaning_vi_extra": "phần lớn",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "predominantly",
+  "word_family": [
+   "predominant (adj)",
+   "predominate (v)",
+   "predominance (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "steady oscillation",
+   "frequency of oscillation",
+   "vertical oscillation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Regular movement back and forth or up and down between limits.",
+  "examples": [
+   {
+    "en": "The electric fan stopped its smooth oscillation after a power surge.",
+    "target": "oscillation",
+    "vi": "Chiếc quạt điện đã ngừng chuyển động xoay qua lại êm ái sau sự cố tăng áp."
+   },
+   {
+    "en": "Engineers measured the machine's vibration and oscillation during the safety inspection.",
+    "target": "oscillation",
+    "vi": "Các kỹ sư đã đo độ rung và sự dao động của máy trong quá trình kiểm tra an toàn."
+   }
+  ],
+  "id": "nawl-oscillation",
+  "image_query": "metal pendulum swinging in physics lab",
+  "ipa": "/ˌɑsəˈleɪʃən/",
+  "meaning_vi": "sự dao động",
+  "meaning_vi_extra": "sự rung lắc",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "oscillation",
+  "word_family": [
+   "oscillate (v)",
+   "oscillator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "impulse buying",
+   "on an impulse",
+   "sudden impulse"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A sudden strong wish to do something without planning first.",
+  "examples": [
+   {
+    "en": "She bought a colorful scarf at the counter on an impulse.",
+    "target": "impulse",
+    "vi": "Cô ấy đã mua một chiếc khăn quàng cổ sặc sỡ tại quầy theo sự bốc đồng nhất thời."
+   },
+   {
+    "en": "Supermarkets place small snacks near checkout lanes to encourage impulse buying.",
+    "target": "impulse",
+    "vi": "Các siêu thị đặt đồ ăn nhẹ nhỏ gần quầy thanh toán để khuyến khích việc mua hàng theo cảm hứng."
+   }
+  ],
+  "id": "nawl-impulse",
+  "image_query": "shopper grabbing snack at checkout counter",
+  "ipa": "/ˈɪmpʌls/",
+  "meaning_vi": "sự bốc đồng",
+  "meaning_vi_extra": "thôi thúc nhất thời; xung lực",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "impulse",
+  "word_family": [
+   "impulsive (adj)",
+   "impulsively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "economic theorist",
+   "management theorist",
+   "leading theorist"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person who develops general ideas or principles to explain something.",
+  "examples": [
+   {
+    "en": "An economic theorist spoke about inflation on the morning news.",
+    "target": "theorist",
+    "vi": "Một nhà lý thuyết kinh tế đã nói về lạm phát trên bản tin buổi sáng."
+   },
+   {
+    "en": "Several management theorists attended the annual conference on workplace productivity.",
+    "target": "theorists",
+    "vi": "Nhiều nhà lý thuyết quản trị đã tham dự hội nghị thường niên về năng suất nơi làm việc."
+   }
+  ],
+  "id": "nawl-theorist",
+  "image_query": "professor writing formulas on blackboard",
+  "ipa": "/ˈθɪrɪst/",
+  "meaning_vi": "nhà lý thuyết",
+  "meaning_vi_extra": "người lập thuyết",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "theorist",
+  "word_family": [
+   "theory (n)",
+   "theoretical (adj)",
+   "theorize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "crystal glass",
+   "crystal clear",
+   "crystal trophy"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Clear high-quality glass or a solid mineral with regular flat faces.",
+  "examples": [
+   {
+    "en": "The hotel lobby features a large crystal chandelier above the desk.",
+    "target": "crystal",
+    "vi": "Sảnh khách sạn có một chiếc đèn chùm pha lê lớn phía trên quầy lễ tân."
+   },
+   {
+    "en": "We ordered engraved crystal trophies to honor our top sales performers.",
+    "target": "crystal",
+    "vi": "Chúng tôi đã đặt những chiếc cúp pha lê khắc chữ để vinh danh các nhân viên bán hàng xuất sắc nhất."
+   }
+  ],
+  "id": "nawl-crystal",
+  "image_query": "sparkling crystal chandelier in hotel lobby",
+  "ipa": "/ˈkrɪstəl/",
+  "meaning_vi": "pha lê",
+  "meaning_vi_extra": "tinh thể",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "crystal",
+  "word_family": [
+   "crystallize (v)",
+   "crystalline (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "bird nest",
+   "build a nest",
+   "nest egg"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A structure built by birds or insects to hold their eggs.",
+  "examples": [
+   {
+    "en": "Two small birds built a neat nest in our garden tree.",
+    "target": "nest",
+    "vi": "Hai chú chim nhỏ đã làm một cái tổ gọn gàng trên cây trong vườn của chúng tôi."
+   },
+   {
+    "en": "Maintenance workers safely relocated the bird nest away from the roof.",
+    "target": "nest",
+    "vi": "Nhân viên bảo trì đã di dời an toàn tổ chim ra khỏi mái nhà."
+   }
+  ],
+  "id": "nawl-nest",
+  "image_query": "bird nest on green tree branch",
+  "ipa": "/nɛst/",
+  "meaning_vi": "tổ chim",
+  "meaning_vi_extra": "tổ; nơi trú ẩn",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "nest",
+  "word_family": [
+   "nest (v)",
+   "nesting (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "fossil fuels",
+   "dinosaur fossil",
+   "ancient fossil"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The preserved remains of an ancient plant or animal in rock.",
+  "examples": [
+   {
+    "en": "The science museum displays a giant dinosaur fossil in the hall.",
+    "target": "fossil",
+    "vi": "Bảo tàng khoa học trưng bày một hóa thạch khủng long khổng lồ ở sảnh chính."
+   },
+   {
+    "en": "The energy company plans to reduce its reliance on fossil fuels.",
+    "target": "fossil",
+    "vi": "Công ty năng lượng dự định giảm sự phụ thuộc vào nhiên liệu hóa thạch."
+   }
+  ],
+  "id": "nawl-fossil",
+  "image_query": "dinosaur fossil skeleton in museum",
+  "ipa": "/ˈfɑsəl/",
+  "meaning_vi": "hóa thạch",
+  "meaning_vi_extra": "nhiên liệu hóa thạch",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "fossil",
+  "word_family": [
+   "fossilize (v)",
+   "fossilization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "water resistant",
+   "heat resistant",
+   "resistant to change"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Not easily harmed or affected by something, or opposing change.",
+  "examples": [
+   {
+    "en": "This waterproof jacket is resistant to heavy rain and wind.",
+    "target": "resistant",
+    "vi": "Chiếc áo khoác chống thấm này có khả năng chống chịu mưa lớn và gió."
+   },
+   {
+    "en": "Our new smartphone cases use durable material resistant to deep scratches.",
+    "target": "resistant",
+    "vi": "Ốp điện thoại mới của chúng tôi sử dụng vật liệu bền bỉ chống chịu được các vết trầy xước sâu."
+   }
+  ],
+  "id": "nawl-resistant",
+  "image_query": "water droplets on waterproof fabric jacket",
+  "ipa": "/rɪˈzɪstənt/",
+  "meaning_vi": "chống chịu được",
+  "meaning_vi_extra": "kháng lại; bền với",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "resistant",
+  "word_family": [
+   "resist (v)",
+   "resistance (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "dimensional weight",
+   "dimensional accuracy",
+   "three-dimensional model"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to measurements of length, width, height, or spatial extent.",
+  "examples": [
+   {
+    "en": "The shipping clerk checked the dimensional weight of each large parcel.",
+    "target": "dimensional",
+    "vi": "Nhân viên giao nhận đã kiểm tra trọng lượng quy đổi theo kích thước của từng kiện hàng lớn."
+   },
+   {
+    "en": "Our engineering team verified every dimensional tolerance on the metal part.",
+    "target": "dimensional",
+    "vi": "Đội ngũ kỹ sư của chúng tôi đã xác minh mọi dung sai kích thước trên bộ phận kim loại."
+   }
+  ],
+  "id": "nawl-dimensional",
+  "image_query": "engineer measuring metal part with caliper",
+  "ipa": "/dɪˈmɛnʃənəl/",
+  "meaning_vi": "thuộc kích thước",
+  "meaning_vi_extra": "có chiều không gian",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "dimensional",
+  "word_family": [
+   "dimension (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "ancient artifact",
+   "historical artifact",
+   "cultural artifact"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "An object made by humans, especially one of historical interest.",
+  "examples": [
+   {
+    "en": "Visitors are not allowed to touch any ancient artifact on display.",
+    "target": "artifact",
+    "vi": "Khách tham quan không được phép chạm vào bất kỳ hiện vật cổ nào đang trưng bày."
+   },
+   {
+    "en": "The city museum insured every ceramic artifact before the international tour.",
+    "target": "artifact",
+    "vi": "Bảo tàng thành phố đã mua bảo hiểm cho từng hiện vật gốm trước chuyến triển lãm quốc tế."
+   }
+  ],
+  "id": "nawl-artifact",
+  "image_query": "ancient pottery artifact in museum display",
+  "ipa": "/ˈɑrtəˌfækt/",
+  "meaning_vi": "hiện vật",
+  "meaning_vi_extra": "tạo tác cổ",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "artifact",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "surgical mask",
+   "surgical instruments",
+   "surgical procedure"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Used in or connected with medical operations on the body.",
+  "examples": [
+   {
+    "en": "Every nurse must wear a clean surgical mask inside the clinic.",
+    "target": "surgical",
+    "vi": "Mỗi y tá phải đeo khẩu trang y tế sạch sẽ bên trong phòng khám."
+   },
+   {
+    "en": "The medical supply company manufactures precision surgical instruments for regional hospitals.",
+    "target": "surgical",
+    "vi": "Công ty thiết bị y tế sản xuất dụng cụ phẫu thuật chính xác cho các bệnh viện khu vực."
+   }
+  ],
+  "id": "nawl-surgical",
+  "image_query": "doctors wearing surgical masks in hospital",
+  "ipa": "/ˈsɜrdʒɪkəl/",
+  "meaning_vi": "thuộc phẫu thuật",
+  "meaning_vi_extra": "dùng trong y tế",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "surgical",
+  "word_family": [
+   "surgery (n)",
+   "surgeon (n)",
+   "surgically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "turbulent flight",
+   "turbulent market",
+   "turbulent times"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Moving violently and unevenly, or marked by sudden trouble and change.",
+  "examples": [
+   {
+    "en": "Passengers fastened their seatbelts during the turbulent flight over the ocean.",
+    "target": "turbulent",
+    "vi": "Hành khách đã thắt dây an toàn trong suốt chuyến bay đầy nhiễu động qua đại dương."
+   },
+   {
+    "en": "Investors remained cautious throughout a turbulent year in the housing market.",
+    "target": "turbulent",
+    "vi": "Các nhà đầu tư vẫn thận trọng suốt một năm đầy biến động trên thị trường nhà ở."
+   }
+  ],
+  "id": "nawl-turbulent",
+  "image_query": "rough stormy ocean waves dark sky",
+  "ipa": "/ˈtɜrbjələnt/",
+  "meaning_vi": "biến động mạnh",
+  "meaning_vi_extra": "hỗn loạn; dữ dội",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "turbulent",
+  "word_family": [
+   "turbulence (n)",
+   "turbulently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "quantum computing",
+   "quantum leap",
+   "quantum mechanics"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The smallest discrete unit of energy or a sudden major advance.",
+  "examples": [
+   {
+    "en": "The physics lecture explained how a single quantum of light behaves.",
+    "target": "quantum",
+    "vi": "Bài giảng vật lý đã giải thích cách một lượng tử ánh sáng đơn lẻ hoạt động."
+   },
+   {
+    "en": "Tech giants are investing heavily in quantum computing research this decade.",
+    "target": "quantum",
+    "vi": "Các tập đoàn công nghệ lớn đang đầu tư mạnh vào nghiên cứu máy tính lượng tử trong thập kỷ này."
+   }
+  ],
+  "id": "nawl-quantum",
+  "image_query": "futuristic quantum computer processor laboratory",
+  "ipa": "/ˈkwɑntəm/",
+  "meaning_vi": "lượng tử",
+  "meaning_vi_extra": "bước nhảy vọt",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "quantum",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "remove sediment",
+   "wine sediment",
+   "mineral sediment"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Solid material or particles that settle at the bottom of liquid.",
+  "examples": [
+   {
+    "en": "The fine filter removes sand and sediment from the drinking water.",
+    "target": "sediment",
+    "vi": "Bộ lọc tinh giúp loại bỏ cát và cặn lắng khỏi nước uống."
+   },
+   {
+    "en": "Waiters carefully pour older red wine to leave natural sediment behind.",
+    "target": "sediment",
+    "vi": "Nhân viên phục vụ rót rượu vang đỏ ủ lâu năm thật cẩn thận để giữ lại cặn lắng tự nhiên."
+   }
+  ],
+  "id": "nawl-sediment",
+  "image_query": "muddy river water sand sediment layers",
+  "ipa": "/ˈsɛdəmənt/",
+  "meaning_vi": "cặn lắng",
+  "meaning_vi_extra": "trầm tích",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "sediment",
+  "word_family": [
+   "sedimentary (adj)",
+   "sedimentation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "conserve energy",
+   "conserve water",
+   "conserve resources"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To protect something or use resources carefully to avoid wasting them.",
+  "examples": [
+   {
+    "en": "Please turn off office lights when leaving to conserve electricity.",
+    "target": "conserve",
+    "vi": "Vui lòng tắt đèn văn phòng khi ra về để tiết kiệm điện năng."
+   },
+   {
+    "en": "Our warehouse installed motion sensors to conserve energy and cut utility bills.",
+    "target": "conserve",
+    "vi": "Kho hàng của chúng tôi đã lắp cảm biến chuyển động để tiết kiệm năng lượng và giảm hóa đơn điện nước."
+   }
+  ],
+  "id": "nawl-conserve",
+  "image_query": "hand turning off wall light switch",
+  "ipa": "/kənˈsɜrv/",
+  "meaning_vi": "tiết kiệm",
+  "meaning_vi_extra": "bảo tồn; giữ gìn",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "conserve",
+  "word_family": [
+   "conservation (n)",
+   "conservative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "coat of primer",
+   "wall primer",
+   "introductory primer"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A base coat of paint or an introductory book on a topic.",
+  "examples": [
+   {
+    "en": "The painter applied one coat of white primer before painting.",
+    "target": "primer",
+    "vi": "Thợ sơn đã quét một lớp sơn lót màu trắng trước khi sơn phủ."
+   },
+   {
+    "en": "Contractors sealed the drywall with quick-drying primer before the office opened.",
+    "target": "primer",
+    "vi": "Các nhà thầu đã phủ lớp sơn lót khô nhanh lên vách thạch cao trước khi văn phòng khai trương."
+   }
+  ],
+  "id": "nawl-primer",
+  "image_query": "painter rolling white primer on wall",
+  "ipa": "/ˈpraɪmər/",
+  "meaning_vi": "sơn lót",
+  "meaning_vi_extra": "sách nhập môn",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "primer",
+  "word_family": [
+   "prime (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "technical terminology",
+   "medical terminology",
+   "industry terminology"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The special words and phrases used in a particular job or field.",
+  "examples": [
+   {
+    "en": "New staff should learn basic legal terminology during onboarding.",
+    "target": "terminology",
+    "vi": "Nhân viên mới nên học các thuật ngữ pháp lý cơ bản trong quá trình hội nhập."
+   },
+   {
+    "en": "Our user manual avoids technical terminology so everyday customers understand clearly.",
+    "target": "terminology",
+    "vi": "Hướng dẫn sử dụng của chúng tôi tránh dùng thuật ngữ chuyên môn để khách hàng phổ thông hiểu rõ ràng."
+   }
+  ],
+  "id": "nawl-terminology",
+  "image_query": "businesspeople discussing highlighted document office",
+  "ipa": "/ˌtɜrməˈnɑlədʒi/",
+  "meaning_vi": "thuật ngữ",
+  "meaning_vi_extra": "hệ thống thuật ngữ",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "terminology",
+  "word_family": [
+   "term (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "dense vegetation",
+   "natural vegetation",
+   "trim vegetation"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Plants, trees, and greenery found in a particular area.",
+  "examples": [
+   {
+    "en": "Thick green vegetation surrounds the quiet lakeside resort hotel.",
+    "target": "vegetation",
+    "vi": "Thảm thực vật xanh rậm bao quanh khách sạn nghỉ dưỡng yên tĩnh bên hồ."
+   },
+   {
+    "en": "Groundskeepers trimmed overgrown vegetation along the walkway outside the corporate campus.",
+    "target": "vegetation",
+    "vi": "Nhân viên chăm sóc cảnh quan đã cắt tỉa cây cối mọc um tùm dọc lối đi bên ngoài khuôn viên công ty."
+   }
+  ],
+  "id": "nawl-vegetation",
+  "image_query": "lush green tropical plants forest",
+  "ipa": "/ˌvɛdʒəˈteɪʃən/",
+  "meaning_vi": "thảm thực vật",
+  "meaning_vi_extra": "cây cối",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "vegetation",
+  "word_family": [
+   "vegetate (v)",
+   "vegetative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "warning triangle",
+   "right triangle",
+   "triangle shape"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A flat geometric shape with three straight sides and three angles.",
+  "examples": [
+   {
+    "en": "Every driver should carry a reflective warning triangle in the trunk.",
+    "target": "triangle",
+    "vi": "Mỗi tài xế nên mang theo một biển tam giác cảnh báo phản quang trong cốp xe."
+   },
+   {
+    "en": "The graphic designer placed a bright orange triangle next to the logo.",
+    "target": "triangle",
+    "vi": "Nhà thiết kế đồ họa đã đặt một hình tam giác màu cam sáng bên cạnh biểu trưng."
+   }
+  ],
+  "id": "nawl-triangle",
+  "image_query": "red warning triangle on asphalt road",
+  "ipa": "/ˈtraɪˌæŋɡəl/",
+  "meaning_vi": "hình tam giác",
+  "meaning_vi_extra": "kẻng tam giác",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "triangle",
+  "word_family": [
+   "triangular (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "reconstruct a building",
+   "reconstruct the timeline",
+   "reconstruct the bridge"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To rebuild something damaged or piece together how an event happened.",
+  "examples": [
+   {
+    "en": "Workers will reconstruct the old stone bridge next spring.",
+    "target": "reconstruct",
+    "vi": "Các công nhân sẽ xây dựng lại cây cầu đá cũ vào mùa xuân tới."
+   },
+   {
+    "en": "Engineers reconstructed the damaged warehouse roof using stronger steel beams.",
+    "target": "reconstructed",
+    "vi": "Các kỹ sư đã xây dựng lại mái nhà kho bị hư hỏng bằng dầm thép chắc chắn hơn."
+   }
+  ],
+  "id": "nawl-reconstruct",
+  "image_query": "construction workers rebuilding brick building",
+  "ipa": "/ˌrikənˈstrʌkt/",
+  "meaning_vi": "xây dựng lại",
+  "meaning_vi_extra": "tái tạo; dựng lại",
+  "pos": "verb",
+  "topic": "Housing & Property",
+  "word": "reconstruct",
+  "word_family": [
+   "reconstruction (n)",
+   "construct (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "boost metabolism",
+   "fast metabolism",
+   "healthy metabolism"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The natural chemical process by which a body turns food into energy.",
+  "examples": [
+   {
+    "en": "Regular morning exercise helps boost your energy and metabolism.",
+    "target": "metabolism",
+    "vi": "Tập thể dục buổi sáng đều đặn giúp tăng cường năng lượng và quá trình trao đổi chất của bạn."
+   },
+   {
+    "en": "The nutritionist explained how balanced meals support a healthy metabolism.",
+    "target": "metabolism",
+    "vi": "Chuyên gia dinh dưỡng đã giải thích cách các bữa ăn cân bằng hỗ trợ quá trình trao đổi chất khỏe mạnh."
+   }
+  ],
+  "id": "nawl-metabolism",
+  "image_query": "runner jogging outdoors healthy breakfast",
+  "ipa": "/məˈtæbəˌlɪzəm/",
+  "meaning_vi": "sự trao đổi chất",
+  "meaning_vi_extra": "quá trình chuyển hóa",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "metabolism",
+  "word_family": [
+   "metabolic (adj)",
+   "metabolize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "floral motif",
+   "traditional motif",
+   "decorative motif"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A repeated decorative design, pattern, or theme in art or fabric.",
+  "examples": [
+   {
+    "en": "This silk scarf features a traditional floral motif in blue.",
+    "target": "motif",
+    "vi": "Chiếc khăn lụa này có họa tiết hoa truyền thống màu xanh dương."
+   },
+   {
+    "en": "The boutique hotel used a coastal motif throughout its newly renovated rooms.",
+    "target": "motif",
+    "vi": "Khách sạn boutique đã sử dụng họa tiết chủ đề ven biển xuyên suốt các phòng mới cải tạo."
+   }
+  ],
+  "id": "nawl-motif",
+  "image_query": "traditional floral pattern motif on fabric",
+  "ipa": "/moʊˈtif/",
+  "meaning_vi": "họa tiết",
+  "meaning_vi_extra": "chủ đề lặp lại",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "motif",
+  "word_family": []
+ }
+]

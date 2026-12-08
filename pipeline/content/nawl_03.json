@@ -1,0 +1,1297 @@
+[
+ {
+  "collocations": [
+   "functional equivalence",
+   "cash equivalence",
+   "equivalence between"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the state of being equal in value, function, or meaning",
+  "examples": [
+   {
+    "en": "The chart shows the equivalence between the two currencies.",
+    "target": "equivalence",
+    "vi": "Biểu đồ cho thấy sự tương đương giữa hai loại tiền tệ."
+   },
+   {
+    "en": "Our HR department evaluates the equivalence of foreign degrees before making job offers.",
+    "target": "equivalence",
+    "vi": "Phòng nhân sự của chúng tôi đánh giá sự tương đương của bằng cấp nước ngoài trước khi đưa ra lời mời làm việc."
+   }
+  ],
+  "id": "nawl-equivalence",
+  "image_query": "balanced metal scale equal weight",
+  "ipa": "/ɪˈkwɪvələns/",
+  "meaning_vi": "sự tương đương",
+  "meaning_vi_extra": "giá trị ngang nhau",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "equivalence",
+  "word_family": [
+   "equivalent (adj)",
+   "equivalent (n)",
+   "equivalently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "pragmatic approach",
+   "pragmatic solution",
+   "pragmatic decision"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "dealing with problems in a sensible and practical way",
+  "examples": [
+   {
+    "en": "We need a pragmatic plan to finish the project on time.",
+    "target": "pragmatic",
+    "vi": "Chúng ta cần một kế hoạch thực tế để hoàn thành dự án đúng hạn."
+   },
+   {
+    "en": "The new manager took a pragmatic approach to reducing unnecessary office expenses.",
+    "target": "pragmatic",
+    "vi": "Người quản lý mới đã áp dụng cách tiếp cận thực tế để cắt giảm các chi phí văn phòng không cần thiết."
+   }
+  ],
+  "id": "nawl-pragmatic",
+  "image_query": "business team discussing practical strategy",
+  "ipa": "/præɡˈmætɪk/",
+  "meaning_vi": "thực tế",
+  "meaning_vi_extra": "thực dụng",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "pragmatic",
+  "word_family": [
+   "pragmatically (adv)",
+   "pragmatism (n)",
+   "pragmatist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "follow the arrow",
+   "arrow sign",
+   "upward arrow"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a pointed sign showing direction, or a weapon shot from a bow",
+  "examples": [
+   {
+    "en": "Follow the green arrows on the floor to find the exit.",
+    "target": "arrows",
+    "vi": "Hãy đi theo các mũi tên màu xanh trên sàn để tìm lối ra."
+   },
+   {
+    "en": "The delivery driver missed the arrow sign indicating the warehouse loading dock.",
+    "target": "arrow",
+    "vi": "Tài xế giao hàng đã bỏ lỡ biển báo mũi tên chỉ hướng đến khu vực bốc dỡ hàng của nhà kho."
+   }
+  ],
+  "id": "nawl-arrow",
+  "image_query": "yellow directional arrow street sign",
+  "ipa": "/ˈæroʊ/",
+  "meaning_vi": "mũi tên",
+  "meaning_vi_extra": "cung tên",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "arrow",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "audio commentary",
+   "market commentary",
+   "provide commentary"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a spoken or written explanation and discussion of an event or work",
+  "examples": [
+   {
+    "en": "The museum tour includes audio commentary in five languages.",
+    "target": "commentary",
+    "vi": "Chuyến tham quan bảo tàng bao gồm lời bình luận bằng âm thanh với năm ngôn ngữ."
+   },
+   {
+    "en": "Financial analysts provided detailed commentary on the company's quarterly earnings report.",
+    "target": "commentary",
+    "vi": "Các nhà phân tích tài chính đã đưa ra bài bình luận chi tiết về báo cáo thu nhập hằng quý của công ty."
+   }
+  ],
+  "id": "nawl-commentary",
+  "image_query": "broadcaster speaking into studio microphone",
+  "ipa": "/ˈkɑːmənteri/",
+  "meaning_vi": "bài bình luận",
+  "meaning_vi_extra": "lời giải thích",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "commentary",
+  "word_family": [
+   "comment (v)",
+   "comment (n)",
+   "commentator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "chemical residue",
+   "sticky residue",
+   "leave a residue"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a small amount of something that remains after the main part is gone",
+  "examples": [
+   {
+    "en": "Please wipe away any sticky residue left on the conference table.",
+    "target": "residue",
+    "vi": "Vui lòng lau sạch mọi vết cặn dính còn sót lại trên bàn phòng họp."
+   },
+   {
+    "en": "Technicians must clean chemical residue from the factory machinery after every shift.",
+    "target": "residue",
+    "vi": "Kỹ thuật viên phải làm sạch cặn hóa chất khỏi máy móc nhà máy sau mỗi ca làm việc."
+   }
+  ],
+  "id": "nawl-residue",
+  "image_query": "coffee cup stain residue table",
+  "ipa": "/ˈrezɪduː/",
+  "meaning_vi": "cặn bã",
+  "meaning_vi_extra": "phần còn sót lại",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "residue",
+  "word_family": [
+   "residual (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "unstable market",
+   "unstable connection",
+   "politically unstable"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "likely to change, move, or fall down suddenly",
+  "examples": [
+   {
+    "en": "The old wooden chair feels unstable, so please do not sit there.",
+    "target": "unstable",
+    "vi": "Chiếc ghế gỗ cũ có vẻ không ổn định, vì vậy xin đừng ngồi lên đó."
+   },
+   {
+    "en": "Investors became cautious because of the unstable economic conditions in the region.",
+    "target": "unstable",
+    "vi": "Các nhà đầu tư trở nên thận trọng do tình hình kinh tế không ổn định trong khu vực."
+   }
+  ],
+  "id": "nawl-unstable",
+  "image_query": "stacked wooden blocks about to fall",
+  "ipa": "/ʌnˈsteɪbəl/",
+  "meaning_vi": "không ổn định",
+  "meaning_vi_extra": "dễ thay đổi; bấp bênh",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "unstable",
+  "word_family": [
+   "stable (adj)",
+   "instability (n)",
+   "stabilize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "within a radius of",
+   "delivery radius",
+   "five-mile radius"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a circular area around a point, or distance from center to edge",
+  "examples": [
+   {
+    "en": "There are three good cafes within a two-kilometer radius of our office.",
+    "target": "radius",
+    "vi": "Có ba quán cà phê ngon trong bán kính hai ki-lô-mét tính từ văn phòng của chúng tôi."
+   },
+   {
+    "en": "Our store offers free same-day delivery within a ten-mile radius of downtown.",
+    "target": "radius",
+    "vi": "Cửa hàng của chúng tôi miễn phí giao hàng trong ngày trong bán kính mười dặm quanh trung tâm thành phố."
+   }
+  ],
+  "id": "nawl-radius",
+  "image_query": "compass drawing circle on paper",
+  "ipa": "/ˈreɪdiəs/",
+  "meaning_vi": "bán kính",
+  "meaning_vi_extra": "phạm vi xung quanh",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "radius",
+  "word_family": [
+   "radial (adj)",
+   "radii (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "value of pi",
+   "multiply by pi",
+   "calculate with pi"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the mathematical constant roughly equal to 3.14 used to measure circles",
+  "examples": [
+   {
+    "en": "Students use the number pi to calculate the area of a circle.",
+    "target": "pi",
+    "vi": "Học sinh sử dụng số pi để tính diện tích hình tròn."
+   },
+   {
+    "en": "The engineering software uses an exact value of pi for precision pipe design.",
+    "target": "pi",
+    "vi": "Phần mềm kỹ thuật sử dụng giá trị chính xác của số pi để thiết kế đường ống có độ chuẩn xác cao."
+   }
+  ],
+  "id": "nawl-pi",
+  "image_query": "mathematics geometry circle notebook calculation",
+  "ipa": "/paɪ/",
+  "meaning_vi": "số pi",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "pi",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "wild monkey",
+   "monkey habitat",
+   "trained monkey"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a small animal with a long tail that lives mainly in trees",
+  "examples": [
+   {
+    "en": "We saw a playful monkey climbing a tall tree at the city zoo.",
+    "target": "monkey",
+    "vi": "Chúng tôi thấy một con khỉ tinh nghịch đang trèo cây cao ở sở thú thành phố."
+   },
+   {
+    "en": "Tour guides warned visitors not to feed wild monkeys near the mountain resort.",
+    "target": "monkeys",
+    "vi": "Hướng dẫn viên du lịch cảnh báo du khách không cho khỉ hoang ăn gần khu nghỉ dưỡng trên núi."
+   }
+  ],
+  "id": "nawl-monkey",
+  "image_query": "monkey sitting on tree branch",
+  "ipa": "/ˈmʌŋki/",
+  "meaning_vi": "con khỉ",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "monkey",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "natural habitat",
+   "wildlife habitat",
+   "protect the habitat"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "the natural environment where a particular animal or plant normally lives",
+  "examples": [
+   {
+    "en": "The documentary shows pandas living in their natural bamboo forest habitat.",
+    "target": "habitat",
+    "vi": "Bộ phim tài liệu cho thấy gấu trúc sống trong môi trường sống rừng trúc tự nhiên của chúng."
+   },
+   {
+    "en": "Our construction company must follow strict rules to protect local wildlife habitats.",
+    "target": "habitats",
+    "vi": "Công ty xây dựng của chúng tôi phải tuân thủ các quy định nghiêm ngặt để bảo vệ môi trường sống của động vật hoang dã địa phương."
+   }
+  ],
+  "id": "nawl-habitat",
+  "image_query": "lush green forest river wildlife",
+  "ipa": "/ˈhæbɪtæt/",
+  "meaning_vi": "môi trường sống",
+  "meaning_vi_extra": "nơi cư trú tự nhiên",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "habitat",
+  "word_family": [
+   "inhabit (v)",
+   "inhabitant (n)",
+   "habitable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "prove problematic",
+   "problematic issue",
+   "highly problematic"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "causing difficulty, trouble, or doubt and hard to solve",
+  "examples": [
+   {
+    "en": "The heavy rain made our outdoor company picnic very problematic.",
+    "target": "problematic",
+    "vi": "Cơn mưa lớn đã khiến buổi dã ngoại ngoài trời của công ty chúng tôi trở nên rất rắc rối."
+   },
+   {
+    "en": "Frequent shipping delays have become problematic for maintaining good relationships with clients.",
+    "target": "problematic",
+    "vi": "Việc giao hàng chậm trễ thường xuyên đã gây rắc rối cho việc duy trì mối quan hệ tốt đẹp với khách hàng."
+   }
+  ],
+  "id": "nawl-problematic",
+  "image_query": "stressed office worker looking at laptop",
+  "ipa": "/ˌprɑːbləˈmætɪk/",
+  "meaning_vi": "gây rắc rối",
+  "meaning_vi_extra": "có vấn đề; khó giải quyết",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "problematic",
+  "word_family": [
+   "problem (n)",
+   "problematically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "applied linguistics",
+   "linguistics degree",
+   "computational linguistics"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the scientific study of human language and how it works",
+  "examples": [
+   {
+    "en": "She studied linguistics at university before becoming a professional translator.",
+    "target": "linguistics",
+    "vi": "Cô ấy đã học ngành ngôn ngữ học ở trường đại học trước khi trở thành biên dịch viên chuyên nghiệp."
+   },
+   {
+    "en": "Our translation software team hired a linguistics expert to improve voice recognition.",
+    "target": "linguistics",
+    "vi": "Nhóm phần mềm dịch thuật của chúng tôi đã thuê một chuyên gia ngôn ngữ học để cải thiện tính năng nhận diện giọng nói."
+   }
+  ],
+  "id": "nawl-linguistics",
+  "image_query": "open dictionary books desk library",
+  "ipa": "/lɪŋˈɡwɪstɪks/",
+  "meaning_vi": "ngôn ngữ học",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "linguistics",
+  "word_family": [
+   "linguistic (adj)",
+   "linguist (n)",
+   "linguistically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "hormone levels",
+   "stress hormone",
+   "hormone balance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a natural chemical in the body that controls growth or mood",
+  "examples": [
+   {
+    "en": "Regular exercise helps your body release hormones that reduce daily stress.",
+    "target": "hormones",
+    "vi": "Tập thể dục thường xuyên giúp cơ thể bạn giải phóng các hoóc-môn làm giảm căng thẳng hằng ngày."
+   },
+   {
+    "en": "The clinic offers blood tests to check hormone levels and overall wellness.",
+    "target": "hormone",
+    "vi": "Phòng khám cung cấp các xét nghiệm máu để kiểm tra nồng độ hoóc-môn và sức khỏe tổng quát."
+   }
+  ],
+  "id": "nawl-hormone",
+  "image_query": "doctor reviewing medical lab test",
+  "ipa": "/ˈhɔːrmoʊn/",
+  "meaning_vi": "hoóc-môn",
+  "meaning_vi_extra": "nội tiết tố",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "hormone",
+  "word_family": [
+   "hormonal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "primitive tools",
+   "primitive technology",
+   "primitive conditions"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "belonging to an early stage of development or very basic in style",
+  "examples": [
+   {
+    "en": "The museum displays primitive stone tools used thousands of years ago.",
+    "target": "primitive",
+    "vi": "Bảo tàng trưng bày những công cụ bằng đá nguyên thủy được sử dụng cách đây hàng nghìn năm."
+   },
+   {
+    "en": "Compared with modern cloud systems, their old filing method seemed quite primitive.",
+    "target": "primitive",
+    "vi": "So với các hệ thống đám mây hiện đại, phương pháp lưu trữ hồ sơ cũ của họ có vẻ khá thô sơ."
+   }
+  ],
+  "id": "nawl-primitive",
+  "image_query": "ancient stone tools museum display",
+  "ipa": "/ˈprɪmətɪv/",
+  "meaning_vi": "nguyên thủy",
+  "meaning_vi_extra": "thô sơ; lạc hậu",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "primitive",
+  "word_family": [
+   "primitively (adv)",
+   "primitiveness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "silicon substrate",
+   "glass substrate",
+   "prepare the substrate"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an underlying surface, layer, or substance acted on by a process",
+  "examples": [
+   {
+    "en": "Make sure the wooden substrate is completely dry before applying paint.",
+    "target": "substrate",
+    "vi": "Hãy đảm bảo lớp nền gỗ khô hoàn toàn trước khi sơn."
+   },
+   {
+    "en": "The electronics factory tests every silicon substrate before assembling computer chips.",
+    "target": "substrate",
+    "vi": "Nhà máy điện tử kiểm tra từng lớp nền silicon trước khi lắp ráp chip máy tính."
+   }
+  ],
+  "id": "nawl-substrate",
+  "image_query": "silicon wafer electronics laboratory manufacturing",
+  "ipa": "/ˈsʌbstreɪt/",
+  "meaning_vi": "lớp nền",
+  "meaning_vi_extra": "chất nền",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "substrate",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "randomize the order",
+   "randomize survey questions",
+   "randomize data"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to arrange items or select people in a completely random order",
+  "examples": [
+   {
+    "en": "The teacher will randomize the seating chart before the final exam.",
+    "target": "randomize",
+    "vi": "Giáo viên sẽ sắp xếp ngẫu nhiên sơ đồ chỗ ngồi trước kỳ thi cuối kỳ."
+   },
+   {
+    "en": "Our marketing team used software to randomize survey questions for unbiased results.",
+    "target": "randomize",
+    "vi": "Nhóm tiếp thị của chúng tôi đã dùng phần mềm để sắp xếp ngẫu nhiên các câu hỏi khảo sát nhằm có kết quả khách quan."
+   }
+  ],
+  "id": "nawl-randomize",
+  "image_query": "rolling colorful dice on table",
+  "ipa": "/ˈrændəmaɪz/",
+  "meaning_vi": "sắp xếp ngẫu nhiên",
+  "meaning_vi_extra": "chọn ngẫu nhiên",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "randomize",
+  "word_family": [
+   "random (adj)",
+   "randomly (adv)",
+   "randomization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "sensory experience",
+   "sensory evaluation",
+   "sensory detail"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to the physical senses of sight, hearing, smell, taste, or touch",
+  "examples": [
+   {
+    "en": "Fresh coffee and soft music create a pleasant sensory experience for customers.",
+    "target": "sensory",
+    "vi": "Cà phê tươi và nhạc nhẹ tạo ra trải nghiệm giác quan dễ chịu cho khách hàng."
+   },
+   {
+    "en": "The food company hired a sensory panel to evaluate the new snack flavor.",
+    "target": "sensory",
+    "vi": "Công ty thực phẩm đã thuê một hội đồng cảm quan để đánh giá hương vị đồ ăn vặt mới."
+   }
+  ],
+  "id": "nawl-sensory",
+  "image_query": "person smelling fresh roasted coffee",
+  "ipa": "/ˈsensəri/",
+  "meaning_vi": "thuộc giác quan",
+  "meaning_vi_extra": "cảm giác",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "sensory",
+  "word_family": [
+   "sense (n)",
+   "sense (v)",
+   "sensor (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "peripheral devices",
+   "peripheral issue",
+   "peripheral vision"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "located on the outer edge or less important than the main part",
+  "examples": [
+   {
+    "en": "Please plug all peripheral devices, such as printers, into the back ports.",
+    "target": "peripheral",
+    "vi": "Vui lòng cắm tất cả các thiết bị ngoại vi, chẳng hạn như máy in, vào các cổng phía sau."
+   },
+   {
+    "en": "During the budget meeting, the director skipped peripheral topics to save time.",
+    "target": "peripheral",
+    "vi": "Trong cuộc họp ngân sách, giám đốc đã bỏ qua các chủ đề phụ để tiết kiệm thời gian."
+   }
+  ],
+  "id": "nawl-peripheral",
+  "image_query": "computer keyboard mouse printer desk",
+  "ipa": "/pəˈrɪfərəl/",
+  "meaning_vi": "ngoại vi",
+  "meaning_vi_extra": "phụ; ngoài rìa",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "peripheral",
+  "word_family": [
+   "periphery (n)",
+   "peripheral (n)",
+   "peripherally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "spontaneous applause",
+   "spontaneous decision",
+   "spontaneous reaction"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "happening naturally or suddenly without being planned in advance",
+  "examples": [
+   {
+    "en": "The audience gave a spontaneous round of applause after the speech.",
+    "target": "spontaneous",
+    "vi": "Khán giả đã vỗ tay tự phát một tràng dài sau bài phát biểu."
+   },
+   {
+    "en": "The team planned a spontaneous lunch celebration after closing the major deal.",
+    "target": "spontaneous",
+    "vi": "Cả nhóm đã tổ chức một bữa trưa ăn mừng ngẫu hứng sau khi chốt được hợp đồng lớn."
+   }
+  ],
+  "id": "nawl-spontaneous",
+  "image_query": "coworkers clapping smiling in office",
+  "ipa": "/spɑːnˈteɪniəs/",
+  "meaning_vi": "tự phát",
+  "meaning_vi_extra": "ngẫu hứng; tự nhiên",
+  "pos": "adjective",
+  "topic": "Entertainment & Events",
+  "word": "spontaneous",
+  "word_family": [
+   "spontaneously (adv)",
+   "spontaneity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "unauthorized reproduction",
+   "exact reproduction",
+   "color reproduction"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a copy of an object or document, or producing offspring",
+  "examples": [
+   {
+    "en": "The hotel lobby displays a high-quality reproduction of a famous painting.",
+    "target": "reproduction",
+    "vi": "Sảnh khách sạn trưng bày một bản sao chất lượng cao của một bức tranh nổi tiếng."
+   },
+   {
+    "en": "Unauthorized reproduction of company training manuals is strictly prohibited by policy.",
+    "target": "reproduction",
+    "vi": "Việc sao chép trái phép tài liệu đào tạo của công ty bị nghiêm cấm theo quy định."
+   }
+  ],
+  "id": "nawl-reproduction",
+  "image_query": "office photocopier printing paper document",
+  "ipa": "/ˌriːprəˈdʌkʃən/",
+  "meaning_vi": "bản sao",
+  "meaning_vi_extra": "sự tái tạo; sự sinh sản",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "reproduction",
+  "word_family": [
+   "reproduce (v)",
+   "reproductive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "lung health",
+   "lung capacity",
+   "lung disease"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "one of the two organs inside your chest used for breathing",
+  "examples": [
+   {
+    "en": "Running every morning is a great way to keep your lungs strong.",
+    "target": "lungs",
+    "vi": "Chạy bộ mỗi sáng là một cách tuyệt vời để giữ cho phổi của bạn khỏe mạnh."
+   },
+   {
+    "en": "Factory workers wear protective masks to prevent dust from damaging their lungs.",
+    "target": "lungs",
+    "vi": "Công nhân nhà máy đeo khẩu trang bảo hộ để ngăn bụi làm tổn thương phổi của họ."
+   }
+  ],
+  "id": "nawl-lung",
+  "image_query": "doctor examining chest x-ray film",
+  "ipa": "/lʌŋ/",
+  "meaning_vi": "phổi",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "lung",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "begin to decay",
+   "slowly decay",
+   "cause to decay"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to be slowly destroyed or broken down by natural processes",
+  "examples": [
+   {
+    "en": "Old wooden fences will decay quickly if they are not painted regularly.",
+    "target": "decay",
+    "vi": "Hàng rào gỗ cũ sẽ nhanh chóng mục nát nếu không được sơn thường xuyên."
+   },
+   {
+    "en": "The vacant warehouse began to decay after the previous owner moved out.",
+    "target": "decay",
+    "vi": "Nhà kho bỏ trống bắt đầu xuống cấp mục nát sau khi chủ cũ chuyển đi."
+   }
+  ],
+  "id": "nawl-decay",
+  "image_query": "old weathered wooden barn peeling",
+  "ipa": "/dɪˈkeɪ/",
+  "meaning_vi": "phân hủy",
+  "meaning_vi_extra": "mục nát; suy tàn",
+  "pos": "verb",
+  "topic": "Housing & Property",
+  "word": "decay",
+  "word_family": [
+   "decay (n)",
+   "decayed (adj)",
+   "decaying (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "paper thickness",
+   "measure the thickness",
+   "uniform thickness"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the measurement of how thick an object or material is",
+  "examples": [
+   {
+    "en": "You can choose the paper thickness before printing the brochure.",
+    "target": "thickness",
+    "vi": "Bạn có thể chọn độ dày của giấy trước khi in tờ rơi quảng cáo."
+   },
+   {
+    "en": "Quality inspectors measure the thickness of each metal sheet before packaging.",
+    "target": "thickness",
+    "vi": "Nhân viên kiểm tra chất lượng đo độ dày của từng tấm kim loại trước khi đóng gói."
+   }
+  ],
+  "id": "nawl-thickness",
+  "image_query": "caliper measuring metal plate thickness",
+  "ipa": "/ˈθɪknəs/",
+  "meaning_vi": "độ dày",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "thickness",
+  "word_family": [
+   "thick (adj)",
+   "thicken (v)",
+   "thickly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "conceive an idea",
+   "conceive a plan",
+   "hard to conceive"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to think of a new idea, plan, or design in your mind",
+  "examples": [
+   {
+    "en": "It is hard to conceive how the building looked before renovations.",
+    "target": "conceive",
+    "vi": "Thật khó để hình dung tòa nhà trông như thế nào trước khi được cải tạo."
+   },
+   {
+    "en": "Our design team conceived a creative packaging concept for the new drink.",
+    "target": "conceived",
+    "vi": "Đội ngũ thiết kế của chúng tôi đã nghĩ ra một ý tưởng bao bì sáng tạo cho loại đồ uống mới."
+   }
+  ],
+  "id": "nawl-conceive",
+  "image_query": "designer sketching ideas on notepad",
+  "ipa": "/kənˈsiːv/",
+  "meaning_vi": "nghĩ ra",
+  "meaning_vi_extra": "hình dung; khởi xướng",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "conceive",
+  "word_family": [
+   "concept (n)",
+   "conception (n)",
+   "conceivable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "raise offspring",
+   "protect offspring",
+   "human offspring"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a person's child or children, or the young of an animal",
+  "examples": [
+   {
+    "en": "Most birds work hard to feed their offspring in the spring.",
+    "target": "offspring",
+    "vi": "Hầu hết các loài chim đều chăm chỉ kiếm mồi nuôi con non vào mùa xuân."
+   },
+   {
+    "en": "The family business was passed down from the founder to his offspring.",
+    "target": "offspring",
+    "vi": "Doanh nghiệp gia đình đã được truyền lại từ người sáng lập cho con cái của ông ấy."
+   }
+  ],
+  "id": "nawl-offspring",
+  "image_query": "mother duck swimming with ducklings",
+  "ipa": "/ˈɔːfsprɪŋ/",
+  "meaning_vi": "con cái",
+  "meaning_vi_extra": "con non; kết quả",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "offspring",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "use a metaphor",
+   "common metaphor",
+   "fitting metaphor"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a way of describing something by comparing it to something else",
+  "examples": [
+   {
+    "en": "The speaker used a sports metaphor to explain teamwork to the staff.",
+    "target": "metaphor",
+    "vi": "Diễn giả đã dùng một phép ẩn dụ thể thao để giải thích về tinh thần đồng đội cho nhân viên."
+   },
+   {
+    "en": "Our advertising agency chose a climbing metaphor to show steady brand growth.",
+    "target": "metaphor",
+    "vi": "Công ty quảng cáo của chúng tôi đã chọn hình ảnh ẩn dụ leo núi để thể hiện sự tăng trưởng ổn định của thương hiệu."
+   }
+  ],
+  "id": "nawl-metaphor",
+  "image_query": "business presenter pointing at chart",
+  "ipa": "/ˈmetəfɔːr/",
+  "meaning_vi": "phép ẩn dụ",
+  "meaning_vi_extra": "hình ảnh ví von",
+  "pos": "noun",
+  "topic": "Marketing & Sales",
+  "word": "metaphor",
+  "word_family": [
+   "metaphorical (adj)",
+   "metaphorically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "tract of land",
+   "large tract",
+   "commercial tract"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a large continuous area of land, often used for farming or building",
+  "examples": [
+   {
+    "en": "The city turned a large tract of empty land into a park.",
+    "target": "tract",
+    "vi": "Thành phố đã biến một khu đất trống rộng lớn thành công viên."
+   },
+   {
+    "en": "The developer purchased a 50-acre tract of land for the new business park.",
+    "target": "tract",
+    "vi": "Nhà phát triển bất động sản đã mua một khu đất rộng 50 mẫu Anh cho khu thương mại mới."
+   }
+  ],
+  "id": "nawl-tract",
+  "image_query": "aerial view green farmland field",
+  "ipa": "/trækt/",
+  "meaning_vi": "khu đất rộng",
+  "meaning_vi_extra": "vùng đất",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "tract",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "liver function",
+   "healthy liver",
+   "liver disease"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a large body organ that cleans blood and helps digest food",
+  "examples": [
+   {
+    "en": "Drinking too much alcohol can cause serious harm to your liver.",
+    "target": "liver",
+    "vi": "Uống quá nhiều rượu bia có thể gây tổn hại nghiêm trọng đến gan của bạn."
+   },
+   {
+    "en": "The company wellness checkup includes a basic screening for liver function.",
+    "target": "liver",
+    "vi": "Chương trình khám sức khỏe của công ty bao gồm xét nghiệm sàng lọc cơ bản về chức năng gan."
+   }
+  ],
+  "id": "nawl-liver",
+  "image_query": "doctor checking medical chart clinic",
+  "ipa": "/ˈlɪvər/",
+  "meaning_vi": "gan",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "liver",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "safety valve",
+   "shut-off valve",
+   "control valve"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a device on a pipe that opens or closes to control flow",
+  "examples": [
+   {
+    "en": "Please turn the water valve clockwise to stop the sink from leaking.",
+    "target": "valve",
+    "vi": "Vui lòng vặn van nước theo chiều kim đồng hồ để ngăn bồn rửa bị rò rỉ."
+   },
+   {
+    "en": "Maintenance workers replaced a faulty safety valve on the main heating pipe.",
+    "target": "valve",
+    "vi": "Công nhân bảo trì đã thay thế một van an toàn bị hỏng trên đường ống sưởi chính."
+   }
+  ],
+  "id": "nawl-valve",
+  "image_query": "red metal industrial pipe valve",
+  "ipa": "/vælv/",
+  "meaning_vi": "van khóa",
+  "meaning_vi_extra": "cái van",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "valve",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "plural form",
+   "plural noun",
+   "plural verb"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "referring to more than one person, place, or thing",
+  "examples": [
+   {
+    "en": "In English, most plural nouns are formed by adding the letter s.",
+    "target": "plural",
+    "vi": "Trong tiếng Anh, hầu hết danh từ số nhiều được tạo thành bằng cách thêm chữ s."
+   },
+   {
+    "en": "The editor corrected a plural verb error in the annual report draft.",
+    "target": "plural",
+    "vi": "Biên tập viên đã sửa một lỗi động từ số nhiều trong bản thảo báo cáo thường niên."
+   }
+  ],
+  "id": "nawl-plural",
+  "image_query": "red pen editing printed document",
+  "ipa": "/ˈplʊrəl/",
+  "meaning_vi": "số nhiều",
+  "meaning_vi_extra": "",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "plural",
+  "word_family": [
+   "plural (n)",
+   "plurality (n)",
+   "pluralize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "thermal packaging",
+   "thermal energy",
+   "thermal printer"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to heat or designed to keep heat in or out",
+  "examples": [
+   {
+    "en": "I bought a thermal mug to keep my coffee hot all morning.",
+    "target": "thermal",
+    "vi": "Tôi đã mua một chiếc cốc giữ nhiệt để giữ cà phê nóng suốt buổi sáng."
+   },
+   {
+    "en": "The logistics company uses thermal packaging to protect temperature-sensitive goods.",
+    "target": "thermal",
+    "vi": "Công ty hậu cần sử dụng bao bì giữ nhiệt để bảo vệ hàng hóa nhạy cảm với nhiệt độ."
+   }
+  ],
+  "id": "nawl-thermal",
+  "image_query": "insulated thermal travel coffee mug",
+  "ipa": "/ˈθɜːrməl/",
+  "meaning_vi": "thuộc về nhiệt",
+  "meaning_vi_extra": "giữ nhiệt",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "thermal",
+  "word_family": [
+   "thermally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "clearly articulate",
+   "articulate a vision",
+   "articulate goals"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to express an idea, feeling, or plan clearly in words",
+  "examples": [
+   {
+    "en": "She can articulate her opinions clearly during every team discussion.",
+    "target": "articulate",
+    "vi": "Cô ấy có thể diễn đạt ý kiến của mình một cách rõ ràng trong mỗi buổi thảo luận nhóm."
+   },
+   {
+    "en": "Job applicants must articulate their career goals well during the final interview.",
+    "target": "articulate",
+    "vi": "Ứng viên xin việc phải trình bày rõ ràng mục tiêu nghề nghiệp của mình trong vòng phỏng vấn cuối."
+   }
+  ],
+  "id": "nawl-articulate",
+  "image_query": "woman speaking confidently in meeting",
+  "ipa": "/ɑːrˈtɪkjuleɪt/",
+  "meaning_vi": "diễn đạt rõ ràng",
+  "meaning_vi_extra": "nói rành mạch",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "articulate",
+  "word_family": [
+   "articulate (adj)",
+   "articulation (n)",
+   "articulately (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "in a state of flux",
+   "constant flux",
+   "remain in flux"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a state of continuous change, movement, or uncertainty",
+  "examples": [
+   {
+    "en": "Our travel plans are in a state of flux until flights resume.",
+    "target": "flux",
+    "vi": "Kế hoạch đi lại của chúng tôi vẫn đang trong trạng thái biến động cho đến khi các chuyến bay hoạt động trở lại."
+   },
+   {
+    "en": "Hiring budgets remain in flux while management reviews the fourth-quarter forecast.",
+    "target": "flux",
+    "vi": "Ngân sách tuyển dụng vẫn liên tục thay đổi trong khi ban giám đốc xem xét dự báo quý bốn."
+   }
+  ],
+  "id": "nawl-flux",
+  "image_query": "stock market chart fluctuating screen",
+  "ipa": "/flʌks/",
+  "meaning_vi": "sự biến động",
+  "meaning_vi_extra": "trạng thái thay đổi liên tục",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "flux",
+  "word_family": [
+   "fluctuate (v)",
+   "fluctuation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "draw an analogy",
+   "use an analogy",
+   "by analogy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a comparison between two things to explain an idea more clearly",
+  "examples": [
+   {
+    "en": "The trainer used a simple analogy to explain the complex software.",
+    "target": "analogy",
+    "vi": "Người hướng dẫn đã dùng một phép so sánh tương đồng đơn giản để giải thích phần mềm phức tạp."
+   },
+   {
+    "en": "By drawing an analogy with sports teams, the CEO inspired higher productivity.",
+    "target": "analogy",
+    "vi": "Bằng cách đưa ra sự tương đồng với các đội thể thao, giám đốc điều hành đã truyền cảm hứng nâng cao năng suất."
+   }
+  ],
+  "id": "nawl-analogy",
+  "image_query": "teacher explaining concept on whiteboard",
+  "ipa": "/əˈnælədʒi/",
+  "meaning_vi": "sự tương đồng",
+  "meaning_vi_extra": "phép so sánh tương đồng",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "analogy",
+  "word_family": [
+   "analogous (adj)",
+   "analogously (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "liquid nitrogen",
+   "nitrogen gas",
+   "nitrogen tank"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a colorless, odorless gas that makes up most of Earth's air",
+  "examples": [
+   {
+    "en": "Nitrogen gas is often used inside snack bags to keep food fresh.",
+    "target": "Nitrogen",
+    "vi": "Khí nitơ thường được bơm vào bên trong túi đồ ăn vặt để giữ thực phẩm tươi ngon."
+   },
+   {
+    "en": "The chemical plant monitors nitrogen tanks carefully to maintain safe storage pressure.",
+    "target": "nitrogen",
+    "vi": "Nhà máy hóa chất theo dõi cẩn thận các bồn chứa khí nitơ để duy trì áp suất lưu trữ an toàn."
+   }
+  ],
+  "id": "nawl-nitrogen",
+  "image_query": "industrial gas storage tanks factory",
+  "ipa": "/ˈnaɪtrədʒən/",
+  "meaning_vi": "khí nitơ",
+  "meaning_vi_extra": "ni-tơ",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "nitrogen",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "blood vein",
+   "vein in the arm",
+   "find a vein"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a tube in the body that carries blood back to the heart",
+  "examples": [
+   {
+    "en": "The nurse easily found a vein to take a quick blood sample.",
+    "target": "vein",
+    "vi": "Y tá dễ dàng tìm thấy tĩnh mạch để lấy mẫu máu nhanh chóng."
+   },
+   {
+    "en": "Regular walking improves blood flow through the veins during long office workdays.",
+    "target": "veins",
+    "vi": "Đi bộ thường xuyên giúp cải thiện lưu lượng máu qua các tĩnh mạch trong những ngày làm việc văn phòng kéo dài."
+   }
+  ],
+  "id": "nawl-vein",
+  "image_query": "nurse preparing blood test arm",
+  "ipa": "/veɪn/",
+  "meaning_vi": "tĩnh mạch",
+  "meaning_vi_extra": "gân lá; mạch",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "vein",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "peasant farmer",
+   "peasant village",
+   "peasant life"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a poor farmer of low social status, especially in the past",
+  "examples": [
+   {
+    "en": "The history exhibit displays tools once used by local peasant farmers.",
+    "target": "peasant",
+    "vi": "Triển lãm lịch sử trưng bày các nông cụ từng được nông dân địa phương sử dụng."
+   },
+   {
+    "en": "The travel guide described how peasant villages grew into busy market towns.",
+    "target": "peasant",
+    "vi": "Cuốn cẩm nang du lịch mô tả cách các ngôi làng nông dân phát triển thành những thị trấn buôn bán nhộn nhịp."
+   }
+  ],
+  "id": "nawl-peasant",
+  "image_query": "traditional farmer working rice field",
+  "ipa": "/ˈpezənt/",
+  "meaning_vi": "nông dân",
+  "meaning_vi_extra": "tá điền",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "peasant",
+  "word_family": [
+   "peasantry (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "binary code",
+   "binary file",
+   "binary system"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "consisting of two parts, or using only the digits 0 and 1",
+  "examples": [
+   {
+    "en": "Computers store all digital information using simple binary code.",
+    "target": "binary",
+    "vi": "Máy tính lưu trữ mọi thông tin kỹ thuật số bằng mã nhị phân đơn giản."
+   },
+   {
+    "en": "The software engineer debugged a binary file that caused the server error.",
+    "target": "binary",
+    "vi": "Kỹ sư phần mềm đã gỡ lỗi một tệp nhị phân gây ra sự cố máy chủ."
+   }
+  ],
+  "id": "nawl-binary",
+  "image_query": "computer screen displaying digital code",
+  "ipa": "/ˈbaɪneri/",
+  "meaning_vi": "nhị phân",
+  "meaning_vi_extra": "gồm hai phần",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "binary",
+  "word_family": [
+   "binary (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "contour map",
+   "natural contour",
+   "body contour"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "the outer shape or curved outline of an object or land",
+  "examples": [
+   {
+    "en": "The ergonomic chair follows the natural contour of your lower back.",
+    "target": "contour",
+    "vi": "Chiếc ghế công thái học ôm theo đường nét tự nhiên của phần lưng dưới của bạn."
+   },
+   {
+    "en": "Architects studied the contour map before designing the new hillside hotel.",
+    "target": "contour",
+    "vi": "Các kiến trúc sư đã nghiên cứu bản đồ đường đồng mức trước khi thiết kế khách sạn mới trên sườn đồi."
+   }
+  ],
+  "id": "nawl-contour",
+  "image_query": "topographic contour map on table",
+  "ipa": "/ˈkɑːntʊr/",
+  "meaning_vi": "đường viền",
+  "meaning_vi_extra": "đường nét; đường đồng mức",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "contour",
+  "word_family": [
+   "contoured (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "steady rhythm",
+   "musical rhythm",
+   "daily rhythm"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a regular repeated pattern of sounds, beats, or movements",
+  "examples": [
+   {
+    "en": "Everyone clapped along to the lively rhythm of the band's music.",
+    "target": "rhythm",
+    "vi": "Mọi người vỗ tay theo nhịp điệu sôi động của bản nhạc do ban nhạc biểu diễn."
+   },
+   {
+    "en": "After a busy launch week, the office finally settled into a steady rhythm.",
+    "target": "rhythm",
+    "vi": "Sau một tuần ra mắt bận rộn, văn phòng cuối cùng đã ổn định trở lại theo nhịp độ đều đặn."
+   }
+  ],
+  "id": "nawl-rhythm",
+  "image_query": "drummer playing drums live concert",
+  "ipa": "/ˈrɪðəm/",
+  "meaning_vi": "nhịp điệu",
+  "meaning_vi_extra": "nhịp độ",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "rhythm",
+  "word_family": [
+   "rhythmic (adj)",
+   "rhythmically (adv)"
+  ]
+ }
+]

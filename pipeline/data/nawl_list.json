@@ -1,0 +1,2760 @@
+[
+ {
+  "id": "nawl-semantic",
+  "word": "semantic",
+  "rank": 12,
+  "band": "B8",
+  "def_seed": "the different meanings of words"
+ },
+ {
+  "id": "nawl-ion",
+  "word": "ion",
+  "rank": 14,
+  "band": "B8",
+  "def_seed": "a charged atom"
+ },
+ {
+  "id": "nawl-linguistic",
+  "word": "linguistic",
+  "rank": 20,
+  "band": "B8",
+  "def_seed": "belonging to language"
+ },
+ {
+  "id": "nawl-velocity",
+  "word": "velocity",
+  "rank": 23,
+  "band": "B8",
+  "def_seed": "speed in a given direction"
+ },
+ {
+  "id": "nawl-discourse",
+  "word": "discourse",
+  "rank": 25,
+  "band": "B8",
+  "def_seed": "talk, conversation"
+ },
+ {
+  "id": "nawl-finite",
+  "word": "finite",
+  "rank": 26,
+  "band": "B8",
+  "def_seed": "having limits; lasting for a limited time"
+ },
+ {
+  "id": "nawl-electron",
+  "word": "electron",
+  "rank": 29,
+  "band": "B8",
+  "def_seed": "a negatively charged particle"
+ },
+ {
+  "id": "nawl-receptor",
+  "word": "receptor",
+  "rank": 30,
+  "band": "B8",
+  "def_seed": "a device that receives information; in physiology: a nerve ending that changes stimuli into impulses"
+ },
+ {
+  "id": "nawl-theorem",
+  "word": "theorem",
+  "rank": 31,
+  "band": "B8",
+  "def_seed": "a statement that can be proved"
+ },
+ {
+  "id": "nawl-fluid",
+  "word": "fluid",
+  "rank": 33,
+  "band": "B8",
+  "def_seed": "a material that can easily flow. e.g. water"
+ },
+ {
+  "id": "nawl-developmental",
+  "word": "developmental",
+  "rank": 34,
+  "band": "B8",
+  "def_seed": "concerning the development or growth"
+ },
+ {
+  "id": "nawl-molecular",
+  "word": "molecular",
+  "rank": 36,
+  "band": "B8",
+  "def_seed": "about or caused by molecules"
+ },
+ {
+  "id": "nawl-spatial",
+  "word": "spatial",
+  "rank": 38,
+  "band": "B8",
+  "def_seed": "about space"
+ },
+ {
+  "id": "nawl-membrane",
+  "word": "membrane",
+  "rank": 41,
+  "band": "B8",
+  "def_seed": "a thin covering of tissue."
+ },
+ {
+  "id": "nawl-neuron",
+  "word": "neuron",
+  "rank": 42,
+  "band": "B8",
+  "def_seed": "a nerve cell; the basic building block of the nervous system."
+ },
+ {
+  "id": "nawl-lexical",
+  "word": "lexical",
+  "rank": 44,
+  "band": "B8",
+  "def_seed": "about words"
+ },
+ {
+  "id": "nawl-marker",
+  "word": "marker",
+  "rank": 48,
+  "band": "B8",
+  "def_seed": "something that is easy to recognize or identify"
+ },
+ {
+  "id": "nawl-vowel",
+  "word": "vowel",
+  "rank": 52,
+  "band": "B8",
+  "def_seed": "a speech sound; a, e , i, o, u and sometimes y"
+ },
+ {
+  "id": "nawl-diagnosis",
+  "word": "diagnosis",
+  "rank": 56,
+  "band": "B8",
+  "def_seed": "a judgment by a doctor about a person’s illness"
+ },
+ {
+  "id": "nawl-mortality",
+  "word": "mortality",
+  "rank": 61,
+  "band": "B8",
+  "def_seed": "the quality or state of being human and being able to die"
+ },
+ {
+  "id": "nawl-antibody",
+  "word": "antibody",
+  "rank": 62,
+  "band": "B8",
+  "def_seed": "a defense provided by the body against disease"
+ },
+ {
+  "id": "nawl-temporal",
+  "word": "temporal",
+  "rank": 63,
+  "band": "B8",
+  "def_seed": "concerning time"
+ },
+ {
+  "id": "nawl-bilingual",
+  "word": "bilingual",
+  "rank": 68,
+  "band": "B8",
+  "def_seed": "being able to speak two languages well"
+ },
+ {
+  "id": "nawl-mutation",
+  "word": "mutation",
+  "rank": 73,
+  "band": "B8",
+  "def_seed": "a change; in genetics: any event that changes genetic structure"
+ },
+ {
+  "id": "nawl-phonological",
+  "word": "phonological",
+  "rank": 76,
+  "band": "B8",
+  "def_seed": "concerning sound"
+ },
+ {
+  "id": "nawl-nucleus",
+  "word": "nucleus",
+  "rank": 77,
+  "band": "B8",
+  "def_seed": "control center of a cell"
+ },
+ {
+  "id": "nawl-onset",
+  "word": "onset",
+  "rank": 78,
+  "band": "B8",
+  "def_seed": "the beginning"
+ },
+ {
+  "id": "nawl-pathway",
+  "word": "pathway",
+  "rank": 81,
+  "band": "B8",
+  "def_seed": "a path or way that you can walk"
+ },
+ {
+  "id": "nawl-subset",
+  "word": "subset",
+  "rank": 85,
+  "band": "B8",
+  "def_seed": "a small set which is part of a larger set"
+ },
+ {
+  "id": "nawl-syntactic",
+  "word": "syntactic",
+  "rank": 86,
+  "band": "B8",
+  "def_seed": "grammatical"
+ },
+ {
+  "id": "nawl-prevalence",
+  "word": "prevalence",
+  "rank": 91,
+  "band": "B8",
+  "def_seed": "widespread, common, general"
+ },
+ {
+  "id": "nawl-pulse",
+  "word": "pulse",
+  "rank": 95,
+  "band": "B8",
+  "def_seed": "beat of the heart"
+ },
+ {
+  "id": "nawl-syllable",
+  "word": "syllable",
+  "rank": 101,
+  "band": "B8",
+  "def_seed": "a unit of speech"
+ },
+ {
+  "id": "nawl-chromosome",
+  "word": "chromosome",
+  "rank": 102,
+  "band": "B8",
+  "def_seed": "cell structures that carry the genetic material that is copied and passed to the next generation."
+ },
+ {
+  "id": "nawl-maternal",
+  "word": "maternal",
+  "rank": 112,
+  "band": "B8",
+  "def_seed": "having to do with being a mother"
+ },
+ {
+  "id": "nawl-locus",
+  "word": "locus",
+  "rank": 115,
+  "band": "B8",
+  "def_seed": "a place or location; in genetics: the location of a gene on a chromosome"
+ },
+ {
+  "id": "nawl-thesis",
+  "word": "thesis",
+  "rank": 118,
+  "band": "B8",
+  "def_seed": "a long essay; a position taken in an argument supported by a set of reasons"
+ },
+ {
+  "id": "nawl-sin",
+  "word": "sin",
+  "rank": 119,
+  "band": "B8",
+  "def_seed": "a bad act; to do something bad"
+ },
+ {
+  "id": "nawl-syndrome",
+  "word": "syndrome",
+  "rank": 122,
+  "band": "B8",
+  "def_seed": "a group of signs and symptoms that accompany a disease"
+ },
+ {
+  "id": "nawl-adolescent",
+  "word": "adolescent",
+  "rank": 125,
+  "band": "B8",
+  "def_seed": "Teenager developing into an adult"
+ },
+ {
+  "id": "nawl-vocabulary",
+  "word": "vocabulary",
+  "rank": 126,
+  "band": "B8",
+  "def_seed": "the words that a person knows"
+ },
+ {
+  "id": "nawl-utterance",
+  "word": "utterance",
+  "rank": 127,
+  "band": "B8",
+  "def_seed": "something that is said"
+ },
+ {
+  "id": "nawl-encode",
+  "word": "encode",
+  "rank": 128,
+  "band": "B8",
+  "def_seed": "to change a message or information into code"
+ },
+ {
+  "id": "nawl-incidence",
+  "word": "incidence",
+  "rank": 130,
+  "band": "B8",
+  "def_seed": "the rate that something happens"
+ },
+ {
+  "id": "nawl-trajectory",
+  "word": "trajectory",
+  "rank": 132,
+  "band": "B8",
+  "def_seed": "the path followed by an object moving through space"
+ },
+ {
+  "id": "nawl-manuscript",
+  "word": "manuscript",
+  "rank": 133,
+  "band": "B8",
+  "def_seed": "a document, a piece of writing"
+ },
+ {
+  "id": "nawl-grammatical",
+  "word": "grammatical",
+  "rank": 135,
+  "band": "B8",
+  "def_seed": "concerning grammatical rules"
+ },
+ {
+  "id": "nawl-amplitude",
+  "word": "amplitude",
+  "rank": 137,
+  "band": "B8",
+  "def_seed": "the breadth, width or largeness of something"
+ },
+ {
+  "id": "nawl-adaptation",
+  "word": "adaptation",
+  "rank": 138,
+  "band": "B8",
+  "def_seed": "changing to a new form; thing that is changed"
+ },
+ {
+  "id": "nawl-cortex",
+  "word": "cortex",
+  "rank": 139,
+  "band": "B8",
+  "def_seed": "the outer part of an organ or structure"
+ },
+ {
+  "id": "nawl-synthesis",
+  "word": "synthesis",
+  "rank": 143,
+  "band": "B8",
+  "def_seed": "building something complex from simple parts"
+ },
+ {
+  "id": "nawl-diameter",
+  "word": "diameter",
+  "rank": 145,
+  "band": "B8",
+  "def_seed": "the distance across the center of an object"
+ },
+ {
+  "id": "nawl-cone",
+  "word": "cone",
+  "rank": 146,
+  "band": "B8",
+  "def_seed": "a 3D shape with a circular base; a part of the eye"
+ },
+ {
+  "id": "nawl-organism",
+  "word": "organism",
+  "rank": 148,
+  "band": "B8",
+  "def_seed": "living thing, often one that is small"
+ },
+ {
+  "id": "nawl-neural",
+  "word": "neural",
+  "rank": 157,
+  "band": "B8",
+  "def_seed": "about the nerves or nervous system"
+ },
+ {
+  "id": "nawl-enzyme",
+  "word": "enzyme",
+  "rank": 160,
+  "band": "B8",
+  "def_seed": "a protein made by cells"
+ },
+ {
+  "id": "nawl-conception",
+  "word": "conception",
+  "rank": 161,
+  "band": "B8",
+  "def_seed": "an idea or notion; the first stage in pregnancy"
+ },
+ {
+  "id": "nawl-sperm",
+  "word": "sperm",
+  "rank": 164,
+  "band": "B8",
+  "def_seed": "male sex cell"
+ },
+ {
+  "id": "nawl-sphere",
+  "word": "sphere",
+  "rank": 166,
+  "band": "B8",
+  "def_seed": "a round 3D object. e.g. a ball"
+ },
+ {
+  "id": "nawl-mediate",
+  "word": "mediate",
+  "rank": 168,
+  "band": "B8",
+  "def_seed": "to bring about an agreement between persons or groups, act as a helper"
+ },
+ {
+  "id": "nawl-variant",
+  "word": "variant",
+  "rank": 176,
+  "band": "B8",
+  "def_seed": "thing that differs from something of the same kind"
+ },
+ {
+  "id": "nawl-evolutionary",
+  "word": "evolutionary",
+  "rank": 177,
+  "band": "B8",
+  "def_seed": "concerning evolution"
+ },
+ {
+  "id": "nawl-nonlinear",
+  "word": "nonlinear",
+  "rank": 183,
+  "band": "B8",
+  "def_seed": "not in a line"
+ },
+ {
+  "id": "nawl-morphology",
+  "word": "morphology",
+  "rank": 188,
+  "band": "B8",
+  "def_seed": "the study of the forms and structures of plants, animals and words"
+ },
+ {
+  "id": "nawl-syntax",
+  "word": "syntax",
+  "rank": 190,
+  "band": "B8",
+  "def_seed": "the study of a system, such as the system of words in a sentence"
+ },
+ {
+  "id": "nawl-radiation",
+  "word": "radiation",
+  "rank": 197,
+  "band": "B8",
+  "def_seed": "energy that is radiated or transmitted in the form of rays, waves or particles."
+ },
+ {
+  "id": "nawl-acute",
+  "word": "acute",
+  "rank": 200,
+  "band": "B8",
+  "def_seed": "strong; very serious or severe"
+ },
+ {
+  "id": "nawl-leaf",
+  "word": "leaf",
+  "rank": 203,
+  "band": "B8",
+  "def_seed": "the green part of a tree or plant"
+ },
+ {
+  "id": "nawl-corpus",
+  "word": "corpus",
+  "rank": 207,
+  "band": "B8",
+  "def_seed": "a body; in linguistics: a body of words"
+ },
+ {
+  "id": "nawl-gradient",
+  "word": "gradient",
+  "rank": 209,
+  "band": "B8",
+  "def_seed": "a measure of how steep something is"
+ },
+ {
+  "id": "nawl-tumor",
+  "word": "tumor",
+  "rank": 212,
+  "band": "B8",
+  "def_seed": "a mass of abnormal cells that develops when cancerous cells divide and grow uncontrollably"
+ },
+ {
+  "id": "nawl-paradigm",
+  "word": "paradigm",
+  "rank": 214,
+  "band": "B8",
+  "def_seed": "a set of ideas that are used for understanding or explaining something"
+ },
+ {
+  "id": "nawl-infinite",
+  "word": "infinite",
+  "rank": 216,
+  "band": "B8",
+  "def_seed": "without an end"
+ },
+ {
+  "id": "nawl-outer",
+  "word": "outer",
+  "rank": 221,
+  "band": "B8",
+  "def_seed": "on or around something"
+ },
+ {
+  "id": "nawl-notation",
+  "word": "notation",
+  "rank": 222,
+  "band": "B8",
+  "def_seed": "a set of written signs or shapes that are used in music or mathematics"
+ },
+ {
+  "id": "nawl-consciousness",
+  "word": "consciousness",
+  "rank": 234,
+  "band": "B8",
+  "def_seed": "being awake"
+ },
+ {
+  "id": "nawl-disturbance",
+  "word": "disturbance",
+  "rank": 236,
+  "band": "B8",
+  "def_seed": "a noise or something that stops you from continuing what you were doing"
+ },
+ {
+  "id": "nawl-rotation",
+  "word": "rotation",
+  "rank": 238,
+  "band": "B8",
+  "def_seed": "movement in a circle around a central point"
+ },
+ {
+  "id": "nawl-archaeology",
+  "word": "archaeology",
+  "rank": 241,
+  "band": "B8",
+  "def_seed": "the study of ancient societies by looking at old tools, bones and buildings"
+ },
+ {
+  "id": "nawl-inhibit",
+  "word": "inhibit",
+  "rank": 247,
+  "band": "B8",
+  "def_seed": "to make it difficult for a process to start or continue in a normal way"
+ },
+ {
+  "id": "nawl-consonant",
+  "word": "consonant",
+  "rank": 248,
+  "band": "B8",
+  "def_seed": "a speech sound; any letter in the alphabet that is not a vowel."
+ },
+ {
+  "id": "nawl-morphological",
+  "word": "morphological",
+  "rank": 255,
+  "band": "B8",
+  "def_seed": "the study of form and structure"
+ },
+ {
+  "id": "nawl-lateral",
+  "word": "lateral",
+  "rank": 256,
+  "band": "B8",
+  "def_seed": "on the side; moving sideways"
+ },
+ {
+  "id": "nawl-insect",
+  "word": "insect",
+  "rank": 259,
+  "band": "B8",
+  "def_seed": "a small animal with 6 legs, such as a bee or ant"
+ },
+ {
+  "id": "nawl-calculus",
+  "word": "calculus",
+  "rank": 261,
+  "band": "B8",
+  "def_seed": "a type of mathematics used for calculating such things as the slopes of curves"
+ },
+ {
+  "id": "nawl-longitudinal",
+  "word": "longitudinal",
+  "rank": 263,
+  "band": "B8",
+  "def_seed": "going from the top to the bottom of something"
+ },
+ {
+  "id": "nawl-characterization",
+  "word": "characterization",
+  "rank": 267,
+  "band": "B8",
+  "def_seed": "the way someone or something is described"
+ },
+ {
+  "id": "nawl-composer",
+  "word": "composer",
+  "rank": 271,
+  "band": "B8",
+  "def_seed": "a music writer"
+ },
+ {
+  "id": "nawl-singular",
+  "word": "singular",
+  "rank": 272,
+  "band": "B8",
+  "def_seed": "one"
+ },
+ {
+  "id": "nawl-fetal",
+  "word": "fetal",
+  "rank": 274,
+  "band": "B8",
+  "def_seed": "concerning a fetus, an unborn baby"
+ },
+ {
+  "id": "nawl-comprehension",
+  "word": "comprehension",
+  "rank": 275,
+  "band": "B8",
+  "def_seed": "ability to understand"
+ },
+ {
+  "id": "nawl-oxygen",
+  "word": "oxygen",
+  "rank": 278,
+  "band": "B8",
+  "def_seed": "a gas in the air that has no smell or taste, and that all animals need to breathe"
+ },
+ {
+  "id": "nawl-dialect",
+  "word": "dialect",
+  "rank": 280,
+  "band": "B8",
+  "def_seed": "a way of speaking a language that is used only in a particular area or by a particular group"
+ },
+ {
+  "id": "nawl-colony",
+  "word": "colony",
+  "rank": 281,
+  "band": "B8",
+  "def_seed": "country or settlement controlled by another country"
+ },
+ {
+  "id": "nawl-algebra",
+  "word": "algebra",
+  "rank": 284,
+  "band": "B8",
+  "def_seed": "mathematics using letters and symbols in place of some numbers"
+ },
+ {
+  "id": "nawl-diffusion",
+  "word": "diffusion",
+  "rank": 288,
+  "band": "B8",
+  "def_seed": "the movement of light in many directions"
+ },
+ {
+  "id": "nawl-specimen",
+  "word": "specimen",
+  "rank": 289,
+  "band": "B8",
+  "def_seed": "an example of something, especially of a plant or an animal; a small amount of blood or urine"
+ },
+ {
+  "id": "nawl-fusion",
+  "word": "fusion",
+  "rank": 294,
+  "band": "B8",
+  "def_seed": "when different styles, ideas or designs combine to form something new; in physics: when atoms combine to produce nuclear energy"
+ },
+ {
+  "id": "nawl-amino",
+  "word": "amino",
+  "rank": 299,
+  "band": "B8",
+  "def_seed": "a substance that combines to form the structure of proteins"
+ },
+ {
+  "id": "nawl-philosophical",
+  "word": "philosophical",
+  "rank": 302,
+  "band": "B8",
+  "def_seed": "concerning philosophy"
+ },
+ {
+  "id": "nawl-indigenous",
+  "word": "indigenous",
+  "rank": 306,
+  "band": "B8",
+  "def_seed": "living or growing naturally in an area, not brought from somewhere else"
+ },
+ {
+  "id": "nawl-symbolic",
+  "word": "symbolic",
+  "rank": 309,
+  "band": "B8",
+  "def_seed": "representing a larger quality"
+ },
+ {
+  "id": "nawl-physiological",
+  "word": "physiological",
+  "rank": 311,
+  "band": "B8",
+  "def_seed": "concerning how the body functions"
+ },
+ {
+  "id": "nawl-calcium",
+  "word": "calcium",
+  "rank": 313,
+  "band": "B8",
+  "def_seed": "a substance important for human and animal health, particularly for making bones and teeth"
+ },
+ {
+  "id": "nawl-psychiatric",
+  "word": "psychiatric",
+  "rank": 317,
+  "band": "B8",
+  "def_seed": "concerning or used in psychiatry"
+ },
+ {
+  "id": "nawl-critique",
+  "word": "critique",
+  "rank": 318,
+  "band": "B8",
+  "def_seed": "a review of the quality of a work"
+ },
+ {
+  "id": "nawl-cue",
+  "word": "cue",
+  "rank": 325,
+  "band": "B8",
+  "def_seed": "a word or action during a stage play to tell an actor to speak"
+ },
+ {
+  "id": "nawl-parental",
+  "word": "parental",
+  "rank": 326,
+  "band": "B8",
+  "def_seed": "concerning, or provided by, a parent"
+ },
+ {
+  "id": "nawl-ritual",
+  "word": "ritual",
+  "rank": 327,
+  "band": "B8",
+  "def_seed": "performed as part of a formal ceremony"
+ },
+ {
+  "id": "nawl-fertility",
+  "word": "fertility",
+  "rank": 328,
+  "band": "B8",
+  "def_seed": "the state of a female being able to produce young"
+ },
+ {
+  "id": "nawl-inhibition",
+  "word": "inhibition",
+  "rank": 332,
+  "band": "B8",
+  "def_seed": "the process whereby nerves can retard or prevent the functioning of an organ; the act of blocking or holding back"
+ },
+ {
+  "id": "nawl-generalization",
+  "word": "generalization",
+  "rank": 334,
+  "band": "B8",
+  "def_seed": "making a statement about a group from limited data"
+ },
+ {
+  "id": "nawl-tense",
+  "word": "tense",
+  "rank": 336,
+  "band": "B8",
+  "def_seed": "stretched tight and stiff"
+ },
+ {
+  "id": "nawl-transcription",
+  "word": "transcription",
+  "rank": 337,
+  "band": "B8",
+  "def_seed": "something written"
+ },
+ {
+  "id": "nawl-nutrient",
+  "word": "nutrient",
+  "rank": 339,
+  "band": "B8",
+  "def_seed": "a chemical, food, that animals and plants need to live, develop, and be healthy"
+ },
+ {
+  "id": "nawl-dense",
+  "word": "dense",
+  "rank": 343,
+  "band": "B8",
+  "def_seed": "very thick and difficult to see/get through"
+ },
+ {
+  "id": "nawl-ecology",
+  "word": "ecology",
+  "rank": 344,
+  "band": "B8",
+  "def_seed": "the study of plants, animals, people, and their environments"
+ },
+ {
+  "id": "nawl-adaptive",
+  "word": "adaptive",
+  "rank": 349,
+  "band": "B8",
+  "def_seed": "able to adjust to new conditions"
+ },
+ {
+  "id": "nawl-ecological",
+  "word": "ecological",
+  "rank": 350,
+  "band": "B8",
+  "def_seed": "concerning the environment, plants, or animals"
+ },
+ {
+  "id": "nawl-aesthetic",
+  "word": "aesthetic",
+  "rank": 353,
+  "band": "B8",
+  "def_seed": "concerning the sense of artistic beauty"
+ },
+ {
+  "id": "nawl-equivalence",
+  "word": "equivalence",
+  "rank": 358,
+  "band": "B8",
+  "def_seed": "when something is equal to something else"
+ },
+ {
+  "id": "nawl-pragmatic",
+  "word": "pragmatic",
+  "rank": 359,
+  "band": "B8",
+  "def_seed": "dealing with problems in a reasonable, practical manner"
+ },
+ {
+  "id": "nawl-arrow",
+  "word": "arrow",
+  "rank": 361,
+  "band": "B8",
+  "def_seed": "a symbol to give direction; a long piece of wood shot from a bow"
+ },
+ {
+  "id": "nawl-commentary",
+  "word": "commentary",
+  "rank": 363,
+  "band": "B8",
+  "def_seed": "explanation or discussion of a written work/event"
+ },
+ {
+  "id": "nawl-residue",
+  "word": "residue",
+  "rank": 364,
+  "band": "B8",
+  "def_seed": "left over after part or most is taken away"
+ },
+ {
+  "id": "nawl-unstable",
+  "word": "unstable",
+  "rank": 365,
+  "band": "B8",
+  "def_seed": "likely to move from its position or fall"
+ },
+ {
+  "id": "nawl-radius",
+  "word": "radius",
+  "rank": 368,
+  "band": "B8",
+  "def_seed": "a given area or a range around a certain point; a line from the center of a circle to its edge"
+ },
+ {
+  "id": "nawl-pi",
+  "word": "pi",
+  "rank": 372,
+  "band": "B8",
+  "def_seed": "the ratio of the circumference to the diameter of a circle; approximately equal to 3.14"
+ },
+ {
+  "id": "nawl-monkey",
+  "word": "monkey",
+  "rank": 373,
+  "band": "B8",
+  "def_seed": "an animal related to humans, which lives in trees"
+ },
+ {
+  "id": "nawl-habitat",
+  "word": "habitat",
+  "rank": 374,
+  "band": "B8",
+  "def_seed": "the natural place, or type of place, where a plant or animal lives"
+ },
+ {
+  "id": "nawl-problematic",
+  "word": "problematic",
+  "rank": 383,
+  "band": "B8",
+  "def_seed": "being difficult to deal with or fix"
+ },
+ {
+  "id": "nawl-linguistics",
+  "word": "linguistics",
+  "rank": 385,
+  "band": "B8",
+  "def_seed": "the study of human languages"
+ },
+ {
+  "id": "nawl-hormone",
+  "word": "hormone",
+  "rank": 386,
+  "band": "B8",
+  "def_seed": "a chemical produced by the body to control some function"
+ },
+ {
+  "id": "nawl-primitive",
+  "word": "primitive",
+  "rank": 387,
+  "band": "B8",
+  "def_seed": "being of an early time period in the past"
+ },
+ {
+  "id": "nawl-substrate",
+  "word": "substrate",
+  "rank": 392,
+  "band": "B8",
+  "def_seed": "a substance which a catalyst or enzyme has an effect on"
+ },
+ {
+  "id": "nawl-randomize",
+  "word": "randomize",
+  "rank": 396,
+  "band": "B8",
+  "def_seed": "to arrange in a random order"
+ },
+ {
+  "id": "nawl-sensory",
+  "word": "sensory",
+  "rank": 397,
+  "band": "B8",
+  "def_seed": "referring to the five senses (hearing, sight, smell, taste and touch)"
+ },
+ {
+  "id": "nawl-peripheral",
+  "word": "peripheral",
+  "rank": 399,
+  "band": "B8",
+  "def_seed": "not connected to the main or important part of something"
+ },
+ {
+  "id": "nawl-spontaneous",
+  "word": "spontaneous",
+  "rank": 401,
+  "band": "B8",
+  "def_seed": "something that happens on its own, seemingly without cause"
+ },
+ {
+  "id": "nawl-reproduction",
+  "word": "reproduction",
+  "rank": 408,
+  "band": "B8",
+  "def_seed": "the process that produces the next generation"
+ },
+ {
+  "id": "nawl-lung",
+  "word": "lung",
+  "rank": 411,
+  "band": "B8",
+  "def_seed": "an organ used to breathe"
+ },
+ {
+  "id": "nawl-decay",
+  "word": "decay",
+  "rank": 413,
+  "band": "B8",
+  "def_seed": "to be slowly broken down by natural processes"
+ },
+ {
+  "id": "nawl-thickness",
+  "word": "thickness",
+  "rank": 415,
+  "band": "B8",
+  "def_seed": "the distance between the opposite edges of a thing"
+ },
+ {
+  "id": "nawl-conceive",
+  "word": "conceive",
+  "rank": 417,
+  "band": "B8",
+  "def_seed": "to think of, or create, something new (e.g. idea, child)"
+ },
+ {
+  "id": "nawl-offspring",
+  "word": "offspring",
+  "rank": 418,
+  "band": "B8",
+  "def_seed": "the child of a person or the young of a plant or animal"
+ },
+ {
+  "id": "nawl-metaphor",
+  "word": "metaphor",
+  "rank": 423,
+  "band": "B8",
+  "def_seed": "a figure of speech based on analogy"
+ },
+ {
+  "id": "nawl-tract",
+  "word": "tract",
+  "rank": 424,
+  "band": "B8",
+  "def_seed": "a large stretch of land"
+ },
+ {
+  "id": "nawl-liver",
+  "word": "liver",
+  "rank": 425,
+  "band": "B8",
+  "def_seed": "a large organ in the body that helps to absorb food and clean the blood"
+ },
+ {
+  "id": "nawl-valve",
+  "word": "valve",
+  "rank": 433,
+  "band": "B8",
+  "def_seed": "a device along a pipe that can either open and allow something to flow, or close and block it"
+ },
+ {
+  "id": "nawl-plural",
+  "word": "plural",
+  "rank": 434,
+  "band": "B8",
+  "def_seed": "refers to more than one person or thing"
+ },
+ {
+  "id": "nawl-thermal",
+  "word": "thermal",
+  "rank": 437,
+  "band": "B8",
+  "def_seed": "with reference to some source of heat"
+ },
+ {
+  "id": "nawl-articulate",
+  "word": "articulate",
+  "rank": 440,
+  "band": "B8",
+  "def_seed": "to express something clearly using language"
+ },
+ {
+  "id": "nawl-flux",
+  "word": "flux",
+  "rank": 442,
+  "band": "B8",
+  "def_seed": "a state of flow and change"
+ },
+ {
+  "id": "nawl-analogy",
+  "word": "analogy",
+  "rank": 447,
+  "band": "B8",
+  "def_seed": "comparison of things based on their similarity"
+ },
+ {
+  "id": "nawl-nitrogen",
+  "word": "nitrogen",
+  "rank": 450,
+  "band": "B8",
+  "def_seed": "a colorless chemical element without a smell that forms most of the earth's atmosphere"
+ },
+ {
+  "id": "nawl-vein",
+  "word": "vein",
+  "rank": 451,
+  "band": "B8",
+  "def_seed": "one of the little tubes that return blood from the body to the heart"
+ },
+ {
+  "id": "nawl-peasant",
+  "word": "peasant",
+  "rank": 457,
+  "band": "B8",
+  "def_seed": "a person of low social status, usually who works on a farm"
+ },
+ {
+  "id": "nawl-binary",
+  "word": "binary",
+  "rank": 462,
+  "band": "B8",
+  "def_seed": "having two parts; using only 2 numbers, 1 and 0"
+ },
+ {
+  "id": "nawl-contour",
+  "word": "contour",
+  "rank": 464,
+  "band": "B8",
+  "def_seed": "the shape of the outside edge of something"
+ },
+ {
+  "id": "nawl-rhythm",
+  "word": "rhythm",
+  "rank": 466,
+  "band": "B8",
+  "def_seed": "a pattern of sound and beats in music"
+ },
+ {
+  "id": "nawl-dictionary",
+  "word": "dictionary",
+  "rank": 468,
+  "band": "B8",
+  "def_seed": "a book with the spellings and meanings of many words"
+ },
+ {
+  "id": "nawl-acceleration",
+  "word": "acceleration",
+  "rank": 470,
+  "band": "B8",
+  "def_seed": "increase in the speed or rate of something"
+ },
+ {
+  "id": "nawl-strand",
+  "word": "strand",
+  "rank": 474,
+  "band": "B8",
+  "def_seed": "something that is plaited or twisted as a rope-like length"
+ },
+ {
+  "id": "nawl-philosopher",
+  "word": "philosopher",
+  "rank": 477,
+  "band": "B8",
+  "def_seed": "a person who studies ideas about things such as the meaning of life and truth"
+ },
+ {
+  "id": "nawl-wavelength",
+  "word": "wavelength",
+  "rank": 482,
+  "band": "B8",
+  "def_seed": "the size of a wave; a shared understanding"
+ },
+ {
+  "id": "nawl-realm",
+  "word": "realm",
+  "rank": 485,
+  "band": "B8",
+  "def_seed": "the area ruled by a king or queen"
+ },
+ {
+  "id": "nawl-replication",
+  "word": "replication",
+  "rank": 486,
+  "band": "B8",
+  "def_seed": "the act of making copies"
+ },
+ {
+  "id": "nawl-basin",
+  "word": "basin",
+  "rank": 487,
+  "band": "B8",
+  "def_seed": "a sink; a place in a bathroom to wash your face"
+ },
+ {
+  "id": "nawl-interestingly",
+  "word": "interestingly",
+  "rank": 489,
+  "band": "B8",
+  "def_seed": "you'll find this surprising; in an interesting way"
+ },
+ {
+  "id": "nawl-curriculum",
+  "word": "curriculum",
+  "rank": 492,
+  "band": "B8",
+  "def_seed": "group of related courses in a school or college"
+ },
+ {
+  "id": "nawl-displacement",
+  "word": "displacement",
+  "rank": 493,
+  "band": "B8",
+  "def_seed": "the act of taking the place of something or someone else"
+ },
+ {
+  "id": "nawl-coherent",
+  "word": "coherent",
+  "rank": 494,
+  "band": "B8",
+  "def_seed": "(of language/ideas) logical and well-organized"
+ },
+ {
+  "id": "nawl-civilization",
+  "word": "civilization",
+  "rank": 496,
+  "band": "B8",
+  "def_seed": "a highly developed society"
+ },
+ {
+  "id": "nawl-bacterial",
+  "word": "bacterial",
+  "rank": 498,
+  "band": "B8",
+  "def_seed": "concerning or caused by bacteria"
+ },
+ {
+  "id": "nawl-exponential",
+  "word": "exponential",
+  "rank": 503,
+  "band": "B8",
+  "def_seed": "a constant e raised to a power equal to a given expression: e.g. e3x is the exponential of 3x."
+ },
+ {
+  "id": "nawl-progression",
+  "word": "progression",
+  "rank": 508,
+  "band": "B8",
+  "def_seed": "process of developing over time"
+ },
+ {
+  "id": "nawl-cylinder",
+  "word": "cylinder",
+  "rank": 510,
+  "band": "B8",
+  "def_seed": "a shape or object with flat, circular ends and long, straight sides"
+ },
+ {
+  "id": "nawl-sodium",
+  "word": "sodium",
+  "rank": 512,
+  "band": "B8",
+  "def_seed": "a soft, white chemical element"
+ },
+ {
+  "id": "nawl-predominantly",
+  "word": "predominantly",
+  "rank": 513,
+  "band": "B8",
+  "def_seed": "in a way that is larger, greater or has more power than others"
+ },
+ {
+  "id": "nawl-oscillation",
+  "word": "oscillation",
+  "rank": 514,
+  "band": "B8",
+  "def_seed": "movement, from side to side at a steady speed; a frequent change in size, strength, or direction between two limits"
+ },
+ {
+  "id": "nawl-impulse",
+  "word": "impulse",
+  "rank": 515,
+  "band": "B8",
+  "def_seed": "a sudden desire to do something that is not planned"
+ },
+ {
+  "id": "nawl-theorist",
+  "word": "theorist",
+  "rank": 516,
+  "band": "B8",
+  "def_seed": "a person who forms new ideas"
+ },
+ {
+  "id": "nawl-crystal",
+  "word": "crystal",
+  "rank": 519,
+  "band": "B8",
+  "def_seed": "a solid formed by the solidification of a chemical"
+ },
+ {
+  "id": "nawl-nest",
+  "word": "nest",
+  "rank": 523,
+  "band": "B8",
+  "def_seed": "the home of a bird or spider"
+ },
+ {
+  "id": "nawl-fossil",
+  "word": "fossil",
+  "rank": 524,
+  "band": "B8",
+  "def_seed": "a plant or animal that has become rock after many thousands of years"
+ },
+ {
+  "id": "nawl-resistant",
+  "word": "resistant",
+  "rank": 525,
+  "band": "B8",
+  "def_seed": "not affected by something"
+ },
+ {
+  "id": "nawl-dimensional",
+  "word": "dimensional",
+  "rank": 526,
+  "band": "B8",
+  "def_seed": "having parts that extent in a number of directions"
+ },
+ {
+  "id": "nawl-artifact",
+  "word": "artifact",
+  "rank": 529,
+  "band": "B8",
+  "def_seed": "object made by humans, e.g. ancient tool"
+ },
+ {
+  "id": "nawl-surgical",
+  "word": "surgical",
+  "rank": 531,
+  "band": "B8",
+  "def_seed": "concerning surgery"
+ },
+ {
+  "id": "nawl-turbulent",
+  "word": "turbulent",
+  "rank": 533,
+  "band": "B8",
+  "def_seed": "moving violently and unevenly"
+ },
+ {
+  "id": "nawl-quantum",
+  "word": "quantum",
+  "rank": 534,
+  "band": "B8",
+  "def_seed": "the smallest unit or amount of energy"
+ },
+ {
+  "id": "nawl-sediment",
+  "word": "sediment",
+  "rank": 535,
+  "band": "B8",
+  "def_seed": "the material that settles to the bottom of a liquid"
+ },
+ {
+  "id": "nawl-conserve",
+  "word": "conserve",
+  "rank": 537,
+  "band": "B8",
+  "def_seed": "to keep safe"
+ },
+ {
+  "id": "nawl-primer",
+  "word": "primer",
+  "rank": 538,
+  "band": "B8",
+  "def_seed": "a book that covers the basics of a subject; a kind of paint"
+ },
+ {
+  "id": "nawl-terminology",
+  "word": "terminology",
+  "rank": 541,
+  "band": "B8",
+  "def_seed": "specific words and expressions used in a particular field"
+ },
+ {
+  "id": "nawl-vegetation",
+  "word": "vegetation",
+  "rank": 542,
+  "band": "B8",
+  "def_seed": "plants"
+ },
+ {
+  "id": "nawl-triangle",
+  "word": "triangle",
+  "rank": 543,
+  "band": "B8",
+  "def_seed": "a closed shape with three straight sides"
+ },
+ {
+  "id": "nawl-reconstruct",
+  "word": "reconstruct",
+  "rank": 547,
+  "band": "B8",
+  "def_seed": "to rebuild something after it has been destroyed"
+ },
+ {
+  "id": "nawl-metabolism",
+  "word": "metabolism",
+  "rank": 549,
+  "band": "B8",
+  "def_seed": "the chemical processes of the body in which food is converted to energy"
+ },
+ {
+  "id": "nawl-motif",
+  "word": "motif",
+  "rank": 553,
+  "band": "B8",
+  "def_seed": "a distinctive form, shape or figure in a design"
+ },
+ {
+  "id": "nawl-dissertation",
+  "word": "dissertation",
+  "rank": 559,
+  "band": "B8",
+  "def_seed": "an in-depth paper submitted for a doctorate degree"
+ },
+ {
+  "id": "nawl-susceptible",
+  "word": "susceptible",
+  "rank": 560,
+  "band": "B8",
+  "def_seed": "at risk of developing a certain illness or problem"
+ },
+ {
+  "id": "nawl-coronary",
+  "word": "coronary",
+  "rank": 562,
+  "band": "B8",
+  "def_seed": "concerning the heart"
+ },
+ {
+  "id": "nawl-inject",
+  "word": "inject",
+  "rank": 564,
+  "band": "B8",
+  "def_seed": "to put medicine into someone with a syringe"
+ },
+ {
+  "id": "nawl-polar",
+  "word": "polar",
+  "rank": 567,
+  "band": "B8",
+  "def_seed": "concerning the areas near the North or South poles"
+ },
+ {
+  "id": "nawl-morality",
+  "word": "morality",
+  "rank": 570,
+  "band": "B8",
+  "def_seed": "beliefs or ideas about what is right and wrong"
+ },
+ {
+  "id": "nawl-communicative",
+  "word": "communicative",
+  "rank": 571,
+  "band": "B8",
+  "def_seed": "talkative; cooperative in giving information"
+ },
+ {
+  "id": "nawl-inferior",
+  "word": "inferior",
+  "rank": 579,
+  "band": "B8",
+  "def_seed": "not as good as something else"
+ },
+ {
+  "id": "nawl-elementary",
+  "word": "elementary",
+  "rank": 586,
+  "band": "B8",
+  "def_seed": "basic, simple, or essential"
+ },
+ {
+  "id": "nawl-initiation",
+  "word": "initiation",
+  "rank": 591,
+  "band": "B8",
+  "def_seed": "a formal entry into an organization, position or office"
+ },
+ {
+  "id": "nawl-rotate",
+  "word": "rotate",
+  "rank": 596,
+  "band": "B8",
+  "def_seed": "to move or turn around a central point"
+ },
+ {
+  "id": "nawl-elevation",
+  "word": "elevation",
+  "rank": 598,
+  "band": "B8",
+  "def_seed": "the height of a place"
+ },
+ {
+  "id": "nawl-atomic",
+  "word": "atomic",
+  "rank": 601,
+  "band": "B8",
+  "def_seed": "concerning atoms"
+ },
+ {
+  "id": "nawl-trivial",
+  "word": "trivial",
+  "rank": 602,
+  "band": "B8",
+  "def_seed": "unimportant"
+ },
+ {
+  "id": "nawl-profound",
+  "word": "profound",
+  "rank": 605,
+  "band": "B8",
+  "def_seed": "showing a lot of deep knowledge or thought"
+ },
+ {
+  "id": "nawl-ancestor",
+  "word": "ancestor",
+  "rank": 607,
+  "band": "B8",
+  "def_seed": "a person from your family that lived in the past"
+ },
+ {
+  "id": "nawl-genetics",
+  "word": "genetics",
+  "rank": 608,
+  "band": "B8",
+  "def_seed": "the scientific study of genes, how a living things develop between generations"
+ },
+ {
+  "id": "nawl-proton",
+  "word": "proton",
+  "rank": 609,
+  "band": "B8",
+  "def_seed": "a very small part of an atom that has a positive electrical charge"
+ },
+ {
+  "id": "nawl-phosphate",
+  "word": "phosphate",
+  "rank": 610,
+  "band": "B8",
+  "def_seed": "a salt or compound used to help grown plants"
+ },
+ {
+  "id": "nawl-gravity",
+  "word": "gravity",
+  "rank": 611,
+  "band": "B8",
+  "def_seed": "the force that makes things fall down towards the ground"
+ },
+ {
+  "id": "nawl-respiratory",
+  "word": "respiratory",
+  "rank": 614,
+  "band": "B8",
+  "def_seed": "to do with breathing"
+ },
+ {
+  "id": "nawl-elimination",
+  "word": "elimination",
+  "rank": 615,
+  "band": "B8",
+  "def_seed": "the act or process of removing or being removed"
+ },
+ {
+  "id": "nawl-trauma",
+  "word": "trauma",
+  "rank": 622,
+  "band": "B8",
+  "def_seed": "a very severe or upsetting experience"
+ },
+ {
+  "id": "nawl-optical",
+  "word": "optical",
+  "rank": 625,
+  "band": "B8",
+  "def_seed": "concerning vision or helping people see"
+ },
+ {
+  "id": "nawl-limb",
+  "word": "limb",
+  "rank": 630,
+  "band": "B8",
+  "def_seed": "leg, arm or wing"
+ },
+ {
+  "id": "nawl-rationality",
+  "word": "rationality",
+  "rank": 633,
+  "band": "B8",
+  "def_seed": "being able to think clearly"
+ },
+ {
+  "id": "nawl-stereotype",
+  "word": "stereotype",
+  "rank": 634,
+  "band": "B8",
+  "def_seed": "an idea or belief about what someone or something is like, often unfair or untrue"
+ },
+ {
+  "id": "nawl-slavery",
+  "word": "slavery",
+  "rank": 635,
+  "band": "B8",
+  "def_seed": "(n,) the state of being a slave"
+ },
+ {
+  "id": "nawl-anthropology",
+  "word": "anthropology",
+  "rank": 638,
+  "band": "B8",
+  "def_seed": "the study of human origins and the development of society"
+ },
+ {
+  "id": "nawl-antibiotic",
+  "word": "antibiotic",
+  "rank": 639,
+  "band": "B8",
+  "def_seed": "concerning medicine that is used to fight certain diseases"
+ },
+ {
+  "id": "nawl-sexuality",
+  "word": "sexuality",
+  "rank": 641,
+  "band": "B8",
+  "def_seed": "characterized and distinguished by sex"
+ },
+ {
+  "id": "nawl-axiom",
+  "word": "axiom",
+  "rank": 643,
+  "band": "B8",
+  "def_seed": "a statement that is accepted as true"
+ },
+ {
+  "id": "nawl-pest",
+  "word": "pest",
+  "rank": 644,
+  "band": "B8",
+  "def_seed": "an unwanted insect or small animal that eats plants or food supplies"
+ },
+ {
+  "id": "nawl-fracture",
+  "word": "fracture",
+  "rank": 645,
+  "band": "B8",
+  "def_seed": "the result of breaking a hard material; a crack"
+ },
+ {
+  "id": "nawl-transplant",
+  "word": "transplant",
+  "rank": 646,
+  "band": "B8",
+  "def_seed": "a medical operation in which a new organ is placed inside a patient's body"
+ },
+ {
+  "id": "nawl-epidemic",
+  "word": "epidemic",
+  "rank": 649,
+  "band": "B8",
+  "def_seed": "a disease affecting many people"
+ },
+ {
+  "id": "nawl-inversion",
+  "word": "inversion",
+  "rank": 650,
+  "band": "B8",
+  "def_seed": "a change in position of things so they become the opposite"
+ },
+ {
+  "id": "nawl-epidemiology",
+  "word": "epidemiology",
+  "rank": 653,
+  "band": "B8",
+  "def_seed": "the science of how diseases spread"
+ },
+ {
+  "id": "nawl-infectious",
+  "word": "infectious",
+  "rank": 658,
+  "band": "B8",
+  "def_seed": "capable of causing infection, by the spreading of a bacteria or virus to others"
+ },
+ {
+  "id": "nawl-psychologist",
+  "word": "psychologist",
+  "rank": 660,
+  "band": "B8",
+  "def_seed": "an expert who studies the mind and behavior"
+ },
+ {
+  "id": "nawl-trans",
+  "word": "trans",
+  "rank": 661,
+  "band": "B8",
+  "def_seed": "a prefix meaning 'across', 'through' or 'changing thoroughly'"
+ },
+ {
+  "id": "nawl-irrigation",
+  "word": "irrigation",
+  "rank": 662,
+  "band": "B8",
+  "def_seed": "supplying land with water using pipes"
+ },
+ {
+  "id": "nawl-rehabilitation",
+  "word": "rehabilitation",
+  "rank": 665,
+  "band": "B8",
+  "def_seed": "a scheme to help someone who has been ill or in prison to return to a healthy, independent, and useful life"
+ },
+ {
+  "id": "nawl-illusion",
+  "word": "illusion",
+  "rank": 666,
+  "band": "B8",
+  "def_seed": "an image that seems real, but is not real"
+ },
+ {
+  "id": "nawl-bat",
+  "word": "bat",
+  "rank": 667,
+  "band": "B8",
+  "def_seed": "object used for hitting a ball in various games"
+ },
+ {
+  "id": "nawl-fever",
+  "word": "fever",
+  "rank": 669,
+  "band": "B8",
+  "def_seed": "a high body temperature"
+ },
+ {
+  "id": "nawl-paradox",
+  "word": "paradox",
+  "rank": 670,
+  "band": "B8",
+  "def_seed": "a saying that seems contrary to popular belief, but which may be true"
+ },
+ {
+  "id": "nawl-kidney",
+  "word": "kidney",
+  "rank": 671,
+  "band": "B8",
+  "def_seed": "an organ in the body that cleans the blood"
+ },
+ {
+  "id": "nawl-predator",
+  "word": "predator",
+  "rank": 672,
+  "band": "B8",
+  "def_seed": "an animal that feeds itself by killing and eating other animals"
+ },
+ {
+  "id": "nawl-migrate",
+  "word": "migrate",
+  "rank": 673,
+  "band": "B8",
+  "def_seed": "to move from place to another to live or work"
+ },
+ {
+  "id": "nawl-infinity",
+  "word": "infinity",
+  "rank": 674,
+  "band": "B8",
+  "def_seed": "with out end; limitless"
+ },
+ {
+  "id": "nawl-shallow",
+  "word": "shallow",
+  "rank": 675,
+  "band": "B8",
+  "def_seed": "not deep; a small distance between the lowest and highest point"
+ },
+ {
+  "id": "nawl-fundamentally",
+  "word": "fundamentally",
+  "rank": 676,
+  "band": "B8",
+  "def_seed": "in a basic and important way"
+ },
+ {
+  "id": "nawl-hepatitis",
+  "word": "hepatitis",
+  "rank": 678,
+  "band": "B8",
+  "def_seed": "a disease of the liver that causes inflammation, yellow skin and a fever"
+ },
+ {
+  "id": "nawl-contradictory",
+  "word": "contradictory",
+  "rank": 684,
+  "band": "B8",
+  "def_seed": "containing information, statements, or beliefs that do not agree with one another"
+ },
+ {
+  "id": "nawl-sensation",
+  "word": "sensation",
+  "rank": 685,
+  "band": "B8",
+  "def_seed": "a feeling that is experienced by the body, usually through the sense of touch"
+ },
+ {
+  "id": "nawl-prey",
+  "word": "prey",
+  "rank": 694,
+  "band": "B8",
+  "def_seed": "an animal that is killed and eaten by another animal"
+ },
+ {
+  "id": "nawl-cyclic",
+  "word": "cyclic",
+  "rank": 695,
+  "band": "B8",
+  "def_seed": "a series of regular and repeated actions"
+ },
+ {
+  "id": "nawl-friction",
+  "word": "friction",
+  "rank": 697,
+  "band": "B8",
+  "def_seed": "the act of sliding two objects against each other"
+ },
+ {
+  "id": "nawl-parenthesis",
+  "word": "parenthesis",
+  "rank": 698,
+  "band": "B8",
+  "def_seed": "one of two symbols ( and ), used in writing"
+ },
+ {
+  "id": "nawl-noble",
+  "word": "noble",
+  "rank": 699,
+  "band": "B8",
+  "def_seed": "having personal qualities that people admire"
+ },
+ {
+  "id": "nawl-potassium",
+  "word": "potassium",
+  "rank": 700,
+  "band": "B8",
+  "def_seed": "a common, soft, silvery white metal that is usually used for farming or industrial purposes"
+ },
+ {
+  "id": "nawl-reactive",
+  "word": "reactive",
+  "rank": 701,
+  "band": "B8",
+  "def_seed": "easily reacting to; responsive"
+ },
+ {
+  "id": "nawl-genetically",
+  "word": "genetically",
+  "rank": 702,
+  "band": "B8",
+  "def_seed": "caused or controlled, or by genes"
+ },
+ {
+  "id": "nawl-realism",
+  "word": "realism",
+  "rank": 706,
+  "band": "B8",
+  "def_seed": "accepting things as they are, not as you want"
+ },
+ {
+  "id": "nawl-chemotherapy",
+  "word": "chemotherapy",
+  "rank": 708,
+  "band": "B8",
+  "def_seed": "the treatment of diseases, such as cancer, using chemicals"
+ },
+ {
+  "id": "nawl-capillary",
+  "word": "capillary",
+  "rank": 710,
+  "band": "B8",
+  "def_seed": "very small blood vessels"
+ },
+ {
+  "id": "nawl-alien",
+  "word": "alien",
+  "rank": 713,
+  "band": "B8",
+  "def_seed": "person or creature from a planet other than Earth"
+ },
+ {
+  "id": "nawl-invert",
+  "word": "invert",
+  "rank": 717,
+  "band": "B8",
+  "def_seed": "to turn something upside down"
+ },
+ {
+  "id": "nawl-thread",
+  "word": "thread",
+  "rank": 718,
+  "band": "B8",
+  "def_seed": "a long, very thin, soft material used to join or make cloth"
+ },
+ {
+  "id": "nawl-clay",
+  "word": "clay",
+  "rank": 719,
+  "band": "B8",
+  "def_seed": "heavy, sticky earth used to make pottery"
+ },
+ {
+  "id": "nawl-dye",
+  "word": "dye",
+  "rank": 720,
+  "band": "B8",
+  "def_seed": "a liquid that colors hair or cloth"
+ },
+ {
+  "id": "nawl-transcribe",
+  "word": "transcribe",
+  "rank": 721,
+  "band": "B8",
+  "def_seed": "to write something spoken"
+ },
+ {
+  "id": "nawl-damp",
+  "word": "damp",
+  "rank": 724,
+  "band": "B8",
+  "def_seed": "a little wet"
+ },
+ {
+  "id": "nawl-critically",
+  "word": "critically",
+  "rank": 726,
+  "band": "B8",
+  "def_seed": "in a way that is serious or dangerous; vitally"
+ },
+ {
+  "id": "nawl-secrete",
+  "word": "secrete",
+  "rank": 727,
+  "band": "B8",
+  "def_seed": "to produce a liquid"
+ },
+ {
+  "id": "nawl-hip",
+  "word": "hip",
+  "rank": 728,
+  "band": "B8",
+  "def_seed": "the upper part of the leg"
+ },
+ {
+  "id": "nawl-plantation",
+  "word": "plantation",
+  "rank": 729,
+  "band": "B8",
+  "def_seed": "a large area of plants, usually in a hot climate"
+ },
+ {
+  "id": "nawl-onwards",
+  "word": "onwards",
+  "rank": 731,
+  "band": "B8",
+  "def_seed": "forward"
+ },
+ {
+  "id": "nawl-helix",
+  "word": "helix",
+  "rank": 733,
+  "band": "B8",
+  "def_seed": "a 3D spiral shape"
+ },
+ {
+  "id": "nawl-domination",
+  "word": "domination",
+  "rank": 735,
+  "band": "B8",
+  "def_seed": "authority; rule; control"
+ },
+ {
+  "id": "nawl-undergraduate",
+  "word": "undergraduate",
+  "rank": 736,
+  "band": "B8",
+  "def_seed": "a college student who is working toward his or her first degree"
+ },
+ {
+  "id": "nawl-soluble",
+  "word": "soluble",
+  "rank": 737,
+  "band": "B8",
+  "def_seed": "can be mixed with a liquid, e.g. salt is soluble in water"
+ },
+ {
+  "id": "nawl-innate",
+  "word": "innate",
+  "rank": 738,
+  "band": "B8",
+  "def_seed": "present in a person or animal from the time of birth"
+ },
+ {
+  "id": "nawl-goat",
+  "word": "goat",
+  "rank": 740,
+  "band": "B8",
+  "def_seed": "small animal with beard and horns"
+ },
+ {
+  "id": "nawl-emit",
+  "word": "emit",
+  "rank": 741,
+  "band": "B8",
+  "def_seed": "formal to release or send out (a gas, etc)"
+ },
+ {
+  "id": "nawl-confound",
+  "word": "confound",
+  "rank": 742,
+  "band": "B8",
+  "def_seed": "to confuse and greatly surprise someone, so that they are unable to explain a situation"
+ },
+ {
+  "id": "nawl-degrade",
+  "word": "degrade",
+  "rank": 744,
+  "band": "B8",
+  "def_seed": "to treat someone without respect; to reduce in amount or strength"
+ },
+ {
+  "id": "nawl-fungus",
+  "word": "fungus",
+  "rank": 748,
+  "band": "B8",
+  "def_seed": "a group of plants that grow on dead materials and have no flowers, e.g. mushrooms"
+ },
+ {
+  "id": "nawl-reservoir",
+  "word": "reservoir",
+  "rank": 749,
+  "band": "B8",
+  "def_seed": "a lake, usually artificial, where water is collected and stored for the use of a community or industry"
+ },
+ {
+  "id": "nawl-footnote",
+  "word": "footnote",
+  "rank": 750,
+  "band": "B8",
+  "def_seed": "extra information at the bottom of a page"
+ },
+ {
+  "id": "nawl-bodily",
+  "word": "bodily",
+  "rank": 751,
+  "band": "B8",
+  "def_seed": "physically, as when lifting someone"
+ },
+ {
+  "id": "nawl-affirm",
+  "word": "affirm",
+  "rank": 754,
+  "band": "B8",
+  "def_seed": "to state, strengthen or support a belief you have"
+ },
+ {
+  "id": "nawl-urine",
+  "word": "urine",
+  "rank": 755,
+  "band": "B8",
+  "def_seed": "yellow liquid waste from the body"
+ },
+ {
+  "id": "nawl-antiquity",
+  "word": "antiquity",
+  "rank": 758,
+  "band": "B8",
+  "def_seed": "an ancient period; something made a long time ago"
+ },
+ {
+  "id": "nawl-toxic",
+  "word": "toxic",
+  "rank": 760,
+  "band": "B8",
+  "def_seed": "poisonous; harmful"
+ },
+ {
+  "id": "nawl-yeast",
+  "word": "yeast",
+  "rank": 761,
+  "band": "B8",
+  "def_seed": "a single-celled fungi used to make bread and beer"
+ },
+ {
+  "id": "nawl-bleed",
+  "word": "bleed",
+  "rank": 764,
+  "band": "B8",
+  "def_seed": "to lose blood because of an injury"
+ },
+ {
+  "id": "nawl-goodness",
+  "word": "goodness",
+  "rank": 768,
+  "band": "B8",
+  "def_seed": "nourishment; good food value"
+ },
+ {
+  "id": "nawl-legend",
+  "word": "legend",
+  "rank": 771,
+  "band": "B8",
+  "def_seed": "old story generally believed, although not proven"
+ },
+ {
+  "id": "nawl-abdominal",
+  "word": "abdominal",
+  "rank": 774,
+  "band": "B8",
+  "def_seed": "Concerned with the abdomen or stomach"
+ },
+ {
+  "id": "nawl-precipitation",
+  "word": "precipitation",
+  "rank": 778,
+  "band": "B8",
+  "def_seed": "rain, snow or hail"
+ },
+ {
+  "id": "nawl-interviewer",
+  "word": "interviewer",
+  "rank": 780,
+  "band": "B8",
+  "def_seed": "a person who asks questions to obtain information"
+ },
+ {
+  "id": "nawl-gut",
+  "word": "gut",
+  "rank": 784,
+  "band": "B8",
+  "def_seed": "the parts inside: a human body, animal body or a machine"
+ },
+ {
+  "id": "nawl-emperor",
+  "word": "emperor",
+  "rank": 786,
+  "band": "B8",
+  "def_seed": "man who rules an empire"
+ },
+ {
+  "id": "nawl-altitude",
+  "word": "altitude",
+  "rank": 787,
+  "band": "B8",
+  "def_seed": "the height of something above sea level"
+ },
+ {
+  "id": "nawl-chloride",
+  "word": "chloride",
+  "rank": 792,
+  "band": "B8",
+  "def_seed": "a chemical compound that is a mixture of chlorine and something else"
+ },
+ {
+  "id": "nawl-weave",
+  "word": "weave",
+  "rank": 794,
+  "band": "B8",
+  "def_seed": "to make something by crossing threads over and under each other"
+ },
+ {
+  "id": "nawl-precipitate",
+  "word": "precipitate",
+  "rank": 796,
+  "band": "B8",
+  "def_seed": "to cause to happen"
+ },
+ {
+  "id": "nawl-industrialization",
+  "word": "industrialization",
+  "rank": 798,
+  "band": "B8",
+  "def_seed": "process of creating and developing many businesses"
+ },
+ {
+  "id": "nawl-conduction",
+  "word": "conduction",
+  "rank": 802,
+  "band": "B8",
+  "def_seed": "the transmission of heat, electricity or sound"
+ },
+ {
+  "id": "nawl-facet",
+  "word": "facet",
+  "rank": 805,
+  "band": "B8",
+  "def_seed": "a part of something"
+ },
+ {
+  "id": "nawl-splice",
+  "word": "splice",
+  "rank": 806,
+  "band": "B8",
+  "def_seed": "act of connecting two pieces of rope or wire into one"
+ },
+ {
+  "id": "nawl-biodiversity",
+  "word": "biodiversity",
+  "rank": 808,
+  "band": "B8",
+  "def_seed": "the variation in an environment, the number of different types of life found there"
+ },
+ {
+  "id": "nawl-tutor",
+  "word": "tutor",
+  "rank": 811,
+  "band": "B8",
+  "def_seed": "a teacher"
+ },
+ {
+  "id": "nawl-fin",
+  "word": "fin",
+  "rank": 813,
+  "band": "B8",
+  "def_seed": "the flat, thin body parts of a fish that sticks out and helps guide it through water"
+ },
+ {
+  "id": "nawl-marble",
+  "word": "marble",
+  "rank": 817,
+  "band": "B8",
+  "def_seed": "a kind of stone; metamorphosed limestone"
+ },
+ {
+  "id": "nawl-pesticide",
+  "word": "pesticide",
+  "rank": 818,
+  "band": "B8",
+  "def_seed": "a chemical substance used to kill pests"
+ },
+ {
+  "id": "nawl-biologist",
+  "word": "biologist",
+  "rank": 822,
+  "band": "B8",
+  "def_seed": "a scientist who studies living things"
+ },
+ {
+  "id": "nawl-connotation",
+  "word": "connotation",
+  "rank": 823,
+  "band": "B8",
+  "def_seed": "an association; an implication"
+ },
+ {
+  "id": "nawl-snake",
+  "word": "snake",
+  "rank": 826,
+  "band": "B8",
+  "def_seed": "an animal with with a long thin body and no arms or legs"
+ },
+ {
+  "id": "nawl-flesh",
+  "word": "flesh",
+  "rank": 827,
+  "band": "B8",
+  "def_seed": "the soft parts of the body"
+ },
+ {
+  "id": "nawl-ghost",
+  "word": "ghost",
+  "rank": 828,
+  "band": "B8",
+  "def_seed": "spirit of a dead person, appearing to the living"
+ },
+ {
+  "id": "nawl-marrow",
+  "word": "marrow",
+  "rank": 829,
+  "band": "B8",
+  "def_seed": "a soft, fatty tissue inside bones"
+ },
+ {
+  "id": "nawl-surgeon",
+  "word": "surgeon",
+  "rank": 830,
+  "band": "B8",
+  "def_seed": "a doctor who performs surgery"
+ },
+ {
+  "id": "nawl-industrialize",
+  "word": "industrialize",
+  "rank": 832,
+  "band": "B8",
+  "def_seed": "To make into something at an industrial level"
+ },
+ {
+  "id": "nawl-denominator",
+  "word": "denominator",
+  "rank": 833,
+  "band": "B8",
+  "def_seed": "the bottom number in a fraction"
+ },
+ {
+  "id": "nawl-solvent",
+  "word": "solvent",
+  "rank": 836,
+  "band": "B8",
+  "def_seed": "something that dissolves or can melt another substance"
+ },
+ {
+  "id": "nawl-slab",
+  "word": "slab",
+  "rank": 838,
+  "band": "B8",
+  "def_seed": "a thick, flat slice of something"
+ },
+ {
+  "id": "nawl-naked",
+  "word": "naked",
+  "rank": 843,
+  "band": "B8",
+  "def_seed": "not wearing any clothes; without covering"
+ },
+ {
+  "id": "nawl-powder",
+  "word": "powder",
+  "rank": 846,
+  "band": "B8",
+  "def_seed": "a dry substance made up of very small pieces"
+ },
+ {
+  "id": "nawl-solute",
+  "word": "solute",
+  "rank": 849,
+  "band": "B8",
+  "def_seed": "a substance that has dissolved in a solvent and become part of the liquid, so that they form a solution"
+ },
+ {
+  "id": "nawl-dissection",
+  "word": "dissection",
+  "rank": 850,
+  "band": "B8",
+  "def_seed": "the act or process of cutting something"
+ },
+ {
+  "id": "nawl-censor",
+  "word": "censor",
+  "rank": 851,
+  "band": "B8",
+  "def_seed": "to remove parts of a book, film or letter for moral, religious, or political reasons"
+ },
+ {
+  "id": "nawl-portrayal",
+  "word": "portrayal",
+  "rank": 852,
+  "band": "B8",
+  "def_seed": "the way that something or someone is represented in a book, film, picture or other context"
+ },
+ {
+  "id": "nawl-acidic",
+  "word": "acidic",
+  "rank": 855,
+  "band": "B8",
+  "def_seed": "containing acid"
+ },
+ {
+  "id": "nawl-uplift",
+  "word": "uplift",
+  "rank": 856,
+  "band": "B8",
+  "def_seed": "to make someone feel happier or more hopeful"
+ },
+ {
+  "id": "nawl-flip",
+  "word": "flip",
+  "rank": 857,
+  "band": "B8",
+  "def_seed": "to rotate or turn something over"
+ },
+ {
+  "id": "nawl-congruent",
+  "word": "congruent",
+  "rank": 858,
+  "band": "B8",
+  "def_seed": "having the same shape and size"
+ },
+ {
+  "id": "nawl-skip",
+  "word": "skip",
+  "rank": 861,
+  "band": "B8",
+  "def_seed": "to not do; to jump"
+ },
+ {
+  "id": "nawl-sword",
+  "word": "sword",
+  "rank": 863,
+  "band": "B8",
+  "def_seed": "a long metal weapon with a sharp point and edge"
+ },
+ {
+  "id": "nawl-photographic",
+  "word": "photographic",
+  "rank": 864,
+  "band": "B8",
+  "def_seed": "concerning the art of making images with cameras"
+ },
+ {
+  "id": "nawl-nicely",
+  "word": "nicely",
+  "rank": 868,
+  "band": "B8",
+  "def_seed": "in a pleasing way; in a polite way"
+ },
+ {
+  "id": "nawl-quiz",
+  "word": "quiz",
+  "rank": 870,
+  "band": "B8",
+  "def_seed": "a game in which players answer questions on a specific topic"
+ },
+ {
+  "id": "nawl-watershed",
+  "word": "watershed",
+  "rank": 871,
+  "band": "B8",
+  "def_seed": "a period of time during which important, significant changes take place"
+ },
+ {
+  "id": "nawl-oxidize",
+  "word": "oxidize",
+  "rank": 873,
+  "band": "B8",
+  "def_seed": "to convert (an element) into an oxide; combine with oxygen - to rust"
+ },
+ {
+  "id": "nawl-mercury",
+  "word": "mercury",
+  "rank": 874,
+  "band": "B8",
+  "def_seed": "a heavy, silver-white metal that is used in thermometers to measure temperature; a planet"
+ },
+ {
+  "id": "nawl-headquarters",
+  "word": "headquarters",
+  "rank": 876,
+  "band": "B8",
+  "def_seed": ""
+ },
+ {
+  "id": "nawl-phenomenal",
+  "word": "phenomenal",
+  "rank": 877,
+  "band": "B8",
+  "def_seed": "unusual, remarkable"
+ },
+ {
+  "id": "nawl-comma",
+  "word": "comma",
+  "rank": 879,
+  "band": "B8",
+  "def_seed": "mark showing a pause or list in a sentence"
+ },
+ {
+  "id": "nawl-bizarre",
+  "word": "bizarre",
+  "rank": 880,
+  "band": "B8",
+  "def_seed": "odd or strange"
+ },
+ {
+  "id": "nawl-socialize",
+  "word": "socialize",
+  "rank": 882,
+  "band": "B8",
+  "def_seed": "to teach people to behave in a way which is acceptable in their culture; to spend time with people"
+ },
+ {
+  "id": "nawl-novice",
+  "word": "novice",
+  "rank": 883,
+  "band": "B8",
+  "def_seed": "a person with little or no experience in a particular activity, skill, or subject"
+ },
+ {
+  "id": "nawl-enormously",
+  "word": "enormously",
+  "rank": 884,
+  "band": "B8",
+  "def_seed": "extremely, by a large amount"
+ },
+ {
+  "id": "nawl-rope",
+  "word": "rope",
+  "rank": 885,
+  "band": "B8",
+  "def_seed": "a thick string made by twisting many fibers together"
+ },
+ {
+  "id": "nawl-mole",
+  "word": "mole",
+  "rank": 888,
+  "band": "B8",
+  "def_seed": "a small animal with dark fur that lives under the ground; a unit for measuring molecules"
+ },
+ {
+  "id": "nawl-bucket",
+  "word": "bucket",
+  "rank": 890,
+  "band": "B8",
+  "def_seed": "open container with a handle used to carry liquids"
+ },
+ {
+  "id": "nawl-deflection",
+  "word": "deflection",
+  "rank": 894,
+  "band": "B8",
+  "def_seed": "the action of making something move in a different direction"
+ },
+ {
+  "id": "nawl-deceive",
+  "word": "deceive",
+  "rank": 895,
+  "band": "B8",
+  "def_seed": "to make someone believe something that is not true"
+ },
+ {
+  "id": "nawl-syllabus",
+  "word": "syllabus",
+  "rank": 896,
+  "band": "B8",
+  "def_seed": "the teaching schedule for a course in a school or university"
+ },
+ {
+  "id": "nawl-factorial",
+  "word": "factorial",
+  "rank": 898,
+  "band": "B8",
+  "def_seed": "concerning factors or factorials"
+ },
+ {
+  "id": "nawl-lever",
+  "word": "lever",
+  "rank": 899,
+  "band": "B8",
+  "def_seed": "a handle that one pulls to operate a machine"
+ },
+ {
+  "id": "nawl-descriptor",
+  "word": "descriptor",
+  "rank": 900,
+  "band": "B8",
+  "def_seed": "a label; something that describes"
+ },
+ {
+  "id": "nawl-underneath",
+  "word": "underneath",
+  "rank": 902,
+  "band": "B8",
+  "def_seed": "below or beneath something; under"
+ },
+ {
+  "id": "nawl-herbicide",
+  "word": "herbicide",
+  "rank": 904,
+  "band": "B8",
+  "def_seed": "a poison that kills weeds"
+ },
+ {
+  "id": "nawl-rub",
+  "word": "rub",
+  "rank": 908,
+  "band": "B8",
+  "def_seed": "to move something back and forth along a surface"
+ },
+ {
+  "id": "nawl-radar",
+  "word": "radar",
+  "rank": 909,
+  "band": "B8",
+  "def_seed": "a device that sends out radio waves for finding out the position of another object"
+ },
+ {
+  "id": "nawl-scripture",
+  "word": "scripture",
+  "rank": 911,
+  "band": "B8",
+  "def_seed": "the holy books of a particular religion"
+ },
+ {
+  "id": "nawl-whichever",
+  "word": "whichever",
+  "rank": 913,
+  "band": "B8",
+  "def_seed": "whatever one"
+ },
+ {
+  "id": "nawl-punch",
+  "word": "punch",
+  "rank": 915,
+  "band": "B8",
+  "def_seed": "to make a quick hit with a closed hand"
+ },
+ {
+  "id": "nawl-postgraduate",
+  "word": "postgraduate",
+  "rank": 916,
+  "band": "B8",
+  "def_seed": "graduate studying for a further degree"
+ },
+ {
+  "id": "nawl-artwork",
+  "word": "artwork",
+  "rank": 917,
+  "band": "B8",
+  "def_seed": "photographs or pictures in a printed publication"
+ },
+ {
+  "id": "nawl-pardon",
+  "word": "pardon",
+  "rank": 918,
+  "band": "B8",
+  "def_seed": "to excuse"
+ },
+ {
+  "id": "nawl-millimeter",
+  "word": "millimeter",
+  "rank": 919,
+  "band": "B8",
+  "def_seed": "1/1000th of a meter"
+ },
+ {
+  "id": "nawl-incredible",
+  "word": "incredible",
+  "rank": 920,
+  "band": "B8",
+  "def_seed": "very hard to believe"
+ },
+ {
+  "id": "nawl-halfway",
+  "word": "halfway",
+  "rank": 921,
+  "band": "B8",
+  "def_seed": "a middle point between two extremes"
+ },
+ {
+  "id": "nawl-bang",
+  "word": "bang",
+  "rank": 923,
+  "band": "B8",
+  "def_seed": "to strike something loudly or forcefully"
+ },
+ {
+  "id": "nawl-ridiculous",
+  "word": "ridiculous",
+  "rank": 926,
+  "band": "B8",
+  "def_seed": "something that deserves laughter, is foolish or funny"
+ },
+ {
+  "id": "nawl-volition",
+  "word": "volition",
+  "rank": 929,
+  "band": "B8",
+  "def_seed": "the act of making a conscious choice"
+ },
+ {
+  "id": "nawl-aerosol",
+  "word": "aerosol",
+  "rank": 933,
+  "band": "B8",
+  "def_seed": "a container that sprays liquid under pressure"
+ },
+ {
+  "id": "nawl-chess",
+  "word": "chess",
+  "rank": 935,
+  "band": "B8",
+  "def_seed": "a game of strategy, for two players"
+ },
+ {
+  "id": "nawl-terribly",
+  "word": "terribly",
+  "rank": 936,
+  "band": "B8",
+  "def_seed": "to an extreme degree; badly; very"
+ },
+ {
+  "id": "nawl-unintelligible",
+  "word": "unintelligible",
+  "rank": 937,
+  "band": "B8",
+  "def_seed": "that cannot be understood"
+ },
+ {
+  "id": "nawl-circa",
+  "word": "circa",
+  "rank": 938,
+  "band": "B8",
+  "def_seed": "an approximate time period"
+ },
+ {
+  "id": "nawl-scroll",
+  "word": "scroll",
+  "rank": 939,
+  "band": "B8",
+  "def_seed": "a long rolled piece of paper with writing on it; to move up and down a computer screen"
+ },
+ {
+  "id": "nawl-connector",
+  "word": "connector",
+  "rank": 941,
+  "band": "B8",
+  "def_seed": "a device that joins things together"
+ },
+ {
+  "id": "nawl-incredibly",
+  "word": "incredibly",
+  "rank": 943,
+  "band": "B8",
+  "def_seed": "extremely, hard to believe"
+ },
+ {
+  "id": "nawl-hawk",
+  "word": "hawk",
+  "rank": 946,
+  "band": "B8",
+  "def_seed": "a large bird that gets its food by killing smaller birds and animals"
+ },
+ {
+  "id": "nawl-handout",
+  "word": "handout",
+  "rank": 947,
+  "band": "B8",
+  "def_seed": "a piece of paper with information, often given out before a presentation"
+ },
+ {
+  "id": "nawl-applause",
+  "word": "applause",
+  "rank": 950,
+  "band": "B8",
+  "def_seed": "the sound made by clapping a performance or speech"
+ },
+ {
+  "id": "nawl-demonstrator",
+  "word": "demonstrator",
+  "rank": 951,
+  "band": "B8",
+  "def_seed": "person who shows how something works e.g. product"
+ },
+ {
+  "id": "nawl-sneeze",
+  "word": "sneeze",
+  "rank": 954,
+  "band": "B8",
+  "def_seed": "to loudly blow air out of your nose or mouth in a sudden uncontrolled way"
+ },
+ {
+  "id": "nawl-sniff",
+  "word": "sniff",
+  "rank": 955,
+  "band": "B8",
+  "def_seed": "to smell by short intakes of air."
+ },
+ {
+  "id": "nawl-descendent",
+  "word": "descendent",
+  "rank": 957,
+  "band": "B8",
+  "def_seed": ""
+ }
+]

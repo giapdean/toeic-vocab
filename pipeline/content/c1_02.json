@@ -1,0 +1,1321 @@
+[
+ {
+  "collocations": [
+   "categorically deny",
+   "categorically reject",
+   "categorically refuse"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a completely clear, direct, and unconditional way without any doubt.",
+  "examples": [
+   {
+    "en": "The manager categorically denied all rumors about the upcoming office closure.",
+    "target": "categorically",
+    "vi": "Quản lý đã phủ nhận một cách dứt khoát mọi tin đồn về việc đóng cửa văn phòng sắp tới."
+   },
+   {
+    "en": "Our legal department categorically rejected the proposed terms during yesterday's contract negotiation.",
+    "target": "categorically",
+    "vi": "Bộ phận pháp chế của chúng tôi đã kiên quyết bác bỏ các điều khoản đề xuất trong buổi đàm phán hợp đồng hôm qua."
+   }
+  ],
+  "id": "c1-categorically",
+  "image_query": "confident executive shaking head no meeting",
+  "ipa": "/ˌkætəˈɡɔːrɪkli/",
+  "meaning_vi": "một cách dứt khoát",
+  "meaning_vi_extra": "hoàn toàn; tuyệt đối",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "categorically",
+  "word_family": [
+   "categorical (adj)",
+   "category (n)",
+   "categorize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "comparatively low",
+   "comparatively small",
+   "comparatively easy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To a moderate degree when measured against something else.",
+  "examples": [
+   {
+    "en": "The new hotel is comparatively quiet despite being near the airport.",
+    "target": "comparatively",
+    "vi": "Khách sạn mới tương đối yên tĩnh mặc dù nằm gần sân bay."
+   },
+   {
+    "en": "Operating costs remained comparatively low throughout the third quarter of this fiscal year.",
+    "target": "comparatively",
+    "vi": "Chi phí vận hành vẫn ở mức tương đối thấp trong suốt quý ba của năm tài chính này."
+   }
+  ],
+  "id": "c1-comparatively",
+  "image_query": "two bar charts comparison office desk",
+  "ipa": "/kəmˈpærətɪvli/",
+  "meaning_vi": "tương đối",
+  "meaning_vi_extra": "khi so sánh",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "comparatively",
+  "word_family": [
+   "comparative (adj)",
+   "compare (v)",
+   "comparison (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "conclusively prove",
+   "conclusively demonstrate",
+   "conclusively show"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that proves something clearly and ends all doubt.",
+  "examples": [
+   {
+    "en": "The lab test conclusively showed that the water filter works well.",
+    "target": "conclusively",
+    "vi": "Kết quả xét nghiệm đã chứng minh một cách thuyết phục rằng bộ lọc nước hoạt động tốt."
+   },
+   {
+    "en": "Recent audit findings conclusively proved that the billing discrepancy was a software error.",
+    "target": "conclusively",
+    "vi": "Những phát hiện kiểm toán gần đây đã chứng minh chắc chắn rằng sự sai lệch hóa đơn là do lỗi phần mềm."
+   }
+  ],
+  "id": "c1-conclusively",
+  "image_query": "scientists analyzing test results laboratory",
+  "ipa": "/kənˈkluːsɪvli/",
+  "meaning_vi": "một cách thuyết phục",
+  "meaning_vi_extra": "dứt khoát; chắc chắn",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "conclusively",
+  "word_family": [
+   "conclusive (adj)",
+   "conclude (v)",
+   "conclusion (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "run concurrently",
+   "work concurrently",
+   "occur concurrently"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Happening or being done at the exact same time as something else.",
+  "examples": [
+   {
+    "en": "Two training workshops will run concurrently in different conference rooms today.",
+    "target": "concurrently",
+    "vi": "Hai buổi hội thảo đào tạo sẽ diễn ra cùng lúc tại các phòng họp khác nhau hôm nay."
+   },
+   {
+    "en": "The engineering team is developing two software updates concurrently to meet the launch deadline.",
+    "target": "concurrently",
+    "vi": "Đội ngũ kỹ thuật đang phát triển đồng thời hai bản cập nhật phần mềm để kịp thời hạn ra mắt."
+   }
+  ],
+  "id": "c1-concurrently",
+  "image_query": "two office meetings happening glass rooms",
+  "ipa": "/kənˈkɜːrəntli/",
+  "meaning_vi": "cùng lúc",
+  "meaning_vi_extra": "đồng thời",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "concurrently",
+  "word_family": [
+   "concurrent (adj)",
+   "concur (v)",
+   "concurrency (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "disproportionately high",
+   "disproportionately affected",
+   "disproportionately large"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that is too large or small compared to something else.",
+  "examples": [
+   {
+    "en": "Shipping fees seem disproportionately high for such a small package.",
+    "target": "disproportionately",
+    "vi": "Phí vận chuyển có vẻ cao một cách bất hợp lý đối với một kiện hàng nhỏ như vậy."
+   },
+   {
+    "en": "Rising fuel prices have disproportionately affected small regional delivery companies this year.",
+    "target": "disproportionately",
+    "vi": "Giá nhiên liệu tăng đã tác động không cân xứng đến các công ty giao hàng nhỏ trong khu vực năm nay."
+   }
+  ],
+  "id": "c1-disproportionately",
+  "image_query": "unbalanced scale heavy weight office desk",
+  "ipa": "/ˌdɪsprəˈpɔːrʃənətli/",
+  "meaning_vi": "không cân xứng",
+  "meaning_vi_extra": "quá mức; chênh lệch",
+  "pos": "adverb",
+  "topic": "Finance & Banking",
+  "word": "disproportionately",
+  "word_family": [
+   "disproportionate (adj)",
+   "proportion (n)",
+   "proportionately (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "distinctly remember",
+   "distinctly different",
+   "distinctly hear"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a very clear, noticeable, or unmistakable way.",
+  "examples": [
+   {
+    "en": "I distinctly remember leaving the office keys on the reception desk.",
+    "target": "distinctly",
+    "vi": "Tôi nhớ rất rõ là đã để chìa khóa văn phòng trên bàn lễ tân."
+   },
+   {
+    "en": "The new product line features a distinctly modern design tailored for urban professionals.",
+    "target": "distinctly",
+    "vi": "Dòng sản phẩm mới sở hữu thiết kế hiện đại nổi bật được tạo riêng cho giới chuyên gia thành thị."
+   }
+  ],
+  "id": "c1-distinctly",
+  "image_query": "red umbrella among black umbrellas street",
+  "ipa": "/dɪˈstɪŋktli/",
+  "meaning_vi": "rõ ràng",
+  "meaning_vi_extra": "khác biệt hẳn",
+  "pos": "adverb",
+  "topic": "Everyday Life",
+  "word": "distinctly",
+  "word_family": [
+   "distinct (adj)",
+   "distinction (n)",
+   "distinctive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "exceedingly difficult",
+   "exceedingly rare",
+   "exceedingly high"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To a very high or extreme degree.",
+  "examples": [
+   {
+    "en": "The hotel staff were exceedingly polite to every guest during our stay.",
+    "target": "exceedingly",
+    "vi": "Nhân viên khách sạn cực kỳ lịch sự với mọi vị khách trong suốt thời gian chúng tôi lưu trú."
+   },
+   {
+    "en": "Finding qualified technicians for the new manufacturing plant has proven exceedingly difficult.",
+    "target": "exceedingly",
+    "vi": "Việc tìm kiếm kỹ thuật viên đủ trình độ cho nhà máy sản xuất mới tỏ ra vô cùng khó khăn."
+   }
+  ],
+  "id": "c1-exceedingly",
+  "image_query": "smiling hotel receptionist welcoming business guest",
+  "ipa": "/ɪkˈsiːdɪŋli/",
+  "meaning_vi": "cực kỳ",
+  "meaning_vi_extra": "vô cùng; hết sức",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "exceedingly",
+  "word_family": [
+   "exceed (v)",
+   "exceeding (adj)",
+   "excessive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "grow exponentially",
+   "increase exponentially",
+   "expand exponentially"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "At a rapidly increasing rate that grows faster and faster over time.",
+  "examples": [
+   {
+    "en": "Online sales have grown exponentially since the company launched its mobile app.",
+    "target": "exponentially",
+    "vi": "Doanh số trực tuyến đã tăng theo cấp số nhân kể từ khi công ty ra mắt ứng dụng di động."
+   },
+   {
+    "en": "Demand for cloud storage services has increased exponentially across global enterprise markets.",
+    "target": "exponentially",
+    "vi": "Nhu cầu về dịch vụ lưu trữ đám mây đã tăng vọt trên các thị trường doanh nghiệp toàn cầu."
+   }
+  ],
+  "id": "c1-exponentially",
+  "image_query": "upward steep growth chart laptop screen",
+  "ipa": "/ˌekspəˈnenʃəli/",
+  "meaning_vi": "theo cấp số nhân",
+  "meaning_vi_extra": "tăng vọt; cực nhanh",
+  "pos": "adverb",
+  "topic": "Marketing & Sales",
+  "word": "exponentially",
+  "word_family": [
+   "exponential (adj)",
+   "exponent (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "inadvertently delete",
+   "inadvertently omit",
+   "inadvertently disclose"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Without intending to or noticing; by accident.",
+  "examples": [
+   {
+    "en": "She inadvertently sent the private email to the entire office staff.",
+    "target": "inadvertently",
+    "vi": "Cô ấy đã vô tình gửi email riêng tư cho toàn thể nhân viên văn phòng."
+   },
+   {
+    "en": "A clerk inadvertently omitted two supplier invoices from the monthly expense report.",
+    "target": "inadvertently",
+    "vi": "Một nhân viên đã sơ ý bỏ sót hai hóa đơn của nhà cung cấp khỏi báo cáo chi phí hàng tháng."
+   }
+  ],
+  "id": "c1-inadvertently",
+  "image_query": "shocked office worker looking laptop mistake",
+  "ipa": "/ˌɪnədˈvɜːrtəntli/",
+  "meaning_vi": "vô tình",
+  "meaning_vi_extra": "do sơ ý; không cố ý",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "inadvertently",
+  "word_family": [
+   "inadvertent (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "intrinsically linked",
+   "intrinsically valuable",
+   "intrinsically tied"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that belongs naturally to the basic nature of something.",
+  "examples": [
+   {
+    "en": "Good customer service is intrinsically linked to higher repeat business.",
+    "target": "intrinsically",
+    "vi": "Dịch vụ khách hàng tốt về bản chất gắn liền với tỷ lệ khách quay lại cao hơn."
+   },
+   {
+    "en": "Long-term brand loyalty is intrinsically tied to consistent product quality and transparent pricing.",
+    "target": "intrinsically",
+    "vi": "Lòng trung thành lâu dài với thương hiệu vốn gắn chặt với chất lượng sản phẩm ổn định và giá cả minh bạch."
+   }
+  ],
+  "id": "c1-intrinsically",
+  "image_query": "interlocking puzzle pieces wooden table",
+  "ipa": "/ɪnˈtrɪnzɪkli/",
+  "meaning_vi": "về bản chất",
+  "meaning_vi_extra": "vốn có; tự thân",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "intrinsically",
+  "word_family": [
+   "intrinsic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "invariably lead to",
+   "invariably result in",
+   "invariably arrive"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Always, in every case, without exception.",
+  "examples": [
+   {
+    "en": "Morning trains to the city center invariably arrive right on schedule.",
+    "target": "invariably",
+    "vi": "Các chuyến tàu buổi sáng vào trung tâm thành phố luôn luôn đến đúng giờ."
+   },
+   {
+    "en": "Delayed equipment deliveries invariably cause bottlenecks along the entire assembly line.",
+    "target": "invariably",
+    "vi": "Việc giao thiết bị chậm trễ luôn gây ra tình trạng tắc nghẽn dọc theo toàn bộ dây chuyền lắp ráp."
+   }
+  ],
+  "id": "c1-invariably",
+  "image_query": "commuter train arriving station on time",
+  "ipa": "/ɪnˈveriəbli/",
+  "meaning_vi": "luôn luôn",
+  "meaning_vi_extra": "không thay đổi; lúc nào cũng",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "invariably",
+  "word_family": [
+   "invariable (adj)",
+   "vary (v)",
+   "variable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "increase marginally",
+   "improve marginally",
+   "marginally higher"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Only slightly or by a very small amount.",
+  "examples": [
+   {
+    "en": "Ticket prices rose only marginally compared with last summer's rates.",
+    "target": "marginally",
+    "vi": "Giá vé chỉ tăng không đáng kể so với mức giá mùa hè năm ngoái."
+   },
+   {
+    "en": "Quarterly revenue increased marginally following the minor adjustment to our subscription plans.",
+    "target": "marginally",
+    "vi": "Doanh thu hàng quý tăng nhẹ sau đợt điều chỉnh nhỏ đối với các gói đăng ký của chúng tôi."
+   }
+  ],
+  "id": "c1-marginally",
+  "image_query": "financial line chart slight upward trend",
+  "ipa": "/ˈmɑːrdʒɪnəli/",
+  "meaning_vi": "không đáng kể",
+  "meaning_vi_extra": "nhẹ; một chút",
+  "pos": "adverb",
+  "topic": "Finance & Banking",
+  "word": "marginally",
+  "word_family": [
+   "marginal (adj)",
+   "margin (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "improve markedly",
+   "differ markedly",
+   "increase markedly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a very clear and noticeable way.",
+  "examples": [
+   {
+    "en": "Air quality in the factory improved markedly after the new vents were installed.",
+    "target": "markedly",
+    "vi": "Chất lượng không khí trong nhà máy đã cải thiện rõ rệt sau khi hệ thống thông gió mới được lắp đặt."
+   },
+   {
+    "en": "Employee productivity has risen markedly since the company introduced flexible remote work policies.",
+    "target": "markedly",
+    "vi": "Năng suất của nhân viên đã tăng đáng kể kể từ khi công ty áp dụng chính sách làm việc từ xa linh hoạt."
+   }
+  ],
+  "id": "c1-markedly",
+  "image_query": "happy workers modern bright office",
+  "ipa": "/ˈmɑːrkɪdli/",
+  "meaning_vi": "rõ rệt",
+  "meaning_vi_extra": "đáng kể",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "markedly",
+  "word_family": [
+   "marked (adj)",
+   "mark (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "notoriously difficult",
+   "notoriously slow",
+   "notoriously unreliable"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that is well known for something bad or difficult.",
+  "examples": [
+   {
+    "en": "Highway traffic near the downtown exit is notoriously slow during rush hour.",
+    "target": "notoriously",
+    "vi": "Giao thông trên đường cao tốc gần lối ra trung tâm thành phố nổi tiếng là chậm chạp vào giờ cao điểm."
+   },
+   {
+    "en": "Consumer electronics profit margins are notoriously difficult to predict during holiday seasons.",
+    "target": "notoriously",
+    "vi": "Biên lợi nhuận của ngành điện tử tiêu dùng nổi tiếng là khó dự đoán trong các mùa lễ hội."
+   }
+  ],
+  "id": "c1-notoriously",
+  "image_query": "heavy city traffic jam rush hour",
+  "ipa": "/noʊˈtɔːriəsli/",
+  "meaning_vi": "tai tiếng là",
+  "meaning_vi_extra": "khét tiếng là; nổi tiếng (nghĩa xấu)",
+  "pos": "adverb",
+  "topic": "Travel & Transportation",
+  "word": "notoriously",
+  "word_family": [
+   "notorious (adj)",
+   "notoriety (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "ostensibly aimed at",
+   "ostensibly designed to",
+   "ostensibly for"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Appearing or stated to be true, though possibly not the real reason.",
+  "examples": [
+   {
+    "en": "He visited the branch ostensibly to inspect the new security cameras.",
+    "target": "ostensibly",
+    "vi": "Ông ấy đến thăm chi nhánh bề ngoài là để kiểm tra các camera an ninh mới."
+   },
+   {
+    "en": "The merger was ostensibly aimed at cutting costs, though executives wanted greater market share.",
+    "target": "ostensibly",
+    "vi": "Vụ sáp nhập bề ngoài nhằm mục đích cắt giảm chi phí, dù các giám đốc điều hành muốn giành thị phần lớn hơn."
+   }
+  ],
+  "id": "c1-ostensibly",
+  "image_query": "business handshake formal meeting room",
+  "ipa": "/ɑːˈstensəbli/",
+  "meaning_vi": "bề ngoài là",
+  "meaning_vi_extra": "tưởng chừng như; theo vẻ ngoài",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "ostensibly",
+  "word_family": [
+   "ostensible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "overwhelmingly positive",
+   "vote overwhelmingly",
+   "overwhelmingly popular"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "By a very large majority or to an extreme degree.",
+  "examples": [
+   {
+    "en": "Customers responded overwhelmingly well to the bakery's free sample event.",
+    "target": "overwhelmingly",
+    "vi": "Khách hàng đã phản hồi tích cực áp đảo đối với sự kiện tặng mẫu thử miễn phí của tiệm bánh."
+   },
+   {
+    "en": "Board members voted overwhelmingly in favor of expanding operations into Southeast Asia.",
+    "target": "overwhelmingly",
+    "vi": "Các thành viên hội đồng quản trị đã bỏ phiếu tán thành áp đảo việc mở rộng hoạt động sang Đông Nam Á."
+   }
+  ],
+  "id": "c1-overwhelmingly",
+  "image_query": "people raising hands voting boardroom",
+  "ipa": "/ˌoʊvərˈwelmɪŋli/",
+  "meaning_vi": "áp đảo",
+  "meaning_vi_extra": "phần lớn; vô cùng",
+  "pos": "adverb",
+  "topic": "Marketing & Sales",
+  "word": "overwhelmingly",
+  "word_family": [
+   "overwhelming (adj)",
+   "overwhelm (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "perpetually busy",
+   "perpetually changing",
+   "perpetually short of"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Continuing all the time without stopping or changing.",
+  "examples": [
+   {
+    "en": "The downtown coffee shop is perpetually crowded every weekday morning.",
+    "target": "perpetually",
+    "vi": "Quán cà phê ở trung tâm thành phố lúc nào cũng đông đúc vào mỗi buổi sáng các ngày trong tuần."
+   },
+   {
+    "en": "Our customer support hotline remains perpetually busy following major software updates.",
+    "target": "perpetually",
+    "vi": "Đường dây nóng hỗ trợ khách hàng của chúng tôi luôn bận rộn liên tục sau mỗi đợt cập nhật phần mềm lớn."
+   }
+  ],
+  "id": "c1-perpetually",
+  "image_query": "busy cafe line customers morning",
+  "ipa": "/pərˈpetʃuəli/",
+  "meaning_vi": "liên tục",
+  "meaning_vi_extra": "mãi mãi; không ngừng",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "perpetually",
+  "word_family": [
+   "perpetual (adj)",
+   "perpetuate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "plausibly explain",
+   "plausibly argue",
+   "plausibly claim"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that seems reasonable, believable, or likely to be true.",
+  "examples": [
+   {
+    "en": "The technician plausibly explained why the office printer stopped working.",
+    "target": "plausibly",
+    "vi": "Kỹ thuật viên đã giải thích một cách hợp lý lý do tại sao máy in văn phòng ngừng hoạt động."
+   },
+   {
+    "en": "Analysts argued plausibly that currency fluctuations would impact export earnings this quarter.",
+    "target": "plausibly",
+    "vi": "Các nhà phân tích đã lập luận thuyết phục rằng biến động tiền tệ sẽ ảnh hưởng đến doanh thu xuất khẩu trong quý này."
+   }
+  ],
+  "id": "c1-plausibly",
+  "image_query": "technician explaining problem manager office",
+  "ipa": "/ˈplɔːzəbli/",
+  "meaning_vi": "có vẻ hợp lý",
+  "meaning_vi_extra": "đáng tin; thuyết phục",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "plausibly",
+  "word_family": [
+   "plausible (adj)",
+   "plausibility (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "principally responsible",
+   "principally focused on",
+   "principally used for"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Mainly or for the most part.",
+  "examples": [
+   {
+    "en": "This regional warehouse serves principally as a hub for overnight deliveries.",
+    "target": "principally",
+    "vi": "Kho hàng khu vực này chủ yếu đóng vai trò là trung tâm giao hàng qua đêm."
+   },
+   {
+    "en": "The decline in quarterly profit was principally caused by higher raw material expenses.",
+    "target": "principally",
+    "vi": "Sự sụt giảm lợi nhuận hàng quý chủ yếu là do chi phí nguyên vật liệu thô tăng cao."
+   }
+  ],
+  "id": "c1-principally",
+  "image_query": "large logistics warehouse shipping boxes",
+  "ipa": "/ˈprɪnsəpli/",
+  "meaning_vi": "chủ yếu",
+  "meaning_vi_extra": "phần lớn; chính yếu",
+  "pos": "adverb",
+  "topic": "Manufacturing & Logistics",
+  "word": "principally",
+  "word_family": [
+   "principal (adj)",
+   "principal (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "profoundly affect",
+   "profoundly change",
+   "profoundly grateful"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very deeply, strongly, or completely.",
+  "examples": [
+   {
+    "en": "High-speed internet has profoundly changed how people work from home.",
+    "target": "profoundly",
+    "vi": "Internet tốc độ cao đã thay đổi sâu sắc cách mọi người làm việc tại nhà."
+   },
+   {
+    "en": "Artificial intelligence tools have profoundly reshaped data analysis workflows across modern enterprises.",
+    "target": "profoundly",
+    "vi": "Các công cụ trí tuệ nhân tạo đã định hình lại mạnh mẽ quy trình phân tích dữ liệu tại các doanh nghiệp hiện đại."
+   }
+  ],
+  "id": "c1-profoundly",
+  "image_query": "person working laptop modern home office",
+  "ipa": "/prəˈfaʊndli/",
+  "meaning_vi": "sâu sắc",
+  "meaning_vi_extra": "mạnh mẽ; to lớn",
+  "pos": "adverb",
+  "topic": "Technology",
+  "word": "profoundly",
+  "word_family": [
+   "profound (adj)",
+   "profundity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "progressively worse",
+   "progressively increase",
+   "progressively phase out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Gradually and steadily over a period of time.",
+  "examples": [
+   {
+    "en": "The weather grew progressively colder as the delivery truck drove north.",
+    "target": "progressively",
+    "vi": "Thời tiết dần trở nên lạnh hơn khi xe tải giao hàng chạy về phía bắc."
+   },
+   {
+    "en": "Management plans to phase out legacy paper forms progressively over the next year.",
+    "target": "progressively",
+    "vi": "Ban quản lý dự kiến loại bỏ dần các biểu mẫu giấy cũ từng bước một trong năm tới."
+   }
+  ],
+  "id": "c1-progressively",
+  "image_query": "ascending wooden steps staircase concept",
+  "ipa": "/prəˈɡresɪvli/",
+  "meaning_vi": "từng bước một",
+  "meaning_vi_extra": "dần dần; ngày càng",
+  "pos": "adverb",
+  "topic": "Manufacturing & Logistics",
+  "word": "progressively",
+  "word_family": [
+   "progressive (adj)",
+   "progress (n)",
+   "progress (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "prominently displayed",
+   "feature prominently",
+   "prominently placed"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that is easy to see or notice.",
+  "examples": [
+   {
+    "en": "The store's discount signs were prominently displayed near the front entrance.",
+    "target": "prominently",
+    "vi": "Các biển giảm giá của cửa hàng được trưng bày ở vị trí nổi bật gần lối vào chính."
+   },
+   {
+    "en": "Safety instructions must be displayed prominently beside every piece of heavy machinery.",
+    "target": "prominently",
+    "vi": "Hướng dẫn an toàn phải được dán ở nơi dễ thấy bên cạnh mọi thiết bị máy móc hạng nặng."
+   }
+  ],
+  "id": "c1-prominently",
+  "image_query": "sale sign shop window entrance",
+  "ipa": "/ˈprɑːmɪnəntli/",
+  "meaning_vi": "ở vị trí nổi bật",
+  "meaning_vi_extra": "nổi bật; dễ thấy",
+  "pos": "adverb",
+  "topic": "Shopping & Retail",
+  "word": "prominently",
+  "word_family": [
+   "prominent (adj)",
+   "prominence (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "provisionally scheduled",
+   "provisionally approved",
+   "provisionally booked"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Temporarily or conditionally, subject to possible later change.",
+  "examples": [
+   {
+    "en": "We provisionally booked the hotel conference room for next Tuesday.",
+    "target": "provisionally",
+    "vi": "Chúng tôi đã đặt tạm phòng hội nghị của khách sạn cho thứ Ba tuần tới."
+   },
+   {
+    "en": "The zoning committee provisionally approved the building permit pending an environmental inspection.",
+    "target": "provisionally",
+    "vi": "Ủy ban quy hoạch đã phê duyệt tạm thời giấy phép xây dựng trong khi chờ kiểm tra môi trường."
+   }
+  ],
+  "id": "c1-provisionally",
+  "image_query": "person writing pencil calendar appointment",
+  "ipa": "/prəˈvɪʒənəli/",
+  "meaning_vi": "tạm thời",
+  "meaning_vi_extra": "có điều kiện; dự kiến",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "provisionally",
+  "word_family": [
+   "provisional (adj)",
+   "provision (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "purportedly designed to",
+   "purportedly worth",
+   "purportedly written by"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "According to what is claimed or stated, though not yet proven.",
+  "examples": [
+   {
+    "en": "This herbal tea is purportedly made from rare mountain leaves.",
+    "target": "purportedly",
+    "vi": "Loại trà thảo mộc này được cho là làm từ những lá cây quý hiếm trên núi."
+   },
+   {
+    "en": "The leaked memo purportedly outlines major restructuring plans within the marketing division.",
+    "target": "purportedly",
+    "vi": "Bản ghi nhớ bị rò rỉ được cho là phác thảo các kế hoạch tái cơ cấu lớn trong bộ phận tiếp thị."
+   }
+  ],
+  "id": "c1-purportedly",
+  "image_query": "businesswoman reading printed memo document",
+  "ipa": "/pərˈpɔːrtɪdli/",
+  "meaning_vi": "được cho là",
+  "meaning_vi_extra": "theo như tuyên bố",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "purportedly",
+  "word_family": [
+   "purport (v)",
+   "purported (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "apply retroactively",
+   "retroactively effective",
+   "pay retroactively"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Applying to a period of time in the past.",
+  "examples": [
+   {
+    "en": "The new salary raise will apply retroactively starting from January first.",
+    "target": "retroactively",
+    "vi": "Mức tăng lương mới sẽ có hiệu lực hồi tố tính từ ngày mùng một tháng Giêng."
+   },
+   {
+    "en": "Payroll adjusted employee overtime compensation retroactively to correct an earlier calculation error.",
+    "target": "retroactively",
+    "vi": "Bộ phận tính lương đã điều chỉnh hồi tố tiền làm thêm giờ của nhân viên để khắc phục lỗi tính toán trước đó."
+   }
+  ],
+  "id": "c1-retroactively",
+  "image_query": "clock hands turning backward calendar",
+  "ipa": "/ˌretroʊˈæktɪvli/",
+  "meaning_vi": "có hiệu lực hồi tố",
+  "meaning_vi_extra": "áp dụng ngược thời gian",
+  "pos": "adverb",
+  "topic": "Personnel & HR",
+  "word": "retroactively",
+  "word_family": [
+   "retroactive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "rigorously tested",
+   "rigorously enforced",
+   "rigorously reviewed"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a very thorough, strict, and careful manner.",
+  "examples": [
+   {
+    "en": "Every bicycle helmet is rigorously tested before leaving our factory.",
+    "target": "rigorously",
+    "vi": "Mỗi chiếc mũ bảo hiểm xe đạp đều được kiểm tra nghiêm ngặt trước khi xuất xưởng."
+   },
+   {
+    "en": "Pharmaceutical laboratories must rigorously enforce hygiene standards throughout the entire production process.",
+    "target": "rigorously",
+    "vi": "Các phòng thí nghiệm dược phẩm phải thực thi chặt chẽ các tiêu chuẩn vệ sinh trong suốt toàn bộ quy trình sản xuất."
+   }
+  ],
+  "id": "c1-rigorously",
+  "image_query": "quality engineer inspecting product factory",
+  "ipa": "/ˈrɪɡərəsli/",
+  "meaning_vi": "một cách nghiêm ngặt",
+  "meaning_vi_extra": "kỹ lưỡng; khắt khe",
+  "pos": "adverb",
+  "topic": "Manufacturing & Logistics",
+  "word": "rigorously",
+  "word_family": [
+   "rigorous (adj)",
+   "rigor (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "scarcely believable",
+   "scarcely enough",
+   "scarcely notice"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Almost not at all; barely or hardly.",
+  "examples": [
+   {
+    "en": "The cafe was so noisy that I could scarcely hear my colleague.",
+    "target": "scarcely",
+    "vi": "Quán cà phê ồn ào đến mức tôi hầu như không thể nghe thấy đồng nghiệp của mình nói gì."
+   },
+   {
+    "en": "With current staffing levels, the accounting department can scarcely process invoices on time.",
+    "target": "scarcely",
+    "vi": "Với số lượng nhân sự hiện tại, phòng kế toán hầu như không thể xử lý hóa đơn đúng hạn."
+   }
+  ],
+  "id": "c1-scarcely",
+  "image_query": "businesswoman covering ear noisy cafe",
+  "ipa": "/ˈskersli/",
+  "meaning_vi": "hầu như không",
+  "meaning_vi_extra": "vừa mới; khó mà",
+  "pos": "adverb",
+  "topic": "Everyday Life",
+  "word": "scarcely",
+  "word_family": [
+   "scarce (adj)",
+   "scarcity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "selectively choose",
+   "selectively target",
+   "selectively applied"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way that chooses only specific items or people carefully.",
+  "examples": [
+   {
+    "en": "The museum selectively displays only its rarest historical paintings each winter.",
+    "target": "selectively",
+    "vi": "Bảo tàng chỉ trưng bày có chọn lọc những bức tranh lịch sử quý hiếm nhất vào mỗi mùa đông."
+   },
+   {
+    "en": "Our retail chain distributes promotional coupons selectively to loyal rewards program members.",
+    "target": "selectively",
+    "vi": "Chuỗi bán lẻ của chúng tôi phát phiếu giảm giá có chọn lọc cho các thành viên trung thành của chương trình tích điểm."
+   }
+  ],
+  "id": "c1-selectively",
+  "image_query": "hand picking one item shelf",
+  "ipa": "/sɪˈlektɪvli/",
+  "meaning_vi": "có chọn lọc",
+  "meaning_vi_extra": "kỹ lưỡng khi chọn",
+  "pos": "adverb",
+  "topic": "Marketing & Sales",
+  "word": "selectively",
+  "word_family": [
+   "selective (adj)",
+   "select (v)",
+   "selection (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "occur sporadically",
+   "appear sporadically",
+   "work sporadically"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Happening occasionally or at irregular intervals, not continuously.",
+  "examples": [
+   {
+    "en": "Light rain fell sporadically throughout the afternoon outdoor company picnic.",
+    "target": "sporadically",
+    "vi": "Mưa nhẹ rơi rải rác suốt buổi dã ngoại ngoài trời của công ty vào buổi chiều."
+   },
+   {
+    "en": "Network connectivity dropped sporadically across the third floor due to a faulty router.",
+    "target": "sporadically",
+    "vi": "Kết nối mạng bị rớt rải rác khắp tầng ba do bộ định tuyến bị lỗi."
+   }
+  ],
+  "id": "c1-sporadically",
+  "image_query": "person checking wifi router signal office",
+  "ipa": "/spəˈrædɪkli/",
+  "meaning_vi": "rải rác",
+  "meaning_vi_extra": "thỉnh thoảng; không đều",
+  "pos": "adverb",
+  "topic": "Technology",
+  "word": "sporadically",
+  "word_family": [
+   "sporadic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "steadfastly refuse",
+   "steadfastly maintain",
+   "steadfastly support"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a firm, loyal, and unwavering manner without giving up.",
+  "examples": [
+   {
+    "en": "The founder steadfastly believed in offering affordable healthcare to all workers.",
+    "target": "steadfastly",
+    "vi": "Người sáng lập kiên định tin tưởng vào việc cung cấp dịch vụ chăm sóc sức khỏe giá phải chăng cho mọi công nhân."
+   },
+   {
+    "en": "Despite intense market pressure, the board steadfastly refused to compromise product safety standards.",
+    "target": "steadfastly",
+    "vi": "Bất chấp áp lực thị trường gay gắt, hội đồng quản trị kiên quyết từ chối hạ thấp các tiêu chuẩn an toàn sản phẩm."
+   }
+  ],
+  "id": "c1-steadfastly",
+  "image_query": "determined executive standing office window",
+  "ipa": "/ˈstedfæstli/",
+  "meaning_vi": "kiên định",
+  "meaning_vi_extra": "vững vàng; không lay chuyển",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "steadfastly",
+  "word_family": [
+   "steadfast (adj)",
+   "steadfastness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "subtly different",
+   "subtly change",
+   "subtly suggest"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a delicate, quiet, or slight way that is not obvious.",
+  "examples": [
+   {
+    "en": "The chef subtly flavored the seafood pasta with fresh lemon zest.",
+    "target": "subtly",
+    "vi": "Đầu bếp đã nêm nếm tinh tế món mì hải sản với vỏ chanh tươi."
+   },
+   {
+    "en": "The graphic designer subtly adjusted the brand logo colors to look more modern.",
+    "target": "subtly",
+    "vi": "Nhà thiết kế đồ họa đã tinh chỉnh nhẹ nhàng màu sắc logo thương hiệu để trông hiện đại hơn."
+   }
+  ],
+  "id": "c1-subtly",
+  "image_query": "graphic designer adjusting color palette monitor",
+  "ipa": "/ˈsʌtli/",
+  "meaning_vi": "một cách tinh tế",
+  "meaning_vi_extra": "nhẹ nhàng; khó nhận ra",
+  "pos": "adverb",
+  "topic": "Marketing & Sales",
+  "word": "subtly",
+  "word_family": [
+   "subtle (adj)",
+   "subtlety (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "unconditionally guarantee",
+   "unconditionally accept",
+   "unconditionally support"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Completely, without any limits, rules, or conditions attached.",
+  "examples": [
+   {
+    "en": "Our store unconditionally guarantees a full refund within thirty days.",
+    "target": "unconditionally",
+    "vi": "Cửa hàng chúng tôi đảm bảo hoàn tiền đầy đủ vô điều kiện trong vòng ba mươi ngày."
+   },
+   {
+    "en": "The parent company unconditionally backed the subsidiary's debt obligations during the restructuring.",
+    "target": "unconditionally",
+    "vi": "Công ty mẹ đã bảo lãnh vô điều kiện các nghĩa vụ nợ của công ty con trong quá trình tái cơ cấu."
+   }
+  ],
+  "id": "c1-unconditionally",
+  "image_query": "store cashier smiling customer receipt counter",
+  "ipa": "/ˌʌnkənˈdɪʃənəli/",
+  "meaning_vi": "vô điều kiện",
+  "meaning_vi_extra": "hoàn toàn; không ràng buộc",
+  "pos": "adverb",
+  "topic": "Shopping & Retail",
+  "word": "unconditionally",
+  "word_family": [
+   "unconditional (adj)",
+   "condition (n)",
+   "conditional (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "state unequivocally",
+   "unequivocally clear",
+   "unequivocally condemn"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a completely clear way leaving no room for doubt.",
+  "examples": [
+   {
+    "en": "The contract states unequivocally that all repairs are covered by warranty.",
+    "target": "unequivocally",
+    "vi": "Hợp đồng nêu rõ ràng dứt khoát rằng mọi sửa chữa đều nằm trong phạm vi bảo hành."
+   },
+   {
+    "en": "The chief executive unequivocally condemned the unauthorized release of confidential client records.",
+    "target": "unequivocally",
+    "vi": "Giám đốc điều hành đã lên án một cách dứt khoát việc tiết lộ trái phép hồ sơ khách hàng mật."
+   }
+  ],
+  "id": "c1-unequivocally",
+  "image_query": "executive speaking microphone press conference",
+  "ipa": "/ˌʌnɪˈkwɪvəkəli/",
+  "meaning_vi": "rõ ràng dứt khoát",
+  "meaning_vi_extra": "không mập mờ; chắc chắn",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "unequivocally",
+  "word_family": [
+   "unequivocal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "abide by the rules",
+   "abide by an agreement",
+   "abide by regulations"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To accept and follow a rule, law, agreement, or decision.",
+  "examples": [
+   {
+    "en": "All visitors must abide by the museum's strict photography rules.",
+    "target": "abide by",
+    "vi": "Mọi khách tham quan phải tuân thủ các quy định chụp ảnh nghiêm ngặt của bảo tàng."
+   },
+   {
+    "en": "Contractors agreed to abide by all safety regulations outlined in the service agreement.",
+    "target": "abide by",
+    "vi": "Các nhà thầu đã đồng ý tuân thủ tất cả các quy định an toàn được nêu trong thỏa thuận dịch vụ."
+   }
+  ],
+  "id": "c1-abide-by",
+  "image_query": "workers wearing safety helmets factory",
+  "ipa": "/əˈbaɪd baɪ/",
+  "meaning_vi": "tuân thủ",
+  "meaning_vi_extra": "làm theo; chấp hành",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "abide by",
+  "word_family": [
+   "abiding (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "account for half of",
+   "account for the difference",
+   "account for expenses"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To form a particular amount of something, or explain the reason for it.",
+  "examples": [
+   {
+    "en": "Online orders now account for nearly half of our daily cafe sales.",
+    "target": "account for",
+    "vi": "Các đơn đặt hàng trực tuyến hiện chiếm gần một nửa doanh số hàng ngày của quán cà phê chúng tôi."
+   },
+   {
+    "en": "The accounting team must account for every travel expense submitted this quarter.",
+    "target": "account for",
+    "vi": "Đội ngũ kế toán phải giải trình rõ mọi khoản chi phí đi lại được nộp trong quý này."
+   }
+  ],
+  "id": "c1-account-for",
+  "image_query": "pie chart financial report desk",
+  "ipa": "/əˈkaʊnt fɔːr/",
+  "meaning_vi": "chiếm tỷ lệ",
+  "meaning_vi_extra": "giải thích cho; giải trình",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "account for",
+  "word_family": [
+   "account (n)",
+   "accountant (n)",
+   "accountable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "adhere to guidelines",
+   "adhere to a schedule",
+   "adhere to standards"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To follow a rule, plan, or standard carefully and strictly.",
+  "examples": [
+   {
+    "en": "Drivers must adhere to the posted speed limit inside the parking garage.",
+    "target": "adhere to",
+    "vi": "Tài xế phải tuân theo giới hạn tốc độ được niêm yết bên trong nhà để xe."
+   },
+   {
+    "en": "Every branch manager is expected to adhere to our updated privacy guidelines.",
+    "target": "adhere to",
+    "vi": "Mỗi quản lý chi nhánh được yêu cầu tuân thủ nghiêm ngặt các nguyên tắc bảo mật mới cập nhật của chúng tôi."
+   }
+  ],
+  "id": "c1-adhere-to",
+  "image_query": "office worker checking checklist clipboard",
+  "ipa": "/ədˈhɪr tuː/",
+  "meaning_vi": "tuân theo",
+  "meaning_vi_extra": "bám sát; chấp hành",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "adhere to",
+  "word_family": [
+   "adherence (n)",
+   "adherent (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "amount to a total",
+   "amount to much",
+   "amount to nothing"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To add up to a particular total or be equal to something.",
+  "examples": [
+   {
+    "en": "Our dinner bill and service charge amounted to ninety dollars.",
+    "target": "amounted to",
+    "vi": "Hóa đơn bữa tối và phí dịch vụ của chúng tôi lên tới tổng cộng chín mươi đô la."
+   },
+   {
+    "en": "Annual maintenance fees for the new software will amount to five thousand dollars.",
+    "target": "amount to",
+    "vi": "Phí bảo trì hàng năm cho phần mềm mới sẽ lên tới năm nghìn đô la."
+   }
+  ],
+  "id": "c1-amount-to",
+  "image_query": "person calculating restaurant bill receipt",
+  "ipa": "/əˈmaʊnt tuː/",
+  "meaning_vi": "lên tới tổng cộng",
+  "meaning_vi_extra": "tương đương với; đồng nghĩa với",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "amount to",
+  "word_family": [
+   "amount (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "attend to a customer",
+   "attend to urgent matters",
+   "attend to details"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To deal with, take care of, or give attention to someone or something.",
+  "examples": [
+   {
+    "en": "A sales clerk will attend to you in just one moment.",
+    "target": "attend to",
+    "vi": "Nhân viên bán hàng sẽ đến phục vụ quý khách chỉ trong giây lát nữa."
+   },
+   {
+    "en": "Please attend to the urgent client inquiries before leaving for the weekend.",
+    "target": "attend to",
+    "vi": "Vui lòng giải quyết các yêu cầu khẩn cấp của khách hàng trước khi nghỉ cuối tuần."
+   }
+  ],
+  "id": "c1-attend-to",
+  "image_query": "store clerk helping customer counter",
+  "ipa": "/əˈtend tuː/",
+  "meaning_vi": "giải quyết",
+  "meaning_vi_extra": "phục vụ; chăm sóc; chú ý tới",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "attend to",
+  "word_family": [
+   "attendance (n)",
+   "attendant (n)",
+   "attentive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "refuse to back down",
+   "back down from",
+   "finally back down"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To stop demanding something or accept defeat in an argument.",
+  "examples": [
+   {
+    "en": "Neither side wanted to back down during the long price negotiation.",
+    "target": "back down",
+    "vi": "Không bên nào muốn nhượng bộ trong suốt cuộc đàm phán giá kéo dài."
+   },
+   {
+    "en": "The supplier eventually backed down from its demand for immediate upfront payment.",
+    "target": "backed down",
+    "vi": "Nhà cung cấp cuối cùng đã rút lại yêu cầu thanh toán trả trước ngay lập tức."
+   }
+  ],
+  "id": "c1-back-down",
+  "image_query": "two businesspeople negotiating tense meeting",
+  "ipa": "/bæk daʊn/",
+  "meaning_vi": "nhượng bộ",
+  "meaning_vi_extra": "rút lui; chịu thua",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "back down",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "back out of a deal",
+   "back out of an agreement",
+   "back out at the last minute"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To decide not to do something that you previously agreed to do.",
+  "examples": [
+   {
+    "en": "Two guests had to back out of the dinner reservation at the last minute.",
+    "target": "back out",
+    "vi": "Hai vị khách đã phải hủy đặt bàn ăn tối vào phút chót."
+   },
+   {
+    "en": "The investor threatened to back out of the deal if the audit delayed further.",
+    "target": "back out",
+    "vi": "Nhà đầu tư đe dọa sẽ rút khỏi thỏa thuận nếu cuộc kiểm toán tiếp tục bị trì hoãn."
+   }
+  ],
+  "id": "c1-back-out",
+  "image_query": "businessperson walking away meeting table",
+  "ipa": "/bæk aʊt/",
+  "meaning_vi": "rút khỏi thỏa thuận",
+  "meaning_vi_extra": "hủy bỏ cam kết; nuốt lời",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "back out",
+  "word_family": []
+ }
+]

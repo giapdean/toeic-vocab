@@ -1,0 +1,1304 @@
+[
+ {
+  "collocations": [
+   "poisonous snake",
+   "snake bite",
+   "garden snake"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a long, thin reptile with no arms or legs",
+  "examples": [
+   {
+    "en": "Hikers saw a small snake crossing the trail near the park entrance.",
+    "target": "snake",
+    "vi": "Những người đi bộ đường dài nhìn thấy một con rắn nhỏ bò qua đường mòn gần cổng công viên."
+   },
+   {
+    "en": "The safety briefing warned field technicians to watch for snakes in tall grass.",
+    "target": "snakes",
+    "vi": "Buổi hướng dẫn an toàn đã cảnh báo các kỹ thuật viên thực địa phải đề phòng rắn ở khu vực cỏ cao."
+   }
+  ],
+  "id": "nawl-snake",
+  "image_query": "green snake crawling grass",
+  "ipa": "/sneɪk/",
+  "meaning_vi": "con rắn",
+  "meaning_vi_extra": "uốn khúc",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "snake",
+  "word_family": [
+   "snaky (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "fresh flesh",
+   "flesh wound",
+   "firm flesh"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "the soft tissue under the skin of a human or animal",
+  "examples": [
+   {
+    "en": "Cut away the bruised flesh before serving the fresh peaches to guests.",
+    "target": "flesh",
+    "vi": "Hãy cắt bỏ phần thịt bị dập trước khi dọn đào tươi cho khách."
+   },
+   {
+    "en": "The clinic doctor cleaned the minor cut carefully to protect the surrounding flesh.",
+    "target": "flesh",
+    "vi": "Bác sĩ phòng khám đã rửa sạch vết cắt nhỏ một cách cẩn thận để bảo vệ phần thịt xung quanh."
+   }
+  ],
+  "id": "nawl-flesh",
+  "image_query": "sliced mango fruit flesh",
+  "ipa": "/flɛʃ/",
+  "meaning_vi": "thịt",
+  "meaning_vi_extra": "phần thịt quả; da thịt",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "flesh",
+  "word_family": [
+   "fleshy (adj)",
+   "fleshly (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "ghost story",
+   "ghost town",
+   "ghost writer"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the spirit of a dead person believed to appear to living people",
+  "examples": [
+   {
+    "en": "Our tour guide told an entertaining ghost story inside the historic hotel.",
+    "target": "ghost",
+    "vi": "Hướng dẫn viên du lịch của chúng tôi đã kể một câu chuyện ma thú vị bên trong khách sạn lịch sử."
+   },
+   {
+    "en": "The theater scheduled a special evening tour focused on local ghost legends.",
+    "target": "ghost",
+    "vi": "Nhà hát đã lên lịch một chuyến tham quan buổi tối đặc biệt tập trung vào các truyền thuyết ma địa phương."
+   }
+  ],
+  "id": "nawl-ghost",
+  "image_query": "abandoned old house foggy night",
+  "ipa": "/ɡoʊst/",
+  "meaning_vi": "hồn ma",
+  "meaning_vi_extra": "bóng ma; dấu vết mờ nhạt",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "ghost",
+  "word_family": [
+   "ghostly (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "bone marrow",
+   "marrow transplant",
+   "marrow donor"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a soft, fatty tissue found inside the hollow center of bones",
+  "examples": [
+   {
+    "en": "The chef simmered beef bones for hours to extract the rich marrow.",
+    "target": "marrow",
+    "vi": "Đầu bếp đã ninh xương bò trong nhiều giờ để lấy phần tủy béo ngậy."
+   },
+   {
+    "en": "The medical research center launched a new campaign encouraging bone marrow donations.",
+    "target": "marrow",
+    "vi": "Trung tâm nghiên cứu y khoa đã phát động chiến dịch mới khuyến khích hiến tủy xương."
+   }
+  ],
+  "id": "nawl-marrow",
+  "image_query": "doctor reviewing medical lab sample",
+  "ipa": "/ˈmæroʊ/",
+  "meaning_vi": "tủy xương",
+  "meaning_vi_extra": "phần cốt lõi",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "marrow",
+  "word_family": [
+   "marrowless (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "heart surgeon",
+   "plastic surgeon",
+   "chief surgeon"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a doctor trained to perform medical operations on patients",
+  "examples": [
+   {
+    "en": "The surgeon spoke calmly with the patient before the morning operation.",
+    "target": "surgeon",
+    "vi": "Bác sĩ phẫu thuật đã nói chuyện bình tĩnh với bệnh nhân trước ca mổ buổi sáng."
+   },
+   {
+    "en": "The hospital board recruited an experienced heart surgeon to lead the new department.",
+    "target": "surgeon",
+    "vi": "Ban giám đốc bệnh viện đã tuyển dụng một bác sĩ phẫu thuật tim giàu kinh nghiệm để dẫn dắt khoa mới."
+   }
+  ],
+  "id": "nawl-surgeon",
+  "image_query": "surgeon operating room hospital",
+  "ipa": "/ˈsɜːrdʒən/",
+  "meaning_vi": "bác sĩ phẫu thuật",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "surgeon",
+  "word_family": [
+   "surgery (n)",
+   "surgical (adj)",
+   "surgically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "rapidly industrialize",
+   "industrialized nation",
+   "industrialize production"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to develop factories and large-scale manufacturing in an area or country",
+  "examples": [
+   {
+    "en": "The coastal region began to industrialize rapidly after the new port opened.",
+    "target": "industrialize",
+    "vi": "Khu vực ven biển bắt đầu công nghiệp hóa nhanh chóng sau khi cảng mới mở cửa."
+   },
+   {
+    "en": "Government grants helped rural provinces industrialize their food processing and packaging sectors.",
+    "target": "industrialize",
+    "vi": "Các khoản tài trợ của chính phủ đã giúp các tỉnh nông thôn công nghiệp hóa lĩnh vực chế biến và đóng gói thực phẩm."
+   }
+  ],
+  "id": "nawl-industrialize",
+  "image_query": "modern manufacturing factory assembly line",
+  "ipa": "/ɪnˈdʌstriəlaɪz/",
+  "meaning_vi": "công nghiệp hóa",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "industrialize",
+  "word_family": [
+   "industry (n)",
+   "industrial (adj)",
+   "industrialization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "common denominator",
+   "lowest common denominator"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the bottom number in a fraction, or a shared feature",
+  "examples": [
+   {
+    "en": "The tutor explained how to find a common denominator for two fractions.",
+    "target": "denominator",
+    "vi": "Gia sư đã giải thích cách tìm mẫu số chung cho hai phân số."
+   },
+   {
+    "en": "Strong customer service was the common denominator among all top-performing retail branches.",
+    "target": "denominator",
+    "vi": "Dịch vụ khách hàng tốt là điểm chung của tất cả các chi nhánh bán lẻ đạt thành tích cao nhất."
+   }
+  ],
+  "id": "nawl-denominator",
+  "image_query": "math equations written on whiteboard",
+  "ipa": "/dɪˈnɑːmɪneɪtər/",
+  "meaning_vi": "mẫu số",
+  "meaning_vi_extra": "điểm chung",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "denominator",
+  "word_family": [
+   "denominate (v)",
+   "denomination (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "chemical solvent",
+   "cleaning solvent",
+   "organic solvent"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a liquid substance capable of dissolving another material completely",
+  "examples": [
+   {
+    "en": "Workers must wear gloves when handling any strong chemical solvent.",
+    "target": "solvent",
+    "vi": "Công nhân phải đeo găng tay khi xử lý bất kỳ dung môi hóa chất mạnh nào."
+   },
+   {
+    "en": "The printing plant switched to an eco-friendly solvent to reduce indoor air pollution.",
+    "target": "solvent",
+    "vi": "Nhà máy in đã chuyển sang sử dụng dung môi thân thiện với môi trường để giảm ô nhiễm không khí trong nhà."
+   }
+  ],
+  "id": "nawl-solvent",
+  "image_query": "chemist pouring liquid laboratory beaker",
+  "ipa": "/ˈsɑːlvənt/",
+  "meaning_vi": "dung môi",
+  "meaning_vi_extra": "có khả năng thanh toán",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "solvent",
+  "word_family": [
+   "solvency (n)",
+   "dissolve (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "concrete slab",
+   "marble slab",
+   "stone slab"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a large, thick, flat piece of stone, concrete, or solid material",
+  "examples": [
+   {
+    "en": "Builders placed a heavy concrete slab beneath the garden storage shed.",
+    "target": "slab",
+    "vi": "Những người thợ xây đã đặt một tấm bê tông dày bên dưới nhà kho trong vườn."
+   },
+   {
+    "en": "The contractor ordered three polished marble slabs for the hotel reception counter.",
+    "target": "slabs",
+    "vi": "Nhà thầu đã đặt hàng ba tấm đá cẩm thạch đánh bóng cho quầy lễ tân khách sạn."
+   }
+  ],
+  "id": "nawl-slab",
+  "image_query": "polished marble stone slabs warehouse",
+  "ipa": "/slæb/",
+  "meaning_vi": "tấm dày",
+  "meaning_vi_extra": "phiến đá; lát dày",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "slab",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "naked eye",
+   "naked flame",
+   "stand naked"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "not wearing any clothes, or uncovered and visible without tools",
+  "examples": [
+   {
+    "en": "Some tiny surface cracks are barely visible to the naked eye.",
+    "target": "naked",
+    "vi": "Một số vết nứt nhỏ trên bề mặt hầu như không thể nhìn thấy bằng mắt thường."
+   },
+   {
+    "en": "Quality inspectors use magnifying lenses because defects often escape the naked eye.",
+    "target": "naked",
+    "vi": "Thanh tra chất lượng sử dụng kính lúp vì các lỗi thường khó phát hiện bằng mắt thường."
+   }
+  ],
+  "id": "nawl-naked",
+  "image_query": "inspector checking product magnifying glass",
+  "ipa": "/ˈneɪkɪd/",
+  "meaning_vi": "trần trụi",
+  "meaning_vi_extra": "khỏa thân; không che chắn",
+  "pos": "adjective",
+  "topic": "Everyday Life",
+  "word": "naked",
+  "word_family": [
+   "nakedly (adv)",
+   "nakedness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "baking powder",
+   "protein powder",
+   "fine powder"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a dry substance made up of very fine, loose particles",
+  "examples": [
+   {
+    "en": "Add two spoons of cocoa powder to the warm milk mixture.",
+    "target": "powder",
+    "vi": "Thêm hai thìa bột ca cao vào hỗn hợp sữa ấm."
+   },
+   {
+    "en": "The factory packages protein powder into airtight containers for international retail shipping.",
+    "target": "powder",
+    "vi": "Nhà máy đóng gói bột protein vào các hộp kín khí để vận chuyển bán lẻ quốc tế."
+   }
+  ],
+  "id": "nawl-powder",
+  "image_query": "white flour powder spoon bowl",
+  "ipa": "/ˈpaʊdər/",
+  "meaning_vi": "bột",
+  "meaning_vi_extra": "phấn; thuốc bột",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "powder",
+  "word_family": [
+   "powder (v)",
+   "powdery (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "solute concentration",
+   "dissolved solute",
+   "chemical solute"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a substance that dissolves in a liquid to form a solution",
+  "examples": [
+   {
+    "en": "Salt acts as a common solute when stirred into warm water.",
+    "target": "solute",
+    "vi": "Muối đóng vai trò là một chất tan phổ biến khi được khuấy vào nước ấm."
+   },
+   {
+    "en": "Lab technicians measured the exact solute concentration before testing the cleaning formula.",
+    "target": "solute",
+    "vi": "Các kỹ thuật viên phòng thí nghiệm đã đo nồng độ chất tan chính xác trước khi thử nghiệm công thức tẩy rửa."
+   }
+  ],
+  "id": "nawl-solute",
+  "image_query": "salt dissolving water glass beaker",
+  "ipa": "/ˈsɑːljuːt/",
+  "meaning_vi": "chất tan",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "solute",
+  "word_family": [
+   "solution (n)",
+   "solvent (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "careful dissection",
+   "detailed dissection",
+   "anatomical dissection"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act of cutting something open to examine it, or detailed analysis",
+  "examples": [
+   {
+    "en": "Biology students completed a careful dissection during their afternoon lab session.",
+    "target": "dissection",
+    "vi": "Sinh viên sinh học đã hoàn thành buổi thực hành mổ xẻ cẩn thận trong giờ thí nghiệm buổi chiều."
+   },
+   {
+    "en": "The analyst presented a detailed dissection of last quarter's declining sales figures.",
+    "target": "dissection",
+    "vi": "Nhà phân tích đã trình bày một bản phân tích kỹ lưỡng về số liệu doanh thu sụt giảm của quý trước."
+   }
+  ],
+  "id": "nawl-dissection",
+  "image_query": "business analyst reviewing financial charts",
+  "ipa": "/dɪˈsɛkʃən/",
+  "meaning_vi": "sự mổ xẻ",
+  "meaning_vi_extra": "sự phân tích kỹ lưỡng",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "dissection",
+  "word_family": [
+   "dissect (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "censor content",
+   "censor information",
+   "heavily censored"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to remove parts of a book, film, or message considered unacceptable",
+  "examples": [
+   {
+    "en": "The broadcaster decided to censor several offensive words from the live interview.",
+    "target": "censor",
+    "vi": "Đài phát thanh truyền hình đã quyết định kiểm duyệt một số từ ngữ xúc phạm khỏi buổi phỏng vấn trực tiếp."
+   },
+   {
+    "en": "Company policy does not censor employee feedback submitted through the internal survey.",
+    "target": "censor",
+    "vi": "Chính sách công ty không kiểm duyệt phản hồi của nhân viên được gửi qua khảo sát nội bộ."
+   }
+  ],
+  "id": "nawl-censor",
+  "image_query": "editor reviewing manuscript red pen",
+  "ipa": "/ˈsɛnsər/",
+  "meaning_vi": "kiểm duyệt",
+  "meaning_vi_extra": "người kiểm duyệt (n)",
+  "pos": "verb",
+  "topic": "Entertainment & Events",
+  "word": "censor",
+  "word_family": [
+   "censorship (n)",
+   "censor (n)",
+   "uncensored (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "accurate portrayal",
+   "realistic portrayal",
+   "media portrayal"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the way someone or something is shown or described in media",
+  "examples": [
+   {
+    "en": "Critics praised the actor's realistic portrayal of a dedicated hospital nurse.",
+    "target": "portrayal",
+    "vi": "Các nhà phê bình ca ngợi màn hóa thân chân thực của nam diễn viên vào vai một y tá tận tâm."
+   },
+   {
+    "en": "The marketing team reviewed the campaign's portrayal of modern remote office workers.",
+    "target": "portrayal",
+    "vi": "Nhóm tiếp thị đã xem xét cách chiến dịch khắc họa hình ảnh nhân viên văn phòng làm việc từ xa hiện đại."
+   }
+  ],
+  "id": "nawl-portrayal",
+  "image_query": "actor performing on theater stage",
+  "ipa": "/pɔːrˈtreɪəl/",
+  "meaning_vi": "sự khắc họa",
+  "meaning_vi_extra": "sự miêu tả; vai diễn",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "portrayal",
+  "word_family": [
+   "portray (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "acidic soil",
+   "highly acidic",
+   "acidic taste"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "containing acid or having a sour, sharp taste like lemon juice",
+  "examples": [
+   {
+    "en": "Lemons and limes are too acidic to eat raw without sugar.",
+    "target": "acidic",
+    "vi": "Chanh vàng và chanh xanh quá chua để ăn sống mà không có đường."
+   },
+   {
+    "en": "Soil specialists tested the farm's acidic ground before planting the new crop.",
+    "target": "acidic",
+    "vi": "Các chuyên gia đất đã kiểm tra vùng đất có tính axit của trang trại trước khi trồng vụ mùa mới."
+   }
+  ],
+  "id": "nawl-acidic",
+  "image_query": "fresh sliced lemons citrus fruit",
+  "ipa": "/əˈsɪdɪk/",
+  "meaning_vi": "có tính axit",
+  "meaning_vi_extra": "chua",
+  "pos": "adjective",
+  "topic": "Dining & Food",
+  "word": "acidic",
+  "word_family": [
+   "acid (n)",
+   "acidity (n)",
+   "acidify (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "uplift morale",
+   "uplift spirits",
+   "economically uplift"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to make someone feel happier, more hopeful, or more encouraged",
+  "examples": [
+   {
+    "en": "A brief thank-you note can easily uplift a busy coworker's mood.",
+    "target": "uplift",
+    "vi": "Một lời cảm ơn ngắn gọn có thể dễ dàng nâng cao tinh thần của đồng nghiệp đang bận rộn."
+   },
+   {
+    "en": "The manager organized a team retreat to uplift staff morale after peak season.",
+    "target": "uplift",
+    "vi": "Người quản lý đã tổ chức một chuyến dã ngoại nhóm để nâng cao tinh thần nhân viên sau mùa cao điểm."
+   }
+  ],
+  "id": "nawl-uplift",
+  "image_query": "happy coworkers celebrating office success",
+  "ipa": "/ʌpˈlɪft/",
+  "meaning_vi": "nâng cao tinh thần",
+  "meaning_vi_extra": "cải thiện; sự nâng lên",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "uplift",
+  "word_family": [
+   "uplifting (adj)",
+   "uplift (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "flip through",
+   "flip over",
+   "flip a switch"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to turn something over quickly so the other side faces up",
+  "examples": [
+   {
+    "en": "Please flip the sign on the glass door to show we are open.",
+    "target": "flip",
+    "vi": "Vui lòng lật tấm biển trên cửa kính để báo hiệu chúng tôi đang mở cửa."
+   },
+   {
+    "en": "Attendees flipped through the printed conference handbook to find the afternoon schedule.",
+    "target": "flipped",
+    "vi": "Những người tham dự đã lật giở cuốn sổ tay hội nghị bản in để tìm lịch trình buổi chiều."
+   }
+  ],
+  "id": "nawl-flip",
+  "image_query": "person flipping pages notebook desk",
+  "ipa": "/flɪp/",
+  "meaning_vi": "lật",
+  "meaning_vi_extra": "búng; trở mặt",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "flip",
+  "word_family": [
+   "flip (n)",
+   "flippant (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "congruent with",
+   "congruent triangles",
+   "culturally congruent"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "having the same size and shape, or agreeing closely with something",
+  "examples": [
+   {
+    "en": "The two metal panels are congruent and fit the frame perfectly.",
+    "target": "congruent",
+    "vi": "Hai tấm kim loại có kích thước bằng nhau và lắp vừa khít vào khung."
+   },
+   {
+    "en": "Our updated hiring policies are fully congruent with the company's long-term values.",
+    "target": "congruent",
+    "vi": "Các chính sách tuyển dụng cập nhật của chúng tôi hoàn toàn phù hợp với giá trị lâu dài của công ty."
+   }
+  ],
+  "id": "nawl-congruent",
+  "image_query": "architect measuring identical wooden panels",
+  "ipa": "/ˈkɑːŋɡruənt/",
+  "meaning_vi": "tương đồng",
+  "meaning_vi_extra": "bằng nhau (hình học); phù hợp",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "congruent",
+  "word_family": [
+   "congruence (n)",
+   "congruently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "skip a step",
+   "skip a meeting",
+   "skip breakfast"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to choose not to do something or pass over a step",
+  "examples": [
+   {
+    "en": "Busy commuters often skip breakfast when running late for the morning train.",
+    "target": "skip",
+    "vi": "Những người đi làm bận rộn thường bỏ bữa sáng khi bị trễ chuyến tàu buổi sáng."
+   },
+   {
+    "en": "Do not skip the final safety inspection before shipping the assembled machinery.",
+    "target": "skip",
+    "vi": "Đừng bỏ qua bước kiểm tra an toàn cuối cùng trước khi giao các máy móc đã lắp ráp."
+   }
+  ],
+  "id": "nawl-skip",
+  "image_query": "checklist paper crossing out item",
+  "ipa": "/skɪp/",
+  "meaning_vi": "bỏ qua",
+  "meaning_vi_extra": "nhảy dây; trốn",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "skip",
+  "word_family": [
+   "skip (n)",
+   "skipper (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "double-edged sword",
+   "draw a sword",
+   "ceremonial sword"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a weapon with a long metal blade and a handle",
+  "examples": [
+   {
+    "en": "The museum displayed an ancient bronze sword inside a locked glass case.",
+    "target": "sword",
+    "vi": "Bảo tàng trưng bày một thanh kiếm đồng cổ bên trong tủ kính khóa kín."
+   },
+   {
+    "en": "Fast automation can be a double-edged sword for small local retail businesses.",
+    "target": "sword",
+    "vi": "Tự động hóa nhanh chóng có thể là con dao hai lưỡi đối với các doanh nghiệp bán lẻ nhỏ tại địa phương."
+   }
+  ],
+  "id": "nawl-sword",
+  "image_query": "medieval metal sword museum display",
+  "ipa": "/sɔːrd/",
+  "meaning_vi": "thanh kiếm",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "sword",
+  "word_family": [
+   "swordsman (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "photographic equipment",
+   "photographic memory",
+   "photographic evidence"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to taking photographs or looking as clear as a photograph",
+  "examples": [
+   {
+    "en": "She bought new photographic equipment before leaving for her coastal vacation.",
+    "target": "photographic",
+    "vi": "Cô ấy đã mua thiết bị nhiếp ảnh mới trước khi lên đường đi nghỉ mát ở vùng biển."
+   },
+   {
+    "en": "The agency keeps a large photographic archive for use in client brochures.",
+    "target": "photographic",
+    "vi": "Công ty quảng cáo lưu giữ một kho lưu trữ hình ảnh lớn để sử dụng trong các tờ rơi của khách hàng."
+   }
+  ],
+  "id": "nawl-photographic",
+  "image_query": "camera lenses photography studio table",
+  "ipa": "/ˌfoʊtəˈɡræfɪk/",
+  "meaning_vi": "thuộc nhiếp ảnh",
+  "meaning_vi_extra": "như ảnh chụp",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "photographic",
+  "word_family": [
+   "photograph (n)",
+   "photography (n)",
+   "photographer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "grow nicely",
+   "fit nicely",
+   "ask nicely"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "in a pleasant, polite, or satisfactory way",
+  "examples": [
+   {
+    "en": "The hotel staff greeted every arriving guest nicely at the front desk.",
+    "target": "nicely",
+    "vi": "Nhân viên khách sạn đã chào đón mọi vị khách mới đến một cách niềm nở tại quầy lễ tân."
+   },
+   {
+    "en": "Quarterly online sales have grown nicely since the website redesign launched.",
+    "target": "nicely",
+    "vi": "Doanh số bán hàng trực tuyến hàng quý đã tăng trưởng tốt đẹp kể từ khi thiết kế lại trang web."
+   }
+  ],
+  "id": "nawl-nicely",
+  "image_query": "friendly receptionist greeting hotel guest",
+  "ipa": "/ˈnaɪsli/",
+  "meaning_vi": "một cách tốt đẹp",
+  "meaning_vi_extra": "tử tế; khéo léo",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "nicely",
+  "word_family": [
+   "nice (adj)",
+   "niceness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "short quiz",
+   "online quiz",
+   "pop quiz"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a short test or game where people answer questions",
+  "examples": [
+   {
+    "en": "Trainees took a short quiz at the end of the workshop.",
+    "target": "quiz",
+    "vi": "Các học viên đã làm một bài kiểm tra ngắn vào cuối buổi hội thảo."
+   },
+   {
+    "en": "New employees must pass an online compliance quiz during their first week.",
+    "target": "quiz",
+    "vi": "Nhân viên mới phải vượt qua một bài kiểm tra ngắn trực tuyến về tuân thủ quy định trong tuần đầu tiên."
+   }
+  ],
+  "id": "nawl-quiz",
+  "image_query": "employee taking online test laptop",
+  "ipa": "/kwɪz/",
+  "meaning_vi": "bài kiểm tra ngắn",
+  "meaning_vi_extra": "cuộc thi đố vui; hỏi vặn (v)",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "quiz",
+  "word_family": [
+   "quiz (v)",
+   "quizzical (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "watershed moment",
+   "watershed event",
+   "watershed year"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "an important turning point or event that marks a major change",
+  "examples": [
+   {
+    "en": "Moving to a larger store was a watershed moment for the bakery.",
+    "target": "watershed",
+    "vi": "Việc chuyển sang cửa hàng lớn hơn là một khoảnh khắc bước ngoặt đối với tiệm bánh."
+   },
+   {
+    "en": "The merger marked a watershed in how regional banks deliver digital services.",
+    "target": "watershed",
+    "vi": "Vụ sáp nhập đánh dấu một bước ngoặt trong cách các ngân hàng khu vực cung cấp dịch vụ kỹ thuật số."
+   }
+  ],
+  "id": "nawl-watershed",
+  "image_query": "fork in road mountain landscape",
+  "ipa": "/ˈwɔːtərʃɛd/",
+  "meaning_vi": "bước ngoặt",
+  "meaning_vi_extra": "lưu vực sông",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "watershed",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "begin to oxidize",
+   "rapidly oxidize",
+   "prevent oxidizing"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to combine chemically with oxygen, often causing metal to rust or darken",
+  "examples": [
+   {
+    "en": "Sliced apples quickly oxidize and turn brown when left in open air.",
+    "target": "oxidize",
+    "vi": "Táo cắt lát nhanh chóng bị oxy hóa và chuyển sang màu nâu khi để ngoài không khí."
+   },
+   {
+    "en": "The protective coating prevents steel pipes from oxidizing in humid coastal warehouses.",
+    "target": "oxidizing",
+    "vi": "Lớp phủ bảo vệ giúp ngăn ống thép bị oxy hóa trong các nhà kho ven biển ẩm ướt."
+   }
+  ],
+  "id": "nawl-oxidize",
+  "image_query": "rusty metal pipes corroded surface",
+  "ipa": "/ˈɑːksɪdaɪz/",
+  "meaning_vi": "oxy hóa",
+  "meaning_vi_extra": "gỉ sét",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "oxidize",
+  "word_family": [
+   "oxidation (n)",
+   "oxide (n)",
+   "oxidizer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "liquid mercury",
+   "mercury level",
+   "mercury thermometer"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a heavy, silver liquid metal formerly used in thermometers and switches",
+  "examples": [
+   {
+    "en": "Old glass thermometers often contain a small amount of liquid mercury.",
+    "target": "mercury",
+    "vi": "Nhiệt kế thủy tinh cũ thường chứa một lượng nhỏ thủy ngân lỏng."
+   },
+   {
+    "en": "Electronics recyclers safely remove mercury from discarded industrial lamps and switches.",
+    "target": "mercury",
+    "vi": "Các đơn vị tái chế điện tử loại bỏ thủy ngân một cách an toàn khỏi đèn và công tắc công nghiệp bỏ đi."
+   }
+  ],
+  "id": "nawl-mercury",
+  "image_query": "liquid silver metal droplets laboratory",
+  "ipa": "/ˈmɜːrkjəri/",
+  "meaning_vi": "thủy ngân",
+  "meaning_vi_extra": "sao Thủy",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "mercury",
+  "word_family": [
+   "mercurial (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "corporate headquarters",
+   "regional headquarters",
+   "company headquarters"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "the main office or central building where an organization is directed",
+  "examples": [
+   {
+    "en": "Our company moved its main headquarters to downtown Chicago last spring.",
+    "target": "headquarters",
+    "vi": "Công ty chúng tôi đã chuyển trụ sở chính về trung tâm thành phố Chicago vào mùa xuân năm ngoái."
+   },
+   {
+    "en": "Regional managers will fly to corporate headquarters for the annual strategy summit.",
+    "target": "headquarters",
+    "vi": "Các quản lý khu vực sẽ bay đến trụ sở chính của tập đoàn để tham dự hội nghị chiến lược thường niên."
+   }
+  ],
+  "id": "nawl-headquarters",
+  "image_query": "modern corporate office building exterior",
+  "ipa": "/ˈhɛdkwɔːrtərz/",
+  "meaning_vi": "trụ sở chính",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "headquarters",
+  "word_family": [
+   "headquarter (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "phenomenal success",
+   "phenomenal growth",
+   "phenomenal performance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "extremely impressive, unusual, or remarkable in size or success",
+  "examples": [
+   {
+    "en": "The new coffee shop had phenomenal success during its opening weekend.",
+    "target": "phenomenal",
+    "vi": "Quán cà phê mới đã đạt được thành công phi thường trong dịp cuối tuần khai trương."
+   },
+   {
+    "en": "Thanks to the advertising campaign, the smartphone achieved phenomenal international sales.",
+    "target": "phenomenal",
+    "vi": "Nhờ chiến dịch quảng cáo, mẫu điện thoại thông minh đã đạt được doanh số quốc tế ấn tượng vượt bậc."
+   }
+  ],
+  "id": "nawl-phenomenal",
+  "image_query": "excited business team celebrating chart",
+  "ipa": "/fəˈnɑːmɪnəl/",
+  "meaning_vi": "phi thường",
+  "meaning_vi_extra": "ấn tượng vượt bậc",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "phenomenal",
+  "word_family": [
+   "phenomenon (n)",
+   "phenomenally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "missing comma",
+   "insert a comma",
+   "inverted commas"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a punctuation mark used to show a pause or separate items",
+  "examples": [
+   {
+    "en": "Remember to place a comma between the city and state names.",
+    "target": "comma",
+    "vi": "Hãy nhớ đặt dấu phẩy giữa tên thành phố và tên tiểu bang."
+   },
+   {
+    "en": "The editor corrected several missing commas before sending the annual report to print.",
+    "target": "commas",
+    "vi": "Biên tập viên đã sửa một số dấu phẩy bị thiếu trước khi gửi báo cáo thường niên đi in."
+   }
+  ],
+  "id": "nawl-comma",
+  "image_query": "keyboard punctuation keys closeup",
+  "ipa": "/ˈkɑːmə/",
+  "meaning_vi": "dấu phẩy",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "comma",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "bizarre incident",
+   "bizarre behavior",
+   "truly bizarre"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "very strange, unusual, or hard to explain",
+  "examples": [
+   {
+    "en": "The package arrived with a bizarre label written in three languages.",
+    "target": "bizarre",
+    "vi": "Gói hàng được giao đến với một nhãn dán kỳ lạ viết bằng ba thứ tiếng."
+   },
+   {
+    "en": "Customer support received a bizarre billing error report from the automated system.",
+    "target": "bizarre",
+    "vi": "Bộ phận hỗ trợ khách hàng đã nhận được một báo cáo lỗi thanh toán kỳ lạ từ hệ thống tự động."
+   }
+  ],
+  "id": "nawl-bizarre",
+  "image_query": "confused person looking at laptop",
+  "ipa": "/bɪˈzɑːr/",
+  "meaning_vi": "kỳ lạ",
+  "meaning_vi_extra": "kỳ quái",
+  "pos": "adjective",
+  "topic": "Everyday Life",
+  "word": "bizarre",
+  "word_family": [
+   "bizarrely (adv)",
+   "bizarreness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "socialize with",
+   "opportunity to socialize",
+   "socialize after work"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to spend time talking and enjoying activities with other people",
+  "examples": [
+   {
+    "en": "Coworkers often socialize at a nearby cafe after Friday office hours.",
+    "target": "socialize",
+    "vi": "Đồng nghiệp thường giao lưu tại một quán cà phê gần đó sau giờ làm việc thứ Sáu."
+   },
+   {
+    "en": "The conference reception offers guests an ideal setting to socialize with industry peers.",
+    "target": "socialize",
+    "vi": "Tiệc chiêu đãi của hội nghị mang đến cho khách mời một không gian lý tưởng để giao lưu với các đồng nghiệp trong ngành."
+   }
+  ],
+  "id": "nawl-socialize",
+  "image_query": "business professionals networking cocktail reception",
+  "ipa": "/ˈsoʊʃəlaɪz/",
+  "meaning_vi": "giao lưu",
+  "meaning_vi_extra": "hòa nhập xã hội",
+  "pos": "verb",
+  "topic": "Entertainment & Events",
+  "word": "socialize",
+  "word_family": [
+   "social (adj)",
+   "socialization (n)",
+   "sociable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "complete novice",
+   "novice user",
+   "novice driver"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person with little or no experience in a skill or job",
+  "examples": [
+   {
+    "en": "This user-friendly software is simple enough for a complete novice.",
+    "target": "novice",
+    "vi": "Phần mềm thân thiện với người dùng này đủ đơn giản cho cả một người hoàn toàn mới."
+   },
+   {
+    "en": "The training manual guides novice technicians step by step through equipment setup.",
+    "target": "novice",
+    "vi": "Sổ tay hướng dẫn đào tạo chỉ dẫn từng bước cho các kỹ thuật viên mới làm quen việc lắp đặt thiết bị."
+   }
+  ],
+  "id": "nawl-novice",
+  "image_query": "new employee learning from mentor",
+  "ipa": "/ˈnɑːvɪs/",
+  "meaning_vi": "người mới",
+  "meaning_vi_extra": "người chưa có kinh nghiệm",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "novice",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "benefit enormously",
+   "improve enormously",
+   "grow enormously"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to a very great degree or by a very large amount",
+  "examples": [
+   {
+    "en": "Public transportation in the city has improved enormously over recent years.",
+    "target": "enormously",
+    "vi": "Giao thông công cộng trong thành phố đã cải thiện vô cùng trong những năm gần đây."
+   },
+   {
+    "en": "Streamlining the approval process reduced our administrative expenses enormously last quarter.",
+    "target": "enormously",
+    "vi": "Việc tinh giản quy trình phê duyệt đã giúp giảm đáng kể chi phí hành chính của chúng tôi trong quý trước."
+   }
+  ],
+  "id": "nawl-enormously",
+  "image_query": "upward growth chart business presentation",
+  "ipa": "/ɪˈnɔːrməsli/",
+  "meaning_vi": "vô cùng",
+  "meaning_vi_extra": "rất nhiều; to lớn",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "enormously",
+  "word_family": [
+   "enormous (adj)",
+   "enormity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "thick rope",
+   "nylon rope",
+   "velvet rope"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a thick, strong cord made by twisting many fibers together",
+  "examples": [
+   {
+    "en": "Crew members tied the wooden crates down using thick nylon rope.",
+    "target": "rope",
+    "vi": "Các thành viên thủy thủ đoàn đã buộc chặt các thùng gỗ bằng dây thừng ni-lông dày."
+   },
+   {
+    "en": "Safety barriers connected by heavy rope guided visitors through the convention hall.",
+    "target": "rope",
+    "vi": "Các rào chắn an toàn nối bằng dây thừng dày đã dẫn lối khách tham quan qua sảnh triển lãm."
+   }
+  ],
+  "id": "nawl-rope",
+  "image_query": "coiled thick hemp rope dock",
+  "ipa": "/roʊp/",
+  "meaning_vi": "dây thừng",
+  "meaning_vi_extra": "dây cáp",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "rope",
+  "word_family": [
+   "rope (v)",
+   "ropy (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "mole hill",
+   "garden mole",
+   "skin mole"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a small dark-furred animal that digs underground, or a small skin spot",
+  "examples": [
+   {
+    "en": "The gardener noticed fresh dirt mounds left by a mole overnight.",
+    "target": "mole",
+    "vi": "Người làm vườn nhận thấy những ụ đất mới do một con chuột chũi đào lên qua đêm."
+   },
+   {
+    "en": "Landscapers installed underground mesh to keep moles away from the golf course.",
+    "target": "moles",
+    "vi": "Đơn vị cảnh quan đã lắp đặt lưới ngầm để ngăn chuột chũi xâm nhập vào sân gôn."
+   }
+  ],
+  "id": "nawl-mole",
+  "image_query": "small mole animal soil garden",
+  "ipa": "/moʊl/",
+  "meaning_vi": "chuột chũi",
+  "meaning_vi_extra": "nốt ruồi; gián điệp; đơn vị mol",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "mole",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "plastic bucket",
+   "paint bucket",
+   "bucket list"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an open round container with a handle used for carrying liquids",
+  "examples": [
+   {
+    "en": "Please fill the plastic bucket with warm water for mopping the floor.",
+    "target": "bucket",
+    "vi": "Vui lòng đổ đầy nước ấm vào chiếc xô nhựa để lau sàn."
+   },
+   {
+    "en": "The maintenance crew left two paint buckets beside the newly renovated lobby.",
+    "target": "buckets",
+    "vi": "Đội bảo trì đã để lại hai thùng sơn bên cạnh sảnh vừa được cải tạo."
+   }
+  ],
+  "id": "nawl-bucket",
+  "image_query": "metal cleaning bucket mop floor",
+  "ipa": "/ˈbʌkɪt/",
+  "meaning_vi": "cái xô",
+  "meaning_vi_extra": "thùng có quai xách",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "bucket",
+  "word_family": [
+   "bucketful (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "blame deflection",
+   "beam deflection",
+   "smooth deflection"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act of causing something to change direction or avoiding a question",
+  "examples": [
+   {
+    "en": "The curved shield caused an immediate deflection of the incoming wind.",
+    "target": "deflection",
+    "vi": "Tấm chắn cong đã làm luồng gió thổi tới bị chệch hướng ngay lập tức."
+   },
+   {
+    "en": "Reporters noticed the spokesperson's smooth deflection of questions about upcoming layoffs.",
+    "target": "deflection",
+    "vi": "Các phóng viên nhận thấy sự lảng tránh khéo léo của người phát ngôn trước các câu hỏi về việc cắt giảm nhân sự sắp tới."
+   }
+  ],
+  "id": "nawl-deflection",
+  "image_query": "wind tunnel airflow test car",
+  "ipa": "/dɪˈflɛkʃən/",
+  "meaning_vi": "sự làm chệch hướng",
+  "meaning_vi_extra": "sự lảng tránh; độ võng",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "deflection",
+  "word_family": [
+   "deflect (v)",
+   "deflective (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "deceive customers",
+   "deceive the public",
+   "deliberately deceive"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to make someone believe something false in order to gain an advantage",
+  "examples": [
+   {
+    "en": "Never deceive customers about delivery times just to win an order.",
+    "target": "deceive",
+    "vi": "Đừng bao giờ lừa dối khách hàng về thời gian giao hàng chỉ để giành được đơn hàng."
+   },
+   {
+    "en": "Regulators fined the advertiser for trying to deceive buyers with fake discounts.",
+    "target": "deceive",
+    "vi": "Cơ quan quản lý đã phạt đơn vị quảng cáo vì cố tình đánh lừa người mua bằng các mức giảm giá giả tạo."
+   }
+  ],
+  "id": "nawl-deceive",
+  "image_query": "crossed fingers behind back person",
+  "ipa": "/dɪˈsiːv/",
+  "meaning_vi": "lừa dối",
+  "meaning_vi_extra": "đánh lừa",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "deceive",
+  "word_family": [
+   "deception (n)",
+   "deceptive (adj)",
+   "deceiver (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "course syllabus",
+   "training syllabus",
+   "follow the syllabus"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an outline listing the topics and schedule for a course or program",
+  "examples": [
+   {
+    "en": "The instructor emailed the updated course syllabus before Monday's first class.",
+    "target": "syllabus",
+    "vi": "Giảng viên đã gửi email đề cương khóa học cập nhật trước buổi học đầu tiên vào thứ Hai."
+   },
+   {
+    "en": "All participants received a detailed training syllabus outlining the weekly leadership workshops.",
+    "target": "syllabus",
+    "vi": "Tất cả học viên đều nhận được đề cương đào tạo chi tiết phác thảo các hội thảo lãnh đạo hàng tuần."
+   }
+  ],
+  "id": "nawl-syllabus",
+  "image_query": "printed course outline desk pen",
+  "ipa": "/ˈsɪləbəs/",
+  "meaning_vi": "đề cương môn học",
+  "meaning_vi_extra": "chương trình giảng dạy",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "syllabus",
+  "word_family": [
+   "syllabi (n)"
+  ]
+ }
+]

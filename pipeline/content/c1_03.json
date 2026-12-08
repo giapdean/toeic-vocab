@@ -1,0 +1,1242 @@
+[
+ {
+  "collocations": [
+   "back up data",
+   "back up files",
+   "back up a claim"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make a copy of computer files or support someone's claim.",
+  "examples": [
+   {
+    "en": "Please back up your important files before installing the new software.",
+    "target": "back up",
+    "vi": "Vui lòng sao lưu các tệp quan trọng của bạn trước khi cài đặt phần mềm mới."
+   },
+   {
+    "en": "Our IT department automatically backs up all company servers every night at midnight.",
+    "target": "backs up",
+    "vi": "Phòng CNTT của chúng tôi tự động sao lưu tất cả máy chủ công ty vào nửa đêm mỗi ngày."
+   }
+  ],
+  "id": "c1-back-up",
+  "image_query": "person copying files external hard drive",
+  "ipa": "/ˌbæk ˈʌp/",
+  "meaning_vi": "sao lưu dữ liệu",
+  "meaning_vi_extra": "hỗ trợ; chứng minh",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "back up",
+  "word_family": [
+   "backup (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "bail out a bank",
+   "bail out a company",
+   "agree to bail out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To give money to a failing company or person to prevent collapse.",
+  "examples": [
+   {
+    "en": "Several large banks offered to bail out the struggling local airline.",
+    "target": "bail out",
+    "vi": "Một số ngân hàng lớn đã đề nghị cứu trợ tài chính cho hãng hàng không địa phương đang gặp khó khăn."
+   },
+   {
+    "en": "The government refused to bail out the firm after its poor financial audit.",
+    "target": "bail out",
+    "vi": "Chính phủ từ chối cứu trợ tài chính cho công ty sau báo cáo kiểm toán yếu kém."
+   }
+  ],
+  "id": "c1-bail-out",
+  "image_query": "business executives signing emergency loan contract",
+  "ipa": "/ˌbeɪl ˈaʊt/",
+  "meaning_vi": "cứu trợ tài chính",
+  "meaning_vi_extra": "giúp thoát khỏi khó khăn",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "bail out",
+  "word_family": [
+   "bailout (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "bank on support",
+   "bank on success",
+   "bank on someone"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To depend on something happening or someone doing what you expect.",
+  "examples": [
+   {
+    "en": "You can always bank on Sarah to finish her tasks on time.",
+    "target": "bank on",
+    "vi": "Bạn luôn có thể trông cậy vào Sarah để hoàn thành công việc đúng hạn."
+   },
+   {
+    "en": "The sales team is banking on the holiday promotion to boost quarterly revenue.",
+    "target": "banking on",
+    "vi": "Đội ngũ bán hàng đang trông cậy vào chương trình khuyến mãi lễ hội để tăng doanh thu quý."
+   }
+  ],
+  "id": "c1-bank-on",
+  "image_query": "colleagues shaking hands office trust",
+  "ipa": "/ˈbæŋk ɑːn/",
+  "meaning_vi": "trông cậy vào",
+  "meaning_vi_extra": "tin tưởng vào; dựa vào",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "bank on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "bear out a claim",
+   "bear out the facts",
+   "bear out a theory"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To show that a statement, theory, or claim is true.",
+  "examples": [
+   {
+    "en": "Recent test results bear out what the lead engineer predicted earlier.",
+    "target": "bear out",
+    "vi": "Kết quả kiểm tra gần đây xác nhận những gì kỹ sư trưởng đã dự đoán trước đó."
+   },
+   {
+    "en": "The annual sales figures clearly bear out our decision to lower shipping fees.",
+    "target": "bear out",
+    "vi": "Số liệu bán hàng hằng năm chứng thực rõ ràng quyết định giảm phí vận chuyển của chúng tôi."
+   }
+  ],
+  "id": "c1-bear-out",
+  "image_query": "analyst checking financial report charts",
+  "ipa": "/ˌber ˈaʊt/",
+  "meaning_vi": "xác nhận, chứng thực",
+  "meaning_vi_extra": "ủng hộ lập luận",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "bear out",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "boil down to cost",
+   "boil down to a choice",
+   "essentially boil down to"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To have something as the main reason or most important point.",
+  "examples": [
+   {
+    "en": "Our final choice really boils down to price and delivery speed.",
+    "target": "boils down to",
+    "vi": "Lựa chọn cuối cùng của chúng tôi thực chất quy về giá cả và tốc độ giao hàng."
+   },
+   {
+    "en": "The delay in the merger negotiations boiled down to disagreements over staff benefits.",
+    "target": "boiled down to",
+    "vi": "Sự chậm trễ trong đàm phán sáp nhập tóm lại là do bất đồng về phúc lợi nhân viên."
+   }
+  ],
+  "id": "c1-boil-down-to",
+  "image_query": "businesswoman summarizing key points whiteboard",
+  "ipa": "/ˌbɔɪl ˈdaʊn tuː/",
+  "meaning_vi": "quy về, tóm lại là",
+  "meaning_vi_extra": "chủ yếu là do",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "boil down to",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "branch out into",
+   "branch out globally",
+   "branch out beyond"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To start doing new kinds of business or activities.",
+  "examples": [
+   {
+    "en": "The small bakery plans to branch out into catering next year.",
+    "target": "branch out",
+    "vi": "Tiệm bánh nhỏ dự định mở rộng sang lĩnh vực đặt tiệc vào năm tới."
+   },
+   {
+    "en": "After dominating domestic retail, the company branched out into online financial services.",
+    "target": "branched out",
+    "vi": "Sau khi dẫn đầu bán lẻ trong nước, công ty đã mở rộng sang dịch vụ tài chính trực tuyến."
+   }
+  ],
+  "id": "c1-branch-out",
+  "image_query": "new retail store opening ribbon cutting",
+  "ipa": "/ˌbræntʃ ˈaʊt/",
+  "meaning_vi": "mở rộng lĩnh vực",
+  "meaning_vi_extra": "mở thêm chi nhánh",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "branch out",
+  "word_family": [
+   "branch (n)",
+   "branching (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "bring about change",
+   "bring about reform",
+   "bring about improvement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To cause something to happen, especially a major change.",
+  "examples": [
+   {
+    "en": "The new policy will bring about faster service for all customers.",
+    "target": "bring about",
+    "vi": "Chính sách mới sẽ mang lại dịch vụ nhanh hơn cho tất cả khách hàng."
+   },
+   {
+    "en": "Upgrading our warehouse software brought about a significant reduction in shipping errors.",
+    "target": "brought about",
+    "vi": "Việc nâng cấp phần mềm kho hàng đã mang lại sự giảm thiểu đáng kể lỗi giao hàng."
+   }
+  ],
+  "id": "c1-bring-about",
+  "image_query": "team celebrating project milestone office",
+  "ipa": "/ˌbrɪŋ əˈbaʊt/",
+  "meaning_vi": "gây ra, mang lại",
+  "meaning_vi_extra": "dẫn đến sự thay đổi",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "bring about",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "bring forward a meeting",
+   "bring forward a deadline",
+   "bring forward a proposal"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To move a scheduled event or deadline to an earlier time.",
+  "examples": [
+   {
+    "en": "We decided to bring forward Friday's meeting to Wednesday afternoon.",
+    "target": "bring forward",
+    "vi": "Chúng tôi quyết định dời cuộc họp thứ Sáu lên chiều thứ Tư."
+   },
+   {
+    "en": "Management brought forward the product launch date to beat competing brands.",
+    "target": "brought forward",
+    "vi": "Ban giám đốc đã dời ngày ra mắt sản phẩm lên sớm hơn để vượt các thương hiệu đối thủ."
+   }
+  ],
+  "id": "c1-bring-forward",
+  "image_query": "calendar schedule appointment date changed",
+  "ipa": "/ˌbrɪŋ ˈfɔːrwərd/",
+  "meaning_vi": "dời lên sớm hơn",
+  "meaning_vi_extra": "đề xuất, đưa ra",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "bring forward",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "brush up on skills",
+   "brush up on a language",
+   "brush up on rules"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To practice and improve your knowledge or skill in something.",
+  "examples": [
+   {
+    "en": "I need to brush up on my Spanish before the business trip.",
+    "target": "brush up on",
+    "vi": "Tôi cần ôn lại tiếng Tây Ban Nha trước chuyến công tác."
+   },
+   {
+    "en": "Employees attended a workshop to brush up on current data security regulations.",
+    "target": "brush up on",
+    "vi": "Nhân viên đã tham gia hội thảo để trau dồi lại các quy định bảo mật dữ liệu hiện hành."
+   }
+  ],
+  "id": "c1-brush-up-on",
+  "image_query": "person studying notebook laptop desk",
+  "ipa": "/ˌbrʌʃ ˈʌp ɑːn/",
+  "meaning_vi": "ôn lại, trau dồi",
+  "meaning_vi_extra": "cập nhật lại kiến thức",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "brush up on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "build up inventory",
+   "build up a reputation",
+   "build up savings"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To gradually increase or develop something over a period of time.",
+  "examples": [
+   {
+    "en": "She worked hard for years to build up a loyal client base.",
+    "target": "build up",
+    "vi": "Cô ấy đã làm việc chăm chỉ nhiều năm để xây dựng lượng khách hàng trung thành."
+   },
+   {
+    "en": "The retailer is building up its inventory ahead of the busy winter season.",
+    "target": "building up",
+    "vi": "Nhà bán lẻ đang tích lũy hàng tồn kho trước mùa đông bận rộn."
+   }
+  ],
+  "id": "c1-build-up",
+  "image_query": "growing stack coins business chart",
+  "ipa": "/ˌbɪld ˈʌp/",
+  "meaning_vi": "xây dựng, tích lũy",
+  "meaning_vi_extra": "tăng cường; phát triển",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "build up",
+  "word_family": [
+   "buildup (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "buy out a partner",
+   "buy out a company",
+   "buy out shares"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To purchase someone's share of a company to gain full control.",
+  "examples": [
+   {
+    "en": "A larger rival offered to buy out our family-owned bookstore.",
+    "target": "buy out",
+    "vi": "Một đối thủ lớn hơn đã đề nghị mua lại toàn bộ hiệu sách gia đình của chúng tôi."
+   },
+   {
+    "en": "The investor bought out his business partner's shares for two million dollars.",
+    "target": "bought out",
+    "vi": "Nhà đầu tư đã mua đứt cổ phần của đối tác kinh doanh với giá hai triệu đô la."
+   }
+  ],
+  "id": "c1-buy-out",
+  "image_query": "executives signing corporate acquisition documents",
+  "ipa": "/ˌbaɪ ˈaʊt/",
+  "meaning_vi": "mua lại toàn bộ",
+  "meaning_vi_extra": "mua đứt cổ phần",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "buy out",
+  "word_family": [
+   "buyout (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "call for action",
+   "call for an investigation",
+   "call for patience"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To require or publicly demand a particular action or quality.",
+  "examples": [
+   {
+    "en": "This urgent client complaint calls for an immediate response from our manager.",
+    "target": "calls for",
+    "vi": "Khiếu nại khẩn cấp này của khách hàng đòi hỏi phản hồi ngay lập tức từ quản lý."
+   },
+   {
+    "en": "The updated safety guidelines call for weekly inspections of all factory machinery.",
+    "target": "call for",
+    "vi": "Hướng dẫn an toàn cập nhật yêu cầu kiểm tra hằng tuần đối với toàn bộ máy móc nhà máy."
+   }
+  ],
+  "id": "c1-call-for",
+  "image_query": "manager speaking meeting room team",
+  "ipa": "/ˈkɔːl fɔːr/",
+  "meaning_vi": "đòi hỏi, yêu cầu",
+  "meaning_vi_extra": "kêu gọi",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "call for",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "call off a meeting",
+   "call off a strike",
+   "call off negotiations"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To cancel a planned event, meeting, or agreement.",
+  "examples": [
+   {
+    "en": "They had to call off the outdoor concert because of heavy rain.",
+    "target": "call off",
+    "vi": "Họ phải hủy bỏ buổi hòa nhạc ngoài trời vì trời mưa lớn."
+   },
+   {
+    "en": "Both companies agreed to call off the merger talks after reviewing the debts.",
+    "target": "call off",
+    "vi": "Cả hai công ty đồng ý hủy bỏ các cuộc đàm phán sáp nhập sau khi xem xét các khoản nợ."
+   }
+  ],
+  "id": "c1-call-off",
+  "image_query": "empty conference room canceled event sign",
+  "ipa": "/ˌkɔːl ˈɔːf/",
+  "meaning_vi": "hủy bỏ",
+  "meaning_vi_extra": "hoãn hủy sự kiện",
+  "pos": "verb",
+  "topic": "Entertainment & Events",
+  "word": "call off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "capitalize on a trend",
+   "capitalize on an opportunity",
+   "capitalize on strengths"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To take advantage of a situation or opportunity to gain benefits.",
+  "examples": [
+   {
+    "en": "Local cafes can capitalize on the summer festival to attract more tourists.",
+    "target": "capitalize on",
+    "vi": "Các quán cà phê địa phương có thể tận dụng lễ hội mùa hè để thu hút thêm khách du lịch."
+   },
+   {
+    "en": "Our marketing team capitalized on rising eco-friendly trends by launching recyclable packaging.",
+    "target": "capitalized on",
+    "vi": "Đội ngũ tiếp thị của chúng tôi đã tận dụng xu hướng thân thiện môi trường bằng cách ra mắt bao bì tái chế."
+   }
+  ],
+  "id": "c1-capitalize-on",
+  "image_query": "business growth arrow upward laptop",
+  "ipa": "/ˈkæpɪtəˌlaɪz ɑːn/",
+  "meaning_vi": "tận dụng lợi thế",
+  "meaning_vi_extra": "khai thác cơ hội",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "capitalize on",
+  "word_family": [
+   "capitalization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "carry out a survey",
+   "carry out research",
+   "carry out an inspection"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To do and complete a planned task, survey, or instruction.",
+  "examples": [
+   {
+    "en": "Technicians will carry out routine maintenance on the elevator this weekend.",
+    "target": "carry out",
+    "vi": "Các kỹ thuật viên sẽ tiến hành bảo trì định kỳ thang máy vào cuối tuần này."
+   },
+   {
+    "en": "An independent agency carried out a customer satisfaction survey across twelve branches.",
+    "target": "carried out",
+    "vi": "Một đơn vị độc lập đã thực hiện khảo sát mức độ hài lòng của khách hàng tại mười hai chi nhánh."
+   }
+  ],
+  "id": "c1-carry-out",
+  "image_query": "engineer inspecting machinery checklist factory",
+  "ipa": "/ˌkæri ˈaʊt/",
+  "meaning_vi": "tiến hành, thực hiện",
+  "meaning_vi_extra": "thi hành",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "carry out",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "carry over leave",
+   "carry over a balance",
+   "carry over funds"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To transfer unused money, leave days, or tasks to a later period.",
+  "examples": [
+   {
+    "en": "Employees may carry over up to five unused vacation days next year.",
+    "target": "carry over",
+    "vi": "Nhân viên có thể chuyển tối đa năm ngày phép chưa dùng sang năm sau."
+   },
+   {
+    "en": "Remaining funds from this quarter's marketing budget will carry over into April.",
+    "target": "carry over",
+    "vi": "Khoản tiền còn lại từ ngân sách tiếp thị quý này sẽ được chuyển sang tháng Tư."
+   }
+  ],
+  "id": "c1-carry-over",
+  "image_query": "calendar turning page next month",
+  "ipa": "/ˌkæri ˈoʊvər/",
+  "meaning_vi": "chuyển sang kỳ sau",
+  "meaning_vi_extra": "bảo lưu sang năm sau",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "carry over",
+  "word_family": [
+   "carryover (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "catch up on emails",
+   "catch up on work",
+   "catch up on sleep"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To spend time doing work or learning news that you missed.",
+  "examples": [
+   {
+    "en": "After her vacation, Maria stayed late to catch up on unread emails.",
+    "target": "catch up on",
+    "vi": "Sau kỳ nghỉ, Maria ở lại muộn để xử lý bù các email chưa đọc."
+   },
+   {
+    "en": "The production team worked overtime on Saturday to catch up on delayed orders.",
+    "target": "catch up on",
+    "vi": "Đội sản xuất đã làm thêm giờ vào thứ Bảy để làm bù các đơn hàng bị trễ."
+   }
+  ],
+  "id": "c1-catch-up-on",
+  "image_query": "office worker reading emails desk",
+  "ipa": "/ˌkætʃ ˈʌp ɑːn/",
+  "meaning_vi": "làm bù, cập nhật",
+  "meaning_vi_extra": "theo kịp công việc",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "catch up on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "cater to needs",
+   "cater to customers",
+   "cater to a market"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To provide the specific products or services that a group wants.",
+  "examples": [
+   {
+    "en": "The hotel restaurant has added vegetarian dishes to cater to more guests.",
+    "target": "cater to",
+    "vi": "Nhà hàng khách sạn đã thêm các món chay để phục vụ nhiều thực khách hơn."
+   },
+   {
+    "en": "Our consulting firm specializes in packages that cater to mid-sized manufacturing companies.",
+    "target": "cater to",
+    "vi": "Công ty tư vấn của chúng tôi chuyên cung cấp các gói dịch vụ đáp ứng doanh nghiệp sản xuất vừa."
+   }
+  ],
+  "id": "c1-cater-to",
+  "image_query": "waiter serving food restaurant guests",
+  "ipa": "/ˈkeɪtər tuː/",
+  "meaning_vi": "phục vụ, đáp ứng",
+  "meaning_vi_extra": "chiều theo nhu cầu",
+  "pos": "verb",
+  "topic": "Dining & Food",
+  "word": "cater to",
+  "word_family": [
+   "caterer (n)",
+   "catering (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "clear up confusion",
+   "clear up a misunderstanding",
+   "clear up a matter"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To explain or solve a misunderstanding, problem, or confusing situation.",
+  "examples": [
+   {
+    "en": "Please call the billing office to clear up the mistake on your invoice.",
+    "target": "clear up",
+    "vi": "Vui lòng gọi cho phòng kế toán để làm rõ sai sót trên hóa đơn của bạn."
+   },
+   {
+    "en": "The director issued a memo to clear up confusion regarding the new dress code.",
+    "target": "clear up",
+    "vi": "Giám đốc đã ban hành thông báo để làm rõ sự nhầm lẫn về quy định trang phục mới."
+   }
+  ],
+  "id": "c1-clear-up",
+  "image_query": "two coworkers discussing document office",
+  "ipa": "/ˌklɪr ˈʌp/",
+  "meaning_vi": "làm rõ, giải quyết",
+  "meaning_vi_extra": "dọn dẹp; trời quang",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "clear up",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "close down a branch",
+   "close down a factory",
+   "close down permanently"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To stop operating a business, store, or factory permanently.",
+  "examples": [
+   {
+    "en": "The downtown bookstore will close down at the end of this month.",
+    "target": "close down",
+    "vi": "Hiệu sách ở trung tâm thành phố sẽ đóng cửa ngừng hoạt động vào cuối tháng này."
+   },
+   {
+    "en": "Rising rent costs forced the clothing chain to close down three regional branches.",
+    "target": "close down",
+    "vi": "Chi phí thuê mặt bằng tăng cao buộc chuỗi thời trang phải đóng cửa ba chi nhánh khu vực."
+   }
+  ],
+  "id": "c1-close-down",
+  "image_query": "closed sign hanging shop door",
+  "ipa": "/ˌkloʊz ˈdaʊn/",
+  "meaning_vi": "đóng cửa ngừng hoạt động",
+  "meaning_vi_extra": "giải thể",
+  "pos": "verb",
+  "topic": "Shopping & Retail",
+  "word": "close down",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "come across a file",
+   "come across an error",
+   "come across well"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To find or meet someone or something unexpectedly by chance.",
+  "examples": [
+   {
+    "en": "I came across an old receipt while cleaning out my desk drawer.",
+    "target": "came across",
+    "vi": "Tôi tình cờ tìm thấy một hóa đơn cũ khi đang dọn ngăn kéo bàn làm việc."
+   },
+   {
+    "en": "During the audit, accountants came across several unrecorded travel expense claims.",
+    "target": "came across",
+    "vi": "Trong quá trình kiểm toán, các kế toán viên tình cờ phát hiện một số yêu cầu chi phí công tác chưa được ghi nhận."
+   }
+  ],
+  "id": "c1-come-across",
+  "image_query": "office worker finding paper folder desk",
+  "ipa": "/ˌkʌm əˈkrɔːs/",
+  "meaning_vi": "tình cờ bắt gặp",
+  "meaning_vi_extra": "gây ấn tượng là",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "come across",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "come up with an idea",
+   "come up with a solution",
+   "come up with a plan"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To think of or produce a new idea, plan, or solution.",
+  "examples": [
+   {
+    "en": "Our team needs to come up with a catchy name for the product.",
+    "target": "come up with",
+    "vi": "Nhóm của chúng ta cần nghĩ ra một cái tên thu hút cho sản phẩm."
+   },
+   {
+    "en": "Engineers quickly came up with a cost-effective solution to prevent assembly line delays.",
+    "target": "came up with",
+    "vi": "Các kỹ sư đã nhanh chóng nghĩ ra một giải pháp tiết kiệm chi phí để ngăn chậm trễ dây chuyền lắp ráp."
+   }
+  ],
+  "id": "c1-come-up-with",
+  "image_query": "team brainstorming sticky notes office",
+  "ipa": "/ˌkʌm ˈʌp wɪð/",
+  "meaning_vi": "nghĩ ra, đề xuất",
+  "meaning_vi_extra": "tìm ra giải pháp",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "come up with",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "comply with regulations",
+   "comply with standards",
+   "comply with a request"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To obey a rule, law, order, or standard requirement.",
+  "examples": [
+   {
+    "en": "All visitors must comply with safety rules inside the warehouse.",
+    "target": "comply with",
+    "vi": "Mọi khách tham quan phải tuân thủ các quy tắc an toàn bên trong nhà kho."
+   },
+   {
+    "en": "Imported electronics must comply with national energy efficiency standards before sale.",
+    "target": "comply with",
+    "vi": "Thiết bị điện tử nhập khẩu phải tuân thủ tiêu chuẩn tiết kiệm năng lượng quốc gia trước khi bán."
+   }
+  ],
+  "id": "c1-comply-with",
+  "image_query": "workers wearing safety helmets factory",
+  "ipa": "/kəmˈplaɪ wɪð/",
+  "meaning_vi": "tuân thủ",
+  "meaning_vi_extra": "chấp hành quy định",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "comply with",
+  "word_family": [
+   "compliance (n)",
+   "compliant (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "conform to standards",
+   "conform to guidelines",
+   "conform to specifications"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To match or follow established rules, standards, or expectations.",
+  "examples": [
+   {
+    "en": "Every submitted report must conform to the company's formatting guide.",
+    "target": "conform to",
+    "vi": "Mỗi báo cáo nộp lên phải tuân theo hướng dẫn định dạng của công ty."
+   },
+   {
+    "en": "Each manufactured part is tested to ensure it conforms to strict quality specifications.",
+    "target": "conforms to",
+    "vi": "Mỗi linh kiện sản xuất đều được kiểm tra để đảm bảo phù hợp với các thông số chất lượng nghiêm ngặt."
+   }
+  ],
+  "id": "c1-conform-to",
+  "image_query": "quality inspector measuring manufactured parts",
+  "ipa": "/kənˈfɔːrm tuː/",
+  "meaning_vi": "tuân theo, phù hợp với",
+  "meaning_vi_extra": "làm theo chuẩn mực",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "conform to",
+  "word_family": [
+   "conformity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "contend with delays",
+   "contend with competition",
+   "contend with challenges"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To deal with a difficult problem, obstacle, or competitor.",
+  "examples": [
+   {
+    "en": "Commuters had to contend with heavy traffic due to road construction.",
+    "target": "contend with",
+    "vi": "Người đi làm phải đối phó với tình trạng kẹt xe nghiêm trọng do thi công đường."
+   },
+   {
+    "en": "Shipping firms must contend with rising fuel prices and strict customs delays.",
+    "target": "contend with",
+    "vi": "Các hãng vận chuyển phải đối phó với giá nhiên liệu tăng và sự chậm trễ hải quan nghiêm ngặt."
+   }
+  ],
+  "id": "c1-contend-with",
+  "image_query": "heavy highway traffic jam cars",
+  "ipa": "/kənˈtend wɪð/",
+  "meaning_vi": "đối phó với",
+  "meaning_vi_extra": "vượt qua khó khăn",
+  "pos": "verb",
+  "topic": "Travel & Transportation",
+  "word": "contend with",
+  "word_family": [
+   "contention (n)",
+   "contender (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "crack down on fraud",
+   "crack down on violations",
+   "crack down on piracy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To take strict action to stop illegal or unwanted behavior.",
+  "examples": [
+   {
+    "en": "Airport security will crack down on passengers carrying oversized bags.",
+    "target": "crack down on",
+    "vi": "An ninh sân bay sẽ xử lý nghiêm hành khách mang hành lý quá khổ."
+   },
+   {
+    "en": "Regulators are cracking down on online retailers that publish misleading product claims.",
+    "target": "cracking down on",
+    "vi": "Cơ quan quản lý đang siết chặt kiểm soát các nhà bán lẻ trực tuyến đăng tải thông tin sản phẩm sai lệch."
+   }
+  ],
+  "id": "c1-crack-down-on",
+  "image_query": "airport security officer checking luggage",
+  "ipa": "/ˌkræk ˈdaʊn ɑːn/",
+  "meaning_vi": "siết chặt, xử lý nghiêm",
+  "meaning_vi_extra": "trấn áp, ngăn chặn",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "crack down on",
+  "word_family": [
+   "crackdown (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "cut back on spending",
+   "cut back on costs",
+   "cut back on staff"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To reduce the amount of money, time, or resources used.",
+  "examples": [
+   {
+    "en": "Our office is trying to cut back on paper waste this year.",
+    "target": "cut back on",
+    "vi": "Văn phòng của chúng tôi đang cố gắng cắt giảm lượng giấy thải trong năm nay."
+   },
+   {
+    "en": "To protect profits, management decided to cut back on nonessential business travel.",
+    "target": "cut back on",
+    "vi": "Để bảo vệ lợi nhuận, ban quản lý quyết định cắt giảm các chuyến công tác không thiết yếu."
+   }
+  ],
+  "id": "c1-cut-back-on",
+  "image_query": "person reviewing household budget calculator",
+  "ipa": "/ˌkʌt ˈbæk ɑːn/",
+  "meaning_vi": "cắt giảm",
+  "meaning_vi_extra": "giảm bớt chi tiêu",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "cut back on",
+  "word_family": [
+   "cutback (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "delve into details",
+   "delve into data",
+   "delve into research"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To examine or investigate a topic, report, or problem in detail.",
+  "examples": [
+   {
+    "en": "Let us delve into the details of this quarter's customer survey.",
+    "target": "delve into",
+    "vi": "Hãy cùng tìm hiểu kỹ các chi tiết trong khảo sát khách hàng quý này."
+   },
+   {
+    "en": "The financial committee delved into the vendor contracts to locate hidden service fees.",
+    "target": "delved into",
+    "vi": "Ủy ban tài chính đã đào sâu vào các hợp đồng nhà cung cấp để tìm các khoản phí dịch vụ ẩn."
+   }
+  ],
+  "id": "c1-delve-into",
+  "image_query": "researcher reading thick files magnifying glass",
+  "ipa": "/ˈdelv ɪntuː/",
+  "meaning_vi": "đào sâu, tìm hiểu kỹ",
+  "meaning_vi_extra": "nghiên cứu sâu",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "delve into",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "derive from sales",
+   "derive from sources",
+   "derive from research"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To come from or obtain something from a specific source.",
+  "examples": [
+   {
+    "en": "Many natural cleaning sprays derive from plant oils and lemon extracts.",
+    "target": "derive from",
+    "vi": "Nhiều loại xịt tẩy rửa tự nhiên bắt nguồn từ tinh dầu thực vật và chiết xuất chanh."
+   },
+   {
+    "en": "Over sixty percent of the company's revenue derives from annual software subscriptions.",
+    "target": "derives from",
+    "vi": "Hơn sáu mươi phần trăm doanh thu của công ty thu được từ các gói đăng ký phần mềm hằng năm."
+   }
+  ],
+  "id": "c1-derive-from",
+  "image_query": "coffee beans roasted cup cafe",
+  "ipa": "/dɪˈraɪv frʌm/",
+  "meaning_vi": "bắt nguồn từ",
+  "meaning_vi_extra": "thu được từ",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "derive from",
+  "word_family": [
+   "derivation (n)",
+   "derivative (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "dispose of waste",
+   "dispose of documents",
+   "dispose of assets"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To throw away, get rid of, or sell something unwanted.",
+  "examples": [
+   {
+    "en": "Please dispose of plastic bottles in the blue recycling bin outside.",
+    "target": "dispose of",
+    "vi": "Vui lòng vứt bỏ chai nhựa vào thùng tái chế màu xanh bên ngoài."
+   },
+   {
+    "en": "Laboratories must follow strict rules to safely dispose of chemical waste.",
+    "target": "dispose of",
+    "vi": "Các phòng thí nghiệm phải tuân theo quy định nghiêm ngặt để xử lý chất thải hóa học an toàn."
+   }
+  ],
+  "id": "c1-dispose-of",
+  "image_query": "person throwing bottle recycling bin",
+  "ipa": "/dɪˈspoʊz ʌv/",
+  "meaning_vi": "vứt bỏ, xử lý",
+  "meaning_vi_extra": "thanh lý",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "dispose of",
+  "word_family": [
+   "disposal (n)",
+   "disposable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "do away with paperwork",
+   "do away with rules",
+   "do away with fees"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To get rid of or stop using a rule, system, or item.",
+  "examples": [
+   {
+    "en": "The hotel decided to do away with plastic key cards next month.",
+    "target": "do away with",
+    "vi": "Khách sạn quyết định loại bỏ thẻ khóa nhựa vào tháng tới."
+   },
+   {
+    "en": "Our HR team plans to do away with paper timesheets by adopting digital tracking.",
+    "target": "do away with",
+    "vi": "Phòng nhân sự dự định bãi bỏ bảng chấm công giấy bằng cách áp dụng theo dõi kỹ thuật số."
+   }
+  ],
+  "id": "c1-do-away-with",
+  "image_query": "shredding paper documents office desk",
+  "ipa": "/ˌduː əˈweɪ wɪð/",
+  "meaning_vi": "loại bỏ, bãi bỏ",
+  "meaning_vi_extra": "chấm dứt áp dụng",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "do away with",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "double down on efforts",
+   "double down on marketing",
+   "double down on strategy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To increase effort, investment, or commitment to a chosen strategy.",
+  "examples": [
+   {
+    "en": "The cafe will double down on social media ads this spring.",
+    "target": "double down on",
+    "vi": "Quán cà phê sẽ đẩy mạnh quảng cáo mạng xã hội vào mùa xuân này."
+   },
+   {
+    "en": "Despite fierce competition, the CEO doubled down on electric vehicle battery research.",
+    "target": "doubled down on",
+    "vi": "Bất chấp cạnh tranh gay gắt, giám đốc điều hành vẫn tăng cường đầu tư vào nghiên cứu pin xe điện."
+   }
+  ],
+  "id": "c1-double-down-on",
+  "image_query": "marketing team analyzing campaign laptop",
+  "ipa": "/ˌdʌbəl ˈdaʊn ɑːn/",
+  "meaning_vi": "đẩy mạnh, tăng cường",
+  "meaning_vi_extra": "kiên quyết đầu tư thêm",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "double down on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "draw on experience",
+   "draw on reserves",
+   "draw on expertise"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To use experience, knowledge, or saved resources to achieve something.",
+  "examples": [
+   {
+    "en": "As a consultant, David draws on ten years of retail experience.",
+    "target": "draws on",
+    "vi": "Là một chuyên gia tư vấn, David tận dụng mười năm kinh nghiệm trong ngành bán lẻ."
+   },
+   {
+    "en": "The startup had to draw on emergency cash reserves during the renovation.",
+    "target": "draw on",
+    "vi": "Công ty khởi nghiệp phải rút từ quỹ dự phòng khẩn cấp trong thời gian cải tạo."
+   }
+  ],
+  "id": "c1-draw-on",
+  "image_query": "senior mentor advising colleague office",
+  "ipa": "/ˈdrɔː ɑːn/",
+  "meaning_vi": "tận dụng, dựa vào",
+  "meaning_vi_extra": "rút từ kinh nghiệm, quỹ",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "draw on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "draw up a contract",
+   "draw up a plan",
+   "draw up an agreement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To prepare and write a formal document, contract, or plan.",
+  "examples": [
+   {
+    "en": "The landlord asked his lawyer to draw up a new lease.",
+    "target": "draw up",
+    "vi": "Chủ nhà nhờ luật sư soạn thảo một hợp đồng thuê mới."
+   },
+   {
+    "en": "Our legal department is drawing up a partnership agreement for both suppliers.",
+    "target": "drawing up",
+    "vi": "Phòng pháp chế đang soạn thảo thỏa thuận hợp tác cho cả hai nhà cung cấp."
+   }
+  ],
+  "id": "c1-draw-up",
+  "image_query": "lawyer writing legal contract pen",
+  "ipa": "/ˌdrɔː ˈʌp/",
+  "meaning_vi": "soạn thảo hợp đồng",
+  "meaning_vi_extra": "lập kế hoạch",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "draw up",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "drop off a package",
+   "drop off passengers",
+   "sales drop off"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To deliver something to a place, or to decrease in amount.",
+  "examples": [
+   {
+    "en": "Could you drop off these signed forms at the reception desk?",
+    "target": "drop off",
+    "vi": "Bạn có thể giao các mẫu đơn đã ký này tại quầy lễ tân không?"
+   },
+   {
+    "en": "Customer orders usually drop off slightly right after the New Year holiday.",
+    "target": "drop off",
+    "vi": "Đơn đặt hàng của khách thường giảm nhẹ ngay sau kỳ nghỉ Năm Mới."
+   }
+  ],
+  "id": "c1-drop-off",
+  "image_query": "courier delivering cardboard box office",
+  "ipa": "/ˌdrɑːp ˈɔːf/",
+  "meaning_vi": "giao, gửi hàng",
+  "meaning_vi_extra": "giảm xuống; đưa ai đến nơi",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "drop off",
+  "word_family": [
+   "drop-off (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "dwell on mistakes",
+   "dwell on the past",
+   "dwell on problems"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To spend too much time thinking or talking about something unpleasant.",
+  "examples": [
+   {
+    "en": "Try not to dwell on past mistakes and focus on tomorrow's presentation.",
+    "target": "dwell on",
+    "vi": "Đừng nghĩ mãi về những sai lầm trong quá khứ mà hãy tập trung vào bài thuyết trình ngày mai."
+   },
+   {
+    "en": "During the review meeting, the manager did not dwell on last month's losses.",
+    "target": "dwell on",
+    "vi": "Trong cuộc họp đánh giá, người quản lý không nói mãi về khoản lỗ tháng trước."
+   }
+  ],
+  "id": "c1-dwell-on",
+  "image_query": "stressed office worker thinking desk",
+  "ipa": "/ˈdwel ɑːn/",
+  "meaning_vi": "nghĩ mãi về",
+  "meaning_vi_extra": "nhấn mạnh mãi một việc",
+  "pos": "verb",
+  "topic": "Everyday Life",
+  "word": "dwell on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "traffic ease off",
+   "demand ease off",
+   "pressure ease off"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To become less severe, intense, or busy over time.",
+  "examples": [
+   {
+    "en": "Morning traffic should ease off after nine o'clock on the main highway.",
+    "target": "ease off",
+    "vi": "Giao thông buổi sáng sẽ giảm bớt sau chín giờ trên tuyến cao tốc chính."
+   },
+   {
+    "en": "Customer phone inquiries usually ease off once the holiday shipping rush ends.",
+    "target": "ease off",
+    "vi": "Các cuộc gọi hỏi thăm của khách hàng thường giảm bớt khi đợt cao điểm giao hàng dịp lễ kết thúc."
+   }
+  ],
+  "id": "c1-ease-off",
+  "image_query": "calm open highway light traffic",
+  "ipa": "/ˌiːz ˈɔːf/",
+  "meaning_vi": "giảm bớt, dịu lại",
+  "meaning_vi_extra": "bớt căng thẳng",
+  "pos": "verb",
+  "topic": "Everyday Life",
+  "word": "ease off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "embark on a project",
+   "embark on a career",
+   "embark on an expansion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To start a new, important, or challenging project or journey.",
+  "examples": [
+   {
+    "en": "Next week, our team will embark on a six-month training program.",
+    "target": "embark on",
+    "vi": "Tuần tới, nhóm của chúng tôi sẽ bắt đầu chương trình đào tạo kéo dài sáu tháng."
+   },
+   {
+    "en": "The construction firm embarked on an ambitious plan to renovate three city bridges.",
+    "target": "embarked on",
+    "vi": "Công ty xây dựng đã bắt đầu một kế hoạch đầy tham vọng nhằm cải tạo ba cây cầu trong thành phố."
+   }
+  ],
+  "id": "c1-embark-on",
+  "image_query": "engineers reviewing blueprints construction site",
+  "ipa": "/ɪmˈbɑːrk ɑːn/",
+  "meaning_vi": "bắt đầu dự án lớn",
+  "meaning_vi_extra": "dấn thân vào",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "embark on",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "factor in costs",
+   "factor in taxes",
+   "factor in delays"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To include a particular detail or cost when calculating or planning.",
+  "examples": [
+   {
+    "en": "Remember to factor in shipping fees before approving the total order price.",
+    "target": "factor in",
+    "vi": "Hãy nhớ tính đến phí vận chuyển trước khi phê duyệt tổng giá đơn hàng."
+   },
+   {
+    "en": "When setting project deadlines, managers should factor in potential supplier delays.",
+    "target": "factor in",
+    "vi": "Khi đặt thời hạn dự án, các quản lý nên tính đến khả năng chậm trễ từ nhà cung cấp."
+   }
+  ],
+  "id": "c1-factor-in",
+  "image_query": "accountant using calculator spreadsheet desk",
+  "ipa": "/ˌfæktər ˈɪn/",
+  "meaning_vi": "tính đến, cân nhắc",
+  "meaning_vi_extra": "gộp thêm vào tính toán",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "factor in",
+  "word_family": [
+   "factor (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "fall behind schedule",
+   "fall behind on payments",
+   "fall behind competitors"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To fail to keep up with a schedule, payment, or competitors.",
+  "examples": [
+   {
+    "en": "Our factory fell behind schedule because key materials arrived two days late.",
+    "target": "fell behind",
+    "vi": "Nhà máy của chúng tôi đã trễ tiến độ vì nguyên liệu chính đến muộn hai ngày."
+   },
+   {
+    "en": "Companies that ignore mobile technology risk falling behind faster competitors in retail.",
+    "target": "falling behind",
+    "vi": "Các công ty bỏ qua công nghệ di động có nguy cơ tụt lại phía sau các đối thủ nhanh nhạy hơn trong ngành bán lẻ."
+   }
+  ],
+  "id": "c1-fall-behind",
+  "image_query": "worker checking watch deadline factory",
+  "ipa": "/ˌfɔːl bɪˈhaɪnd/",
+  "meaning_vi": "trễ tiến độ",
+  "meaning_vi_extra": "tụt lại phía sau; nợ quá hạn",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "fall behind",
+  "word_family": []
+ }
+]

@@ -116,7 +116,7 @@ async def safe(fn, p):
 
 
 phase("Generate content")
-tsl_batches = sorted(BATCH.glob("tsl_*.json")) + sorted(BATCH.glob("bsl_*.json"))
+tsl_batches = sorted(BATCH.glob("tsl_*.json")) + sorted(BATCH.glob("bsl_*.json")) + sorted(BATCH.glob("nawl_*.json")) + sorted(BATCH.glob("c1_*.json"))
 pool_batches = sorted(BATCH.glob("ngsl_pool_*.json"))
 only = (args or {}).get("only") if isinstance(globals().get("args"), dict) else None
 todo = [p for p in pool_batches + tsl_batches if not only or p.name in only]

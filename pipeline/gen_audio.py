@@ -47,7 +47,7 @@ def main():
 
     manifest = json.loads(MANIFEST.read_text("utf-8")) if MANIFEST.exists() else {}
     entries = []
-    for p in sorted(CONTENT.glob("tsl_*.json")) + sorted(CONTENT.glob("bsl_*.json")):
+    for p in sorted(CONTENT.glob("tsl_*.json")) + sorted(CONTENT.glob("bsl_*.json")) + sorted(CONTENT.glob("nawl_*.json")) + sorted(CONTENT.glob("c1_*.json")):
         entries.extend(json.loads(p.read_text("utf-8")))
     if args.sample > 0:
         entries = entries[: args.sample]

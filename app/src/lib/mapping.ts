@@ -9,21 +9,23 @@ import type { Band, PlacementBand } from './types'
 export const MAPPING_POINTS: [number, number][] = [
   [0, 10],
   [1500, 300],
-  [2200, 450],
-  [2800, 600],
-  [3400, 750],
-  [3800, 850],
-  [4042, 990],
+  [2500, 500],
+  [3500, 650],
+  [4500, 780],
+  [5500, 860],
+  [6500, 930],
+  [7500, 990],
 ]
 
 /** Brackets shown to the user as "có khả năng đạt" ranges. */
 export const BRACKETS: { vocabMin: number; vocabMax: number; toeicMin: number; toeicMax: number }[] = [
   { vocabMin: 0, vocabMax: 1500, toeicMin: 10, toeicMax: 300 },
-  { vocabMin: 1500, vocabMax: 2200, toeicMin: 300, toeicMax: 450 },
-  { vocabMin: 2200, vocabMax: 2800, toeicMin: 450, toeicMax: 600 },
-  { vocabMin: 2800, vocabMax: 3400, toeicMin: 600, toeicMax: 750 },
-  { vocabMin: 3400, vocabMax: 3800, toeicMin: 750, toeicMax: 850 },
-  { vocabMin: 3800, vocabMax: 4042, toeicMin: 850, toeicMax: 990 },
+  { vocabMin: 1500, vocabMax: 2500, toeicMin: 300, toeicMax: 500 },
+  { vocabMin: 2500, vocabMax: 3500, toeicMin: 500, toeicMax: 650 },
+  { vocabMin: 3500, vocabMax: 4500, toeicMin: 650, toeicMax: 780 },
+  { vocabMin: 4500, vocabMax: 5500, toeicMin: 780, toeicMax: 860 },
+  { vocabMin: 5500, vocabMax: 6500, toeicMin: 860, toeicMax: 930 },
+  { vocabMin: 6500, vocabMax: 7500, toeicMin: 930, toeicMax: 990 },
 ]
 
 export const BAND_SIZES: Record<PlacementBand, number> = { B1: 1000, B2: 1000, B3: 809, B4: 411, B5: 411, B6: 411 }
@@ -37,6 +39,8 @@ export const BAND_LABELS: Record<Band, string> = {
   B5: 'TOEIC trung cấp',
   B6: 'TOEIC nâng cao',
   B7: 'TOEIC 800+ · Kinh doanh nâng cao',
+  B8: 'Học thuật · Part 7 (850–950)',
+  B9: 'Chuyên sâu 900–990 · C1 & Phrasal',
 }
 
 function interp(x: number, pts: [number, number][]): number {

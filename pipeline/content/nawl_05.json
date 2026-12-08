@@ -1,0 +1,1317 @@
+[
+ {
+  "collocations": [
+   "write a dissertation",
+   "doctoral dissertation",
+   "submit a dissertation"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a long, detailed research paper written for an advanced university degree",
+  "examples": [
+   {
+    "en": "She spent two years writing her dissertation at the university library.",
+    "target": "dissertation",
+    "vi": "Cô ấy đã dành hai năm để viết luận án tiến sĩ tại thư viện trường đại học."
+   },
+   {
+    "en": "The research director reviewed the candidate's doctoral dissertation before offering him the senior analyst position.",
+    "target": "dissertation",
+    "vi": "Giám đốc nghiên cứu đã xem xét luận án tiến sĩ của ứng viên trước khi đề nghị anh ấy vị trí chuyên viên phân tích cấp cao."
+   }
+  ],
+  "id": "nawl-dissertation",
+  "image_query": "graduate student writing thesis library",
+  "ipa": "/ˌdɪsərˈteɪʃən/",
+  "meaning_vi": "luận án tiến sĩ",
+  "meaning_vi_extra": "luận văn nghiên cứu",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "dissertation",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "susceptible to",
+   "highly susceptible",
+   "more susceptible"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "likely to be harmed or affected by a particular illness or problem",
+  "examples": [
+   {
+    "en": "Older adults are often more susceptible to colds during the winter months.",
+    "target": "susceptible",
+    "vi": "Người lớn tuổi thường dễ bị cảm lạnh hơn trong những tháng mùa đông."
+   },
+   {
+    "en": "Outdated computer systems are highly susceptible to security breaches and unexpected data loss.",
+    "target": "susceptible",
+    "vi": "Các hệ thống máy tính lỗi thời rất dễ bị xâm phạm bảo mật và mất dữ liệu ngoài ý muốn."
+   }
+  ],
+  "id": "nawl-susceptible",
+  "image_query": "person sneezing cold tissue office",
+  "ipa": "/səˈseptəbəl/",
+  "meaning_vi": "dễ bị ảnh hưởng",
+  "meaning_vi_extra": "dễ mắc bệnh; nhạy cảm",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "susceptible",
+  "word_family": [
+   "susceptibility (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "coronary heart disease",
+   "coronary artery",
+   "coronary care"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to the heart and the blood vessels that supply it",
+  "examples": [
+   {
+    "en": "Regular exercise helps lower the risk of developing serious coronary problems.",
+    "target": "coronary",
+    "vi": "Tập thể dục đều đặn giúp giảm nguy cơ mắc các vấn đề nghiêm trọng về động mạch vành."
+   },
+   {
+    "en": "The company's wellness program offers annual screenings to prevent coronary heart disease among employees.",
+    "target": "coronary",
+    "vi": "Chương trình chăm sóc sức khỏe của công ty cung cấp kiểm tra định kỳ hằng năm để phòng ngừa bệnh mạch vành cho nhân viên."
+   }
+  ],
+  "id": "nawl-coronary",
+  "image_query": "doctor checking patient heart stethoscope",
+  "ipa": "/ˈkɔːrəneri/",
+  "meaning_vi": "thuộc động mạch vành",
+  "meaning_vi_extra": "liên quan đến tim",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "coronary",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "inject capital",
+   "inject medicine",
+   "inject funds"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "to put medicine or liquid into the body using a needle",
+  "examples": [
+   {
+    "en": "The nurse will inject the flu vaccine into your left arm.",
+    "target": "inject",
+    "vi": "Y tá sẽ tiêm vắc-xin cúm vào cánh tay trái của bạn."
+   },
+   {
+    "en": "Investors agreed to inject additional capital into the startup to support its regional expansion.",
+    "target": "inject",
+    "vi": "Các nhà đầu tư đã đồng ý bơm thêm vốn vào công ty khởi nghiệp để hỗ trợ mở rộng ra khu vực."
+   }
+  ],
+  "id": "nawl-inject",
+  "image_query": "nurse syringe vaccine injection clinic",
+  "ipa": "/ɪnˈdʒekt/",
+  "meaning_vi": "tiêm",
+  "meaning_vi_extra": "bơm vào; rót vốn",
+  "pos": "verb",
+  "topic": "Health & Fitness",
+  "word": "inject",
+  "word_family": [
+   "injection (n)",
+   "injector (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "polar region",
+   "polar climate",
+   "polar opposite"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to the extremely cold areas near the North or South Pole",
+  "examples": [
+   {
+    "en": "The documentary shows how polar bears survive in freezing Arctic weather.",
+    "target": "polar",
+    "vi": "Bộ phim tài liệu cho thấy cách gấu Bắc Cực sinh tồn trong thời tiết băng giá ở vùng cực."
+   },
+   {
+    "en": "Our new cargo ships are specially reinforced to navigate safely through icy polar shipping routes.",
+    "target": "polar",
+    "vi": "Các tàu chở hàng mới của chúng tôi được gia cố đặc biệt để đi lại an toàn qua các tuyến hàng hải vùng cực đầy băng."
+   }
+  ],
+  "id": "nawl-polar",
+  "image_query": "snowy arctic glacier icebergs ocean",
+  "ipa": "/ˈpoʊlər/",
+  "meaning_vi": "thuộc vùng cực",
+  "meaning_vi_extra": "trái ngược hoàn toàn",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "polar",
+  "word_family": [
+   "pole (n)",
+   "polarize (v)",
+   "polarization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "business morality",
+   "standards of morality",
+   "question the morality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "standards or beliefs about what is right and wrong behavior",
+  "examples": [
+   {
+    "en": "Good leaders always consider the morality of their decisions before taking action.",
+    "target": "morality",
+    "vi": "Những nhà lãnh đạo giỏi luôn cân nhắc tính đạo đức trong các quyết định trước khi hành động."
+   },
+   {
+    "en": "The corporate ethics seminar sparked a lively debate about business morality and consumer privacy.",
+    "target": "morality",
+    "vi": "Hội thảo đạo đức doanh nghiệp đã khơi mào một cuộc tranh luận sôi nổi về đạo đức kinh doanh và quyền riêng tư của khách hàng."
+   }
+  ],
+  "id": "nawl-morality",
+  "image_query": "justice scales wooden desk office",
+  "ipa": "/məˈræləti/",
+  "meaning_vi": "đạo đức",
+  "meaning_vi_extra": "chuẩn mực đạo đức",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "morality",
+  "word_family": [
+   "moral (adj)",
+   "morally (adv)",
+   "immoral (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "communicative skills",
+   "communicative style",
+   "open and communicative"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "willing to talk and share information clearly with others",
+  "examples": [
+   {
+    "en": "Our new team leader is very communicative and always listens to feedback.",
+    "target": "communicative",
+    "vi": "Trưởng nhóm mới của chúng tôi rất cởi mở giao tiếp và luôn lắng nghe phản hồi."
+   },
+   {
+    "en": "Human resources looks for communicative candidates who can collaborate effectively across international departments.",
+    "target": "communicative",
+    "vi": "Bộ phận nhân sự tìm kiếm những ứng viên giỏi giao tiếp và có thể hợp tác hiệu quả giữa các phòng ban quốc tế."
+   }
+  ],
+  "id": "nawl-communicative",
+  "image_query": "coworkers talking happily office meeting",
+  "ipa": "/kəˈmjuːnɪkeɪtɪv/",
+  "meaning_vi": "cởi mở giao tiếp",
+  "meaning_vi_extra": "thuộc về giao tiếp",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "communicative",
+  "word_family": [
+   "communicate (v)",
+   "communication (n)",
+   "communicator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "inferior quality",
+   "inferior to",
+   "far inferior"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "lower in quality, value, or rank compared to something else",
+  "examples": [
+   {
+    "en": "The customer returned the jacket because it was made of inferior fabric.",
+    "target": "inferior",
+    "vi": "Khách hàng đã trả lại chiếc áo khoác vì nó được làm từ loại vải kém chất lượng."
+   },
+   {
+    "en": "We terminated the supplier contract after receiving several shipments of inferior electronic components.",
+    "target": "inferior",
+    "vi": "Chúng tôi đã chấm dứt hợp đồng với nhà cung cấp sau khi nhận nhiều lô linh kiện điện tử kém chất lượng."
+   }
+  ],
+  "id": "nawl-inferior",
+  "image_query": "broken product quality inspection warehouse",
+  "ipa": "/ɪnˈfɪriər/",
+  "meaning_vi": "kém chất lượng hơn",
+  "meaning_vi_extra": "thấp kém hơn; cấp dưới",
+  "pos": "adjective",
+  "topic": "Shopping & Retail",
+  "word": "inferior",
+  "word_family": [
+   "inferiority (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "elementary level",
+   "elementary school",
+   "elementary knowledge"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "basic, simple, and forming the first stage of learning something",
+  "examples": [
+   {
+    "en": "She took an elementary Spanish course before her trip to Madrid.",
+    "target": "elementary",
+    "vi": "Cô ấy đã tham gia một khóa học tiếng Tây Ban Nha sơ cấp trước chuyến đi tới Madrid."
+   },
+   {
+    "en": "All new interns must complete elementary training in spreadsheet software during their first week.",
+    "target": "elementary",
+    "vi": "Tất cả thực tập sinh mới phải hoàn thành khóa đào tạo cơ bản về phần mềm bảng tính trong tuần đầu tiên."
+   }
+  ],
+  "id": "nawl-elementary",
+  "image_query": "classroom notebook beginner training workshop",
+  "ipa": "/ˌelɪˈmentəri/",
+  "meaning_vi": "cơ bản",
+  "meaning_vi_extra": "sơ cấp; tiểu học",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "elementary",
+  "word_family": [
+   "element (n)",
+   "elementarily (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "project initiation",
+   "initiation ceremony",
+   "initiation phase"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the start of a process or formal entry into a group",
+  "examples": [
+   {
+    "en": "The initiation of the new recycling program received strong support from staff.",
+    "target": "initiation",
+    "vi": "Việc khởi đầu chương trình tái chế mới đã nhận được sự ủng hộ mạnh mẽ từ nhân viên."
+   },
+   {
+    "en": "Prior to project initiation, the finance department must approve the full annual budget.",
+    "target": "initiation",
+    "vi": "Trước khi khởi động dự án, bộ phận tài chính phải phê duyệt toàn bộ ngân sách hằng năm."
+   }
+  ],
+  "id": "nawl-initiation",
+  "image_query": "business team starting project meeting",
+  "ipa": "/ɪˌnɪʃiˈeɪʃən/",
+  "meaning_vi": "sự khởi đầu",
+  "meaning_vi_extra": "lễ kết nạp; sự bắt đầu",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "initiation",
+  "word_family": [
+   "initiate (v)",
+   "initiative (n)",
+   "initiator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "rotate shifts",
+   "rotate clockwise",
+   "rotate responsibilities"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to turn around a central point or take turns in a job",
+  "examples": [
+   {
+    "en": "Please rotate the dial to adjust the air conditioner temperature in this room.",
+    "target": "rotate",
+    "vi": "Vui lòng xoay núm vặn để điều chỉnh nhiệt độ máy điều hòa trong phòng này."
+   },
+   {
+    "en": "Factory supervisors rotate night shifts every month to ensure fair scheduling for all workers.",
+    "target": "rotate",
+    "vi": "Các giám sát viên nhà máy luân phiên ca đêm mỗi tháng để đảm bảo lịch làm việc công bằng cho tất cả công nhân."
+   }
+  ],
+  "id": "nawl-rotate",
+  "image_query": "gears turning industrial machine factory",
+  "ipa": "/ˈroʊteɪt/",
+  "meaning_vi": "xoay, quay",
+  "meaning_vi_extra": "luân phiên; thay phiên nhau",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "rotate",
+  "word_family": [
+   "rotation (n)",
+   "rotational (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "at an elevation of",
+   "high elevation",
+   "front elevation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the height of a place above sea level or the ground",
+  "examples": [
+   {
+    "en": "The mountain resort is located at an elevation of two thousand meters.",
+    "target": "elevation",
+    "vi": "Khu nghỉ dưỡng trên núi nằm ở độ cao hai nghìn mét."
+   },
+   {
+    "en": "Architects reviewed the building's front elevation drawings before submitting the final construction permit.",
+    "target": "elevation",
+    "vi": "Các kiến trúc sư đã xem xét bản vẽ mặt đứng phía trước của tòa nhà trước khi nộp giấy phép xây dựng cuối cùng."
+   }
+  ],
+  "id": "nawl-elevation",
+  "image_query": "high mountain peak scenic view",
+  "ipa": "/ˌeləˈveɪʃən/",
+  "meaning_vi": "độ cao",
+  "meaning_vi_extra": "bản vẽ mặt đứng; sự nâng cao",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "elevation",
+  "word_family": [
+   "elevate (v)",
+   "elevator (n)",
+   "elevated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "atomic energy",
+   "atomic structure",
+   "atomic clock"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to atoms or the energy produced by splitting them",
+  "examples": [
+   {
+    "en": "Scientists used an advanced microscope to study the atomic structure of gold.",
+    "target": "atomic",
+    "vi": "Các nhà khoa học đã sử dụng kính hiển vi tiên tiến để nghiên cứu cấu trúc nguyên tử của vàng."
+   },
+   {
+    "en": "The research laboratory follows strict safety regulations when handling materials for atomic energy projects.",
+    "target": "atomic",
+    "vi": "Phòng thí nghiệm nghiên cứu tuân thủ các quy định an toàn nghiêm ngặt khi xử lý vật liệu cho các dự án năng lượng nguyên tử."
+   }
+  ],
+  "id": "nawl-atomic",
+  "image_query": "science laboratory microscope researcher working",
+  "ipa": "/əˈtɑːmɪk/",
+  "meaning_vi": "thuộc nguyên tử",
+  "meaning_vi_extra": "liên quan đến hạt nhân",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "atomic",
+  "word_family": [
+   "atom (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "trivial matter",
+   "trivial detail",
+   "seem trivial"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "having very little value, importance, or serious effect",
+  "examples": [
+   {
+    "en": "Do not waste your valuable time arguing over such a trivial detail.",
+    "target": "trivial",
+    "vi": "Đừng lãng phí thời gian quý báu của bạn để tranh cãi về một chi tiết nhỏ nhặt như vậy."
+   },
+   {
+    "en": "The manager asked the team to skip trivial matters and focus on the quarterly budget.",
+    "target": "trivial",
+    "vi": "Người quản lý yêu cầu cả nhóm bỏ qua những vấn đề vụn vặt và tập trung vào ngân sách quý."
+   }
+  ],
+  "id": "nawl-trivial",
+  "image_query": "business meeting stressed manager paperwork",
+  "ipa": "/ˈtrɪviəl/",
+  "meaning_vi": "nhỏ nhặt, không đáng kể",
+  "meaning_vi_extra": "tầm thường; vụn vặt",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "trivial",
+  "word_family": [
+   "trivially (adv)",
+   "triviality (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "profound impact",
+   "profound effect",
+   "profound change"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "very deep, strong, or showing great knowledge and understanding",
+  "examples": [
+   {
+    "en": "The keynote speaker's inspiring story had a profound effect on the audience.",
+    "target": "profound",
+    "vi": "Câu chuyện truyền cảm hứng của diễn giả chính đã có tác động sâu sắc đến khán giả."
+   },
+   {
+    "en": "Rapid advances in artificial intelligence have brought profound changes to modern customer service operations.",
+    "target": "profound",
+    "vi": "Những tiến bộ nhanh chóng của trí tuệ nhân tạo đã mang lại những thay đổi sâu sắc cho hoạt động chăm sóc khách hàng hiện đại."
+   }
+  ],
+  "id": "nawl-profound",
+  "image_query": "person thinking quietly window sunset",
+  "ipa": "/prəˈfaʊnd/",
+  "meaning_vi": "sâu sắc",
+  "meaning_vi_extra": "to lớn; uyên bác",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "profound",
+  "word_family": [
+   "profoundly (adv)",
+   "profundity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "common ancestor",
+   "distant ancestor",
+   "honor ancestors"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a family member who lived many generations before you",
+  "examples": [
+   {
+    "en": "She traveled to Italy to visit the village where her ancestors lived.",
+    "target": "ancestors",
+    "vi": "Cô ấy đã đến Ý để thăm ngôi làng nơi tổ tiên cô từng sinh sống."
+   },
+   {
+    "en": "The museum exhibition displays traditional tools crafted by the region's earliest ancestors centuries ago.",
+    "target": "ancestors",
+    "vi": "Triển lãm của bảo tàng trưng bày các công cụ truyền thống do tổ tiên đầu tiên của vùng chế tác từ nhiều thế kỷ trước."
+   }
+  ],
+  "id": "nawl-ancestor",
+  "image_query": "old vintage family photo album",
+  "ipa": "/ˈænsestər/",
+  "meaning_vi": "tổ tiên",
+  "meaning_vi_extra": "người tiền nhiệm; mẫu đời đầu",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "ancestor",
+  "word_family": [
+   "ancestry (n)",
+   "ancestral (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "human genetics",
+   "genetics research",
+   "study of genetics"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the scientific study of genes and how traits pass between generations",
+  "examples": [
+   {
+    "en": "Students in the biology class are learning the basics of human genetics.",
+    "target": "genetics",
+    "vi": "Học sinh trong lớp sinh học đang học những kiến thức cơ bản về di truyền học con người."
+   },
+   {
+    "en": "Our pharmaceutical division invests heavily in genetics research to develop personalized medical treatments.",
+    "target": "genetics",
+    "vi": "Bộ phận dược phẩm của chúng tôi đầu tư mạnh vào nghiên cứu di truyền học để phát triển các phương pháp điều trị cá nhân hóa."
+   }
+  ],
+  "id": "nawl-genetics",
+  "image_query": "dna model laboratory science research",
+  "ipa": "/dʒəˈnetɪks/",
+  "meaning_vi": "di truyền học",
+  "meaning_vi_extra": "đặc điểm di truyền",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "genetics",
+  "word_family": [
+   "gene (n)",
+   "genetic (adj)",
+   "genetically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "proton therapy",
+   "proton beam",
+   "number of protons"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a tiny particle inside an atom that carries a positive electrical charge",
+  "examples": [
+   {
+    "en": "Every atom contains at least one proton in its central nucleus.",
+    "target": "proton",
+    "vi": "Mỗi nguyên tử đều chứa ít nhất một hạt proton trong hạt nhân trung tâm của nó."
+   },
+   {
+    "en": "The hospital recently installed advanced proton therapy equipment to improve cancer care accuracy.",
+    "target": "proton",
+    "vi": "Bệnh viện gần đây đã lắp đặt thiết bị xạ trị proton tiên tiến để nâng cao độ chính xác trong điều trị ung thư."
+   }
+  ],
+  "id": "nawl-proton",
+  "image_query": "physics chalkboard atom diagram classroom",
+  "ipa": "/ˈproʊtɑːn/",
+  "meaning_vi": "hạt proton",
+  "meaning_vi_extra": "hạt mang điện dương",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "proton",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "phosphate fertilizer",
+   "phosphate mine",
+   "phosphate levels"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a chemical salt often used in fertilizers to help plants grow",
+  "examples": [
+   {
+    "en": "Farmers add phosphate to the soil to help their crops grow stronger.",
+    "target": "phosphate",
+    "vi": "Nông dân bón thêm muối phốt phát vào đất để giúp cây trồng phát triển khỏe mạnh hơn."
+   },
+   {
+    "en": "The agricultural supply company exported five hundred tons of phosphate fertilizer to regional distributors.",
+    "target": "phosphate",
+    "vi": "Công ty vật tư nông nghiệp đã xuất khẩu năm trăm tấn phân bón phốt phát cho các nhà phân phối trong khu vực."
+   }
+  ],
+  "id": "nawl-phosphate",
+  "image_query": "farmer spreading fertilizer green field",
+  "ipa": "/ˈfɑːsfeɪt/",
+  "meaning_vi": "muối phốt phát",
+  "meaning_vi_extra": "phân lân",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "phosphate",
+  "word_family": [
+   "phosphorus (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "force of gravity",
+   "zero gravity",
+   "gravity of the situation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the natural force that pulls objects down toward the earth",
+  "examples": [
+   {
+    "en": "Objects fall to the floor because of the natural pull of gravity.",
+    "target": "gravity",
+    "vi": "Mọi vật rơi xuống sàn là do lực hút tự nhiên của trọng lực."
+   },
+   {
+    "en": "Our warehouse conveyor system uses gravity to slide heavy packages down to the loading dock.",
+    "target": "gravity",
+    "vi": "Hệ thống băng chuyền trong kho của chúng tôi tận dụng trọng lực để trượt các kiện hàng nặng xuống bến bốc dỡ."
+   }
+  ],
+  "id": "nawl-gravity",
+  "image_query": "apple falling down tree branch",
+  "ipa": "/ˈɡrævəti/",
+  "meaning_vi": "trọng lực",
+  "meaning_vi_extra": "mức độ nghiêm trọng",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "gravity",
+  "word_family": [
+   "grave (adj)",
+   "gravitate (v)",
+   "gravitational (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "respiratory system",
+   "respiratory infection",
+   "respiratory protection"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to breathing or the organs used for breathing",
+  "examples": [
+   {
+    "en": "Clean air indoors helps prevent common respiratory infections among young children.",
+    "target": "respiratory",
+    "vi": "Không khí sạch trong nhà giúp ngăn ngừa các bệnh nhiễm trùng đường hô hấp thường gặp ở trẻ nhỏ."
+   },
+   {
+    "en": "Workers handling chemical paint must wear protective masks to avoid serious respiratory damage.",
+    "target": "respiratory",
+    "vi": "Công nhân tiếp xúc với sơn hóa chất phải đeo mặt nạ bảo hộ để tránh tổn thương đường hô hấp nghiêm trọng."
+   }
+  ],
+  "id": "nawl-respiratory",
+  "image_query": "doctor examining patient breathing clinic",
+  "ipa": "/ˈrespərətɔːri/",
+  "meaning_vi": "thuộc đường hô hấp",
+  "meaning_vi_extra": "liên quan đến việc thở",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "respiratory",
+  "word_family": [
+   "respire (v)",
+   "respiration (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "elimination of waste",
+   "process of elimination",
+   "complete elimination"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act of completely removing or getting rid of something",
+  "examples": [
+   {
+    "en": "The elimination of single-use plastic cups saved the office money every month.",
+    "target": "elimination",
+    "vi": "Việc loại bỏ cốc nhựa dùng một lần đã giúp văn phòng tiết kiệm tiền mỗi tháng."
+   },
+   {
+    "en": "Management announced the elimination of unnecessary approval steps to speed up order processing.",
+    "target": "elimination",
+    "vi": "Ban quản lý đã thông báo loại bỏ các bước phê duyệt không cần thiết để đẩy nhanh quá trình xử lý đơn hàng."
+   }
+  ],
+  "id": "nawl-elimination",
+  "image_query": "person throwing paper trash bin",
+  "ipa": "/ɪˌlɪmɪˈneɪʃən/",
+  "meaning_vi": "sự loại bỏ",
+  "meaning_vi_extra": "việc xóa bỏ; vòng loại",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "elimination",
+  "word_family": [
+   "eliminate (v)",
+   "eliminator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "emotional trauma",
+   "trauma center",
+   "severe trauma"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "severe emotional shock or physical injury caused by an upsetting event",
+  "examples": [
+   {
+    "en": "Counselors helped the residents recover from the emotional trauma of the storm.",
+    "target": "trauma",
+    "vi": "Các chuyên viên tư vấn đã giúp người dân phục hồi sau chấn thương tâm lý do cơn bão gây ra."
+   },
+   {
+    "en": "The city hospital opened a new trauma center equipped to handle emergency workplace accidents.",
+    "target": "trauma",
+    "vi": "Bệnh viện thành phố đã mở một trung tâm chấn thương mới được trang bị để xử lý các tai nạn lao động khẩn cấp."
+   }
+  ],
+  "id": "nawl-trauma",
+  "image_query": "hospital emergency ambulance medical team",
+  "ipa": "/ˈtrɔːmə/",
+  "meaning_vi": "chấn thương tâm lý",
+  "meaning_vi_extra": "tổn thương nặng",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "trauma",
+  "word_family": [
+   "traumatic (adj)",
+   "traumatize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "optical fiber",
+   "optical shop",
+   "optical illusion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "relating to sight, light, or instruments that help people see",
+  "examples": [
+   {
+    "en": "She visited the optical shop downtown to get a new pair of glasses.",
+    "target": "optical",
+    "vi": "Cô ấy đã đến cửa hàng kính mắt ở trung tâm thành phố để mua một cặp kính mới."
+   },
+   {
+    "en": "The telecommunications firm upgraded its network using high-speed optical fibers across the city.",
+    "target": "optical",
+    "vi": "Công ty viễn thông đã nâng cấp mạng lưới bằng cáp quang tốc độ cao trên toàn thành phố."
+   }
+  ],
+  "id": "nawl-optical",
+  "image_query": "eyeglasses optician store display shelves",
+  "ipa": "/ˈɑːptɪkəl/",
+  "meaning_vi": "thuộc quang học",
+  "meaning_vi_extra": "thuộc thị giác; về mắt",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "optical",
+  "word_family": [
+   "optics (n)",
+   "optician (n)",
+   "optically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "artificial limb",
+   "tree limb",
+   "upper limb"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an arm, leg, or wing of a person, animal, or bird",
+  "examples": [
+   {
+    "en": "Stretching your limbs before jogging can help prevent painful muscle cramps.",
+    "target": "limbs",
+    "vi": "Duỗi tay chân trước khi chạy bộ có thể giúp ngăn ngừa chuột rút cơ bắp gây đau."
+   },
+   {
+    "en": "The maintenance crew trimmed broken tree limbs hanging over the company parking lot.",
+    "target": "limbs",
+    "vi": "Đội bảo trì đã cắt tỉa những cành cây gãy treo lơ lửng phía trên bãi đỗ xe của công ty."
+   }
+  ],
+  "id": "nawl-limb",
+  "image_query": "athlete stretching legs arms outdoors",
+  "ipa": "/lɪm/",
+  "meaning_vi": "chi (tay, chân)",
+  "meaning_vi_extra": "cành cây lớn",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "limb",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "economic rationality",
+   "sense of rationality",
+   "question the rationality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the quality of thinking clearly and making decisions based on reason",
+  "examples": [
+   {
+    "en": "Calm rationality helps people make better choices during difficult times.",
+    "target": "rationality",
+    "vi": "Sự sáng suốt bình tĩnh giúp mọi người đưa ra lựa chọn tốt hơn trong những thời điểm khó khăn."
+   },
+   {
+    "en": "Financial analysts praised the rationality of the firm's cautious investment plan for next year.",
+    "target": "rationality",
+    "vi": "Các nhà phân tích tài chính đã ca ngợi tính hợp lý trong kế hoạch đầu tư thận trọng của công ty cho năm tới."
+   }
+  ],
+  "id": "nawl-rationality",
+  "image_query": "businessperson analyzing financial charts desk",
+  "ipa": "/ˌræʃəˈnæləti/",
+  "meaning_vi": "tính hợp lý",
+  "meaning_vi_extra": "lý trí; sự sáng suốt",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "rationality",
+  "word_family": [
+   "rational (adj)",
+   "rationally (adv)",
+   "irrational (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "gender stereotype",
+   "break a stereotype",
+   "cultural stereotype"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a fixed, often unfair belief about a particular group of people",
+  "examples": [
+   {
+    "en": "Travel often helps visitors overcome common stereotypes about foreign cultures.",
+    "target": "stereotypes",
+    "vi": "Việc đi du lịch thường giúp du khách vượt qua những định kiến phổ biến về các nền văn hóa nước ngoài."
+   },
+   {
+    "en": "Our diversity workshop trains managers to avoid workplace stereotypes during annual performance reviews.",
+    "target": "stereotypes",
+    "vi": "Hội thảo về sự đa dạng của chúng tôi đào tạo các quản lý tránh định kiến nơi công sở trong các đợt đánh giá hiệu suất hằng năm."
+   }
+  ],
+  "id": "nawl-stereotype",
+  "image_query": "diverse office team meeting discussion",
+  "ipa": "/ˈsteriətaɪp/",
+  "meaning_vi": "định kiến",
+  "meaning_vi_extra": "khuôn mẫu rập khuôn",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "stereotype",
+  "word_family": [
+   "stereotype (v)",
+   "stereotypical (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "modern slavery",
+   "abolition of slavery",
+   "anti-slavery policy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the system or state of owning people and forcing them to work",
+  "examples": [
+   {
+    "en": "The history museum features a moving exhibit about the abolition of slavery.",
+    "target": "slavery",
+    "vi": "Bảo tàng lịch sử có một triển lãm xúc động về việc bãi bỏ chế độ nô lệ."
+   },
+   {
+    "en": "Global retailers audit their overseas suppliers to prevent forced labor and modern slavery.",
+    "target": "slavery",
+    "vi": "Các nhà bán lẻ toàn cầu kiểm toán các nhà cung cấp nước ngoài để ngăn chặn lao động cưỡng bức và chế độ nô lệ hiện đại."
+   }
+  ],
+  "id": "nawl-slavery",
+  "image_query": "historic museum exhibit broken chains",
+  "ipa": "/ˈsleɪvəri/",
+  "meaning_vi": "chế độ nô lệ",
+  "meaning_vi_extra": "tình trạng bị nô dịch",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "slavery",
+  "word_family": [
+   "slave (n)",
+   "enslave (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "cultural anthropology",
+   "study anthropology",
+   "anthropology department"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the scientific study of human cultures, origins, and social development",
+  "examples": [
+   {
+    "en": "She studied anthropology at university because she loved learning about world cultures.",
+    "target": "anthropology",
+    "vi": "Cô ấy học ngành nhân chủng học ở trường đại học vì yêu thích tìm hiểu các nền văn hóa thế giới."
+   },
+   {
+    "en": "The marketing agency hired an anthropology specialist to understand how local shoppers make buying decisions.",
+    "target": "anthropology",
+    "vi": "Công ty tiếp thị đã thuê một chuyên gia nhân chủng học để tìm hiểu cách người mua sắm địa phương đưa ra quyết định mua hàng."
+   }
+  ],
+  "id": "nawl-anthropology",
+  "image_query": "archaeologist museum artifacts cultural history",
+  "ipa": "/ˌænθrəˈpɑːlədʒi/",
+  "meaning_vi": "nhân chủng học",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "anthropology",
+  "word_family": [
+   "anthropologist (n)",
+   "anthropological (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "prescribe an antibiotic",
+   "take antibiotics",
+   "antibiotic resistance"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a medicine used to kill harmful bacteria and treat infections",
+  "examples": [
+   {
+    "en": "The doctor prescribed a strong antibiotic to clear up his throat infection.",
+    "target": "antibiotic",
+    "vi": "Bác sĩ đã kê đơn một loại thuốc kháng sinh mạnh để chữa khỏi chứng viêm họng của anh ấy."
+   },
+   {
+    "en": "Our pharmacy chain expects higher demand for antibiotics throughout the upcoming cold season.",
+    "target": "antibiotics",
+    "vi": "Chuỗi nhà thuốc của chúng tôi dự kiến nhu cầu thuốc kháng sinh sẽ tăng cao trong suốt mùa lạnh sắp tới."
+   }
+  ],
+  "id": "nawl-antibiotic",
+  "image_query": "pharmacist medicine pills bottle pharmacy",
+  "ipa": "/ˌæntibaɪˈɑːtɪk/",
+  "meaning_vi": "thuốc kháng sinh",
+  "meaning_vi_extra": "có tính kháng sinh",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "antibiotic",
+  "word_family": [
+   "antibiotic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "human sexuality",
+   "regardless of sexuality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a person's sexual identity, feelings, or orientation",
+  "examples": [
+   {
+    "en": "The community center welcomes everyone regardless of their background, age, or sexuality.",
+    "target": "sexuality",
+    "vi": "Trung tâm cộng đồng chào đón tất cả mọi người bất kể xuất thân, tuổi tác hay xu hướng tính dục."
+   },
+   {
+    "en": "Company policy strictly prohibits workplace discrimination based on gender, religion, race, or sexuality.",
+    "target": "sexuality",
+    "vi": "Chính sách công ty nghiêm cấm phân biệt đối xử tại nơi làm việc dựa trên giới tính, tôn giáo, chủng tộc hoặc xu hướng tính dục."
+   }
+  ],
+  "id": "nawl-sexuality",
+  "image_query": "diverse coworkers smiling office hallway",
+  "ipa": "/ˌsekʃuˈæləti/",
+  "meaning_vi": "xu hướng tính dục",
+  "meaning_vi_extra": "giới tính",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "sexuality",
+  "word_family": [
+   "sex (n)",
+   "sexual (adj)",
+   "sexually (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "basic axiom",
+   "business axiom",
+   "accepted axiom"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a statement or rule widely accepted as true without needing proof",
+  "examples": [
+   {
+    "en": "Time equals money is a familiar axiom in the world of business.",
+    "target": "axiom",
+    "vi": "Thời gian là tiền bạc là một tiên đề quen thuộc trong thế giới kinh doanh."
+   },
+   {
+    "en": "The training manual begins with the basic axiom that customer satisfaction drives long-term growth.",
+    "target": "axiom",
+    "vi": "Sổ tay đào tạo bắt đầu với nguyên lý cơ bản rằng sự hài lòng của khách hàng thúc đẩy tăng trưởng dài hạn."
+   }
+  ],
+  "id": "nawl-axiom",
+  "image_query": "business trainer pointing whiteboard presentation",
+  "ipa": "/ˈæksiəm/",
+  "meaning_vi": "tiên đề",
+  "meaning_vi_extra": "chân lý hiển nhiên; nguyên lý cơ bản",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "axiom",
+  "word_family": [
+   "axiomatic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "pest control",
+   "garden pest",
+   "eliminate pests"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "an insect or small animal that damages crops, food, or property",
+  "examples": [
+   {
+    "en": "Gardeners use natural sprays to keep common pests away from their vegetables.",
+    "target": "pests",
+    "vi": "Người làm vườn sử dụng bình xịt tự nhiên để xua đuổi các loài côn trùng gây hại thông thường khỏi vườn rau."
+   },
+   {
+    "en": "All restaurant kitchens must pass a monthly pest control inspection to maintain their licenses.",
+    "target": "pest",
+    "vi": "Tất cả bếp ăn nhà hàng phải vượt qua cuộc kiểm tra kiểm soát côn trùng gây hại hằng tháng để duy trì giấy phép."
+   }
+  ],
+  "id": "nawl-pest",
+  "image_query": "gardener spraying plants insect protection",
+  "ipa": "/pest/",
+  "meaning_vi": "côn trùng gây hại",
+  "meaning_vi_extra": "sâu bệnh; kẻ quấy rầy",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "pest",
+  "word_family": [
+   "pesticide (n)",
+   "pester (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "bone fracture",
+   "hairline fracture",
+   "structural fracture"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a break or crack in a bone or other hard material",
+  "examples": [
+   {
+    "en": "The X-ray showed a small fracture in his right wrist after the fall.",
+    "target": "fracture",
+    "vi": "Phim chụp X-quang cho thấy một vết nứt xương nhỏ ở cổ tay phải của anh ấy sau cú ngã."
+   },
+   {
+    "en": "Safety inspectors closed the bridge temporarily after discovering a structural fracture in one support beam.",
+    "target": "fracture",
+    "vi": "Các thanh tra an toàn đã tạm thời đóng cửa cây cầu sau khi phát hiện một vết nứt kết cấu ở một dầm đỡ."
+   }
+  ],
+  "id": "nawl-fracture",
+  "image_query": "doctor looking bone xray hospital",
+  "ipa": "/ˈfræktʃər/",
+  "meaning_vi": "sự gãy xương",
+  "meaning_vi_extra": "vết nứt; sự rạn nứt",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "fracture",
+  "word_family": [
+   "fracture (v)",
+   "fractured (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "organ transplant",
+   "transplant surgery",
+   "heart transplant"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a medical operation to move a healthy organ into a patient's body",
+  "examples": [
+   {
+    "en": "The patient recovered quickly after receiving a successful kidney transplant last month.",
+    "target": "transplant",
+    "vi": "Bệnh nhân đã hồi phục nhanh chóng sau khi trải qua ca cấy ghép thận thành công vào tháng trước."
+   },
+   {
+    "en": "Our medical insurance plan covers major hospital procedures, including emergency organ transplant surgery.",
+    "target": "transplant",
+    "vi": "Gói bảo hiểm y tế của chúng tôi chi trả cho các thủ thuật lớn tại bệnh viện, bao gồm phẫu thuật cấy ghép nội tạng khẩn cấp."
+   }
+  ],
+  "id": "nawl-transplant",
+  "image_query": "surgeons operating room hospital surgery",
+  "ipa": "/ˈtrænsplænt/",
+  "meaning_vi": "ca cấy ghép",
+  "meaning_vi_extra": "sự di chuyển; cây ghép",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "transplant",
+  "word_family": [
+   "transplant (v)",
+   "transplantation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "flu epidemic",
+   "prevent an epidemic",
+   "epidemic outbreak"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "a sudden outbreak of a disease affecting many people at once",
+  "examples": [
+   {
+    "en": "Health officials worked hard to stop the flu epidemic before winter arrived.",
+    "target": "epidemic",
+    "vi": "Các quan chức y tế đã nỗ lực ngăn chặn dịch cúm trước khi mùa đông đến."
+   },
+   {
+    "en": "Remote work policies helped local companies continue operating smoothly during the recent regional epidemic.",
+    "target": "epidemic",
+    "vi": "Chính sách làm việc từ xa đã giúp các công ty địa phương tiếp tục hoạt động suôn sẻ trong đợt dịch bệnh khu vực gần đây."
+   }
+  ],
+  "id": "nawl-epidemic",
+  "image_query": "doctors wearing masks hospital corridor",
+  "ipa": "/ˌepɪˈdemɪk/",
+  "meaning_vi": "dịch bệnh",
+  "meaning_vi_extra": "sự lan rộng nhanh",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "epidemic",
+  "word_family": [
+   "epidemic (adj)",
+   "epidemiology (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "temperature inversion",
+   "yield curve inversion",
+   "complete inversion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the act of turning something upside down or reversing its order",
+  "examples": [
+   {
+    "en": "The grammar lesson explained how word inversion works in formal English questions.",
+    "target": "inversion",
+    "vi": "Bài học ngữ pháp đã giải thích cách đảo ngược trật tự từ trong các câu hỏi tiếng Anh trang trọng."
+   },
+   {
+    "en": "Economists closely monitor any yield curve inversion as an early warning sign of slower growth.",
+    "target": "inversion",
+    "vi": "Các nhà kinh tế theo dõi chặt chẽ mọi sự đảo ngược đường cong lợi suất như một dấu hiệu cảnh báo sớm về tăng trưởng chậm lại."
+   }
+  ],
+  "id": "nawl-inversion",
+  "image_query": "hourglass upside down wooden table",
+  "ipa": "/ɪnˈvɜːrʒən/",
+  "meaning_vi": "sự đảo ngược",
+  "meaning_vi_extra": "phép đảo ngữ",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "inversion",
+  "word_family": [
+   "invert (v)",
+   "inverse (adj)",
+   "inverted (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "study epidemiology",
+   "epidemiology data",
+   "department of epidemiology"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "the medical science that studies how diseases spread and can be controlled",
+  "examples": [
+   {
+    "en": "She earned a graduate degree in epidemiology to help protect public health.",
+    "target": "epidemiology",
+    "vi": "Cô ấy đã lấy bằng sau đại học chuyên ngành dịch tễ học để giúp bảo vệ sức khỏe cộng đồng."
+   },
+   {
+    "en": "The city health department relies on epidemiology data when planning annual vaccination campaigns.",
+    "target": "epidemiology",
+    "vi": "Sở y tế thành phố dựa vào dữ liệu dịch tễ học khi lập kế hoạch cho các chiến dịch tiêm chủng hằng năm."
+   }
+  ],
+  "id": "nawl-epidemiology",
+  "image_query": "scientist analyzing data computer laboratory",
+  "ipa": "/ˌepɪˌdiːmiˈɑːlədʒi/",
+  "meaning_vi": "dịch tễ học",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "epidemiology",
+  "word_family": [
+   "epidemiologist (n)",
+   "epidemiological (adj)",
+   "epidemic (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "infectious disease",
+   "highly infectious",
+   "infectious laugh"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "able to pass a disease from one person to another easily",
+  "examples": [
+   {
+    "en": "Employees with an infectious illness should stay home until they feel better.",
+    "target": "infectious",
+    "vi": "Nhân viên mắc bệnh dễ lây lan nên ở nhà cho đến khi cảm thấy khỏe hơn."
+   },
+   {
+    "en": "Hospital staff follow strict cleaning protocols to prevent infectious bacteria from spreading across wards.",
+    "target": "infectious",
+    "vi": "Nhân viên bệnh viện tuân thủ các quy trình vệ sinh nghiêm ngặt để ngăn vi khuẩn truyền nhiễm lây lan sang các khoa."
+   }
+  ],
+  "id": "nawl-infectious",
+  "image_query": "person washing hands soap sink",
+  "ipa": "/ɪnˈfekʃəs/",
+  "meaning_vi": "dễ lây lan",
+  "meaning_vi_extra": "có tính truyền nhiễm",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "infectious",
+  "word_family": [
+   "infect (v)",
+   "infection (n)",
+   "infectiously (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "clinical psychologist",
+   "organizational psychologist",
+   "consult a psychologist"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "a trained specialist who studies the human mind and behavior",
+  "examples": [
+   {
+    "en": "He spoke with a psychologist to learn better ways to manage daily stress.",
+    "target": "psychologist",
+    "vi": "Anh ấy đã trò chuyện với một nhà tâm lý học để học những cách tốt hơn nhằm kiểm soát căng thẳng hằng ngày."
+   },
+   {
+    "en": "Our company hired an organizational psychologist to improve teamwork and employee morale across offices.",
+    "target": "psychologist",
+    "vi": "Công ty chúng tôi đã thuê một nhà tâm lý học tổ chức để cải thiện tinh thần làm việc nhóm và sĩ khí nhân viên tại các văn phòng."
+   }
+  ],
+  "id": "nawl-psychologist",
+  "image_query": "therapist talking client office sofa",
+  "ipa": "/saɪˈkɑːlədʒɪst/",
+  "meaning_vi": "nhà tâm lý học",
+  "meaning_vi_extra": "chuyên gia tâm lý",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "psychologist",
+  "word_family": [
+   "psychology (n)",
+   "psychological (adj)",
+   "psychologically (adv)"
+  ]
+ }
+]

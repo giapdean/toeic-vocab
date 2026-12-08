@@ -12,7 +12,7 @@ export default function Stats() {
   const cardMap = useMemo(() => new Map(cards.map((c) => [c.wordId, c])), [cards])
 
   const bandStats = useMemo(() => {
-    return (['B4', 'B5', 'B6', 'B7'] as const).map((b) => {
+    return (['B4', 'B5', 'B6', 'B7', 'B8', 'B9'] as const).map((b) => {
       const words = ORDERED_DECK.filter((w) => w.band === b)
       const done = words.filter((w) => cardMap.has(w.id)).length
       return { band: b, total: words.length, done, pct: words.length ? Math.round((done / words.length) * 100) : 0 }

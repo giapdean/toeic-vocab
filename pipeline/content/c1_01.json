@@ -1,0 +1,1309 @@
+[
+ {
+  "collocations": [
+   "place a lien on",
+   "tax lien",
+   "property lien"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A legal right to keep someone's property until a debt is paid.",
+  "examples": [
+   {
+    "en": "The bank placed a lien on his house after he missed several payments.",
+    "target": "lien",
+    "vi": "Ngân hàng đã đặt quyền cầm giữ ngôi nhà của anh ấy sau khi anh ấy trễ nhiều kỳ thanh toán."
+   },
+   {
+    "en": "Our legal team checked the property title to ensure there were no existing liens.",
+    "target": "liens",
+    "vi": "Đội ngũ pháp lý của chúng tôi đã kiểm tra giấy tờ bất động sản để đảm bảo không có quyền cầm giữ nào hiện hữu."
+   }
+  ],
+  "id": "c1-lien",
+  "image_query": "house mortgage legal contract signing",
+  "ipa": "/liːn/",
+  "meaning_vi": "quyền cầm giữ tài sản",
+  "meaning_vi_extra": "quyền thế chấp",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "lien",
+  "word_family": [
+   "lienholder (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "pay restitution",
+   "seek restitution",
+   "full restitution"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Payment or return of property to compensate someone for loss or damage.",
+  "examples": [
+   {
+    "en": "The court ordered the driver to pay full restitution for the damaged fence.",
+    "target": "restitution",
+    "vi": "Tòa án yêu cầu tài xế phải bồi thường toàn bộ thiệt hại cho hàng rào bị hư hỏng."
+   },
+   {
+    "en": "Following the fraud investigation, the company sought financial restitution from the former vendor.",
+    "target": "restitution",
+    "vi": "Sau cuộc điều tra gian lận, công ty đã yêu cầu nhà cung cấp cũ bồi thường tài chính."
+   }
+  ],
+  "id": "c1-restitution",
+  "image_query": "judge gavel legal compensation courtroom",
+  "ipa": "/ˌrɛstəˈtuːʃən/",
+  "meaning_vi": "sự bồi thường thiệt hại",
+  "meaning_vi_extra": "sự hoàn trả tài sản",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "restitution",
+  "word_family": [
+   "restitute (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "detect an anomaly",
+   "data anomaly",
+   "statistical anomaly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Something different from what is normal, standard, or expected.",
+  "examples": [
+   {
+    "en": "The technician noticed a small anomaly in the morning temperature readings.",
+    "target": "anomaly",
+    "vi": "Kỹ thuật viên nhận thấy một sự bất thường nhỏ trong các chỉ số nhiệt độ buổi sáng."
+   },
+   {
+    "en": "Auditors are investigating several data anomalies found in the third-quarter expense report.",
+    "target": "anomalies",
+    "vi": "Các kiểm toán viên đang điều tra một số điểm bất thường trong báo cáo chi phí quý ba."
+   }
+  ],
+  "id": "c1-anomaly",
+  "image_query": "chart showing sudden spike data",
+  "ipa": "/əˈnɑːməli/",
+  "meaning_vi": "sự bất thường",
+  "meaning_vi_extra": "điểm dị biệt",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "anomaly",
+  "word_family": [
+   "anomalous (adj)",
+   "anomalously (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "fund disbursement",
+   "disbursement schedule",
+   "approve a disbursement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The act of paying out money, especially from a fund or budget.",
+  "examples": [
+   {
+    "en": "Students can expect loan disbursement before the fall semester begins.",
+    "target": "disbursement",
+    "vi": "Sinh viên có thể mong đợi việc giải ngân khoản vay trước khi học kỳ mùa thu bắt đầu."
+   },
+   {
+    "en": "The finance department requires manager approval prior to the disbursement of project funds.",
+    "target": "disbursement",
+    "vi": "Bộ phận tài chính yêu cầu sự phê duyệt của quản lý trước khi giải ngân quỹ dự án."
+   }
+  ],
+  "id": "c1-disbursement",
+  "image_query": "accountant approving financial payment document",
+  "ipa": "/dɪsˈbɜːrsmənt/",
+  "meaning_vi": "sự giải ngân",
+  "meaning_vi_extra": "khoản chi trả",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "disbursement",
+  "word_family": [
+   "disburse (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "financial solvency",
+   "maintain solvency",
+   "solvency ratio"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The ability of a person or company to pay all its debts.",
+  "examples": [
+   {
+    "en": "The small bakery struggled to maintain solvency during the slow winter months.",
+    "target": "solvency",
+    "vi": "Tiệm bánh nhỏ gặp khó khăn trong việc duy trì khả năng thanh toán suốt những tháng mùa đông ế ẩm."
+   },
+   {
+    "en": "Investors reviewed the annual balance sheet to evaluate the firm's long-term solvency.",
+    "target": "solvency",
+    "vi": "Các nhà đầu tư đã xem xét bảng cân đối kế toán hằng năm để đánh giá khả năng thanh toán dài hạn của công ty."
+   }
+  ],
+  "id": "c1-solvency",
+  "image_query": "financial analyst reviewing balance sheet",
+  "ipa": "/ˈsɑːlvənsi/",
+  "meaning_vi": "khả năng thanh toán",
+  "meaning_vi_extra": "tình trạng đủ khả năng trả nợ",
+  "pos": "noun",
+  "topic": "Finance & Banking",
+  "word": "solvency",
+  "word_family": [
+   "solvent (adj)",
+   "insolvent (adj)",
+   "insolvency (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "feasibility study",
+   "assess the feasibility",
+   "economic feasibility"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The possibility that a plan or project can be successfully done.",
+  "examples": [
+   {
+    "en": "We need to check the feasibility of building a new park here.",
+    "target": "feasibility",
+    "vi": "Chúng ta cần kiểm tra tính khả thi của việc xây dựng một công viên mới ở đây."
+   },
+   {
+    "en": "The consulting group completed a feasibility study before launching the regional expansion.",
+    "target": "feasibility",
+    "vi": "Nhóm tư vấn đã hoàn thành nghiên cứu tính khả thi trước khi triển khai mở rộng khu vực."
+   }
+  ],
+  "id": "c1-feasibility",
+  "image_query": "business team reviewing project blueprint",
+  "ipa": "/ˌfiːzəˈbɪləti/",
+  "meaning_vi": "tính khả thi",
+  "meaning_vi_extra": "khả năng thực hiện được",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "feasibility",
+  "word_family": [
+   "feasible (adj)",
+   "feasibly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "commercial viability",
+   "long-term viability",
+   "economic viability"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The ability of a business, plan, or idea to succeed and continue.",
+  "examples": [
+   {
+    "en": "Rising fuel costs threatened the viability of the local bus route.",
+    "target": "viability",
+    "vi": "Chi phí nhiên liệu tăng cao đã đe dọa khả năng duy trì hoạt động của tuyến xe buýt địa phương."
+   },
+   {
+    "en": "Executives questioned the commercial viability of selling the software without a subscription model.",
+    "target": "viability",
+    "vi": "Các lãnh đạo đặt câu hỏi về khả năng sinh lời thương mại khi bán phần mềm mà không có mô hình thuê bao."
+   }
+  ],
+  "id": "c1-viability",
+  "image_query": "startup founders discussing business growth",
+  "ipa": "/ˌvaɪəˈbɪləti/",
+  "meaning_vi": "khả năng tồn tại",
+  "meaning_vi_extra": "tính khả thi kinh doanh; khả năng sinh lời",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "viability",
+  "word_family": [
+   "viable (adj)",
+   "viably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "employee attrition",
+   "attrition rate",
+   "natural attrition"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Gradual reduction in staff or strength as people leave and are not replaced.",
+  "examples": [
+   {
+    "en": "The company reduced its workforce slowly through natural attrition rather than layoffs.",
+    "target": "attrition",
+    "vi": "Công ty đã cắt giảm nhân sự từ từ thông qua sự hao hụt tự nhiên thay vì sa thải."
+   },
+   {
+    "en": "High employee attrition in the call center increased recruitment and training expenses.",
+    "target": "attrition",
+    "vi": "Tỷ lệ hao hụt nhân sự cao tại trung tâm cuộc gọi đã làm tăng chi phí tuyển dụng và đào tạo."
+   }
+  ],
+  "id": "c1-attrition",
+  "image_query": "empty office desk leaving work",
+  "ipa": "/əˈtrɪʃən/",
+  "meaning_vi": "sự hao hụt nhân sự",
+  "meaning_vi_extra": "sự tiêu hao; sự giảm dần",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "attrition",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "production bottleneck",
+   "eliminate a bottleneck",
+   "create a bottleneck"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A point in a process where work slows down or stops.",
+  "examples": [
+   {
+    "en": "Road construction created a serious traffic bottleneck near the downtown bridge.",
+    "target": "bottleneck",
+    "vi": "Việc thi công đường đã tạo ra một điểm nghẽn giao thông nghiêm trọng gần cầu trung tâm."
+   },
+   {
+    "en": "Upgrading the packaging machines eliminated the main bottleneck on our assembly line.",
+    "target": "bottleneck",
+    "vi": "Việc nâng cấp máy đóng gói đã loại bỏ điểm nghẽn chính trên dây chuyền lắp ráp của chúng tôi."
+   }
+  ],
+  "id": "c1-bottleneck",
+  "image_query": "conveyor belt packages factory line",
+  "ipa": "/ˈbɑːtəlnɛk/",
+  "meaning_vi": "điểm nghẽn",
+  "meaning_vi_extra": "nút thắt cổ chai; trở ngại",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "bottleneck",
+  "word_family": [
+   "bottleneck (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "strategic realignment",
+   "organizational realignment",
+   "undergo a realignment"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The process of reorganizing departments, goals, or strategies to fit new needs.",
+  "examples": [
+   {
+    "en": "The office underwent a minor realignment so teams could work closer together.",
+    "target": "realignment",
+    "vi": "Văn phòng đã trải qua một đợt điều chỉnh cơ cấu nhỏ để các nhóm làm việc gần nhau hơn."
+   },
+   {
+    "en": "Management announced a strategic realignment of sales territories for the upcoming fiscal year.",
+    "target": "realignment",
+    "vi": "Ban giám đốc đã thông báo tái cơ cấu chiến lược các khu vực bán hàng cho năm tài chính tới."
+   }
+  ],
+  "id": "c1-realignment",
+  "image_query": "managers rearranging puzzle pieces strategy",
+  "ipa": "/ˌriːəˈlaɪnmənt/",
+  "meaning_vi": "sự tái cơ cấu",
+  "meaning_vi_extra": "sự điều chỉnh lại",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "realignment",
+  "word_family": [
+   "realign (v)",
+   "align (v)",
+   "alignment (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "reach a quorum",
+   "lack a quorum",
+   "require a quorum"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The minimum number of members needed at a meeting to make valid decisions.",
+  "examples": [
+   {
+    "en": "We cannot start the club meeting until we have a quorum.",
+    "target": "quorum",
+    "vi": "Chúng ta không thể bắt đầu cuộc họp câu lạc bộ cho đến khi có đủ số thành viên tối thiểu."
+   },
+   {
+    "en": "Because two directors were absent, the board lacked a quorum to approve the merger.",
+    "target": "quorum",
+    "vi": "Vì hai giám đốc vắng mặt, hội đồng quản trị không đủ túc số tối thiểu để phê duyệt thương vụ sáp nhập."
+   }
+  ],
+  "id": "c1-quorum",
+  "image_query": "boardroom meeting empty chairs table",
+  "ipa": "/ˈkwɔːrəm/",
+  "meaning_vi": "số đại biểu tối thiểu",
+  "meaning_vi_extra": "túc số họp hợp lệ",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "quorum",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "remuneration package",
+   "executive remuneration",
+   "fair remuneration"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Money or benefits paid to someone for work or services provided.",
+  "examples": [
+   {
+    "en": "The job posting did not mention the exact remuneration for the position.",
+    "target": "remuneration",
+    "vi": "Tin tuyển dụng không đề cập mức thù lao chính xác cho vị trí này."
+   },
+   {
+    "en": "The compensation committee reviewed executive remuneration packages to stay competitive in the industry.",
+    "target": "remuneration",
+    "vi": "Ủy ban lương thưởng đã xem xét các gói đãi ngộ cho ban điều hành để giữ tính cạnh tranh trong ngành."
+   }
+  ],
+  "id": "c1-remuneration",
+  "image_query": "hr manager discussing salary contract",
+  "ipa": "/rɪˌmjuːnəˈreɪʃən/",
+  "meaning_vi": "tiền thù lao",
+  "meaning_vi_extra": "lương thưởng; đãi ngộ",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "remuneration",
+  "word_family": [
+   "remunerate (v)",
+   "remunerative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "severance package",
+   "severance pay",
+   "severance agreement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Money and benefits given to an employee when a company ends their job.",
+  "examples": [
+   {
+    "en": "Employees affected by the store closure will receive two months of severance.",
+    "target": "severance",
+    "vi": "Nhân viên bị ảnh hưởng bởi việc đóng cửa cửa hàng sẽ nhận được hai tháng trợ cấp thôi việc."
+   },
+   {
+    "en": "Human resources asked the departing manager to sign a standard severance agreement.",
+    "target": "severance",
+    "vi": "Phòng nhân sự đã yêu cầu quản lý sắp nghỉ việc ký thỏa thuận trợ cấp thôi việc tiêu chuẩn."
+   }
+  ],
+  "id": "c1-severance",
+  "image_query": "employee signing termination document desk",
+  "ipa": "/ˈsɛvərəns/",
+  "meaning_vi": "trợ cấp thôi việc",
+  "meaning_vi_extra": "sự chấm dứt hợp đồng",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "severance",
+  "word_family": [
+   "sever (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "abundant supply",
+   "abundant resources",
+   "abundant evidence"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Existing or available in very large quantities; more than enough.",
+  "examples": [
+   {
+    "en": "The farmer's market had an abundant supply of fresh apples this autumn.",
+    "target": "abundant",
+    "vi": "Chợ nông sản có nguồn cung táo tươi dồi dào vào mùa thu này."
+   },
+   {
+    "en": "Our new warehouse location offers abundant space for future inventory growth.",
+    "target": "abundant",
+    "vi": "Địa điểm nhà kho mới của chúng tôi có không gian dồi dào cho việc tăng trưởng hàng tồn kho trong tương lai."
+   }
+  ],
+  "id": "c1-abundant",
+  "image_query": "market stall overflowing fresh fruit",
+  "ipa": "/əˈbʌndənt/",
+  "meaning_vi": "dồi dào",
+  "meaning_vi_extra": "phong phú; dư dả",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "abundant",
+  "word_family": [
+   "abundance (n)",
+   "abundantly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "affluent neighborhood",
+   "affluent consumers",
+   "affluent society"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Having a lot of money, property, and high living standards.",
+  "examples": [
+   {
+    "en": "They moved to an affluent neighborhood with quiet streets and good schools.",
+    "target": "affluent",
+    "vi": "Họ đã chuyển đến một khu dân cư giàu có với những con phố yên tĩnh và trường học tốt."
+   },
+   {
+    "en": "The luxury watchmaker targets affluent customers through exclusive invitation-only events.",
+    "target": "affluent",
+    "vi": "Hãng đồng hồ cao cấp nhắm đến nhóm khách hàng giàu có thông qua các sự kiện chỉ dành cho khách mời."
+   }
+  ],
+  "id": "c1-affluent",
+  "image_query": "luxury modern villa swimming pool",
+  "ipa": "/ˈæfluənt/",
+  "meaning_vi": "giàu có",
+  "meaning_vi_extra": "sung túc; khá giả",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "affluent",
+  "word_family": [
+   "affluence (n)",
+   "affluently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "ambiguous wording",
+   "ambiguous statement",
+   "remain ambiguous"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Unclear or having more than one possible meaning.",
+  "examples": [
+   {
+    "en": "His reply to my question was brief and somewhat ambiguous.",
+    "target": "ambiguous",
+    "vi": "Câu trả lời của anh ấy cho câu hỏi của tôi khá ngắn gọn và hơi mơ hồ."
+   },
+   {
+    "en": "Lawyers revised the ambiguous wording in the contract to prevent future disputes.",
+    "target": "ambiguous",
+    "vi": "Các luật sư đã chỉnh sửa câu chữ mơ hồ trong hợp đồng để tránh tranh chấp về sau."
+   }
+  ],
+  "id": "c1-ambiguous",
+  "image_query": "confused person reading unclear document",
+  "ipa": "/æmˈbɪɡjuəs/",
+  "meaning_vi": "mơ hồ",
+  "meaning_vi_extra": "không rõ ràng; đa nghĩa",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "ambiguous",
+  "word_family": [
+   "ambiguity (n)",
+   "ambiguously (adv)",
+   "unambiguous (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "arduous task",
+   "arduous process",
+   "arduous journey"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Involving a lot of effort, hard work, and difficulty.",
+  "examples": [
+   {
+    "en": "The hikers completed an arduous six-hour climb up the steep mountain trail.",
+    "target": "arduous",
+    "vi": "Những người leo núi đã hoàn thành chặng leo dốc đứng kéo dài sáu tiếng đầy gian nan."
+   },
+   {
+    "en": "Obtaining international safety certification was an arduous process for the engineering team.",
+    "target": "arduous",
+    "vi": "Việc đạt được chứng nhận an toàn quốc tế là một quá trình đầy gian nan đối với đội ngũ kỹ thuật."
+   }
+  ],
+  "id": "c1-arduous",
+  "image_query": "hiker climbing steep rocky mountain",
+  "ipa": "/ˈɑːrdʒuəs/",
+  "meaning_vi": "gian nan",
+  "meaning_vi_extra": "vất vả; đầy khó khăn",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "arduous",
+  "word_family": [
+   "arduously (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "compelling reason",
+   "compelling evidence",
+   "compelling argument"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "So strong, interesting, or convincing that it makes you believe or pay attention.",
+  "examples": [
+   {
+    "en": "The tour guide told a compelling story about the historic train station.",
+    "target": "compelling",
+    "vi": "Hướng dẫn viên du lịch đã kể một câu chuyện đầy lôi cuốn về nhà ga lịch sử."
+   },
+   {
+    "en": "Ms. Chen presented compelling sales data that convinced the board to fund the campaign.",
+    "target": "compelling",
+    "vi": "Cô Chen đã trình bày dữ liệu bán hàng đầy thuyết phục khiến hội đồng quản trị đồng ý tài trợ cho chiến dịch."
+   }
+  ],
+  "id": "c1-compelling",
+  "image_query": "speaker presenting convincing chart audience",
+  "ipa": "/kəmˈpɛlɪŋ/",
+  "meaning_vi": "thuyết phục",
+  "meaning_vi_extra": "hấp dẫn; lôi cuốn",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "compelling",
+  "word_family": [
+   "compel (v)",
+   "compellingly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "concise summary",
+   "clear and concise",
+   "concise report"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Giving a lot of clear information in just a few words.",
+  "examples": [
+   {
+    "en": "Please write a concise summary of the book on one page.",
+    "target": "concise",
+    "vi": "Vui lòng viết một bản tóm tắt súc tích về cuốn sách trên một trang giấy."
+   },
+   {
+    "en": "The director prefers concise weekly emails rather than lengthy status reports.",
+    "target": "concise",
+    "vi": "Giám đốc thích những email hằng tuần súc tích hơn là các báo cáo tiến độ dài dòng."
+   }
+  ],
+  "id": "c1-concise",
+  "image_query": "short bullet points notebook pen",
+  "ipa": "/kənˈsaɪs/",
+  "meaning_vi": "súc tích",
+  "meaning_vi_extra": "ngắn gọn; cô đọng",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "concise",
+  "word_family": [
+   "concisely (adv)",
+   "conciseness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "conducive to",
+   "conducive environment",
+   "conducive atmosphere"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Making a certain situation or outcome likely or easy to happen.",
+  "examples": [
+   {
+    "en": "Soft lighting and quiet music create an atmosphere conducive to studying.",
+    "target": "conducive",
+    "vi": "Ánh sáng dịu và nhạc nhẹ tạo nên bầu không khí thuận lợi cho việc học tập."
+   },
+   {
+    "en": "Open communication between departments is conducive to faster problem solving.",
+    "target": "conducive",
+    "vi": "Giao tiếp cởi mở giữa các phòng ban có lợi cho việc giải quyết vấn đề nhanh hơn."
+   }
+  ],
+  "id": "c1-conducive",
+  "image_query": "quiet bright modern coworking space",
+  "ipa": "/kənˈduːsɪv/",
+  "meaning_vi": "có lợi cho",
+  "meaning_vi_extra": "tạo điều kiện thuận lợi",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "conducive",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "conspicuous place",
+   "conspicuous absence",
+   "conspicuous display"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very easy to see or notice; attracting attention immediately.",
+  "examples": [
+   {
+    "en": "The bright yellow safety sign was placed in a conspicuous spot.",
+    "target": "conspicuous",
+    "vi": "Biển báo an toàn màu vàng tươi được đặt ở một vị trí rất dễ nhận thấy."
+   },
+   {
+    "en": "Retailers display high-margin items at conspicuous locations near the checkout counter.",
+    "target": "conspicuous",
+    "vi": "Các nhà bán lẻ trưng bày những mặt hàng lợi nhuận cao ở các vị trí nổi bật gần quầy thu ngân."
+   }
+  ],
+  "id": "c1-conspicuous",
+  "image_query": "bright red umbrella among black",
+  "ipa": "/kənˈspɪkjuəs/",
+  "meaning_vi": "dễ nhận thấy",
+  "meaning_vi_extra": "nổi bật; đập vào mắt",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "conspicuous",
+  "word_family": [
+   "conspicuously (adv)",
+   "inconspicuous (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "deficient in",
+   "nutritionally deficient",
+   "deficient performance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Not having enough of something, or not good enough in quality.",
+  "examples": [
+   {
+    "en": "A diet deficient in fresh vegetables can lower your energy levels.",
+    "target": "deficient",
+    "vi": "Một chế độ ăn thiếu hụt rau tươi có thể làm giảm mức năng lượng của bạn."
+   },
+   {
+    "en": "The quality inspector rejected the shipment due to deficient protective packaging.",
+    "target": "deficient",
+    "vi": "Thanh tra chất lượng đã từ chối lô hàng do bao bì bảo vệ không đạt chuẩn."
+   }
+  ],
+  "id": "c1-deficient",
+  "image_query": "quality inspector checking defective box",
+  "ipa": "/dɪˈfɪʃənt/",
+  "meaning_vi": "thiếu hụt",
+  "meaning_vi_extra": "không đạt chuẩn; thiếu sót",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "deficient",
+  "word_family": [
+   "deficiency (n)",
+   "deficit (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "definitive answer",
+   "definitive agreement",
+   "definitive guide"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Final and complete, so it cannot be doubted or changed.",
+  "examples": [
+   {
+    "en": "We are still waiting for a definitive answer about the trip date.",
+    "target": "definitive",
+    "vi": "Chúng tôi vẫn đang chờ câu trả lời dứt khoát về ngày đi du lịch."
+   },
+   {
+    "en": "Both legal teams signed the definitive merger agreement late Friday afternoon.",
+    "target": "definitive",
+    "vi": "Cả hai đội ngũ pháp lý đã ký thỏa thuận sáp nhập cuối cùng vào chiều muộn thứ Sáu."
+   }
+  ],
+  "id": "c1-definitive",
+  "image_query": "executives signing final contract agreement",
+  "ipa": "/dɪˈfɪnətɪv/",
+  "meaning_vi": "dứt khoát, cuối cùng",
+  "meaning_vi_extra": "chính thức; chuẩn xác nhất",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "definitive",
+  "word_family": [
+   "define (v)",
+   "definition (n)",
+   "definitively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "detrimental to",
+   "detrimental effect",
+   "detrimental impact"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Causing harm, damage, or negative effects to someone or something.",
+  "examples": [
+   {
+    "en": "Skipping sleep is detrimental to your focus during the workday.",
+    "target": "detrimental",
+    "vi": "Việc bỏ giấc ngủ rất có hại cho sự tập trung của bạn trong ngày làm việc."
+   },
+   {
+    "en": "Frequent shipping delays could be detrimental to our long-term customer relationships.",
+    "target": "detrimental",
+    "vi": "Việc giao hàng chậm trễ thường xuyên có thể gây hại cho mối quan hệ khách hàng lâu dài của chúng tôi."
+   }
+  ],
+  "id": "c1-detrimental",
+  "image_query": "falling red stock chart arrow",
+  "ipa": "/ˌdɛtrɪˈmɛntəl/",
+  "meaning_vi": "có hại",
+  "meaning_vi_extra": "gây bất lợi; gây thiệt hại",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "detrimental",
+  "word_family": [
+   "detriment (n)",
+   "detrimentally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "diligent worker",
+   "diligent effort",
+   "diligent research"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Working hard with careful and steady attention to every detail.",
+  "examples": [
+   {
+    "en": "Maya is a diligent student who reviews her class notes every evening.",
+    "target": "diligent",
+    "vi": "Maya là một sinh viên siêng năng, luôn xem lại ghi chú bài học mỗi tối."
+   },
+   {
+    "en": "The diligent auditor spent three days verifying every receipt in the travel budget.",
+    "target": "diligent",
+    "vi": "Kiểm toán viên cẩn trọng đã dành ba ngày để xác minh từng hóa đơn trong ngân sách công tác."
+   }
+  ],
+  "id": "c1-diligent",
+  "image_query": "focused office worker checking papers",
+  "ipa": "/ˈdɪlɪdʒənt/",
+  "meaning_vi": "siêng năng, cẩn trọng",
+  "meaning_vi_extra": "chăm chỉ; miệt mài",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "diligent",
+  "word_family": [
+   "diligence (n)",
+   "diligently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "be discreet",
+   "discreet inquiry",
+   "discreet manner"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Careful in what you say or do so you keep secrets or avoid embarrassment.",
+  "examples": [
+   {
+    "en": "The hotel staff was very discreet when the famous actor checked in.",
+    "target": "discreet",
+    "vi": "Nhân viên khách sạn rất kín đáo khi nam diễn viên nổi tiếng làm thủ tục nhận phòng."
+   },
+   {
+    "en": "Please be discreet when discussing confidential salary adjustments in public areas.",
+    "target": "discreet",
+    "vi": "Vui lòng giữ kín đáo khi thảo luận về việc điều chỉnh lương bảo mật ở khu vực chung."
+   }
+  ],
+  "id": "c1-discreet",
+  "image_query": "two colleagues talking quietly office",
+  "ipa": "/dɪˈskriːt/",
+  "meaning_vi": "kín đáo, thận trọng",
+  "meaning_vi_extra": "tế nhị; giữ bí mật",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "discreet",
+  "word_family": [
+   "discretion (n)",
+   "discreetly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "disruptive technology",
+   "disruptive behavior",
+   "disruptive innovation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Causing trouble that interrupts normal activity, or changing a market completely.",
+  "examples": [
+   {
+    "en": "Loud construction noise outside was disruptive to the afternoon training workshop.",
+    "target": "disruptive",
+    "vi": "Tiếng ồn thi công lớn bên ngoài đã gây gián đoạn buổi hội thảo đào tạo buổi chiều."
+   },
+   {
+    "en": "Cloud computing has been a disruptive technology across the software industry.",
+    "target": "disruptive",
+    "vi": "Điện toán đám mây là một công nghệ mang tính đột phá trên toàn ngành phần mềm."
+   }
+  ],
+  "id": "c1-disruptive",
+  "image_query": "construction noise disturbing office meeting",
+  "ipa": "/dɪsˈrʌptɪv/",
+  "meaning_vi": "gây gián đoạn",
+  "meaning_vi_extra": "phá vỡ trật tự; mang tính đột phá",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "disruptive",
+  "word_family": [
+   "disrupt (v)",
+   "disruption (n)",
+   "disruptively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "eminent scholar",
+   "eminent expert",
+   "eminent figure"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Famous, respected, and very successful in a particular profession.",
+  "examples": [
+   {
+    "en": "An eminent chef will host a cooking demonstration at the food festival.",
+    "target": "eminent",
+    "vi": "Một đầu bếp danh tiếng sẽ chủ trì buổi trình diễn nấu ăn tại lễ hội ẩm thực."
+   },
+   {
+    "en": "The conference organizers invited an eminent economist to deliver the keynote speech.",
+    "target": "eminent",
+    "vi": "Ban tổ chức hội nghị đã mời một nhà kinh tế học lỗi lạc phát biểu khai mạc."
+   }
+  ],
+  "id": "c1-eminent",
+  "image_query": "keynote speaker stage conference applause",
+  "ipa": "/ˈɛmɪnənt/",
+  "meaning_vi": "lỗi lạc, xuất chúng",
+  "meaning_vi_extra": "nổi tiếng; danh tiếng",
+  "pos": "adjective",
+  "topic": "Entertainment & Events",
+  "word": "eminent",
+  "word_family": [
+   "eminence (n)",
+   "eminently (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "equitable distribution",
+   "equitable treatment",
+   "equitable solution"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Fair and reasonable in a way that treats everyone equally.",
+  "examples": [
+   {
+    "en": "The roommates agreed on an equitable plan to share household chores.",
+    "target": "equitable",
+    "vi": "Các bạn cùng phòng đã đồng ý một kế hoạch công bằng để chia sẻ việc nhà."
+   },
+   {
+    "en": "Labor representatives negotiated for a more equitable distribution of annual bonuses.",
+    "target": "equitable",
+    "vi": "Đại diện người lao động đã đàm phán để có sự phân chia tiền thưởng hằng năm công bằng hơn."
+   }
+  ],
+  "id": "c1-equitable",
+  "image_query": "balanced justice scales wooden desk",
+  "ipa": "/ˈɛkwɪtəbəl/",
+  "meaning_vi": "công bằng, hợp lý",
+  "meaning_vi_extra": "bình đẳng; sòng phẳng",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "equitable",
+  "word_family": [
+   "equity (n)",
+   "equitably (adv)",
+   "inequitable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "erratic behavior",
+   "erratic performance",
+   "erratic weather"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Not regular, steady, or predictable in behavior or pattern.",
+  "examples": [
+   {
+    "en": "Drivers slowed down because of the erratic traffic patterns during the storm.",
+    "target": "erratic",
+    "vi": "Các tài xế đã giảm tốc độ vì tình hình giao thông thất thường trong cơn bão."
+   },
+   {
+    "en": "Technicians replaced the faulty sensor after noticing erratic printer performance.",
+    "target": "erratic",
+    "vi": "Các kỹ thuật viên đã thay cảm biến bị lỗi sau khi nhận thấy máy in hoạt động thất thường."
+   }
+  ],
+  "id": "c1-erratic",
+  "image_query": "zigzag fluctuating graph line screen",
+  "ipa": "/ɪˈrætɪk/",
+  "meaning_vi": "thất thường, không ổn định",
+  "meaning_vi_extra": "khó đoán; bấp bênh",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "erratic",
+  "word_family": [
+   "erratically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "exemplary service",
+   "exemplary performance",
+   "exemplary conduct"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "So good that it serves as a model for others to follow.",
+  "examples": [
+   {
+    "en": "The restaurant is known for its warm hospitality and exemplary service.",
+    "target": "exemplary",
+    "vi": "Nhà hàng nổi tiếng với lòng hiếu khách nồng hậu và dịch vụ xuất sắc."
+   },
+   {
+    "en": "Ms. Park received a promotion for her exemplary leadership on the client account.",
+    "target": "exemplary",
+    "vi": "Cô Park được thăng chức nhờ năng lực lãnh đạo gương mẫu đối với tài khoản khách hàng."
+   }
+  ],
+  "id": "c1-exemplary",
+  "image_query": "employee receiving award trophy office",
+  "ipa": "/ɪɡˈzɛmpləri/",
+  "meaning_vi": "gương mẫu, xuất sắc",
+  "meaning_vi_extra": "đáng làm gương",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "exemplary",
+  "word_family": [
+   "example (n)",
+   "exemplify (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "exhaustive search",
+   "exhaustive list",
+   "exhaustive research"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very thorough and including every possible detail or aspect.",
+  "examples": [
+   {
+    "en": "The travel guidebook provides an exhaustive list of local cafes and museums.",
+    "target": "exhaustive",
+    "vi": "Cuốn cẩm nang du lịch cung cấp một danh sách đầy đủ chi tiết các quán cà phê và bảo tàng địa phương."
+   },
+   {
+    "en": "After an exhaustive safety review, aviation officials cleared the aircraft for service.",
+    "target": "exhaustive",
+    "vi": "Sau cuộc rà soát an toàn toàn diện, các quan chức hàng không đã cấp phép cho máy bay hoạt động."
+   }
+  ],
+  "id": "c1-exhaustive",
+  "image_query": "magnifying glass checking detailed checklist",
+  "ipa": "/ɪɡˈzɔːstɪv/",
+  "meaning_vi": "toàn diện, thấu đáo",
+  "meaning_vi_extra": "đầy đủ mọi khía cạnh",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "exhaustive",
+  "word_family": [
+   "exhaust (v)",
+   "exhaustively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "formidable challenge",
+   "formidable competitor",
+   "formidable task"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very powerful, impressive, or difficult to defeat or deal with.",
+  "examples": [
+   {
+    "en": "Learning to play the violin well is a formidable challenge for beginners.",
+    "target": "formidable",
+    "vi": "Học chơi vĩ cầm thành thạo là một thử thách đầy cam go đối với người mới bắt đầu."
+   },
+   {
+    "en": "Our regional retailer now faces a formidable competitor in the online market.",
+    "target": "formidable",
+    "vi": "Nhà bán lẻ khu vực của chúng tôi hiện đang đối mặt với một đối thủ đáng gờm trên thị trường trực tuyến."
+   }
+  ],
+  "id": "c1-formidable",
+  "image_query": "tall steep mountain peak climbers",
+  "ipa": "/ˈfɔːrmɪdəbəl/",
+  "meaning_vi": "đáng gờm, đầy thách thức",
+  "meaning_vi_extra": "ghê gớm; khó vượt qua",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "formidable",
+  "word_family": [
+   "formidably (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "meticulous attention",
+   "meticulous planning",
+   "meticulous care"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Showing extreme care and attention to small details.",
+  "examples": [
+   {
+    "en": "The watchmaker was meticulous when assembling the tiny gears by hand.",
+    "target": "meticulous",
+    "vi": "Người thợ sửa đồng hồ rất tỉ mỉ khi lắp ráp từng bánh răng nhỏ bằng tay."
+   },
+   {
+    "en": "Her meticulous record-keeping helped the department pass the external audit smoothly.",
+    "target": "meticulous",
+    "vi": "Việc lưu trữ hồ sơ tỉ mỉ của cô ấy đã giúp phòng ban vượt qua kỳ kiểm toán bên ngoài suôn sẻ."
+   }
+  ],
+  "id": "c1-meticulous",
+  "image_query": "watchmaker repairing tiny watch parts",
+  "ipa": "/məˈtɪkjələs/",
+  "meaning_vi": "tỉ mỉ, kỹ lưỡng",
+  "meaning_vi_extra": "cẩn thận từng chi tiết",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "meticulous",
+  "word_family": [
+   "meticulously (adv)",
+   "meticulousness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "negligible impact",
+   "negligible cost",
+   "negligible difference"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "So small or unimportant that it is not worth considering.",
+  "examples": [
+   {
+    "en": "The minor scratch on the table had a negligible effect on its value.",
+    "target": "negligible",
+    "vi": "Vết trầy nhỏ trên mặt bàn có ảnh hưởng không đáng kể đến giá trị của nó."
+   },
+   {
+    "en": "Switching paper suppliers resulted in negligible savings compared with shipping reforms.",
+    "target": "negligible",
+    "vi": "Việc đổi nhà cung cấp giấy chỉ mang lại khoản tiết kiệm không đáng kể so với cải tổ vận chuyển."
+   }
+  ],
+  "id": "c1-negligible",
+  "image_query": "tiny coin next to stack",
+  "ipa": "/ˈnɛɡlɪdʒəbəl/",
+  "meaning_vi": "không đáng kể",
+  "meaning_vi_extra": "rất nhỏ; có thể bỏ qua",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "negligible",
+  "word_family": [
+   "neglect (v)",
+   "negligibly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "become obsolete",
+   "obsolete equipment",
+   "render obsolete"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "No longer used because something newer and better has replaced it.",
+  "examples": [
+   {
+    "en": "Video rental stores became obsolete once online streaming became popular.",
+    "target": "obsolete",
+    "vi": "Các cửa hàng cho thuê băng đĩa đã trở nên lỗi thời khi dịch vụ phát trực tuyến trở nên phổ biến."
+   },
+   {
+    "en": "The IT department plans to replace obsolete servers across all branch offices.",
+    "target": "obsolete",
+    "vi": "Phòng CNTT dự kiến thay thế các máy chủ lỗi thời tại tất cả văn phòng chi nhánh."
+   }
+  ],
+  "id": "c1-obsolete",
+  "image_query": "old vintage typewriter dusty desk",
+  "ipa": "/ˌɑːbsəˈliːt/",
+  "meaning_vi": "lỗi thời",
+  "meaning_vi_extra": "cũ kỹ; không còn dùng",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "obsolete",
+  "word_family": [
+   "obsolescence (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "stringent standards",
+   "stringent regulations",
+   "stringent requirements"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very strict and exact, especially about rules, standards, or safety.",
+  "examples": [
+   {
+    "en": "The airport enforced stringent baggage rules after the busy holiday weekend.",
+    "target": "stringent",
+    "vi": "Sân bay đã áp dụng các quy định hành lý nghiêm ngặt sau kỳ nghỉ cuối tuần đông đúc."
+   },
+   {
+    "en": "Pharmaceutical plants must comply with stringent hygiene standards during production.",
+    "target": "stringent",
+    "vi": "Các nhà máy dược phẩm phải tuân thủ các tiêu chuẩn vệ sinh nghiêm ngặt trong quá trình sản xuất."
+   }
+  ],
+  "id": "c1-stringent",
+  "image_query": "security checkpoint airport baggage inspection",
+  "ipa": "/ˈstrɪndʒənt/",
+  "meaning_vi": "nghiêm ngặt",
+  "meaning_vi_extra": "chặt chẽ; khắt khe",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "stringent",
+  "word_family": [
+   "stringently (adv)",
+   "stringency (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "tentative schedule",
+   "tentative agreement",
+   "tentative plan"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Not yet final or certain, and subject to change later.",
+  "examples": [
+   {
+    "en": "We made a tentative dinner reservation for seven o'clock on Saturday.",
+    "target": "tentative",
+    "vi": "Chúng tôi đã đặt bàn ăn tối dự kiến vào lúc bảy giờ thứ Bảy."
+   },
+   {
+    "en": "The coordinator shared a tentative schedule for next month's supplier conference.",
+    "target": "tentative",
+    "vi": "Điều phối viên đã chia sẻ lịch trình dự kiến cho hội nghị nhà cung cấp tháng tới."
+   }
+  ],
+  "id": "c1-tentative",
+  "image_query": "pencil writing date on calendar",
+  "ipa": "/ˈtɛntətɪv/",
+  "meaning_vi": "tạm thời, dự kiến",
+  "meaning_vi_extra": "chưa chắc chắn; dè dặt",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "tentative",
+  "word_family": [
+   "tentatively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "unanimous decision",
+   "unanimous vote",
+   "unanimous approval"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Agreed to or shared by every single person in a group.",
+  "examples": [
+   {
+    "en": "The committee reached a unanimous decision to renovate the community library.",
+    "target": "unanimous",
+    "vi": "Ủy ban đã đạt được quyết định nhất trí hoàn toàn về việc cải tạo thư viện cộng đồng."
+   },
+   {
+    "en": "Shareholders gave unanimous approval for the company's new environmental policy.",
+    "target": "unanimous",
+    "vi": "Các cổ đông đã nhất trí thông qua chính sách môi trường mới của công ty."
+   }
+  ],
+  "id": "c1-unanimous",
+  "image_query": "people raising hands together meeting",
+  "ipa": "/juːˈnænɪməs/",
+  "meaning_vi": "nhất trí hoàn toàn",
+  "meaning_vi_extra": "đồng thuận 100%",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "unanimous",
+  "word_family": [
+   "unanimously (adv)",
+   "unanimity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "end abruptly",
+   "stop abruptly",
+   "leave abruptly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Suddenly and unexpectedly, often in a way that seems sharp or rude.",
+  "examples": [
+   {
+    "en": "The train stopped abruptly just before entering the underground station.",
+    "target": "abruptly",
+    "vi": "Đoàn tàu dừng lại đột ngột ngay trước khi vào ga ngầm."
+   },
+   {
+    "en": "The software demonstration ended abruptly when the conference room lost power.",
+    "target": "abruptly",
+    "vi": "Buổi giới thiệu phần mềm đã kết thúc đột ngột khi phòng họp bị mất điện."
+   }
+  ],
+  "id": "c1-abruptly",
+  "image_query": "car braking suddenly wet road",
+  "ipa": "/əˈbrʌptli/",
+  "meaning_vi": "đột ngột",
+  "meaning_vi_extra": "bất ngờ; cộc lốc",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "abruptly",
+  "word_family": [
+   "abrupt (adj)",
+   "abruptness (n)"
+  ]
+ }
+]

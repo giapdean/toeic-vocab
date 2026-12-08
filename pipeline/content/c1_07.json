@@ -1,0 +1,968 @@
+[
+ {
+  "collocations": [
+   "general rule of thumb",
+   "as a rule of thumb",
+   "good rule of thumb"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A practical method or guideline based on experience rather than exact calculation.",
+  "examples": [
+   {
+    "en": "As a general rule of thumb, you should save ten percent of your monthly income.",
+    "target": "rule of thumb",
+    "vi": "Theo nguyên tắc kinh nghiệm chung, bạn nên tiết kiệm mười phần trăm thu nhập hàng tháng."
+   },
+   {
+    "en": "A useful rule of thumb in logistics is to keep extra stock for peak seasons.",
+    "target": "rule of thumb",
+    "vi": "Một nguyên tắc kinh nghiệm hữu ích trong hậu cần là giữ thêm hàng dự phòng cho mùa cao điểm."
+   }
+  ],
+  "id": "c1-rule-of-thumb",
+  "image_query": "manager planning budget notebook desk",
+  "ipa": "/ˌruːl əv ˈθʌm/",
+  "meaning_vi": "nguyên tắc kinh nghiệm",
+  "meaning_vi_extra": "quy tắc ước lượng",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "rule of thumb",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "quality second to none",
+   "service second to none",
+   "reputation second to none"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Better than all others of the same kind; unmatched in quality.",
+  "examples": [
+   {
+    "en": "The fresh seafood served at this harbor restaurant is truly second to none.",
+    "target": "second to none",
+    "vi": "Hải sản tươi sống phục vụ tại nhà hàng ven cảng này thực sự không thua kém ai."
+   },
+   {
+    "en": "Our after-sales customer support is second to none in the electronics industry.",
+    "target": "second to none",
+    "vi": "Dịch vụ hỗ trợ khách hàng sau bán hàng của chúng tôi đứng đầu trong ngành điện tử."
+   }
+  ],
+  "id": "c1-second-to-none",
+  "image_query": "gold trophy award winner celebration",
+  "ipa": "/ˌsekənd tə ˈnʌn/",
+  "meaning_vi": "không thua kém ai",
+  "meaning_vi_extra": "tốt nhất; hàng đầu",
+  "pos": "phrase",
+  "topic": "Marketing & Sales",
+  "word": "second to none",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "grow by leaps and bounds",
+   "improve by leaps and bounds",
+   "advance by leaps and bounds"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very quickly and with remarkably large progress or improvement.",
+  "examples": [
+   {
+    "en": "Her spoken English improved by leaps and bounds after moving to Toronto.",
+    "target": "by leaps and bounds",
+    "vi": "Khả năng nói tiếng Anh của cô ấy tiến bộ vượt bậc sau khi chuyển đến Toronto."
+   },
+   {
+    "en": "Online sales have grown by leaps and bounds since the website redesign.",
+    "target": "by leaps and bounds",
+    "vi": "Doanh số bán hàng trực tuyến đã tăng trưởng nhanh chóng vượt bậc kể từ khi thiết kế lại trang web."
+   }
+  ],
+  "id": "c1-by-leaps-and-bounds",
+  "image_query": "upward rising business growth chart",
+  "ipa": "/baɪ ˌliːps ən ˈbaʊndz/",
+  "meaning_vi": "nhanh chóng vượt bậc",
+  "meaning_vi_extra": "tiến bộ nhảy vọt",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "by leaps and bounds",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "cuts across the board",
+   "increases across the board",
+   "applied across the board"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Applying to everyone or every part of a group without exception.",
+  "examples": [
+   {
+    "en": "Prices at the local supermarket went up across the board last month.",
+    "target": "across the board",
+    "vi": "Giá cả tại siêu thị địa phương đã tăng đồng loạt cho tất cả mặt hàng vào tháng trước."
+   },
+   {
+    "en": "Management announced a five percent salary increase across the board for all staff.",
+    "target": "across the board",
+    "vi": "Ban giám đốc đã thông báo tăng lương năm phần trăm đồng loạt cho tất cả nhân viên."
+   }
+  ],
+  "id": "c1-across-the-board",
+  "image_query": "diverse office team meeting together",
+  "ipa": "/əˌkrɔːs ðə ˈbɔːrd/",
+  "meaning_vi": "đồng loạt cho tất cả",
+  "meaning_vi_extra": "trên mọi lĩnh vực",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "across the board",
+  "word_family": [
+   "across-the-board (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "finish ahead of schedule",
+   "arrive ahead of schedule",
+   "complete ahead of schedule"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Earlier than the planned or expected time for completion.",
+  "examples": [
+   {
+    "en": "The morning express train arrived at the central station ten minutes ahead of schedule.",
+    "target": "ahead of schedule",
+    "vi": "Chuyến tàu tốc hành buổi sáng đã đến ga trung tâm sớm hơn dự kiến mười phút."
+   },
+   {
+    "en": "Our engineering team finished the new bridge construction two weeks ahead of schedule.",
+    "target": "ahead of schedule",
+    "vi": "Đội ngũ kỹ sư của chúng tôi đã hoàn thành việc xây dựng cây cầu mới sớm hơn dự kiến hai tuần."
+   }
+  ],
+  "id": "c1-ahead-of-schedule",
+  "image_query": "project timeline calendar checkmark office",
+  "ipa": "/əˌhed əv ˈskedʒuːl/",
+  "meaning_vi": "sớm hơn dự kiến",
+  "meaning_vi_extra": "trước tiến độ",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "ahead of schedule",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "work behind the scenes",
+   "negotiate behind the scenes",
+   "go on behind the scenes"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Working privately or out of public view to make something happen.",
+  "examples": [
+   {
+    "en": "Many volunteers worked behind the scenes to organize the charity music festival.",
+    "target": "behind the scenes",
+    "vi": "Nhiều tình nguyện viên đã làm việc ở hậu trường để tổ chức lễ hội âm nhạc từ thiện."
+   },
+   {
+    "en": "The legal team negotiated behind the scenes for months before signing the merger.",
+    "target": "behind the scenes",
+    "vi": "Nhóm pháp chế đã đàm phán âm thầm phía sau trong nhiều tháng trước khi ký kết sáp nhập."
+   }
+  ],
+  "id": "c1-behind-the-scenes",
+  "image_query": "stage crew lighting equipment backstage",
+  "ipa": "/bɪˌhaɪnd ðə ˈsiːnz/",
+  "meaning_vi": "ở hậu trường",
+  "meaning_vi_extra": "âm thầm phía sau",
+  "pos": "phrase",
+  "topic": "Entertainment & Events",
+  "word": "behind the scenes",
+  "word_family": [
+   "behind-the-scenes (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "have to bite the bullet",
+   "decide to bite the bullet"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To force yourself to accept and do something difficult or unpleasant.",
+  "examples": [
+   {
+    "en": "I had to bite the bullet and pay for expensive car repairs yesterday.",
+    "target": "bite the bullet",
+    "vi": "Hôm qua tôi đã phải cắn răng chịu đựng và trả tiền sửa xe đắt đỏ."
+   },
+   {
+    "en": "The company decided to bite the bullet and close two unprofitable retail branches.",
+    "target": "bite the bullet",
+    "vi": "Công ty quyết định chấp nhận làm việc khó và đóng cửa hai chi nhánh bán lẻ không có lãi."
+   }
+  ],
+  "id": "c1-bite-the-bullet",
+  "image_query": "stressed businessman making tough decision",
+  "ipa": "/ˌbaɪt ðə ˈbʊlɪt/",
+  "meaning_vi": "cắn răng chịu đựng",
+  "meaning_vi_extra": "chấp nhận làm việc khó",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "bite the bullet",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "improve the bottom line",
+   "affect the bottom line",
+   "the bottom line is"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The final profit or loss of a company, or the main point.",
+  "examples": [
+   {
+    "en": "The bottom line is that we need to leave now to catch our flight.",
+    "target": "bottom line",
+    "vi": "Điều cốt lõi là chúng ta cần phải đi ngay bây giờ để kịp chuyến bay."
+   },
+   {
+    "en": "Rising fuel costs are seriously hurting the airline's bottom line this quarter.",
+    "target": "bottom line",
+    "vi": "Chi phí nhiên liệu tăng cao đang ảnh hưởng nghiêm trọng đến lợi nhuận ròng của hãng hàng không trong quý này."
+   }
+  ],
+  "id": "c1-bottom-line",
+  "image_query": "financial report profit calculator desk",
+  "ipa": "/ˌbɑːtəm ˈlaɪn/",
+  "meaning_vi": "lợi nhuận ròng",
+  "meaning_vi_extra": "kết quả cuối cùng; điều cốt lõi",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "bottom line",
+  "word_family": [
+   "bottom-line (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "expect to break even",
+   "manage to break even",
+   "break even quickly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To neither make a profit nor lose money in business.",
+  "examples": [
+   {
+    "en": "The small cafe needs to sell eighty cups daily just to break even.",
+    "target": "break even",
+    "vi": "Quán cà phê nhỏ cần bán tám mươi ly mỗi ngày chỉ để hòa vốn."
+   },
+   {
+    "en": "After heavy startup expenses, our manufacturing division finally broke even last year.",
+    "target": "broke even",
+    "vi": "Sau những chi phí khởi nghiệp lớn, bộ phận sản xuất của chúng tôi cuối cùng đã hòa vốn vào năm ngoái."
+   }
+  ],
+  "id": "c1-break-even",
+  "image_query": "balanced scale finance accounting office",
+  "ipa": "/ˌbreɪk ˈiːvən/",
+  "meaning_vi": "hòa vốn",
+  "meaning_vi_extra": "không lời không lỗ",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "break even",
+  "word_family": [
+   "break-even (adj)",
+   "break-even (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "bring a plan to fruition",
+   "finally brought to fruition"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make a plan or idea succeed and produce real results.",
+  "examples": [
+   {
+    "en": "Years of careful gardening finally brought to fruition a thriving neighborhood community park.",
+    "target": "brought to fruition",
+    "vi": "Nhiều năm làm vườn cẩn thận cuối cùng đã biến một công viên cộng đồng xanh tươi thành hiện thực."
+   },
+   {
+    "en": "The new electric vehicle line was brought to fruition after extensive safety testing.",
+    "target": "brought to fruition",
+    "vi": "Dòng xe điện mới đã được hiện thực hóa sau quá trình thử nghiệm an toàn kỹ lưỡng."
+   }
+  ],
+  "id": "c1-bring-to-fruition",
+  "image_query": "team celebrating completed project office",
+  "ipa": "/ˌbrɪŋ tə fruːˈɪʃən/",
+  "meaning_vi": "biến thành hiện thực",
+  "meaning_vi_extra": "đạt được kết quả",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "bring to fruition",
+  "word_family": [
+   "fruition (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "ready to call it a day",
+   "decide to call it a day"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To stop working on something for the rest of the day.",
+  "examples": [
+   {
+    "en": "Let us clean up the kitchen and call it a day around eight.",
+    "target": "call it a day",
+    "vi": "Chúng ta hãy dọn dẹp nhà bếp và nghỉ tay vào khoảng tám giờ nhé."
+   },
+   {
+    "en": "After reviewing forty job applications, the hiring manager finally called it a day.",
+    "target": "called it a day",
+    "vi": "Sau khi xem xét bốn mươi hồ sơ xin việc, trưởng phòng tuyển dụng cuối cùng đã kết thúc công việc trong ngày."
+   }
+  ],
+  "id": "c1-call-it-a-day",
+  "image_query": "worker closing laptop leaving office",
+  "ipa": "/ˌkɔːl ɪt ə ˈdeɪ/",
+  "meaning_vi": "kết thúc công việc",
+  "meaning_vi_extra": "tạm dừng làm việc",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "call it a day",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "avoid cutting corners",
+   "refuse to cut corners",
+   "cut corners on quality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To do something cheaply or carelessly, often lowering safety or quality.",
+  "examples": [
+   {
+    "en": "You should never cut corners when buying safety helmets for your bicycle.",
+    "target": "cut corners",
+    "vi": "Bạn không bao giờ nên làm ẩu bớt xén khi mua mũ bảo hiểm cho xe đạp của mình."
+   },
+   {
+    "en": "The contractor was fined for cutting corners on electrical wiring during factory construction.",
+    "target": "cutting corners",
+    "vi": "Nhà thầu đã bị phạt vì cắt giảm quy trình lắp đặt dây điện trong quá trình xây dựng nhà máy."
+   }
+  ],
+  "id": "c1-cut-corners",
+  "image_query": "factory quality inspector checking product",
+  "ipa": "/ˌkʌt ˈkɔːrnərz/",
+  "meaning_vi": "làm ẩu bớt xén",
+  "meaning_vi_extra": "cắt giảm quy trình",
+  "pos": "phrase",
+  "topic": "Manufacturing & Logistics",
+  "word": "cut corners",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "further down the line",
+   "later down the line",
+   "years down the line"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "At some point in the future, often after a period of time.",
+  "examples": [
+   {
+    "en": "Buying a reliable car now will save you repair money down the line.",
+    "target": "down the line",
+    "vi": "Mua một chiếc xe đáng tin cậy ngay bây giờ sẽ giúp bạn tiết kiệm tiền sửa chữa về sau."
+   },
+   {
+    "en": "The software startup plans to open an Asian branch further down the line.",
+    "target": "down the line",
+    "vi": "Công ty khởi nghiệp phần mềm dự định sẽ mở một chi nhánh tại châu Á trong tương lai."
+   }
+  ],
+  "id": "c1-down-the-line",
+  "image_query": "long straight road horizon future",
+  "ipa": "/ˌdaʊn ðə ˈlaɪn/",
+  "meaning_vi": "trong tương lai",
+  "meaning_vi_extra": "về sau",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "down the line",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "draw the line at working",
+   "draw the line at compromising"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To set a strict limit on what you are willing to accept.",
+  "examples": [
+   {
+    "en": "I can work late occasionally, but I draw the line at skipping family dinners.",
+    "target": "draw the line at",
+    "vi": "Thỉnh thoảng tôi có thể làm muộn, nhưng tôi đặt giới hạn ở việc bỏ bữa tối gia đình."
+   },
+   {
+    "en": "Our department encourages flexible deadlines, yet we draw the line at falsifying client data.",
+    "target": "draw the line at",
+    "vi": "Phòng chúng tôi khuyến khích thời hạn linh hoạt, nhưng chúng tôi kiên quyết không chấp nhận việc làm giả dữ liệu khách hàng."
+   }
+  ],
+  "id": "c1-draw-the-line-at",
+  "image_query": "hand drawing stop boundary line",
+  "ipa": "/ˌdrɔː ðə ˈlaɪn æt/",
+  "meaning_vi": "đặt giới hạn tại",
+  "meaning_vi_extra": "không chấp nhận vượt quá",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "draw the line at",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "fall short of expectations",
+   "fall short of the target",
+   "fall short of goals"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To fail to reach a required standard, goal, or expected amount.",
+  "examples": [
+   {
+    "en": "The hotel's breakfast buffet fell short of what the travel brochure had promised.",
+    "target": "fell short of",
+    "vi": "Bữa sáng tự chọn của khách sạn đã không đạt được mức như cuốn quảng cáo du lịch đã hứa."
+   },
+   {
+    "en": "Third-quarter revenues fell short of management's initial forecast by nearly twelve percent.",
+    "target": "fell short of",
+    "vi": "Doanh thu quý ba đã không đạt được mức dự báo ban đầu của ban giám đốc gần mười hai phần trăm."
+   }
+  ],
+  "id": "c1-fall-short-of",
+  "image_query": "declining sales bar chart presentation",
+  "ipa": "/ˌfɔːl ˈʃɔːrt əv/",
+  "meaning_vi": "không đạt được mức",
+  "meaning_vi_extra": "thiếu hụt so với",
+  "pos": "phrase",
+  "topic": "Marketing & Sales",
+  "word": "fall short of",
+  "word_family": [
+   "shortfall (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "quickly follow suit",
+   "competitors follow suit",
+   "expected to follow suit"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To do the same thing that someone else has just done.",
+  "examples": [
+   {
+    "en": "When one guest stood up to applaud, the entire audience quickly followed suit.",
+    "target": "followed suit",
+    "vi": "Khi một vị khách đứng dậy vỗ tay, toàn bộ khán giả nhanh chóng làm theo tương tự."
+   },
+   {
+    "en": "After the leading bank lowered mortgage rates, several smaller lenders soon followed suit.",
+    "target": "followed suit",
+    "vi": "Sau khi ngân hàng hàng đầu hạ lãi suất thế chấp, nhiều tổ chức cho vay nhỏ hơn sớm làm theo tương tự."
+   }
+  ],
+  "id": "c1-follow-suit",
+  "image_query": "business people walking same direction",
+  "ipa": "/ˌfɑːloʊ ˈsuːt/",
+  "meaning_vi": "làm theo tương tự",
+  "meaning_vi_extra": "học theo cách làm",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "follow suit",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "foot the bill for",
+   "refuse to foot the bill"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To pay the cost for something, especially an expensive bill.",
+  "examples": [
+   {
+    "en": "My uncle kindly offered to foot the bill for our entire family dinner.",
+    "target": "foot the bill",
+    "vi": "Chú tôi đã vui vẻ đề nghị chi trả toàn bộ cho bữa tối của cả gia đình chúng tôi."
+   },
+   {
+    "en": "The manufacturer agreed to foot the bill for all shipping costs on defective items.",
+    "target": "foot the bill",
+    "vi": "Nhà sản xuất đồng ý chi trả toàn bộ mọi chi phí vận chuyển cho các mặt hàng bị lỗi."
+   }
+  ],
+  "id": "c1-foot-the-bill",
+  "image_query": "person paying restaurant bill credit card",
+  "ipa": "/ˌfʊt ðə ˈbɪl/",
+  "meaning_vi": "chi trả toàn bộ",
+  "meaning_vi_extra": "thanh toán hóa đơn",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "foot the bill",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "build from scratch",
+   "start from scratch",
+   "make from scratch"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "From the very beginning without using anything already prepared or built.",
+  "examples": [
+   {
+    "en": "The local bakery makes all of its bread and pastries fresh from scratch.",
+    "target": "from scratch",
+    "vi": "Tiệm bánh địa phương tự làm tất cả bánh mì và bánh ngọt tươi mới hoàn toàn từ đầu."
+   },
+   {
+    "en": "Our developers built the customer billing platform from scratch within six months.",
+    "target": "from scratch",
+    "vi": "Các lập trình viên của chúng tôi đã xây dựng nền tảng thanh toán khách hàng từ con số không trong vòng sáu tháng."
+   }
+  ],
+  "id": "c1-from-scratch",
+  "image_query": "baker kneading dough flour kitchen",
+  "ipa": "/frəm ˈskrætʃ/",
+  "meaning_vi": "từ con số không",
+  "meaning_vi_extra": "từ đầu; tự làm hoàn toàn",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "from scratch",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "gain traction quickly",
+   "gain traction in the market"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To begin to succeed, become popular, or gain support and momentum.",
+  "examples": [
+   {
+    "en": "Electric scooters are quickly gaining traction among city commuters looking to save time.",
+    "target": "gaining traction",
+    "vi": "Xe tay ga điện đang nhanh chóng được đón nhận bởi những người đi làm trong thành phố muốn tiết kiệm thời gian."
+   },
+   {
+    "en": "Our eco-friendly packaging campaign started slowly but finally gained traction across European markets.",
+    "target": "gained traction",
+    "vi": "Chiến dịch bao bì thân thiện môi trường của chúng tôi khởi đầu chậm nhưng cuối cùng đã tạo đà phát triển tại thị trường châu Âu."
+   }
+  ],
+  "id": "c1-gain-traction",
+  "image_query": "marketing team analyzing rising engagement",
+  "ipa": "/ˌɡeɪn ˈtrækʃən/",
+  "meaning_vi": "dần được đón nhận",
+  "meaning_vi_extra": "tạo đà phát triển",
+  "pos": "phrase",
+  "topic": "Marketing & Sales",
+  "word": "gain traction",
+  "word_family": [
+   "traction (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "willing to go the extra mile",
+   "go the extra mile for"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make a special extra effort beyond what is normally expected.",
+  "examples": [
+   {
+    "en": "The hotel receptionist went the extra mile to locate our lost luggage.",
+    "target": "went the extra mile",
+    "vi": "Nhân viên lễ tân khách sạn đã nỗ lực vượt mong đợi để tìm lại hành lý thất lạc của chúng tôi."
+   },
+   {
+    "en": "Sales representatives who go the extra mile for clients often earn higher annual bonuses.",
+    "target": "go the extra mile",
+    "vi": "Nhân viên kinh doanh nỗ lực vượt mong đợi vì khách hàng thường nhận được tiền thưởng hàng năm cao hơn."
+   }
+  ],
+  "id": "c1-go-the-extra-mile",
+  "image_query": "friendly customer service representative smiling",
+  "ipa": "/ˌɡoʊ ði ˌekstrə ˈmaɪl/",
+  "meaning_vi": "nỗ lực vượt mong đợi",
+  "meaning_vi_extra": "cố gắng hết mình",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "go the extra mile",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "hit a major snag",
+   "hit a technical snag",
+   "hit a snag in"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To encounter an unexpected problem or obstacle that causes a delay.",
+  "examples": [
+   {
+    "en": "Our weekend road trip hit a snag when the rental car got a flat tire.",
+    "target": "hit a snag",
+    "vi": "Chuyến đi đường bộ cuối tuần của chúng tôi gặp trở ngại bất ngờ khi xe thuê bị thủng lốp."
+   },
+   {
+    "en": "The warehouse automation upgrade hit a snag due to delayed server hardware shipments.",
+    "target": "hit a snag",
+    "vi": "Việc nâng cấp tự động hóa kho hàng đã gặp trục trặc bất ngờ do các lô hàng phần cứng máy chủ bị chậm trễ."
+   }
+  ],
+  "id": "c1-hit-a-snag",
+  "image_query": "concerned engineers inspecting stopped machine",
+  "ipa": "/ˌhɪt ə ˈsnæɡ/",
+  "meaning_vi": "gặp trở ngại bất ngờ",
+  "meaning_vi_extra": "gặp sự cố",
+  "pos": "phrase",
+  "topic": "Manufacturing & Logistics",
+  "word": "hit a snag",
+  "word_family": [
+   "snag (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "projects in the pipeline",
+   "currently in the pipeline",
+   "have in the pipeline"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Currently being planned, developed, or prepared for release in the future.",
+  "examples": [
+   {
+    "en": "Several new parks and bicycle lanes are in the pipeline for downtown residents.",
+    "target": "in the pipeline",
+    "vi": "Một số công viên và làn đường xe đạp mới đang được chuẩn bị cho cư dân trung tâm thành phố."
+   },
+   {
+    "en": "The technology firm has three innovative mobile applications currently in the pipeline.",
+    "target": "in the pipeline",
+    "vi": "Công ty công nghệ hiện có ba ứng dụng di động sáng tạo đang được triển khai."
+   }
+  ],
+  "id": "c1-in-the-pipeline",
+  "image_query": "product designers sketching prototype desk",
+  "ipa": "/ˌɪn ðə ˈpaɪplaɪn/",
+  "meaning_vi": "đang được chuẩn bị",
+  "meaning_vi_extra": "đang triển khai; sắp ra mắt",
+  "pos": "phrase",
+  "topic": "Technology",
+  "word": "in the pipeline",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "operate in the red",
+   "deeply in the red",
+   "slip into the red"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Spending more money than you earn; operating at a financial loss.",
+  "examples": [
+   {
+    "en": "After overspending on holiday gifts, his personal bank account remained in the red.",
+    "target": "in the red",
+    "vi": "Sau khi chi tiêu quá mức cho quà tặng kỳ nghỉ, tài khoản ngân hàng cá nhân của anh ấy vẫn bị âm."
+   },
+   {
+    "en": "Two consecutive years of declining exports left the textile company deeply in the red.",
+    "target": "in the red",
+    "vi": "Hai năm liên tiếp xuất khẩu sụt giảm đã khiến công ty dệt may rơi vào tình trạng thua lỗ nặng."
+   }
+  ],
+  "id": "c1-in-the-red",
+  "image_query": "red downward financial loss graph",
+  "ipa": "/ˌɪn ðə ˈred/",
+  "meaning_vi": "bị thua lỗ",
+  "meaning_vi_extra": "nợ nần; âm ngân sách",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "in the red",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "finish in the black",
+   "stay in the black",
+   "back in the black"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Making a profit and having money available rather than owing debt.",
+  "examples": [
+   {
+    "en": "By cooking at home more often, Maya kept her monthly budget in the black.",
+    "target": "in the black",
+    "vi": "Bằng cách nấu ăn ở nhà thường xuyên hơn, Maya giữ cho ngân sách hàng tháng của mình không bị thâm hụt."
+   },
+   {
+    "en": "Strong holiday retail demand helped the department store finish the fiscal year in the black.",
+    "target": "in the black",
+    "vi": "Nhu cầu bán lẻ mạnh mẽ dịp lễ đã giúp cửa hàng bách hóa kết thúc năm tài chính với kết quả có lãi."
+   }
+  ],
+  "id": "c1-in-the-black",
+  "image_query": "positive financial balance spreadsheet office",
+  "ipa": "/ˌɪn ðə ˈblæk/",
+  "meaning_vi": "có lãi",
+  "meaning_vi_extra": "dương ngân sách; không nợ",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "in the black",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "keep abreast of developments",
+   "keep abreast of trends",
+   "keep abreast of regulations"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To stay informed about the latest news, changes, or developments.",
+  "examples": [
+   {
+    "en": "I read morning newsletters daily to keep abreast of local traffic and weather updates.",
+    "target": "keep abreast of",
+    "vi": "Tôi đọc bản tin buổi sáng hàng ngày để theo kịp thông tin cập nhật về giao thông và thời tiết địa phương."
+   },
+   {
+    "en": "Accountants must attend annual workshops to keep abreast of new corporate tax regulations.",
+    "target": "keep abreast of",
+    "vi": "Kế toán viên phải tham dự các hội thảo hàng năm để cập nhật liên tục các quy định thuế doanh nghiệp mới."
+   }
+  ],
+  "id": "c1-keep-abreast-of",
+  "image_query": "person reading industry news tablet",
+  "ipa": "/ˌkiːp əˈbrest əv/",
+  "meaning_vi": "theo kịp thông tin",
+  "meaning_vi_extra": "cập nhật liên tục",
+  "pos": "phrase",
+  "topic": "Technology",
+  "word": "keep abreast of",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "lay the groundwork for future",
+   "lay the groundwork for growth"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To do early preparation that makes future success or work possible.",
+  "examples": [
+   {
+    "en": "Taking basic cooking classes laid the groundwork for his dream of opening a bistro.",
+    "target": "laid the groundwork for",
+    "vi": "Tham gia các lớp học nấu ăn cơ bản đã đặt nền móng cho ước mơ mở quán ăn nhỏ của anh ấy."
+   },
+   {
+    "en": "Early market surveys laid the groundwork for our successful product launch in Southeast Asia.",
+    "target": "laid the groundwork for",
+    "vi": "Các cuộc khảo sát thị trường ban đầu đã đặt nền móng cho sự ra mắt sản phẩm thành công của chúng tôi tại Đông Nam Á."
+   }
+  ],
+  "id": "c1-lay-the-groundwork-for",
+  "image_query": "architects planning building foundation blueprints",
+  "ipa": "/ˌleɪ ðə ˈɡraʊndwɜːrk fɔːr/",
+  "meaning_vi": "đặt nền móng cho",
+  "meaning_vi_extra": "chuẩn bị cơ sở cho",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "lay the groundwork for",
+  "word_family": [
+   "groundwork (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "leave no stone unturned in",
+   "leave no stone unturned to"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To try every possible method or search everywhere to achieve something.",
+  "examples": [
+   {
+    "en": "The family left no stone unturned while searching for their missing golden retriever.",
+    "target": "left no stone unturned",
+    "vi": "Gia đình đã tìm kiếm khắp mọi nơi không bỏ sót chỗ nào khi đi tìm chú chó tha mồi bị lạc."
+   },
+   {
+    "en": "Our quality auditors will leave no stone unturned when investigating the supplier security breach.",
+    "target": "leave no stone unturned",
+    "vi": "Các kiểm toán viên chất lượng của chúng tôi sẽ không bỏ sót bất kỳ manh mối nào khi điều tra sự cố bảo mật nhà cung cấp."
+   }
+  ],
+  "id": "c1-leave-no-stone-unturned",
+  "image_query": "auditor checking documents magnifying glass",
+  "ipa": "/ˌliːv noʊ ˌstoʊn ʌnˈtɜːrnd/",
+  "meaning_vi": "không bỏ sót cách nào",
+  "meaning_vi_extra": "dốc hết sức tìm kiếm",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "leave no stone unturned",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "create a level playing field",
+   "ensure a level playing field",
+   "maintain a level playing field"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A fair situation where everyone has the same rules and opportunities.",
+  "examples": [
+   {
+    "en": "Standardized test rules help create a level playing field for every scholarship applicant.",
+    "target": "level playing field",
+    "vi": "Quy chế thi chuẩn hóa giúp tạo ra một sân chơi bình đẳng cho mọi thí sinh xin học bổng."
+   },
+   {
+    "en": "Small online retailers asked regulators to ensure a level playing field against large monopolies.",
+    "target": "level playing field",
+    "vi": "Các nhà bán lẻ trực tuyến nhỏ đã đề nghị cơ quan quản lý đảm bảo sân chơi bình đẳng trước các tập đoàn độc quyền lớn."
+   }
+  ],
+  "id": "c1-level-playing-field",
+  "image_query": "balanced scale justice business fairness",
+  "ipa": "/ˌlevəl ˈpleɪɪŋ fiːld/",
+  "meaning_vi": "sân chơi bình đẳng",
+  "meaning_vi_extra": "môi trường cạnh tranh công bằng",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "level playing field",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "help move the needle",
+   "fail to move the needle"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make a noticeable difference or measurable improvement in a situation.",
+  "examples": [
+   {
+    "en": "Replacing old light bulbs with LED lamps really moved the needle on electric bills.",
+    "target": "moved the needle",
+    "vi": "Thay thế bóng đèn cũ bằng đèn LED thực sự đã tạo ra thay đổi rõ rệt trên hóa đơn tiền điện."
+   },
+   {
+    "en": "A slight discount failed to move the needle on sluggish seasonal appliance sales.",
+    "target": "move the needle",
+    "vi": "Mức giảm giá nhẹ đã không thể tạo tác động đáng kể lên doanh số thiết bị gia dụng theo mùa đang ế ẩm."
+   }
+  ],
+  "id": "c1-move-the-needle",
+  "image_query": "dashboard gauge needle rising performance",
+  "ipa": "/ˌmuːv ðə ˈniːdəl/",
+  "meaning_vi": "tạo tác động đáng kể",
+  "meaning_vi_extra": "mang lại khác biệt rõ",
+  "pos": "phrase",
+  "topic": "Marketing & Sales",
+  "word": "move the needle",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "get on the same page",
+   "keep everyone on the same page"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Agreeing about how something should be done and sharing the same understanding.",
+  "examples": [
+   {
+    "en": "Let us review the trip itinerary tonight so everyone is on the same page.",
+    "target": "on the same page",
+    "vi": "Tối nay chúng ta hãy xem lại lịch trình chuyến đi để mọi người cùng thống nhất ý kiến."
+   },
+   {
+    "en": "Weekly briefing meetings keep the marketing and engineering teams on the same page.",
+    "target": "on the same page",
+    "vi": "Các cuộc họp giao ban hàng tuần giúp đội ngũ tiếp thị và kỹ thuật cùng chung quan điểm."
+   }
+  ],
+  "id": "c1-on-the-same-page",
+  "image_query": "coworkers agreeing reviewing document together",
+  "ipa": "/ˌɑːn ðə seɪm ˈpeɪdʒ/",
+  "meaning_vi": "cùng chung quan điểm",
+  "meaning_vi_extra": "thống nhất ý kiến",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "on the same page",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "pave the way for growth",
+   "pave the way for cooperation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To create conditions that make a future development easier or possible.",
+  "examples": [
+   {
+    "en": "Faster fiber internet paved the way for remote work in small rural towns.",
+    "target": "paved the way for",
+    "vi": "Internet cáp quang nhanh hơn đã mở đường cho việc làm từ xa ở các thị trấn nông thôn nhỏ."
+   },
+   {
+    "en": "Yesterday's trade agreement paved the way for tariff-free agricultural exports between both countries.",
+    "target": "paved the way for",
+    "vi": "Hiệp định thương mại ngày hôm qua đã mở đường cho xuất khẩu nông sản miễn thuế giữa hai quốc gia."
+   }
+  ],
+  "id": "c1-pave-the-way-for",
+  "image_query": "handshake business agreement meeting room",
+  "ipa": "/ˌpeɪv ðə ˈweɪ fɔːr/",
+  "meaning_vi": "mở đường cho",
+  "meaning_vi_extra": "tạo điều kiện cho",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "pave the way for",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "manage to weather the storm",
+   "weather the financial storm"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To survive a difficult situation or crisis without suffering serious damage.",
+  "examples": [
+   {
+    "en": "Neighborhood shops helped each other weather the storm during the long road construction.",
+    "target": "weather the storm",
+    "vi": "Các cửa hàng lân cận đã giúp đỡ lẫn nhau vượt qua giai đoạn khó khăn trong suốt thời gian làm đường kéo dài."
+   },
+   {
+    "en": "Maintaining strong cash reserves allowed the airline to weather the storm of rising fuel prices.",
+    "target": "weather the storm",
+    "vi": "Việc duy trì dự trữ tiền mặt vững mạnh đã giúp hãng hàng không trụ vững qua cơn bão giá nhiên liệu tăng cao."
+   }
+  ],
+  "id": "c1-weather-the-storm",
+  "image_query": "lighthouse standing strong ocean storm",
+  "ipa": "/ˌweðər ðə ˈstɔːrm/",
+  "meaning_vi": "vượt qua sóng gió",
+  "meaning_vi_extra": "trụ vững qua khủng hoảng",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "weather the storm",
+  "word_family": []
+ }
+]

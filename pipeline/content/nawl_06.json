@@ -1,0 +1,1304 @@
+[
+ {
+  "collocations": [
+   "trans-Pacific route",
+   "trans-border trade",
+   "trans-Atlantic flight"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A prefix meaning across, through, or changing thoroughly.",
+  "examples": [
+   {
+    "en": "We took a long trans-Pacific flight to attend the conference.",
+    "target": "trans",
+    "vi": "Chúng tôi đã đi một chuyến bay dài xuyên Thái Bình Dương để tham dự hội nghị."
+   },
+   {
+    "en": "The logistics firm operates efficient trans-border delivery services across Europe.",
+    "target": "trans",
+    "vi": "Công ty hậu cần vận hành các dịch vụ giao hàng xuyên biên giới hiệu quả khắp châu Âu."
+   }
+  ],
+  "id": "nawl-trans",
+  "image_query": "cargo ship crossing ocean",
+  "ipa": "/træns/",
+  "meaning_vi": "xuyên qua, vượt qua",
+  "meaning_vi_extra": "chuyển đổi",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "trans",
+  "word_family": [
+   "transfer (v)",
+   "transport (v)",
+   "transform (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "irrigation system",
+   "irrigation canal",
+   "drip irrigation"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The supply of water to land or crops using pipes or channels.",
+  "examples": [
+   {
+    "en": "The farm installed a modern irrigation system for its dry fields.",
+    "target": "irrigation",
+    "vi": "Trang trại đã lắp đặt một hệ thống tưới tiêu hiện đại cho các cánh đồng khô hạn."
+   },
+   {
+    "en": "The county approved extra funding to upgrade local agricultural irrigation networks.",
+    "target": "irrigation",
+    "vi": "Hạt đã phê duyệt thêm kinh phí để nâng cấp mạng lưới tưới tiêu nông nghiệp địa phương."
+   }
+  ],
+  "id": "nawl-irrigation",
+  "image_query": "farm field water sprinkler irrigation",
+  "ipa": "/ˌɪrɪˈɡeɪʃən/",
+  "meaning_vi": "hệ thống tưới tiêu",
+  "meaning_vi_extra": "sự tưới nước",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "irrigation",
+  "word_family": [
+   "irrigate (v)",
+   "irrigated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "physical rehabilitation",
+   "rehabilitation center",
+   "rehabilitation program"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A program helping someone recover health or normal life after illness or injury.",
+  "examples": [
+   {
+    "en": "She started physical rehabilitation at the clinic after her knee surgery.",
+    "target": "rehabilitation",
+    "vi": "Cô ấy bắt đầu phục hồi chức năng thể chất tại phòng khám sau ca phẫu thuật đầu gối."
+   },
+   {
+    "en": "Our company insurance plan covers rehabilitation costs for injured full-time employees.",
+    "target": "rehabilitation",
+    "vi": "Gói bảo hiểm của công ty chúng tôi chi trả chi phí phục hồi chức năng cho nhân viên toàn thời gian bị thương."
+   }
+  ],
+  "id": "nawl-rehabilitation",
+  "image_query": "physical therapist helping patient walk",
+  "ipa": "/ˌriːəˌbɪlɪˈteɪʃən/",
+  "meaning_vi": "sự phục hồi chức năng",
+  "meaning_vi_extra": "sự cải tạo; sự khôi phục",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "rehabilitation",
+  "word_family": [
+   "rehabilitate (v)",
+   "rehabilitative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "create an illusion",
+   "optical illusion",
+   "under the illusion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A false idea or an image that looks real but is not.",
+  "examples": [
+   {
+    "en": "The large wall mirrors create the illusion of a much bigger room.",
+    "target": "illusion",
+    "vi": "Những chiếc gương lớn trên tường tạo ra ảo giác về một căn phòng rộng hơn nhiều."
+   },
+   {
+    "en": "Bright lighting gives shoppers the illusion that the retail store is very spacious.",
+    "target": "illusion",
+    "vi": "Ánh sáng rực rỡ mang lại cho người mua hàng cảm giác như cửa hàng bán lẻ rất rộng rãi."
+   }
+  ],
+  "id": "nawl-illusion",
+  "image_query": "optical illusion mirror reflection room",
+  "ipa": "/ɪˈluːʒən/",
+  "meaning_vi": "ảo giác, ảo ảnh",
+  "meaning_vi_extra": "ảo tưởng",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "illusion",
+  "word_family": [
+   "illusory (adj)",
+   "illusionist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "baseball bat",
+   "wooden bat",
+   "swing a bat"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A shaped wooden or metal stick used for hitting a ball in sports.",
+  "examples": [
+   {
+    "en": "He bought a new wooden baseball bat at the sporting goods store.",
+    "target": "bat",
+    "vi": "Anh ấy đã mua một chiếc gậy bóng chày bằng gỗ mới tại cửa hàng dụng cụ thể thao."
+   },
+   {
+    "en": "Our store offers a seasonal discount on aluminum bats for local school teams.",
+    "target": "bats",
+    "vi": "Cửa hàng chúng tôi có chương trình giảm giá theo mùa cho gậy nhôm dành cho các đội trường học địa phương."
+   }
+  ],
+  "id": "nawl-bat",
+  "image_query": "wooden baseball bat on grass",
+  "ipa": "/bæt/",
+  "meaning_vi": "gậy đánh bóng",
+  "meaning_vi_extra": "con dơi",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "bat",
+  "word_family": [
+   "batter (n)",
+   "batting (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "high fever",
+   "have a fever",
+   "reduce a fever"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A medical condition in which the body temperature is higher than normal.",
+  "examples": [
+   {
+    "en": "The doctor told him to rest at home until his fever goes down.",
+    "target": "fever",
+    "vi": "Bác sĩ khuyên anh ấy nghỉ ngơi ở nhà cho đến khi hết sốt."
+   },
+   {
+    "en": "Employees with a high fever are advised to take paid sick leave immediately.",
+    "target": "fever",
+    "vi": "Nhân viên bị sốt cao được khuyên nên xin nghỉ ốm hưởng lương ngay lập tức."
+   }
+  ],
+  "id": "nawl-fever",
+  "image_query": "sick person thermometer forehead fever",
+  "ipa": "/ˈfiːvər/",
+  "meaning_vi": "cơn sốt",
+  "meaning_vi_extra": "sự háo hức",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "fever",
+  "word_family": [
+   "feverish (adj)",
+   "feverishly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "economic paradox",
+   "face a paradox",
+   "seeming paradox"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A statement or situation that seems contradictory yet may actually be true.",
+  "examples": [
+   {
+    "en": "It is a strange paradox that working longer hours sometimes lowers productivity.",
+    "target": "paradox",
+    "vi": "Thật là một nghịch lý kỳ lạ khi làm việc nhiều giờ hơn đôi khi lại làm giảm năng suất."
+   },
+   {
+    "en": "Economists studied the paradox of rising prices during a period of weak demand.",
+    "target": "paradox",
+    "vi": "Các nhà kinh tế đã nghiên cứu nghịch lý giá cả tăng trong giai đoạn nhu cầu yếu."
+   }
+  ],
+  "id": "nawl-paradox",
+  "image_query": "confused businessman looking at chart",
+  "ipa": "/ˈpærədɑːks/",
+  "meaning_vi": "nghịch lý",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "paradox",
+  "word_family": [
+   "paradoxical (adj)",
+   "paradoxically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "kidney function",
+   "kidney disease",
+   "kidney health"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Either of the two body organs that filter waste from the blood.",
+  "examples": [
+   {
+    "en": "Drinking plenty of fresh water every day helps keep your kidneys healthy.",
+    "target": "kidneys",
+    "vi": "Uống nhiều nước sạch mỗi ngày giúp giữ cho thận của bạn khỏe mạnh."
+   },
+   {
+    "en": "The hospital opened a new medical center specializing in kidney care and treatment.",
+    "target": "kidney",
+    "vi": "Bệnh viện đã mở một trung tâm y tế mới chuyên chăm sóc và điều trị bệnh thận."
+   }
+  ],
+  "id": "nawl-kidney",
+  "image_query": "medical doctor holding kidney model",
+  "ipa": "/ˈkɪdni/",
+  "meaning_vi": "quả thận",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "kidney",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "natural predator",
+   "top predator",
+   "protect from predators"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "An animal that hunts, kills, and eats other animals for food.",
+  "examples": [
+   {
+    "en": "Owls are natural predators that help control mouse populations on local farms.",
+    "target": "predators",
+    "vi": "Cú là loài săn mồi tự nhiên giúp kiểm soát số lượng chuột tại các trang trại địa phương."
+   },
+   {
+    "en": "The wildlife documentary focused on large marine predators living near the coast.",
+    "target": "predators",
+    "vi": "Bộ phim tài liệu về động vật hoang dã tập trung vào các loài săn mồi lớn sống gần bờ biển."
+   }
+  ],
+  "id": "nawl-predator",
+  "image_query": "lion hunting in wild savanna",
+  "ipa": "/ˈpredətər/",
+  "meaning_vi": "động vật ăn thịt",
+  "meaning_vi_extra": "kẻ săn mồi",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "predator",
+  "word_family": [
+   "predatory (adj)",
+   "predation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "migrate to cities",
+   "migrate data",
+   "migrate systems"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To move from one place to another to live, work, or transfer data.",
+  "examples": [
+   {
+    "en": "Many young workers migrate to major cities in search of better jobs.",
+    "target": "migrate",
+    "vi": "Nhiều lao động trẻ di cư đến các thành phố lớn để tìm kiếm việc làm tốt hơn."
+   },
+   {
+    "en": "The IT department plans to migrate all company files this coming weekend.",
+    "target": "migrate",
+    "vi": "Phòng CNTT dự định chuyển toàn bộ dữ liệu công ty vào cuối tuần tới."
+   }
+  ],
+  "id": "nawl-migrate",
+  "image_query": "flock of birds flying sunset",
+  "ipa": "/ˈmaɪɡreɪt/",
+  "meaning_vi": "di cư",
+  "meaning_vi_extra": "chuyển dữ liệu; di chuyển",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "migrate",
+  "word_family": [
+   "migration (n)",
+   "migrant (n)",
+   "migratory (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "infinity pool",
+   "stretch to infinity",
+   "approach infinity"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Time or space that has no end or limit.",
+  "examples": [
+   {
+    "en": "From the mountain top, the ocean seemed to stretch out to infinity.",
+    "target": "infinity",
+    "vi": "Từ đỉnh núi, đại dương dường như trải dài đến vô tận."
+   },
+   {
+    "en": "The luxury hotel features a heated infinity pool overlooking the city bay.",
+    "target": "infinity",
+    "vi": "Khách sạn sang trọng có một hồ bơi vô cực nước ấm nhìn ra vịnh thành phố."
+   }
+  ],
+  "id": "nawl-infinity",
+  "image_query": "hotel infinity pool overlooking ocean",
+  "ipa": "/ɪnˈfɪnəti/",
+  "meaning_vi": "vô cực, vô tận",
+  "meaning_vi_extra": "sự vô hạn",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "infinity",
+  "word_family": [
+   "infinite (adj)",
+   "infinitely (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "shallow water",
+   "shallow end",
+   "shallow river"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Having only a short distance from the top to the bottom.",
+  "examples": [
+   {
+    "en": "Children should only swim in the shallow end of the hotel pool.",
+    "target": "shallow",
+    "vi": "Trẻ em chỉ nên bơi ở khu vực nước nông của hồ bơi khách sạn."
+   },
+   {
+    "en": "Small cargo boats are used to deliver goods across the shallow river.",
+    "target": "shallow",
+    "vi": "Các thuyền chở hàng nhỏ được dùng để giao hàng qua con sông nước cạn."
+   }
+  ],
+  "id": "nawl-shallow",
+  "image_query": "clear shallow beach water sand",
+  "ipa": "/ˈʃæloʊ/",
+  "meaning_vi": "nông, cạn",
+  "meaning_vi_extra": "hời hợt",
+  "pos": "adjective",
+  "topic": "Everyday Life",
+  "word": "shallow",
+  "word_family": [
+   "shallowness (n)",
+   "shallowly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "fundamentally different",
+   "fundamentally change",
+   "fundamentally flawed"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a basic, central, and very important way.",
+  "examples": [
+   {
+    "en": "Their two ideas about office design are fundamentally different from each other.",
+    "target": "fundamentally",
+    "vi": "Hai ý tưởng của họ về thiết kế văn phòng về cơ bản là khác nhau."
+   },
+   {
+    "en": "New digital payment tools have fundamentally changed how small shops serve customers.",
+    "target": "fundamentally",
+    "vi": "Các công cụ thanh toán kỹ thuật số mới đã thay đổi cơ bản cách các cửa hàng nhỏ phục vụ khách hàng."
+   }
+  ],
+  "id": "nawl-fundamentally",
+  "image_query": "business team planning strategy whiteboard",
+  "ipa": "/ˌfʌndəˈmentəli/",
+  "meaning_vi": "về cơ bản",
+  "meaning_vi_extra": "một cách cốt lõi",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "fundamentally",
+  "word_family": [
+   "fundamental (adj)",
+   "fundamentals (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "hepatitis vaccine",
+   "hepatitis screening",
+   "treat hepatitis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A serious liver disease that causes inflammation, yellow skin, and fever.",
+  "examples": [
+   {
+    "en": "Travelers are advised to get a hepatitis vaccine before visiting that region.",
+    "target": "hepatitis",
+    "vi": "Du khách được khuyên nên tiêm vắc-xin phòng viêm gan trước khi đến khu vực đó."
+   },
+   {
+    "en": "The health clinic provides free screening tests for hepatitis to local residents.",
+    "target": "hepatitis",
+    "vi": "Phòng khám y tế cung cấp xét nghiệm sàng lọc viêm gan miễn phí cho người dân địa phương."
+   }
+  ],
+  "id": "nawl-hepatitis",
+  "image_query": "doctor preparing vaccine syringe clinic",
+  "ipa": "/ˌhepəˈtaɪtɪs/",
+  "meaning_vi": "bệnh viêm gan",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "hepatitis",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "contradictory information",
+   "contradictory reports",
+   "contradictory statements"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Containing statements or ideas that disagree with or oppose each other.",
+  "examples": [
+   {
+    "en": "The two witnesses gave contradictory reports about what happened in the lobby.",
+    "target": "contradictory",
+    "vi": "Hai nhân chứng đã đưa ra những báo cáo mâu thuẫn về những gì đã xảy ra ở sảnh."
+   },
+   {
+    "en": "Managers must clarify contradictory guidelines before sending the policy handbook to staff.",
+    "target": "contradictory",
+    "vi": "Các quản lý phải làm rõ những hướng dẫn mâu thuẫn trước khi gửi sổ tay chính sách cho nhân viên."
+   }
+  ],
+  "id": "nawl-contradictory",
+  "image_query": "two people arguing office documents",
+  "ipa": "/ˌkɑːntrəˈdɪktəri/",
+  "meaning_vi": "mâu thuẫn, trái ngược",
+  "meaning_vi_extra": "",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "contradictory",
+  "word_family": [
+   "contradict (v)",
+   "contradiction (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "warm sensation",
+   "burning sensation",
+   "physical sensation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A physical feeling produced when your body senses something like touch or heat.",
+  "examples": [
+   {
+    "en": "Drinking hot ginger tea gives a warm sensation on a cold morning.",
+    "target": "sensation",
+    "vi": "Uống trà gừng nóng mang lại cảm giác ấm áp vào một buổi sáng lạnh giá."
+   },
+   {
+    "en": "Please tell your dentist immediately if you feel any sharp pain sensation.",
+    "target": "sensation",
+    "vi": "Vui lòng báo ngay cho nha sĩ nếu bạn cảm thấy bất kỳ cảm giác đau nhói nào."
+   }
+  ],
+  "id": "nawl-sensation",
+  "image_query": "person holding warm coffee cup",
+  "ipa": "/senˈseɪʃən/",
+  "meaning_vi": "cảm giác",
+  "meaning_vi_extra": "sự chấn động",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "sensation",
+  "word_family": [
+   "sense (n)",
+   "sensational (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "fall prey to",
+   "easy prey",
+   "hunt prey"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "An animal that is hunted, killed, and eaten by another animal.",
+  "examples": [
+   {
+    "en": "Eagles have sharp eyesight that helps them spot small prey from high above.",
+    "target": "prey",
+    "vi": "Đại bàng có thị lực sắc bén giúp chúng phát hiện con mồi nhỏ từ trên cao."
+   },
+   {
+    "en": "Online shoppers should be careful not to fall prey to fake discount emails.",
+    "target": "prey",
+    "vi": "Người mua sắm trực tuyến nên cẩn thận để không trở thành nạn nhân của các email giảm giá giả mạo."
+   }
+  ],
+  "id": "nawl-prey",
+  "image_query": "eagle flying hunting over field",
+  "ipa": "/preɪ/",
+  "meaning_vi": "con mồi",
+  "meaning_vi_extra": "nạn nhân",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "prey",
+  "word_family": [
+   "prey (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "cyclic pattern",
+   "cyclic trend",
+   "cyclic demand"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Happening again and again in the same regular order or pattern.",
+  "examples": [
+   {
+    "en": "Many tourist towns experience cyclic changes in visitor numbers every summer.",
+    "target": "cyclic",
+    "vi": "Nhiều thị trấn du lịch trải qua những thay đổi theo chu kỳ về lượng khách vào mỗi mùa hè."
+   },
+   {
+    "en": "Financial analysts monitor cyclic market trends before recommending new long-term investments.",
+    "target": "cyclic",
+    "vi": "Các nhà phân tích tài chính theo dõi các xu hướng thị trường mang tính chu kỳ trước khi đề xuất các khoản đầu tư dài hạn mới."
+   }
+  ],
+  "id": "nawl-cyclic",
+  "image_query": "stock market chart wave cycle",
+  "ipa": "/ˈsaɪklɪk/",
+  "meaning_vi": "có tính chu kỳ",
+  "meaning_vi_extra": "tuần hoàn",
+  "pos": "adjective",
+  "topic": "Finance & Banking",
+  "word": "cyclic",
+  "word_family": [
+   "cycle (n)",
+   "cyclical (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "reduce friction",
+   "surface friction",
+   "cause friction"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The force created when two surfaces rub or slide against each other.",
+  "examples": [
+   {
+    "en": "Adding oil to bicycle chains reduces friction and helps them move smoothly.",
+    "target": "friction",
+    "vi": "Tra dầu vào xích xe đạp giúp giảm ma sát và giúp chúng chuyển động trơn tru."
+   },
+   {
+    "en": "Factory technicians inspect the conveyor belts weekly to prevent damage from excess friction.",
+    "target": "friction",
+    "vi": "Các kỹ thuật viên nhà máy kiểm tra băng chuyền hàng tuần để ngăn hư hỏng do ma sát quá mức."
+   }
+  ],
+  "id": "nawl-friction",
+  "image_query": "mechanic lubricating machine gears oil",
+  "ipa": "/ˈfrɪkʃən/",
+  "meaning_vi": "lực ma sát",
+  "meaning_vi_extra": "sự xích mích",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "friction",
+  "word_family": [
+   "frictional (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "in parentheses",
+   "inside a parenthesis",
+   "closing parenthesis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Either of the curved marks ( and ) used around extra text in writing.",
+  "examples": [
+   {
+    "en": "Please put the area code inside a parenthesis before typing the phone number.",
+    "target": "parenthesis",
+    "vi": "Vui lòng đặt mã vùng vào trong dấu ngoặc đơn trước khi nhập số điện thoại."
+   },
+   {
+    "en": "The editor placed the updated budget figures in parentheses for clearer reading.",
+    "target": "parentheses",
+    "vi": "Biên tập viên đã đặt các số liệu ngân sách cập nhật trong dấu ngoặc đơn để dễ đọc hơn."
+   }
+  ],
+  "id": "nawl-parenthesis",
+  "image_query": "person typing document on laptop",
+  "ipa": "/pəˈrenθəsɪs/",
+  "meaning_vi": "dấu ngoặc đơn",
+  "meaning_vi_extra": "lời giải thích thêm",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "parenthesis",
+  "word_family": [
+   "parenthetical (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "noble cause",
+   "noble effort",
+   "noble character"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Having fine personal qualities such as honesty, courage, and generosity.",
+  "examples": [
+   {
+    "en": "Volunteering to help elderly neighbors on weekends is a very noble effort.",
+    "target": "noble",
+    "vi": "Tình nguyện giúp đỡ những người hàng xóm lớn tuổi vào cuối tuần là một nỗ lực rất cao quý."
+   },
+   {
+    "en": "The company supports the noble cause of funding clean water projects worldwide.",
+    "target": "noble",
+    "vi": "Công ty ủng hộ mục đích cao đẹp là tài trợ cho các dự án nước sạch trên toàn thế giới."
+   }
+  ],
+  "id": "nawl-noble",
+  "image_query": "volunteers helping community charity event",
+  "ipa": "/ˈnoʊbəl/",
+  "meaning_vi": "cao thượng, cao quý",
+  "meaning_vi_extra": "thuộc quý tộc",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "noble",
+  "word_family": [
+   "nobly (adv)",
+   "nobility (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "rich in potassium",
+   "potassium levels",
+   "source of potassium"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A soft silvery metal element used in farming fertilizers and found in food.",
+  "examples": [
+   {
+    "en": "Fresh bananas and potatoes are great natural sources of daily potassium.",
+    "target": "potassium",
+    "vi": "Chuối tươi và khoai tây là nguồn cung cấp kali tự nhiên tuyệt vời hàng ngày."
+   },
+   {
+    "en": "The nutrition label lists the exact amount of potassium in each bottled drink.",
+    "target": "potassium",
+    "vi": "Nhãn dinh dưỡng ghi rõ lượng kali chính xác có trong mỗi chai đồ uống."
+   }
+  ],
+  "id": "nawl-potassium",
+  "image_query": "fresh bananas avocados healthy food",
+  "ipa": "/pəˈtæsiəm/",
+  "meaning_vi": "chất kali",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "potassium",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "reactive approach",
+   "highly reactive",
+   "reactive maintenance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Showing a quick response or easily reacting to changes or events.",
+  "examples": [
+   {
+    "en": "Some people have sensitive skin that is highly reactive to strong soaps.",
+    "target": "reactive",
+    "vi": "Một số người có làn da nhạy cảm rất dễ phản ứng với các loại xà phòng mạnh."
+   },
+   {
+    "en": "Instead of a reactive approach, our support team plans ahead for busy seasons.",
+    "target": "reactive",
+    "vi": "Thay vì cách tiếp cận bị động đối phó, đội ngũ hỗ trợ của chúng tôi lập kế hoạch trước cho các mùa cao điểm."
+   }
+  ],
+  "id": "nawl-reactive",
+  "image_query": "scientist testing liquid in laboratory",
+  "ipa": "/riˈæktɪv/",
+  "meaning_vi": "dễ phản ứng",
+  "meaning_vi_extra": "mang tính đối phó",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "reactive",
+  "word_family": [
+   "react (v)",
+   "reaction (n)",
+   "reactivity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "genetically modified",
+   "genetically engineered",
+   "genetically related"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a way controlled by or relating to genes.",
+  "examples": [
+   {
+    "en": "Some people believe genetically modified crops grow better in very dry weather.",
+    "target": "genetically",
+    "vi": "Một số người tin rằng cây trồng biến đổi gen phát triển tốt hơn trong thời tiết rất khô hạn."
+   },
+   {
+    "en": "Food labels must clearly inform shoppers if ingredients were genetically engineered.",
+    "target": "genetically",
+    "vi": "Nhãn thực phẩm phải thông báo rõ cho người mua nếu nguyên liệu được biến đổi gen."
+   }
+  ],
+  "id": "nawl-genetically",
+  "image_query": "scientist examining plant in greenhouse",
+  "ipa": "/dʒəˈnetɪkli/",
+  "meaning_vi": "về mặt di truyền",
+  "meaning_vi_extra": "biến đổi gen",
+  "pos": "adverb",
+  "topic": "Dining & Food",
+  "word": "genetically",
+  "word_family": [
+   "genetic (adj)",
+   "genetics (n)",
+   "gene (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "sense of realism",
+   "economic realism",
+   "political realism"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Accepting situations as they really are and dealing with them practically.",
+  "examples": [
+   {
+    "en": "The director praised the film for its honesty and sense of realism.",
+    "target": "realism",
+    "vi": "Đạo diễn đã khen ngợi bộ phim vì sự chân thực và tính hiện thực của nó."
+   },
+   {
+    "en": "Board members urged greater realism when setting next year's sales targets.",
+    "target": "realism",
+    "vi": "Các thành viên hội đồng quản trị kêu gọi tính thực tế cao hơn khi đặt mục tiêu doanh số năm tới."
+   }
+  ],
+  "id": "nawl-realism",
+  "image_query": "business executives reviewing realistic budget",
+  "ipa": "/ˈriːəlɪzəm/",
+  "meaning_vi": "chủ nghĩa hiện thực",
+  "meaning_vi_extra": "tính thực tế",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "realism",
+  "word_family": [
+   "real (adj)",
+   "realistic (adj)",
+   "realist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "chemotherapy treatment",
+   "undergo chemotherapy",
+   "chemotherapy session"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The treatment of serious diseases like cancer using strong chemical drugs.",
+  "examples": [
+   {
+    "en": "The patient visits the hospital clinic every Tuesday morning for chemotherapy.",
+    "target": "chemotherapy",
+    "vi": "Bệnh nhân đến phòng khám bệnh viện vào mỗi sáng thứ Ba để hóa trị."
+   },
+   {
+    "en": "Our medical foundation raised funds to support local clinics offering chemotherapy treatments.",
+    "target": "chemotherapy",
+    "vi": "Quỹ y tế của chúng tôi đã gây quỹ để hỗ trợ các phòng khám địa phương cung cấp phương pháp hóa trị."
+   }
+  ],
+  "id": "nawl-chemotherapy",
+  "image_query": "doctor talking to patient hospital",
+  "ipa": "/ˌkiːmoʊˈθerəpi/",
+  "meaning_vi": "hóa trị",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "chemotherapy",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "capillary wall",
+   "blood capillary",
+   "tiny capillaries"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Any of the tiniest blood vessels connecting arteries and veins in the body.",
+  "examples": [
+   {
+    "en": "Nutrients pass through thin capillary walls to reach cells throughout the body.",
+    "target": "capillary",
+    "vi": "Chất dinh dưỡng đi qua thành mao mạch mỏng để đến các tế bào khắp cơ thể."
+   },
+   {
+    "en": "The medical device uses a tiny sensor to measure blood flow in capillaries.",
+    "target": "capillaries",
+    "vi": "Thiết bị y tế sử dụng một cảm biến nhỏ để đo lưu lượng máu trong các mao mạch."
+   }
+  ],
+  "id": "nawl-capillary",
+  "image_query": "medical microscope blood cells laboratory",
+  "ipa": "/ˈkæpəleri/",
+  "meaning_vi": "mao mạch",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "capillary",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "alien life",
+   "alien planet",
+   "friendly alien"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A creature or person believed to come from another planet.",
+  "examples": [
+   {
+    "en": "The children enjoyed watching a funny cartoon movie about a friendly alien.",
+    "target": "alien",
+    "vi": "Lũ trẻ rất thích xem một bộ phim hoạt hình vui nhộn về một người ngoài hành tinh thân thiện."
+   },
+   {
+    "en": "The science fiction film about friendly aliens earned top box office sales.",
+    "target": "aliens",
+    "vi": "Bộ phim khoa học viễn tưởng về người ngoài hành tinh thân thiện đã đạt doanh thu phòng vé hàng đầu."
+   }
+  ],
+  "id": "nawl-alien",
+  "image_query": "cinema audience watching sci-fi movie",
+  "ipa": "/ˈeɪliən/",
+  "meaning_vi": "người ngoài hành tinh",
+  "meaning_vi_extra": "người nước ngoài; xa lạ",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "alien",
+  "word_family": [
+   "alien (adj)",
+   "alienate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "invert a bottle",
+   "invert the order",
+   "invert the image"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To turn something upside down or put it in the opposite order.",
+  "examples": [
+   {
+    "en": "Remember to invert the cake pan carefully after it cools completely.",
+    "target": "invert",
+    "vi": "Hãy nhớ úp ngược khuôn bánh cẩn thận sau khi bánh nguội hoàn toàn."
+   },
+   {
+    "en": "The packaging machine inverts empty glass bottles before washing them with steam.",
+    "target": "inverts",
+    "vi": "Máy đóng gói lật ngược các chai thủy tinh rỗng trước khi rửa chúng bằng hơi nước."
+   }
+  ],
+  "id": "nawl-invert",
+  "image_query": "glass bottles upside down factory",
+  "ipa": "/ɪnˈvɜːrt/",
+  "meaning_vi": "đảo ngược, lật ngược",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "invert",
+  "word_family": [
+   "inversion (n)",
+   "inverted (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "cotton thread",
+   "spool of thread",
+   "needle and thread"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A long, thin strand of cotton, silk, or fiber used for sewing.",
+  "examples": [
+   {
+    "en": "She used dark blue thread to sew the missing button back on.",
+    "target": "thread",
+    "vi": "Cô ấy dùng sợi chỉ màu xanh đậm để khâu lại chiếc cúc bị mất."
+   },
+   {
+    "en": "The textile factory ordered five hundred spools of strong polyester thread.",
+    "target": "thread",
+    "vi": "Nhà máy dệt đã đặt hàng năm trăm cuộn chỉ polyester bền chắc."
+   }
+  ],
+  "id": "nawl-thread",
+  "image_query": "colorful sewing thread spools needle",
+  "ipa": "/θred/",
+  "meaning_vi": "sợi chỉ",
+  "meaning_vi_extra": "chủ đề thảo luận; ren ốc",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "thread",
+  "word_family": [
+   "thread (v)",
+   "threaded (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "clay pot",
+   "clay soil",
+   "modeling clay"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Heavy, sticky earth that can be shaped and baked to make pottery.",
+  "examples": [
+   {
+    "en": "Students in the weekend art class shaped bowls out of soft clay.",
+    "target": "clay",
+    "vi": "Học viên trong lớp mỹ thuật cuối tuần đã nặn bát từ đất sét mềm."
+   },
+   {
+    "en": "Our gift shop sells handmade clay mugs produced by local ceramic artists.",
+    "target": "clay",
+    "vi": "Cửa hàng quà tặng của chúng tôi bán cốc đất sét thủ công do các nghệ nhân gốm địa phương sản xuất."
+   }
+  ],
+  "id": "nawl-clay",
+  "image_query": "hands shaping pottery clay wheel",
+  "ipa": "/kleɪ/",
+  "meaning_vi": "đất sét",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "clay",
+  "word_family": [
+   "clayey (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "hair dye",
+   "fabric dye",
+   "natural dye"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A liquid or substance used to change the color of hair or cloth.",
+  "examples": [
+   {
+    "en": "The hair salon uses natural plant dye that is gentle on hair.",
+    "target": "dye",
+    "vi": "Tiệm làm tóc sử dụng thuốc nhuộm thực vật tự nhiên dịu nhẹ cho tóc."
+   },
+   {
+    "en": "All fabric dyes used at our clothing plant meet strict safety standards.",
+    "target": "dyes",
+    "vi": "Tất cả thuốc nhuộm vải sử dụng tại nhà máy may mặc của chúng tôi đều đáp ứng tiêu chuẩn an toàn nghiêm ngặt."
+   }
+  ],
+  "id": "nawl-dye",
+  "image_query": "colorful fabric dye bottles workshop",
+  "ipa": "/daɪ/",
+  "meaning_vi": "thuốc nhuộm",
+  "meaning_vi_extra": "nhuộm màu",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "dye",
+  "word_family": [
+   "dye (v)",
+   "dyed (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "transcribe notes",
+   "transcribe an interview",
+   "transcribe audio"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To write down or type spoken words from a recording or speech.",
+  "examples": [
+   {
+    "en": "My assistant will transcribe the interview notes before the afternoon meeting.",
+    "target": "transcribe",
+    "vi": "Trợ lý của tôi sẽ chép lại ghi chú phỏng vấn trước cuộc họp buổi chiều."
+   },
+   {
+    "en": "New office software can automatically transcribe recorded conference calls into text files.",
+    "target": "transcribe",
+    "vi": "Phần mềm văn phòng mới có thể tự động chuyển các cuộc gọi hội nghị đã ghi âm thành tệp văn bản."
+   }
+  ],
+  "id": "nawl-transcribe",
+  "image_query": "person wearing headphones typing laptop",
+  "ipa": "/trænˈskraɪb/",
+  "meaning_vi": "chép lại, ghi lại",
+  "meaning_vi_extra": "phiên âm",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "transcribe",
+  "word_family": [
+   "transcription (n)",
+   "transcript (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "damp cloth",
+   "damp weather",
+   "damp basement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Slightly wet, often in an unpleasant or cold way.",
+  "examples": [
+   {
+    "en": "Wipe the wooden kitchen table with a clean damp cloth after dinner.",
+    "target": "damp",
+    "vi": "Hãy lau bàn bếp bằng gỗ với một chiếc khăn ẩm sạch sau bữa tối."
+   },
+   {
+    "en": "The inspector checked the warehouse basement for damp walls after heavy rain.",
+    "target": "damp",
+    "vi": "Thanh tra đã kiểm tra tầng hầm nhà kho để tìm các bức tường bị ẩm sau trận mưa lớn."
+   }
+  ],
+  "id": "nawl-damp",
+  "image_query": "wet window glass rain drops",
+  "ipa": "/dæmp/",
+  "meaning_vi": "ẩm ướt",
+  "meaning_vi_extra": "sự ẩm thấp",
+  "pos": "adjective",
+  "topic": "Housing & Property",
+  "word": "damp",
+  "word_family": [
+   "dampen (v)",
+   "dampness (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "critically important",
+   "critically injured",
+   "think critically"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In a very serious, dangerous, or vitally important way.",
+  "examples": [
+   {
+    "en": "Two passengers were critically injured in the bus accident near the airport.",
+    "target": "critically",
+    "vi": "Hai hành khách đã bị thương nặng trong vụ tai nạn xe buýt gần sân bay."
+   },
+   {
+    "en": "Good communication skills are critically important for team leaders managing remote staff.",
+    "target": "critically",
+    "vi": "Kỹ năng giao tiếp tốt là vô cùng quan trọng đối với các trưởng nhóm quản lý nhân viên làm việc từ xa."
+   }
+  ],
+  "id": "nawl-critically",
+  "image_query": "executives reviewing important project plan",
+  "ipa": "/ˈkrɪtɪkli/",
+  "meaning_vi": "một cách nghiêm trọng",
+  "meaning_vi_extra": "rất quan trọng; mang tính phê bình",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "critically",
+  "word_family": [
+   "critical (adj)",
+   "criticize (v)",
+   "critic (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "secrete hormones",
+   "secrete fluid",
+   "secrete sweat"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To produce and release a liquid substance from a cell or gland.",
+  "examples": [
+   {
+    "en": "Special glands under the skin secrete sweat to cool the body down.",
+    "target": "secrete",
+    "vi": "Các tuyến đặc biệt dưới da tiết ra mồ hôi để làm mát cơ thể."
+   },
+   {
+    "en": "Medical researchers study how human organs secrete hormones during periods of stress.",
+    "target": "secrete",
+    "vi": "Các nhà nghiên cứu y học tìm hiểu cách các cơ quan của con người tiết ra hormone trong thời gian căng thẳng."
+   }
+  ],
+  "id": "nawl-secrete",
+  "image_query": "scientist researching medical lab samples",
+  "ipa": "/sɪˈkriːt/",
+  "meaning_vi": "tiết ra",
+  "meaning_vi_extra": "cất giấu",
+  "pos": "verb",
+  "topic": "Health & Fitness",
+  "word": "secrete",
+  "word_family": [
+   "secretion (n)",
+   "secretory (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "hip pain",
+   "hip joint",
+   "hip injury"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The area on either side of the body below the waist.",
+  "examples": [
+   {
+    "en": "She felt a mild pain in her left hip after jogging today.",
+    "target": "hip",
+    "vi": "Cô ấy cảm thấy hơi đau ở hông trái sau khi chạy bộ hôm nay."
+   },
+   {
+    "en": "Ergonomic office chairs help reduce hip and lower back strain for staff.",
+    "target": "hip",
+    "vi": "Ghế văn phòng công thái học giúp giảm căng thẳng vùng hông và lưng dưới cho nhân viên."
+   }
+  ],
+  "id": "nawl-hip",
+  "image_query": "runner stretching leg hip outdoor",
+  "ipa": "/hɪp/",
+  "meaning_vi": "hông",
+  "meaning_vi_extra": "sành điệu",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "hip",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "coffee plantation",
+   "tea plantation",
+   "rubber plantation"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A large farm area where crops like coffee, tea, or rubber grow.",
+  "examples": [
+   {
+    "en": "We toured a scenic green tea plantation during our vacation last spring.",
+    "target": "plantation",
+    "vi": "Chúng tôi đã tham quan một đồn điền trà xanh tuyệt đẹp trong kỳ nghỉ mùa xuân năm ngoái."
+   },
+   {
+    "en": "The café sources its roasted beans directly from a family-owned coffee plantation.",
+    "target": "plantation",
+    "vi": "Quán cà phê lấy nguồn hạt rang trực tiếp từ một đồn điền cà phê của gia đình."
+   }
+  ],
+  "id": "nawl-plantation",
+  "image_query": "green tea plantation hills landscape",
+  "ipa": "/plænˈteɪʃən/",
+  "meaning_vi": "đồn điền",
+  "meaning_vi_extra": "khu trồng cây",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "plantation",
+  "word_family": [
+   "plant (v)",
+   "planter (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "from now onwards",
+   "move onwards",
+   "from today onwards"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Moving forward in space or continuing into the future from a time.",
+  "examples": [
+   {
+    "en": "The hikers rested briefly before walking onwards toward the mountain shelter.",
+    "target": "onwards",
+    "vi": "Những người đi bộ đường dài nghỉ ngơi một lát trước khi tiếp tục tiến về phía lán trên núi."
+   },
+   {
+    "en": "From next Monday onwards, the main office will open thirty minutes earlier.",
+    "target": "onwards",
+    "vi": "Từ thứ Hai tuần tới trở đi, văn phòng chính sẽ mở cửa sớm hơn ba mươi phút."
+   }
+  ],
+  "id": "nawl-onwards",
+  "image_query": "hikers walking forward mountain trail",
+  "ipa": "/ˈɑːnwərdz/",
+  "meaning_vi": "về phía trước",
+  "meaning_vi_extra": "trở đi",
+  "pos": "adverb",
+  "topic": "Office",
+  "word": "onwards",
+  "word_family": [
+   "onward (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "double helix",
+   "spiral helix",
+   "helix structure"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A three-dimensional spiral shape like a spring or a winding staircase.",
+  "examples": [
+   {
+    "en": "The museum features a tall staircase shaped like a giant spiral helix.",
+    "target": "helix",
+    "vi": "Bảo tàng có một cầu thang cao được tạo hình giống như một đường xoắn ốc khổng lồ."
+   },
+   {
+    "en": "Biotech scientists studied the double helix structure of DNA in the lab.",
+    "target": "helix",
+    "vi": "Các nhà khoa học công nghệ sinh học đã nghiên cứu cấu trúc xoắn kép của DNA trong phòng thí nghiệm."
+   }
+  ],
+  "id": "nawl-helix",
+  "image_query": "spiral staircase helix architecture building",
+  "ipa": "/ˈhiːlɪks/",
+  "meaning_vi": "hình xoắn ốc",
+  "meaning_vi_extra": "đường xoắn",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "helix",
+  "word_family": [
+   "helical (adj)"
+  ]
+ }
+]

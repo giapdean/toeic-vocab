@@ -1,7 +1,7 @@
 // Core domain types shared across the app.
 
 export type PlacementBand = 'B1' | 'B2' | 'B3' | 'B4' | 'B5' | 'B6'
-export type Band = PlacementBand | 'B7'
+export type Band = PlacementBand | 'B7' | 'B8' | 'B9'
 
 export interface Example {
   en: string

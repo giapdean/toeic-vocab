@@ -1,0 +1,1310 @@
+[
+ {
+  "collocations": [
+   "irrespective of age",
+   "irrespective of cost",
+   "irrespective of experience"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Without considering or being affected by something.",
+  "examples": [
+   {
+    "en": "All employees receive the same training irrespective of their job title.",
+    "target": "irrespective of",
+    "vi": "Tất cả nhân viên đều được đào tạo như nhau bất kể chức danh của họ."
+   },
+   {
+    "en": "Our warranty covers manufacturing defects irrespective of where the product was purchased.",
+    "target": "irrespective of",
+    "vi": "Bảo hành của chúng tôi áp dụng cho lỗi sản xuất bất kể sản phẩm được mua ở đâu."
+   }
+  ],
+  "id": "c1-irrespective-of",
+  "image_query": "diverse office team meeting together",
+  "ipa": "/ˌɪrɪˈspektɪv əv/",
+  "meaning_vi": "bất kể, không phân biệt",
+  "meaning_vi_extra": "không tính đến",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "irrespective of",
+  "word_family": [
+   "irrespective (adj)",
+   "respective (adj)",
+   "respectively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "in deference to wishes",
+   "in deference to seniority",
+   "act in deference to"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Out of polite respect for someone else's wishes or authority.",
+  "examples": [
+   {
+    "en": "We postponed the vote in deference to the absent board members.",
+    "target": "in deference to",
+    "vi": "Chúng tôi đã hoãn cuộc bỏ phiếu để tôn trọng các thành viên hội đồng vắng mặt."
+   },
+   {
+    "en": "In deference to our senior partner, the firm revised its expansion timeline.",
+    "target": "In deference to",
+    "vi": "Để tôn trọng đối tác cấp cao, công ty đã điều chỉnh lại tiến độ mở rộng."
+   }
+  ],
+  "id": "c1-in-deference-to",
+  "image_query": "business executive listening respectfully meeting",
+  "ipa": "/ɪn ˈdefərəns tuː/",
+  "meaning_vi": "để tôn trọng, chiều theo",
+  "meaning_vi_extra": "vì nể trọng",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "in deference to",
+  "word_family": [
+   "defer (v)",
+   "deference (n)",
+   "deferential (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "at the behest of management",
+   "act at the behest of",
+   "at the client's behest"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Because someone with authority asked or ordered it.",
+  "examples": [
+   {
+    "en": "The new policy was introduced at the behest of the director.",
+    "target": "at the behest of",
+    "vi": "Chính sách mới được ban hành theo yêu cầu của giám đốc."
+   },
+   {
+    "en": "An external audit was conducted at the behest of major shareholders.",
+    "target": "at the behest of",
+    "vi": "Một cuộc kiểm toán độc lập đã được thực hiện theo yêu cầu của các cổ đông lớn."
+   }
+  ],
+  "id": "c1-at-the-behest-of",
+  "image_query": "manager giving instructions to employee",
+  "ipa": "/æt ðə bɪˈhest əv/",
+  "meaning_vi": "theo yêu cầu của",
+  "meaning_vi_extra": "theo lệnh của",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "at the behest of",
+  "word_family": [
+   "behest (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "on the verge of bankruptcy",
+   "on the verge of signing",
+   "on the verge of collapse"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very close to experiencing or doing something soon.",
+  "examples": [
+   {
+    "en": "The local café was on the verge of closing last winter.",
+    "target": "on the verge of",
+    "vi": "Quán cà phê địa phương đã suýt phải đóng cửa vào mùa đông năm ngoái."
+   },
+   {
+    "en": "After heavy losses, the retail chain is on the verge of bankruptcy.",
+    "target": "on the verge of",
+    "vi": "Sau những khoản lỗ nặng, chuỗi bán lẻ đang đứng trên bờ vực phá sản."
+   }
+  ],
+  "id": "c1-on-the-verge-of",
+  "image_query": "worried business owner looking at bills",
+  "ipa": "/ɑːn ðə vɜːrdʒ əv/",
+  "meaning_vi": "trên bờ vực, sắp sửa",
+  "meaning_vi_extra": "suýt nữa",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "on the verge of",
+  "word_family": [
+   "verge (n)",
+   "verge (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "in the midst of negotiations",
+   "in the midst of crisis",
+   "in the midst of renovation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In the middle of an event, activity, or situation.",
+  "examples": [
+   {
+    "en": "Our department is in the midst of moving to a larger office.",
+    "target": "in the midst of",
+    "vi": "Phòng chúng tôi đang trong quá trình chuyển sang văn phòng lớn hơn."
+   },
+   {
+    "en": "The company launched a restructuring plan in the midst of declining sales.",
+    "target": "in the midst of",
+    "vi": "Công ty đã triển khai kế hoạch tái cơ cấu giữa lúc doanh số sụt giảm."
+   }
+  ],
+  "id": "c1-in-the-midst-of",
+  "image_query": "busy office workers packing moving boxes",
+  "ipa": "/ɪn ðə mɪdst əv/",
+  "meaning_vi": "giữa lúc, đang trong",
+  "meaning_vi_extra": "ở giữa",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "in the midst of",
+  "word_family": [
+   "midst (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "for the sake of clarity",
+   "for the sake of efficiency",
+   "for the sake of safety"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In order to help, improve, or maintain something.",
+  "examples": [
+   {
+    "en": "Please keep your report brief for the sake of saving time.",
+    "target": "for the sake of",
+    "vi": "Vui lòng giữ báo cáo ngắn gọn để tiết kiệm thời gian."
+   },
+   {
+    "en": "Management agreed to compromise for the sake of maintaining good labor relations.",
+    "target": "for the sake of",
+    "vi": "Ban giám đốc đồng ý nhượng bộ vì lợi ích của việc duy trì quan hệ lao động tốt."
+   }
+  ],
+  "id": "c1-for-the-sake-of",
+  "image_query": "coworkers shaking hands agreement office",
+  "ipa": "/fɔːr ðə seɪk əv/",
+  "meaning_vi": "vì lợi ích của",
+  "meaning_vi_extra": "nhằm mục đích",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "for the sake of",
+  "word_family": [
+   "sake (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "by way of explanation",
+   "by way of introduction",
+   "travel by way of"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "As a form or method of something; traveling through a place.",
+  "examples": [
+   {
+    "en": "The train travels to Boston by way of New Haven.",
+    "target": "by way of",
+    "vi": "Chuyến tàu đi đến Boston qua ngả New Haven."
+   },
+   {
+    "en": "She offered a gift basket by way of thanking the project team.",
+    "target": "by way of",
+    "vi": "Cô ấy tặng một giỏ quà như lời cảm ơn dành cho nhóm dự án."
+   }
+  ],
+  "id": "c1-by-way-of",
+  "image_query": "passenger train route map station",
+  "ipa": "/baɪ weɪ əv/",
+  "meaning_vi": "như là, thông qua",
+  "meaning_vi_extra": "đi qua ngả",
+  "pos": "phrase",
+  "topic": "Travel & Transportation",
+  "word": "by way of",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "as opposed to traditional",
+   "online as opposed to in-person",
+   "as opposed to last year"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In contrast with something else rather than the same.",
+  "examples": [
+   {
+    "en": "Most customers prefer online billing as opposed to paper statements.",
+    "target": "as opposed to",
+    "vi": "Hầu hết khách hàng thích hóa đơn trực tuyến thay vì sao kê giấy."
+   },
+   {
+    "en": "Our new campaign targets corporate clients as opposed to individual shoppers.",
+    "target": "as opposed to",
+    "vi": "Chiến dịch mới của chúng tôi nhắm đến khách hàng doanh nghiệp thay vì người mua lẻ."
+   }
+  ],
+  "id": "c1-as-opposed-to",
+  "image_query": "person comparing laptop and paper document",
+  "ipa": "/æz əˈpoʊzd tuː/",
+  "meaning_vi": "trái với, thay vì",
+  "meaning_vi_extra": "so với",
+  "pos": "phrase",
+  "topic": "Marketing & Sales",
+  "word": "as opposed to",
+  "word_family": [
+   "oppose (v)",
+   "opposite (adj)",
+   "opposition (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "contrary to expectations",
+   "contrary to policy",
+   "contrary to popular belief"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Opposite to or different from what was expected or stated.",
+  "examples": [
+   {
+    "en": "Contrary to the weather forecast, the outdoor event stayed completely dry.",
+    "target": "Contrary to",
+    "vi": "Trái ngược với dự báo thời tiết, sự kiện ngoài trời đã diễn ra hoàn toàn khô ráo."
+   },
+   {
+    "en": "Contrary to popular belief, the new software reduced our monthly operating costs.",
+    "target": "Contrary to",
+    "vi": "Trái với suy nghĩ phổ biến, phần mềm mới đã giúp giảm chi phí vận hành hằng tháng của chúng tôi."
+   }
+  ],
+  "id": "c1-contrary-to",
+  "image_query": "arrows pointing opposite directions street sign",
+  "ipa": "/ˈkɑːntreri tuː/",
+  "meaning_vi": "trái ngược với",
+  "meaning_vi_extra": "ngược lại với",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "contrary to",
+  "word_family": [
+   "contrary (adj)",
+   "contrary (n)",
+   "contrarily (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "in keeping with policy",
+   "in keeping with tradition",
+   "in keeping with standards"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Matching or agreeing with an established style, rule, or standard.",
+  "examples": [
+   {
+    "en": "The lobby redesign is in keeping with the building's historic style.",
+    "target": "in keeping with",
+    "vi": "Thiết kế lại sảnh chờ rất phù hợp với phong cách lịch sử của tòa nhà."
+   },
+   {
+    "en": "In keeping with company policy, all travel receipts must be submitted weekly.",
+    "target": "In keeping with",
+    "vi": "Phù hợp với chính sách công ty, mọi hóa đơn công tác phải được nộp hằng tuần."
+   }
+  ],
+  "id": "c1-in-keeping-with",
+  "image_query": "modern office interior matching brand design",
+  "ipa": "/ɪn ˈkiːpɪŋ wɪð/",
+  "meaning_vi": "phù hợp với",
+  "meaning_vi_extra": "nhất quán với",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "in keeping with",
+  "word_family": [
+   "keep (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "at variance with records",
+   "at variance with policy",
+   "be at variance with"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Disagreeing with or not matching another fact, rule, or opinion.",
+  "examples": [
+   {
+    "en": "His version of the meeting is at variance with the official minutes.",
+    "target": "at variance with",
+    "vi": "Lời kể của anh ấy về cuộc họp mâu thuẫn với biên bản chính thức."
+   },
+   {
+    "en": "The branch's reported revenue was at variance with the central accounting records.",
+    "target": "at variance with",
+    "vi": "Doanh thu báo cáo của chi nhánh không khớp với sổ sách kế toán trung tâm."
+   }
+  ],
+  "id": "c1-at-variance-with",
+  "image_query": "accountant checking mismatched financial spreadsheets",
+  "ipa": "/æt ˈveriəns wɪð/",
+  "meaning_vi": "mâu thuẫn với, khác với",
+  "meaning_vi_extra": "không nhất quán với",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "at variance with",
+  "word_family": [
+   "vary (v)",
+   "variance (n)",
+   "variant (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "in proportion to size",
+   "grow in proportion to",
+   "in proportion to effort"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Changing or measured fairly according to the size of something else.",
+  "examples": [
+   {
+    "en": "Shipping fees increase in proportion to the total weight of the package.",
+    "target": "in proportion to",
+    "vi": "Phí vận chuyển tăng tỷ lệ thuận với tổng trọng lượng của kiện hàng."
+   },
+   {
+    "en": "Annual bonuses are distributed in proportion to each salesperson's verified revenue.",
+    "target": "in proportion to",
+    "vi": "Tiền thưởng hằng năm được chia tương xứng với doanh thu đã xác minh của từng nhân viên bán hàng."
+   }
+  ],
+  "id": "c1-in-proportion-to",
+  "image_query": "bar chart rising financial growth",
+  "ipa": "/ɪn prəˈpɔːrʃən tuː/",
+  "meaning_vi": "tỷ lệ thuận với",
+  "meaning_vi_extra": "tương xứng với",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "in proportion to",
+  "word_family": [
+   "proportion (n)",
+   "proportional (adj)",
+   "proportionately (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "work in tandem with",
+   "in tandem with partners",
+   "operate in tandem with"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Working closely together or happening at the same time as something.",
+  "examples": [
+   {
+    "en": "The marketing team worked in tandem with designers on the brochure.",
+    "target": "in tandem with",
+    "vi": "Nhóm tiếp thị đã phối hợp cùng các nhà thiết kế để làm cuốn giới thiệu."
+   },
+   {
+    "en": "Our new mobile app operates in tandem with the cloud inventory system.",
+    "target": "in tandem with",
+    "vi": "Ứng dụng di động mới của chúng tôi hoạt động song song với hệ thống kho đám mây."
+   }
+  ],
+  "id": "c1-in-tandem-with",
+  "image_query": "two coworkers collaborating on laptop screen",
+  "ipa": "/ɪn ˈtændəm wɪð/",
+  "meaning_vi": "song song với, phối hợp",
+  "meaning_vi_extra": "cùng lúc với",
+  "pos": "phrase",
+  "topic": "Technology",
+  "word": "in tandem with",
+  "word_family": [
+   "tandem (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "declare null and void",
+   "become null and void",
+   "render null and void"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Having no legal force or official validity anymore.",
+  "examples": [
+   {
+    "en": "Without a signature, this discount voucher is null and void.",
+    "target": "null and void",
+    "vi": "Nếu không có chữ ký, phiếu giảm giá này sẽ không còn giá trị."
+   },
+   {
+    "en": "The lease becomes null and void if the tenant misses two payments.",
+    "target": "null and void",
+    "vi": "Hợp đồng thuê sẽ trở nên vô hiệu nếu người thuê trễ hai kỳ thanh toán."
+   }
+  ],
+  "id": "c1-null-and-void",
+  "image_query": "canceled contract document stamped void",
+  "ipa": "/nʌl ənd vɔɪd/",
+  "meaning_vi": "vô hiệu, không còn giá trị",
+  "meaning_vi_extra": "mất hiệu lực",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "null and void",
+  "word_family": [
+   "nullify (v)",
+   "void (adj)",
+   "void (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "agree to terms and conditions",
+   "subject to terms and conditions",
+   "standard terms and conditions"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The rules and requirements that apply to a contract or service.",
+  "examples": [
+   {
+    "en": "Please read the terms and conditions before clicking the accept button.",
+    "target": "terms and conditions",
+    "vi": "Vui lòng đọc kỹ các điều khoản và điều kiện trước khi nhấn nút đồng ý."
+   },
+   {
+    "en": "Both companies reviewed the contract's terms and conditions prior to signing.",
+    "target": "terms and conditions",
+    "vi": "Cả hai công ty đã rà soát các điều khoản và điều kiện hợp đồng trước khi ký kết."
+   }
+  ],
+  "id": "c1-terms-and-conditions",
+  "image_query": "person reading printed legal contract page",
+  "ipa": "/tɜːrmz ənd kənˈdɪʃənz/",
+  "meaning_vi": "các điều khoản và điều kiện",
+  "meaning_vi_extra": "quy định sử dụng",
+  "pos": "phrase",
+  "topic": "Shopping & Retail",
+  "word": "terms and conditions",
+  "word_family": [
+   "term (n)",
+   "condition (n)",
+   "conditional (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "legally binding upon",
+   "binding upon all parties",
+   "binding upon the company"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Legally requiring a person or organization to obey an agreement.",
+  "examples": [
+   {
+    "en": "The new safety rules are binding upon everyone inside the warehouse.",
+    "target": "binding upon",
+    "vi": "Các quy tắc an toàn mới có tính bắt buộc đối với mọi người trong kho."
+   },
+   {
+    "en": "Once signed, the settlement agreement is binding upon both corporate parties.",
+    "target": "binding upon",
+    "vi": "Sau khi ký, thỏa thuận hòa giải có giá trị ràng buộc đối với cả hai doanh nghiệp."
+   }
+  ],
+  "id": "c1-binding-upon",
+  "image_query": "business partners signing legal contract",
+  "ipa": "/ˈbaɪndɪŋ əˈpɑːn/",
+  "meaning_vi": "có giá trị ràng buộc với",
+  "meaning_vi_extra": "bắt buộc đối với",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "binding upon",
+  "word_family": [
+   "bind (v)",
+   "binding (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "contingent upon approval",
+   "contingent upon funding",
+   "contingent upon passing"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Depending on a future event or condition before happening.",
+  "examples": [
+   {
+    "en": "The outdoor picnic is contingent upon clear weather this Saturday.",
+    "target": "contingent upon",
+    "vi": "Buổi dã ngoại ngoài trời tùy thuộc vào thời tiết nắng ráo thứ Bảy này."
+   },
+   {
+    "en": "Final approval of the loan is contingent upon verifying your income.",
+    "target": "contingent upon",
+    "vi": "Việc phê duyệt khoản vay cuối cùng phụ thuộc vào việc xác minh thu nhập của bạn."
+   }
+  ],
+  "id": "c1-contingent-upon",
+  "image_query": "manager reviewing loan approval checklist",
+  "ipa": "/kənˈtɪndʒənt əˈpɑːn/",
+  "meaning_vi": "phụ thuộc vào, tùy thuộc",
+  "meaning_vi_extra": "có điều kiện dựa trên",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "contingent upon",
+  "word_family": [
+   "contingency (n)",
+   "contingent (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "without prejudice to rights",
+   "without prejudice to claims",
+   "apply without prejudice to"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Without harming or taking away any existing legal rights or claims.",
+  "examples": [
+   {
+    "en": "You may accept this partial refund without prejudice to further claims.",
+    "target": "without prejudice to",
+    "vi": "Bạn có thể nhận khoản hoàn tiền một phần này mà không ảnh hưởng đến các khiếu nại tiếp theo."
+   },
+   {
+    "en": "The contract amendment applies without prejudice to previously agreed payment terms.",
+    "target": "without prejudice to",
+    "vi": "Phụ lục hợp đồng được áp dụng mà không phương hại đến các điều khoản thanh toán đã thỏa thuận trước đó."
+   }
+  ],
+  "id": "c1-without-prejudice-to",
+  "image_query": "lawyer reviewing contract clauses desk",
+  "ipa": "/wɪˈðaʊt ˈpredʒədɪs tuː/",
+  "meaning_vi": "không ảnh hưởng đến",
+  "meaning_vi_extra": "không phương hại đến",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "without prejudice to",
+  "word_family": [
+   "prejudice (n)",
+   "prejudice (v)",
+   "prejudicial (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "take precedence over everything",
+   "safety takes precedence over",
+   "take legal precedence over"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To be treated as more important than something else.",
+  "examples": [
+   {
+    "en": "Urgent customer orders always take precedence over routine warehouse tasks.",
+    "target": "take precedence over",
+    "vi": "Các đơn hàng khẩn cấp của khách luôn được ưu tiên hơn công việc kho thường ngày."
+   },
+   {
+    "en": "Workplace safety regulations take precedence over production deadlines at our plant.",
+    "target": "take precedence over",
+    "vi": "Quy định an toàn lao động được ưu tiên hơn tiến độ sản xuất tại nhà máy của chúng tôi."
+   }
+  ],
+  "id": "c1-take-precedence-over",
+  "image_query": "manager prioritizing urgent office tasks sticky notes",
+  "ipa": "/teɪk ˈpresɪdəns ˈoʊvər/",
+  "meaning_vi": "được ưu tiên hơn",
+  "meaning_vi_extra": "có vị trí cao hơn",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "take precedence over",
+  "word_family": [
+   "precede (v)",
+   "precedence (n)",
+   "precedent (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "in the interim period",
+   "serve in the interim",
+   "manage in the interim"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "During the time between two events or before a final change.",
+  "examples": [
+   {
+    "en": "Our main printer is broken; please use the hallway machine in the interim.",
+    "target": "in the interim",
+    "vi": "Máy in chính bị hỏng; vui lòng dùng máy ở hành lang trong thời gian chờ sửa."
+   },
+   {
+    "en": "The board is recruiting a new CFO; Ms. Park will serve in the interim.",
+    "target": "in the interim",
+    "vi": "Hội đồng đang tuyển giám đốc tài chính mới; cô Park sẽ đảm nhiệm trong thời gian chờ đợi."
+   }
+  ],
+  "id": "c1-in-the-interim",
+  "image_query": "person waiting in modern office lobby",
+  "ipa": "/ɪn ði ˈɪntərɪm/",
+  "meaning_vi": "trong thời gian chờ đợi",
+  "meaning_vi_extra": "trong lúc đó",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "in the interim",
+  "word_family": [
+   "interim (adj)",
+   "interim (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "please find enclosed herewith",
+   "documents enclosed herewith",
+   "payment enclosed herewith"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Included inside the same envelope, package, or message.",
+  "examples": [
+   {
+    "en": "Please sign the application form enclosed herewith and return it Friday.",
+    "target": "enclosed herewith",
+    "vi": "Vui lòng ký vào mẫu đơn đính kèm theo đây và gửi lại vào thứ Sáu."
+   },
+   {
+    "en": "Enclosed herewith are the updated price list and our annual catalog.",
+    "target": "Enclosed herewith",
+    "vi": "Được gửi kèm theo đây là bảng giá cập nhật và danh mục sản phẩm hằng năm của chúng tôi."
+   }
+  ],
+  "id": "c1-enclosed-herewith",
+  "image_query": "business letter and documents inside envelope",
+  "ipa": "/ɪnˈkloʊzd hɪrˈwɪð/",
+  "meaning_vi": "được đính kèm theo đây",
+  "meaning_vi_extra": "gửi kèm theo thư này",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "enclosed herewith",
+  "word_family": [
+   "enclose (v)",
+   "enclosure (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "notify in due course",
+   "respond in due course",
+   "resolve in due course"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "At the appropriate or expected time in the future.",
+  "examples": [
+   {
+    "en": "We received your application and will contact you in due course.",
+    "target": "in due course",
+    "vi": "Chúng tôi đã nhận được hồ sơ của bạn và sẽ liên hệ lại vào thời điểm thích hợp."
+   },
+   {
+    "en": "The committee will announce the final audit results in due course.",
+    "target": "in due course",
+    "vi": "Ủy ban sẽ công bố kết quả kiểm toán cuối cùng đúng theo trình tự."
+   }
+  ],
+  "id": "c1-in-due-course",
+  "image_query": "hourglass on office desk next to laptop",
+  "ipa": "/ɪn duː kɔːrs/",
+  "meaning_vi": "đúng lúc, khi thích hợp",
+  "meaning_vi_extra": "sớm thôi; theo trình tự",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "in due course",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "closed until further notice",
+   "suspended until further notice",
+   "valid until further notice"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Continuing in the current way until someone officially changes it.",
+  "examples": [
+   {
+    "en": "The west parking lot is closed for repairs until further notice.",
+    "target": "until further notice",
+    "vi": "Bãi đỗ xe phía tây sẽ đóng cửa để sửa chữa cho đến khi có thông báo mới."
+   },
+   {
+    "en": "All international deliveries to that region are suspended until further notice.",
+    "target": "until further notice",
+    "vi": "Mọi chuyến giao hàng quốc tế tới khu vực đó bị tạm ngừng cho đến khi có thông báo mới."
+   }
+  ],
+  "id": "c1-until-further-notice",
+  "image_query": "closed sign hanging on shop glass door",
+  "ipa": "/ənˈtɪl ˈfɜːrðər ˈnoʊtɪs/",
+  "meaning_vi": "đến khi có thông báo",
+  "meaning_vi_extra": "cho tới khi thay đổi",
+  "pos": "phrase",
+  "topic": "Travel & Transportation",
+  "word": "until further notice",
+  "word_family": [
+   "notify (v)",
+   "notice (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "take effect immediately",
+   "policy effective immediately",
+   "resignation effective immediately"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Starting to apply right away from this exact moment.",
+  "examples": [
+   {
+    "en": "Smoking is banned anywhere on campus, effective immediately.",
+    "target": "effective immediately",
+    "vi": "Việc hút thuốc bị cấm ở mọi nơi trong khuôn viên, có hiệu lực ngay lập tức."
+   },
+   {
+    "en": "Effective immediately, Ms. Chen is promoted to regional operations manager.",
+    "target": "Effective immediately",
+    "vi": "Có hiệu lực ngay lập tức, cô Chen được thăng chức làm giám đốc vận hành khu vực."
+   }
+  ],
+  "id": "c1-effective-immediately",
+  "image_query": "manager posting official memo on office board",
+  "ipa": "/ɪˈfektɪv ɪˈmiːdiətli/",
+  "meaning_vi": "có hiệu lực ngay",
+  "meaning_vi_extra": "áp dụng ngay lập tức",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "effective immediately",
+  "word_family": [
+   "effect (n)",
+   "effective (adj)",
+   "immediately (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "retroactive to January",
+   "pay raise retroactive to",
+   "effective retroactive to"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Applying backward to an earlier date in the past.",
+  "examples": [
+   {
+    "en": "The pay raise is retroactive to the first day of January.",
+    "target": "retroactive to",
+    "vi": "Đợt tăng lương này được tính hồi tố từ ngày đầu tiên của tháng Một."
+   },
+   {
+    "en": "Our updated tax deduction is retroactive to the start of the quarter.",
+    "target": "retroactive to",
+    "vi": "Khoản khấu trừ thuế cập nhật của chúng tôi có hiệu lực hồi tố từ đầu quý."
+   }
+  ],
+  "id": "c1-retroactive-to",
+  "image_query": "calendar page turning back to previous month",
+  "ipa": "/ˌretroʊˈæktɪv tuː/",
+  "meaning_vi": "có hiệu lực hồi tố",
+  "meaning_vi_extra": "tính lùi từ ngày",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "retroactive to",
+  "word_family": [
+   "retroactive (adj)",
+   "retroactively (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "negotiate in good faith",
+   "act in good faith",
+   "entered in good faith"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "With honest intentions and without trying to trick anyone.",
+  "examples": [
+   {
+    "en": "The customer returned the extra change in good faith.",
+    "target": "in good faith",
+    "vi": "Vị khách đã trả lại số tiền thừa với thiện chí trung thực."
+   },
+   {
+    "en": "Both unions and executives entered the contract talks in good faith.",
+    "target": "in good faith",
+    "vi": "Cả công đoàn và ban điều hành đều bước vào đàm phán hợp đồng với thiện chí."
+   }
+  ],
+  "id": "c1-in-good-faith",
+  "image_query": "business people shaking hands smiling office",
+  "ipa": "/ɪn ɡʊd feɪθ/",
+  "meaning_vi": "với thiện chí, trung thực",
+  "meaning_vi_extra": "tin tưởng ngay tình",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "in good faith",
+  "word_family": [
+   "faith (n)",
+   "faithful (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "under no circumstances should",
+   "under no circumstances must",
+   "under no circumstances allowed"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Never, regardless of the situation or reasons.",
+  "examples": [
+   {
+    "en": "Under no circumstances should you share your building access card.",
+    "target": "Under no circumstances",
+    "vi": "Bạn tuyệt đối không được chia sẻ thẻ ra vào tòa nhà của mình."
+   },
+   {
+    "en": "Employees must under no circumstances store confidential client data on personal drives.",
+    "target": "under no circumstances",
+    "vi": "Nhân viên tuyệt đối không được lưu trữ dữ liệu khách hàng bảo mật trên ổ đĩa cá nhân."
+   }
+  ],
+  "id": "c1-under-no-circumstances",
+  "image_query": "security warning sign restricted office door",
+  "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+  "meaning_vi": "tuyệt đối không",
+  "meaning_vi_extra": "dù thế nào cũng không",
+  "pos": "phrase",
+  "topic": "Technology",
+  "word": "under no circumstances",
+  "word_family": [
+   "circumstance (n)",
+   "circumstantial (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "hired on a provisional basis",
+   "approved on a provisional basis",
+   "operate on a provisional basis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Temporarily arranged and possibly changing later when finalized.",
+  "examples": [
+   {
+    "en": "The café hired two extra servers on a provisional basis.",
+    "target": "on a provisional basis",
+    "vi": "Quán cà phê đã tuyển thêm hai nhân viên phục vụ trên cơ sở tạm thời."
+   },
+   {
+    "en": "Your membership is approved on a provisional basis pending background verification.",
+    "target": "on a provisional basis",
+    "vi": "Tư cách thành viên của bạn được chấp thuận tạm thời trong khi chờ xác minh lý lịch."
+   }
+  ],
+  "id": "c1-on-a-provisional-basis",
+  "image_query": "temporary worker badge on office desk",
+  "ipa": "/ɑːn ə prəˈvɪʒənəl ˈbeɪsɪs/",
+  "meaning_vi": "trên cơ sở tạm thời",
+  "meaning_vi_extra": "tạm thời chờ duyệt",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "on a provisional basis",
+  "word_family": [
+   "provisional (adj)",
+   "provisionally (adv)",
+   "provision (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "only as a last resort",
+   "used as a last resort",
+   "lender of last resort"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Only when every other option or solution has failed.",
+  "examples": [
+   {
+    "en": "We only use overnight courier delivery as a last resort.",
+    "target": "as a last resort",
+    "vi": "Chúng tôi chỉ dùng dịch vụ chuyển phát qua đêm như giải pháp cuối cùng."
+   },
+   {
+    "en": "The board will consider cutting staff hours only as a last resort.",
+    "target": "as a last resort",
+    "vi": "Hội đồng quản trị sẽ chỉ xem xét cắt giảm giờ làm như biện pháp cuối cùng."
+   }
+  ],
+  "id": "c1-as-a-last-resort",
+  "image_query": "stressed manager holding head at desk",
+  "ipa": "/æz ə læst rɪˈzɔːrt/",
+  "meaning_vi": "như giải pháp cuối cùng",
+  "meaning_vi_extra": "biện pháp bất đắc dĩ",
+  "pos": "phrase",
+  "topic": "Finance & Banking",
+  "word": "as a last resort",
+  "word_family": [
+   "resort (n)",
+   "resort (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "for the foreseeable future",
+   "continue in the foreseeable future",
+   "change in the foreseeable future"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "As far ahead in time as anyone can reasonably predict.",
+  "examples": [
+   {
+    "en": "Ticket prices will remain unchanged in the foreseeable future.",
+    "target": "in the foreseeable future",
+    "vi": "Giá vé sẽ giữ nguyên không đổi trong tương lai gần."
+   },
+   {
+    "en": "Management has no plans to relocate the factory in the foreseeable future.",
+    "target": "in the foreseeable future",
+    "vi": "Ban giám đốc không có kế hoạch di dời nhà máy trong tương lai gần."
+   }
+  ],
+  "id": "c1-in-the-foreseeable-future",
+  "image_query": "executive looking out glass office window",
+  "ipa": "/ɪn ðə fɔːrˈsiːəbəl ˈfjuːtʃər/",
+  "meaning_vi": "trong tương lai gần",
+  "meaning_vi_extra": "trong thời gian tới",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "in the foreseeable future",
+  "word_family": [
+   "foresee (v)",
+   "foreseeable (adj)",
+   "unforeseen (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "remain for the time being",
+   "pause for the time being",
+   "sufficient for the time being"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "For now, though things may change later.",
+  "examples": [
+   {
+    "en": "Please store the extra boxes in room 204 for the time being.",
+    "target": "for the time being",
+    "vi": "Vui lòng cất các thùng dư ở phòng 204 tạm thời trong lúc này."
+   },
+   {
+    "en": "For the time being, our team will continue using the old accounting software.",
+    "target": "For the time being",
+    "vi": "Tạm thời hiện tại, nhóm chúng tôi sẽ tiếp tục sử dụng phần mềm kế toán cũ."
+   }
+  ],
+  "id": "c1-for-the-time-being",
+  "image_query": "cardboard boxes stacked in office hallway",
+  "ipa": "/fɔːr ðə taɪm ˈbiːɪŋ/",
+  "meaning_vi": "tạm thời hiện tại",
+  "meaning_vi_extra": "trước mắt",
+  "pos": "phrase",
+  "topic": "Office",
+  "word": "for the time being",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "check as a matter of course",
+   "happen as a matter of course",
+   "done as a matter of course"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Happening normally and routinely without special effort or discussion.",
+  "examples": [
+   {
+    "en": "Hotel guests receive complimentary Wi-Fi as a matter of course.",
+    "target": "as a matter of course",
+    "vi": "Khách lưu trú tại khách sạn được dùng Wi-Fi miễn phí như một thông lệ."
+   },
+   {
+    "en": "Every shipment is inspected for damage as a matter of course.",
+    "target": "as a matter of course",
+    "vi": "Mọi lô hàng đều được kiểm tra hư hỏng theo quy trình thường lệ."
+   }
+  ],
+  "id": "c1-as-a-matter-of-course",
+  "image_query": "warehouse worker inspecting boxes with clipboard",
+  "ipa": "/æz ə ˈmætər əv kɔːrs/",
+  "meaning_vi": "như một thông lệ",
+  "meaning_vi_extra": "theo quy trình thường lệ",
+  "pos": "phrase",
+  "topic": "Manufacturing & Logistics",
+  "word": "as a matter of course",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "by and large successful",
+   "by and large satisfied",
+   "agree by and large"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "On the whole; considering most cases or aspects together.",
+  "examples": [
+   {
+    "en": "By and large, visitors enjoyed the newly renovated museum café.",
+    "target": "By and large",
+    "vi": "Nhìn chung, du khách rất thích quán cà phê bảo tàng mới được cải tạo."
+   },
+   {
+    "en": "Customer feedback on our updated return policy has been positive by and large.",
+    "target": "by and large",
+    "vi": "Nhìn chung, phản hồi của khách hàng về chính sách đổi trả mới là tích cực."
+   }
+  ],
+  "id": "c1-by-and-large",
+  "image_query": "happy customers sitting in modern cafe",
+  "ipa": "/baɪ ənd lɑːrdʒ/",
+  "meaning_vi": "nhìn chung, đại đa số",
+  "meaning_vi_extra": "nói chung",
+  "pos": "phrase",
+  "topic": "Marketing & Sales",
+  "word": "by and large",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "try to no avail",
+   "search to no avail",
+   "all to no avail"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Without achieving the desired result despite trying hard.",
+  "examples": [
+   {
+    "en": "I restarted my laptop three times, but to no avail.",
+    "target": "to no avail",
+    "vi": "Tôi đã khởi động lại máy tính xách tay ba lần nhưng vô ích."
+   },
+   {
+    "en": "The sales team tried lowering prices to boost demand, all to no avail.",
+    "target": "to no avail",
+    "vi": "Đội ngũ bán hàng đã thử giảm giá để kích cầu, nhưng tất cả đều không thành công."
+   }
+  ],
+  "id": "c1-to-no-avail",
+  "image_query": "frustrated worker staring at broken laptop",
+  "ipa": "/tuː noʊ əˈveɪl/",
+  "meaning_vi": "vô ích, không thành công",
+  "meaning_vi_extra": "không mang lại kết quả",
+  "pos": "phrase",
+  "topic": "Technology",
+  "word": "to no avail",
+  "word_family": [
+   "avail (v)",
+   "avail (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "beyond the scope of work",
+   "beyond the scope of agreement",
+   "fall beyond the scope of"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Outside the limits of what someone or something can cover.",
+  "examples": [
+   {
+    "en": "Replacing old kitchen pipes is beyond the scope of our cleaning contract.",
+    "target": "beyond the scope of",
+    "vi": "Việc thay đường ống bếp cũ nằm ngoài phạm vi hợp đồng vệ sinh của chúng tôi."
+   },
+   {
+    "en": "Evaluating international tax law falls beyond the scope of this internal audit.",
+    "target": "beyond the scope of",
+    "vi": "Việc đánh giá luật thuế quốc tế nằm ngoài phạm vi của cuộc kiểm toán nội bộ này."
+   }
+  ],
+  "id": "c1-beyond-the-scope-of",
+  "image_query": "project manager pointing outside whiteboard diagram",
+  "ipa": "/bɪˈjɑːnd ðə skoʊp əv/",
+  "meaning_vi": "ngoài phạm vi của",
+  "meaning_vi_extra": "vượt quá giới hạn",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "beyond the scope of",
+  "word_family": [
+   "scope (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "within the purview of management",
+   "fall within the purview of",
+   "within the purview of law"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Inside the area of responsibility, authority, or control of someone.",
+  "examples": [
+   {
+    "en": "Approving staff vacation requests falls within the purview of department supervisors.",
+    "target": "within the purview of",
+    "vi": "Việc phê duyệt đơn nghỉ phép của nhân viên thuộc thẩm quyền của trưởng bộ phận."
+   },
+   {
+    "en": "Supplier compliance issues are handled within the purview of our legal office.",
+    "target": "within the purview of",
+    "vi": "Các vấn đề tuân thủ của nhà cung cấp được xử lý trong thẩm quyền của văn phòng pháp chế."
+   }
+  ],
+  "id": "c1-within-the-purview-of",
+  "image_query": "human resources manager signing approval form",
+  "ipa": "/wɪˈðɪn ðə ˈpɜːrvjuː əv/",
+  "meaning_vi": "thuộc thẩm quyền của",
+  "meaning_vi_extra": "nằm trong phạm vi",
+  "pos": "phrase",
+  "topic": "Personnel & HR",
+  "word": "within the purview of",
+  "word_family": [
+   "purview (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "at odds with colleagues",
+   "at odds with policy",
+   "at odds with goals"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In disagreement or conflict with someone or something else.",
+  "examples": [
+   {
+    "en": "The two managers are often at odds with each other over scheduling.",
+    "target": "at odds with",
+    "vi": "Hai người quản lý thường bất đồng với nhau về việc sắp xếp lịch trình."
+   },
+   {
+    "en": "Cutting quality corners is at odds with our brand's core promise.",
+    "target": "at odds with",
+    "vi": "Việc cắt giảm chất lượng đi ngược lại với cam kết cốt lõi của thương hiệu chúng tôi."
+   }
+  ],
+  "id": "c1-at-odds-with",
+  "image_query": "two colleagues arguing in conference room",
+  "ipa": "/æt ɑːdz wɪð/",
+  "meaning_vi": "bất đồng với, trái với",
+  "meaning_vi_extra": "mâu thuẫn với",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "at odds with",
+  "word_family": [
+   "odds (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "fall in arrears",
+   "rent in arrears",
+   "paid in arrears"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Late in paying money that is owed, or paid after work.",
+  "examples": [
+   {
+    "en": "The tenant fell two months in arrears on his apartment rent.",
+    "target": "in arrears",
+    "vi": "Người thuê nhà đã nợ quá hạn tiền thuê căn hộ hai tháng."
+   },
+   {
+    "en": "Several corporate accounts are currently in arrears and require immediate follow-up.",
+    "target": "in arrears",
+    "vi": "Một số tài khoản doanh nghiệp hiện đang quá hạn thanh toán và cần được đôn đốc ngay."
+   }
+  ],
+  "id": "c1-in-arrears",
+  "image_query": "overdue invoice stamped red on desk",
+  "ipa": "/ɪn əˈrɪrz/",
+  "meaning_vi": "nợ quá hạn, trả sau",
+  "meaning_vi_extra": "chậm thanh toán",
+  "pos": "phrase",
+  "topic": "Housing & Property",
+  "word": "in arrears",
+  "word_family": [
+   "arrears (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "put in jeopardy",
+   "jobs in jeopardy",
+   "deal in jeopardy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "In danger of failing, being lost, or suffering serious harm.",
+  "examples": [
+   {
+    "en": "If the flight is delayed further, our connection will be in jeopardy.",
+    "target": "in jeopardy",
+    "vi": "Nếu chuyến bay bị trễ thêm, chuyến nối tiếp của chúng tôi sẽ gặp nguy cơ bị lỡ."
+   },
+   {
+    "en": "Rising fuel prices have put the entire logistics merger in jeopardy.",
+    "target": "in jeopardy",
+    "vi": "Giá nhiên liệu tăng cao đã khiến thương vụ sáp nhập logistics rơi vào nguy cơ thất bại."
+   }
+  ],
+  "id": "c1-in-jeopardy",
+  "image_query": "concerned traveler checking flight board airport",
+  "ipa": "/ɪn ˈdʒepərdi/",
+  "meaning_vi": "đang gặp nguy cơ",
+  "meaning_vi_extra": "bị đe dọa",
+  "pos": "phrase",
+  "topic": "General Business",
+  "word": "in jeopardy",
+  "word_family": [
+   "jeopardize (v)",
+   "jeopardy (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "on par with competitors",
+   "perform on par with",
+   "on par with industry standards"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "At the same level of quality, value, or ability as something.",
+  "examples": [
+   {
+    "en": "The hotel's breakfast service is on par with top city restaurants.",
+    "target": "on par with",
+    "vi": "Dịch vụ bữa sáng của khách sạn ngang tầm với các nhà hàng hàng đầu trong thành phố."
+   },
+   {
+    "en": "This quarter's export volume is on par with last year's record high.",
+    "target": "on par with",
+    "vi": "Sản lượng xuất khẩu quý này ngang bằng với mức kỷ lục của năm ngoái."
+   }
+  ],
+  "id": "c1-on-par-with",
+  "image_query": "elegant hotel restaurant breakfast table",
+  "ipa": "/ɑːn pɑːr wɪð/",
+  "meaning_vi": "ngang bằng với",
+  "meaning_vi_extra": "tương đương với",
+  "pos": "phrase",
+  "topic": "Dining & Food",
+  "word": "on par with",
+  "word_family": [
+   "par (n)"
+  ]
+ }
+]

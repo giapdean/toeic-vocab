@@ -1,0 +1,1243 @@
+[
+ {
+  "collocations": [
+   "plans fall through",
+   "deal falls through",
+   "negotiations fall through"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to fail to happen or be completed as planned",
+  "examples": [
+   {
+    "en": "Our weekend travel plans fell through because of the heavy storm.",
+    "target": "fell through",
+    "vi": "Kế hoạch du lịch cuối tuần của chúng tôi đã đổ bể vì cơn bão lớn."
+   },
+   {
+    "en": "The merger deal fell through after both companies disagreed on the final price.",
+    "target": "fell through",
+    "vi": "Thỏa thuận sáp nhập đã bất thành sau khi hai công ty bất đồng về mức giá cuối cùng."
+   }
+  ],
+  "id": "c1-fall-through",
+  "image_query": "disappointed businesspeople canceled meeting office",
+  "ipa": "/ˌfɔːl ˈθruː/",
+  "meaning_vi": "thất bại, không thành",
+  "meaning_vi_extra": "đổ bể",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "fall through",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "fend off competition",
+   "fend off criticism",
+   "fend off questions"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to defend yourself against an attack, criticism, or competitor",
+  "examples": [
+   {
+    "en": "She tried to fend off tough questions from reporters after the event.",
+    "target": "fend off",
+    "vi": "Cô ấy cố gắng xoay xở trước những câu hỏi hóc búa từ phóng viên sau sự kiện."
+   },
+   {
+    "en": "Our firm cut prices to fend off aggressive competition from new online rivals.",
+    "target": "fend off",
+    "vi": "Công ty chúng tôi giảm giá để chống đỡ sự cạnh tranh gay gắt từ các đối thủ trực tuyến mới."
+   }
+  ],
+  "id": "c1-fend-off",
+  "image_query": "manager answering tough questions press conference",
+  "ipa": "/ˌfɛnd ˈɔːf/",
+  "meaning_vi": "đối phó, chống đỡ",
+  "meaning_vi_extra": "gạt bỏ; đẩy lùi",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "fend off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "fill in for a colleague",
+   "fill in for the manager",
+   "temporarily fill in for"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to do someone else's job temporarily while they are away",
+  "examples": [
+   {
+    "en": "Can you fill in for me at the front desk during lunch?",
+    "target": "fill in for",
+    "vi": "Bạn có thể trực thay tôi ở quầy lễ tân trong giờ ăn trưa được không?"
+   },
+   {
+    "en": "Ms. Kim will fill in for the sales director during his medical leave.",
+    "target": "fill in for",
+    "vi": "Cô Kim sẽ làm thay giám đốc kinh doanh trong thời gian ông ấy nghỉ bệnh."
+   }
+  ],
+  "id": "c1-fill-in-for",
+  "image_query": "coworker covering desk colleague office",
+  "ipa": "/ˌfɪl ˈɪn fɔːr/",
+  "meaning_vi": "làm thay, thay thế tạm",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "fill in for",
+  "word_family": [
+   "fill-in (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "follow through on a promise",
+   "follow through on commitments",
+   "follow through with a plan"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to complete an action or keep a promise you made",
+  "examples": [
+   {
+    "en": "He promised to send the report and quickly followed through.",
+    "target": "followed through",
+    "vi": "Anh ấy đã hứa gửi báo cáo và nhanh chóng thực hiện đúng hẹn."
+   },
+   {
+    "en": "Clients trust vendors who follow through on every commitment in the contract.",
+    "target": "follow through",
+    "vi": "Khách hàng tin tưởng những nhà cung cấp thực hiện đến cùng mọi cam kết trong hợp đồng."
+   }
+  ],
+  "id": "c1-follow-through",
+  "image_query": "businesswoman checking off completed tasks checklist",
+  "ipa": "/ˌfɑːloʊ ˈθruː/",
+  "meaning_vi": "thực hiện đến cùng",
+  "meaning_vi_extra": "làm theo đúng cam kết",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "follow through",
+  "word_family": [
+   "follow-through (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "follow up with a client",
+   "follow up on an email",
+   "follow up after a meeting"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to take further action or contact someone after an earlier event",
+  "examples": [
+   {
+    "en": "Please follow up with the hotel to confirm our group booking.",
+    "target": "follow up",
+    "vi": "Vui lòng liên hệ lại với khách sạn để xác nhận đặt phòng theo nhóm của chúng ta."
+   },
+   {
+    "en": "Sales representatives must follow up with potential clients within two business days.",
+    "target": "follow up",
+    "vi": "Nhân viên kinh doanh phải liên hệ theo dõi khách hàng tiềm năng trong vòng hai ngày làm việc."
+   }
+  ],
+  "id": "c1-follow-up",
+  "image_query": "office worker sending follow up email",
+  "ipa": "/ˌfɑːloʊ ˈʌp/",
+  "meaning_vi": "theo dõi tiếp, liên hệ lại",
+  "meaning_vi_extra": "kiểm tra lại",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "follow up",
+  "word_family": [
+   "follow-up (n)",
+   "follow-up (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "gear up for a launch",
+   "gear up for the season",
+   "gear up for expansion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to prepare yourself or an organization for an upcoming event or activity",
+  "examples": [
+   {
+    "en": "The store staff is gearing up for the busy holiday shopping season.",
+    "target": "gearing up for",
+    "vi": "Nhân viên cửa hàng đang chuẩn bị sẵn sàng cho mùa mua sắm lễ hội bận rộn."
+   },
+   {
+    "en": "Our manufacturing plant is gearing up for the launch of a new electric model.",
+    "target": "gearing up for",
+    "vi": "Nhà máy sản xuất của chúng tôi đang chuẩn bị cho việc ra mắt mẫu xe điện mới."
+   }
+  ],
+  "id": "c1-gear-up-for",
+  "image_query": "team preparing product launch meeting room",
+  "ipa": "/ˌɡɪr ˈʌp fɔːr/",
+  "meaning_vi": "chuẩn bị sẵn sàng cho",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "gear up for",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "hand over responsibility",
+   "hand over documents",
+   "hand over the keys"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "to give something or transfer responsibility to another person",
+  "examples": [
+   {
+    "en": "Guests must hand over their room keys before leaving the hotel.",
+    "target": "hand over",
+    "vi": "Khách phải trao lại chìa khóa phòng trước khi rời khách sạn."
+   },
+   {
+    "en": "The retiring manager will hand over his project files to his successor tomorrow.",
+    "target": "hand over",
+    "vi": "Người quản lý sắp nghỉ hưu sẽ bàn giao hồ sơ dự án cho người kế nhiệm vào ngày mai."
+   }
+  ],
+  "id": "c1-hand-over",
+  "image_query": "person handing over office keys document",
+  "ipa": "/ˌhænd ˈoʊvər/",
+  "meaning_vi": "bàn giao, trao lại",
+  "meaning_vi_extra": "giao nộp",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "hand over",
+  "word_family": [
+   "handover (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "head up a department",
+   "head up a project",
+   "head up a team"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to lead or be in charge of a team, department, or project",
+  "examples": [
+   {
+    "en": "David will head up our local volunteer committee next month.",
+    "target": "head up",
+    "vi": "David sẽ phụ trách ủy ban tình nguyện địa phương của chúng tôi vào tháng tới."
+   },
+   {
+    "en": "The board appointed Ms. Sato to head up the new regional marketing division.",
+    "target": "head up",
+    "vi": "Ban giám đốc đã bổ nhiệm bà Sato đứng đầu bộ phận tiếp thị khu vực mới."
+   }
+  ],
+  "id": "c1-head-up",
+  "image_query": "leader presenting team conference room",
+  "ipa": "/ˌhɛd ˈʌp/",
+  "meaning_vi": "đứng đầu, phụ trách",
+  "meaning_vi_extra": "dẫn dắt",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "head up",
+  "word_family": [
+   "head (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "hold off on a decision",
+   "hold off on buying",
+   "hold off until further notice"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to delay doing something or wait before making a decision",
+  "examples": [
+   {
+    "en": "Let us hold off on ordering lunch until everyone arrives.",
+    "target": "hold off",
+    "vi": "Hãy tạm hoãn việc đặt bữa trưa cho đến khi mọi người đến đủ."
+   },
+   {
+    "en": "Investors decided to hold off on new purchases until interest rates stabilize.",
+    "target": "hold off",
+    "vi": "Các nhà đầu tư quyết định tạm dừng mua mới cho đến khi lãi suất ổn định."
+   }
+  ],
+  "id": "c1-hold-off",
+  "image_query": "businessperson pausing thinking desk clock",
+  "ipa": "/ˌhoʊld ˈɔːf/",
+  "meaning_vi": "trì hoãn, tạm dừng",
+  "meaning_vi_extra": "chờ đợi chưa làm",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "hold off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "hold up traffic",
+   "hold up a shipment",
+   "be held up by delays"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to delay someone or slow down the progress of something",
+  "examples": [
+   {
+    "en": "Heavy morning traffic held up our delivery truck for an hour.",
+    "target": "held up",
+    "vi": "Giao thông buổi sáng đông đúc đã làm xe giao hàng của chúng tôi bị trễ một tiếng."
+   },
+   {
+    "en": "Missing customs paperwork held up the shipment at the port until Friday.",
+    "target": "held up",
+    "vi": "Giấy tờ hải quan bị thiếu đã làm lô hàng bị đình trệ tại cảng đến thứ Sáu."
+   }
+  ],
+  "id": "c1-hold-up",
+  "image_query": "heavy traffic jam highway trucks",
+  "ipa": "/ˌhoʊld ˈʌp/",
+  "meaning_vi": "làm chậm trễ, đình trệ",
+  "meaning_vi_extra": "cản trở",
+  "pos": "verb",
+  "topic": "Travel & Transportation",
+  "word": "hold up",
+  "word_family": [
+   "holdup (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "iron out details",
+   "iron out differences",
+   "iron out problems"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to resolve minor problems or disagreements in a plan or agreement",
+  "examples": [
+   {
+    "en": "We need a short meeting to iron out the schedule details.",
+    "target": "iron out",
+    "vi": "Chúng ta cần một cuộc họp ngắn để thống nhất các chi tiết lịch trình."
+   },
+   {
+    "en": "Legal teams met today to iron out final issues in the partnership contract.",
+    "target": "iron out",
+    "vi": "Nhóm pháp lý đã họp hôm nay để giải quyết các vấn đề cuối cùng trong hợp đồng hợp tác."
+   }
+  ],
+  "id": "c1-iron-out",
+  "image_query": "two colleagues discussing contract agreement office",
+  "ipa": "/ˌaɪərn ˈaʊt/",
+  "meaning_vi": "giải quyết ổn thỏa",
+  "meaning_vi_extra": "tháo gỡ vướng mắc",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "iron out",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "keep up with demand",
+   "keep up with trends",
+   "keep up with changes"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to move at the same speed or stay informed about recent changes",
+  "examples": [
+   {
+    "en": "Our factory added extra shifts to keep up with holiday orders.",
+    "target": "keep up with",
+    "vi": "Nhà máy chúng tôi đã tăng ca để đáp ứng kịp các đơn hàng dịp lễ."
+   },
+   {
+    "en": "Software engineers take training courses to keep up with rapidly changing industry standards.",
+    "target": "keep up with",
+    "vi": "Các kỹ sư phần mềm tham gia khóa đào tạo để bắt kịp tiêu chuẩn ngành thay đổi nhanh chóng."
+   }
+  ],
+  "id": "c1-keep-up-with",
+  "image_query": "developer studying laptop modern technology office",
+  "ipa": "/ˌkiːp ˈʌp wɪθ/",
+  "meaning_vi": "theo kịp, bắt kịp",
+  "meaning_vi_extra": "cập nhật",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "keep up with",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "kick off a meeting",
+   "kick off a campaign",
+   "kick off an event"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to start an event, meeting, campaign, or project",
+  "examples": [
+   {
+    "en": "The annual food festival will kick off at noon this Saturday.",
+    "target": "kick off",
+    "vi": "Lễ hội ẩm thực thường niên sẽ khai mạc vào trưa thứ Bảy này."
+   },
+   {
+    "en": "Our CEO kicked off the quarterly conference with a speech on global growth.",
+    "target": "kicked off",
+    "vi": "Tổng giám đốc của chúng tôi đã mở màn hội nghị quý bằng bài phát biểu về tăng trưởng toàn cầu."
+   }
+  ],
+  "id": "c1-kick-off",
+  "image_query": "speaker opening conference stage audience",
+  "ipa": "/ˌkɪk ˈɔːf/",
+  "meaning_vi": "khởi động, bắt đầu",
+  "meaning_vi_extra": "khai mạc",
+  "pos": "verb",
+  "topic": "Entertainment & Events",
+  "word": "kick off",
+  "word_family": [
+   "kickoff (n)",
+   "kickoff (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "lay off workers",
+   "lay off staff",
+   "temporarily lay off"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to stop employing workers because there is not enough work or money",
+  "examples": [
+   {
+    "en": "The small cafe had to lay off two workers during winter.",
+    "target": "lay off",
+    "vi": "Quán cà phê nhỏ đã phải cho hai nhân viên nghỉ việc trong mùa đông."
+   },
+   {
+    "en": "Due to declining revenue, the airline may lay off five percent of its staff.",
+    "target": "lay off",
+    "vi": "Do doanh thu sụt giảm, hãng hàng không có thể cắt giảm năm phần trăm nhân sự."
+   }
+  ],
+  "id": "c1-lay-off",
+  "image_query": "employee packing desk cardboard box office",
+  "ipa": "/ˌleɪ ˈɔːf/",
+  "meaning_vi": "cắt giảm nhân sự",
+  "meaning_vi_extra": "sa thải; cho nghỉ việc",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "lay off",
+  "word_family": [
+   "layoff (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "sales level off",
+   "prices level off",
+   "growth levels off"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to stop rising or falling and remain at a steady level",
+  "examples": [
+   {
+    "en": "Fuel prices finally leveled off after rising for three straight months.",
+    "target": "leveled off",
+    "vi": "Giá nhiên liệu cuối cùng đã ổn định sau ba tháng tăng liên tiếp."
+   },
+   {
+    "en": "Analysts expect online retail sales to level off during the second quarter.",
+    "target": "level off",
+    "vi": "Các nhà phân tích dự đoán doanh số bán lẻ trực tuyến sẽ chững lại trong quý hai."
+   }
+  ],
+  "id": "c1-level-off",
+  "image_query": "financial chart steady flat line graph",
+  "ipa": "/ˌlɛvəl ˈɔːf/",
+  "meaning_vi": "chững lại, ổn định",
+  "meaning_vi_extra": "đi ngang",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "level off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "line up speakers",
+   "line up clients",
+   "line up suppliers"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to arrange or organize people, resources, or events in advance",
+  "examples": [
+   {
+    "en": "The hotel concierge lined up an airport shuttle for our early flight.",
+    "target": "lined up",
+    "vi": "Nhân viên hỗ trợ khách sạn đã thu xếp sẵn xe đưa đón sân bay cho chuyến bay sớm của chúng tôi."
+   },
+   {
+    "en": "The organizer has lined up three industry experts to speak at the seminar.",
+    "target": "lined up",
+    "vi": "Ban tổ chức đã mời sẵn ba chuyên gia trong ngành đến phát biểu tại hội thảo."
+   }
+  ],
+  "id": "c1-line-up",
+  "image_query": "event organizer arranging schedule conference",
+  "ipa": "/ˌlaɪn ˈʌp/",
+  "meaning_vi": "sắp xếp sẵn, thu xếp",
+  "meaning_vi_extra": "xếp hàng",
+  "pos": "verb",
+  "topic": "Entertainment & Events",
+  "word": "line up",
+  "word_family": [
+   "lineup (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "live up to expectations",
+   "live up to standards",
+   "live up to its reputation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to be as good as someone hoped, expected, or promised",
+  "examples": [
+   {
+    "en": "The newly opened restaurant truly lived up to its great reviews.",
+    "target": "lived up to",
+    "vi": "Nhà hàng mới mở thực sự xứng đáng với những đánh giá tuyệt vời của nó."
+   },
+   {
+    "en": "Our flagship smartphone failed to live up to the company's high sales forecasts.",
+    "target": "live up to",
+    "vi": "Mẫu điện thoại chủ lực của chúng tôi đã không đạt được dự báo doanh số cao của công ty."
+   }
+  ],
+  "id": "c1-live-up-to",
+  "image_query": "happy customer smiling five star service",
+  "ipa": "/ˌlɪv ˈʌp tuː/",
+  "meaning_vi": "đạt được, xứng đáng với",
+  "meaning_vi_extra": "đáp ứng kỳ vọng",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "live up to",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "look into a complaint",
+   "look into an issue",
+   "look into possibilities"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to investigate or examine the facts about a problem or situation",
+  "examples": [
+   {
+    "en": "The IT desk will look into why your printer stopped working.",
+    "target": "look into",
+    "vi": "Bộ phận CNTT sẽ kiểm tra xem tại sao máy in của bạn ngừng hoạt động."
+   },
+   {
+    "en": "Customer service promised to look into the billing error and reply by Tuesday.",
+    "target": "look into",
+    "vi": "Bộ phận chăm sóc khách hàng hứa sẽ xem xét lỗi hóa đơn và phản hồi trước thứ Ba."
+   }
+  ],
+  "id": "c1-look-into",
+  "image_query": "office worker inspecting financial report closely",
+  "ipa": "/ˌlʊk ˈɪntuː/",
+  "meaning_vi": "xem xét, điều tra",
+  "meaning_vi_extra": "tìm hiểu",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "look into",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "map out a strategy",
+   "map out a plan",
+   "map out a schedule"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to plan the details of a project, strategy, or route carefully",
+  "examples": [
+   {
+    "en": "We sat together to map out our travel route across France.",
+    "target": "map out",
+    "vi": "Chúng tôi ngồi cùng nhau để vạch ra lộ trình du lịch khắp nước Pháp."
+   },
+   {
+    "en": "Department heads met to map out the company's expansion strategy for next year.",
+    "target": "map out",
+    "vi": "Các trưởng phòng đã họp để vạch ra chiến lược mở rộng của công ty cho năm tới."
+   }
+  ],
+  "id": "c1-map-out",
+  "image_query": "team drawing business plan whiteboard",
+  "ipa": "/ˌmæp ˈaʊt/",
+  "meaning_vi": "vạch ra, lập kế hoạch",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "map out",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "narrow down a list",
+   "narrow down candidates",
+   "narrow down options"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to reduce a list of choices by removing unsuitable options",
+  "examples": [
+   {
+    "en": "We narrowed down our dinner options to two nearby Italian restaurants.",
+    "target": "narrowed down",
+    "vi": "Chúng tôi đã thu hẹp lựa chọn bữa tối xuống còn hai nhà hàng Ý gần đó."
+   },
+   {
+    "en": "The hiring panel narrowed down fifty applicants to three finalists for interviews.",
+    "target": "narrowed down",
+    "vi": "Hội đồng tuyển dụng đã sàng lọc năm mươi ứng viên xuống còn ba người vào vòng phỏng vấn."
+   }
+  ],
+  "id": "c1-narrow-down",
+  "image_query": "recruiter reviewing selected resumes desk",
+  "ipa": "/ˌnæroʊ ˈdaʊn/",
+  "meaning_vi": "thu hẹp, sàng lọc",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "narrow down",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "opt out of a program",
+   "opt out of emails",
+   "choose to opt out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to choose not to participate in a program, plan, or service",
+  "examples": [
+   {
+    "en": "Subscribers can opt out of promotional emails by clicking the bottom link.",
+    "target": "opt out",
+    "vi": "Người đăng ký có thể hủy nhận email quảng cáo bằng cách nhấp vào liên kết bên dưới."
+   },
+   {
+    "en": "Employees may opt out of the company dental plan during annual enrollment.",
+    "target": "opt out",
+    "vi": "Nhân viên có thể chọn không tham gia gói bảo hiểm nha khoa của công ty trong kỳ đăng ký hằng năm."
+   }
+  ],
+  "id": "c1-opt-out",
+  "image_query": "person unchecking box laptop screen",
+  "ipa": "/ˌɑːpt ˈaʊt/",
+  "meaning_vi": "từ chối tham gia",
+  "meaning_vi_extra": "rút khỏi; hủy đăng ký",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "opt out",
+  "word_family": [
+   "opt-out (n)",
+   "opt-out (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "things pan out",
+   "plan pans out",
+   "hopes pan out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to develop or end in a particular, usually successful, way",
+  "examples": [
+   {
+    "en": "I hope your job interview at the downtown bank pans out.",
+    "target": "pans out",
+    "vi": "Tôi hy vọng buổi phỏng vấn xin việc của bạn tại ngân hàng trung tâm diễn ra suôn sẻ."
+   },
+   {
+    "en": "If the pilot program pans out, management will expand it to all branches.",
+    "target": "pans out",
+    "vi": "Nếu chương trình thí điểm thành công, ban quản lý sẽ mở rộng nó ra toàn bộ chi nhánh."
+   }
+  ],
+  "id": "c1-pan-out",
+  "image_query": "colleagues celebrating successful project results",
+  "ipa": "/ˌpæn ˈaʊt/",
+  "meaning_vi": "diễn ra thành công",
+  "meaning_vi_extra": "tiến triển tốt",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "pan out",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "pay off a loan",
+   "pay off debt",
+   "efforts pay off"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to finish paying all money owed, or bring good results",
+  "examples": [
+   {
+    "en": "She saved extra money each month to pay off her car loan.",
+    "target": "pay off",
+    "vi": "Cô ấy tiết kiệm thêm tiền mỗi tháng để trả hết khoản vay mua xe."
+   },
+   {
+    "en": "Our heavy investment in employee training finally paid off with higher customer satisfaction.",
+    "target": "paid off",
+    "vi": "Khoản đầu tư lớn của chúng tôi vào đào tạo nhân viên cuối cùng đã mang lại kết quả với sự hài lòng cao hơn của khách hàng."
+   }
+  ],
+  "id": "c1-pay-off",
+  "image_query": "person signing paid loan document bank",
+  "ipa": "/ˌpeɪ ˈɔːf/",
+  "meaning_vi": "trả hết nợ",
+  "meaning_vi_extra": "mang lại kết quả tốt",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "pay off",
+  "word_family": [
+   "payoff (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "phase in a policy",
+   "phase in new software",
+   "gradually phase in"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to introduce a new system, product, or policy gradually in stages",
+  "examples": [
+   {
+    "en": "The school will phase in digital textbooks starting next fall semester.",
+    "target": "phase in",
+    "vi": "Trường học sẽ bắt đầu áp dụng dần sách giáo khoa điện tử từ học kỳ mùa thu tới."
+   },
+   {
+    "en": "Human Resources plans to phase in the updated attendance software over six months.",
+    "target": "phase in",
+    "vi": "Phòng Nhân sự dự kiến triển khai dần phần mềm chấm công mới trong vòng sáu tháng."
+   }
+  ],
+  "id": "c1-phase-in",
+  "image_query": "employees learning new office software screen",
+  "ipa": "/ˌfeɪz ˈɪn/",
+  "meaning_vi": "đưa vào áp dụng dần",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "phase in",
+  "word_family": [
+   "phase-in (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "phase out old models",
+   "phase out plastic",
+   "gradually phase out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to stop using, producing, or offering something gradually over time",
+  "examples": [
+   {
+    "en": "Local supermarkets decided to phase out single-use plastic bags this year.",
+    "target": "phase out",
+    "vi": "Các siêu thị địa phương quyết định ngừng dần túi ni-lông dùng một lần trong năm nay."
+   },
+   {
+    "en": "The manufacturer will phase out older printer models before launching the new line.",
+    "target": "phase out",
+    "vi": "Nhà sản xuất sẽ loại bỏ dần các mẫu máy in cũ trước khi ra mắt dòng sản phẩm mới."
+   }
+  ],
+  "id": "c1-phase-out",
+  "image_query": "warehouse worker replacing old equipment boxes",
+  "ipa": "/ˌfeɪz ˈaʊt/",
+  "meaning_vi": "loại bỏ dần, ngừng dần",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "phase out",
+  "word_family": [
+   "phase-out (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "pin down a date",
+   "pin down the cause",
+   "pin down details"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to determine exact details or get a firm commitment from someone",
+  "examples": [
+   {
+    "en": "It was difficult to pin down a date for our team dinner.",
+    "target": "pin down",
+    "vi": "Thật khó để chốt một ngày cho bữa tối của cả nhóm chúng tôi."
+   },
+   {
+    "en": "Technicians worked overnight to pin down the exact cause of the network outage.",
+    "target": "pin down",
+    "vi": "Các kỹ thuật viên đã làm việc xuyên đêm để xác định rõ nguyên nhân chính xác của sự cố mất mạng."
+   }
+  ],
+  "id": "c1-pin-down",
+  "image_query": "manager circling meeting date wall calendar",
+  "ipa": "/ˌpɪn ˈdaʊn/",
+  "meaning_vi": "xác định rõ, chốt lại",
+  "meaning_vi_extra": "buộc phải trả lời rõ",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "pin down",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "pull off a deal",
+   "pull off a comeback",
+   "pull off an event"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to succeed in doing something difficult or unexpected",
+  "examples": [
+   {
+    "en": "Our small kitchen team pulled off a wonderful dinner for fifty guests.",
+    "target": "pulled off",
+    "vi": "Đội bếp nhỏ của chúng tôi đã thực hiện thành công bữa tối tuyệt vời cho năm mươi khách."
+   },
+   {
+    "en": "Despite the tight deadline, the design agency pulled off an impressive product launch.",
+    "target": "pulled off",
+    "vi": "Mặc dù thời hạn gấp rút, công ty thiết kế vẫn tổ chức thành công buổi ra mắt sản phẩm ấn tượng."
+   }
+  ],
+  "id": "c1-pull-off",
+  "image_query": "cheering business team high five office",
+  "ipa": "/ˌpʊl ˈɔːf/",
+  "meaning_vi": "thực hiện thành công",
+  "meaning_vi_extra": "xoay xở làm được",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "pull off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "pull out of a deal",
+   "pull out of an agreement",
+   "investors pull out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to withdraw from an agreement, project, or competition",
+  "examples": [
+   {
+    "en": "Two performers pulled out of the charity concert at the last minute.",
+    "target": "pulled out",
+    "vi": "Hai nghệ sĩ đã rút khỏi buổi hòa nhạc từ thiện vào phút chót."
+   },
+   {
+    "en": "The major sponsor decided to pull out of the joint venture due to losses.",
+    "target": "pull out",
+    "vi": "Nhà tài trợ chính đã quyết định rút khỏi liên doanh do thua lỗ."
+   }
+  ],
+  "id": "c1-pull-out",
+  "image_query": "executive walking away meeting table briefcase",
+  "ipa": "/ˌpʊl ˈaʊt/",
+  "meaning_vi": "rút lui, rút khỏi",
+  "meaning_vi_extra": "rời đi",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "pull out",
+  "word_family": [
+   "pullout (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "put forward a proposal",
+   "put forward an idea",
+   "put forward a candidate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to suggest an idea, plan, or name for others to consider",
+  "examples": [
+   {
+    "en": "Several employees put forward helpful ideas for decorating the office lobby.",
+    "target": "put forward",
+    "vi": "Một vài nhân viên đã đề xuất những ý tưởng hữu ích để trang trí sảnh văn phòng."
+   },
+   {
+    "en": "The committee put forward a detailed proposal to reduce annual shipping costs.",
+    "target": "put forward",
+    "vi": "Ủy ban đã đưa ra một đề xuất chi tiết nhằm cắt giảm chi phí vận chuyển hằng năm."
+   }
+  ],
+  "id": "c1-put-forward",
+  "image_query": "employee presenting proposal meeting colleagues",
+  "ipa": "/ˌpʊt ˈfɔːrwərd/",
+  "meaning_vi": "đề xuất, đưa ra",
+  "meaning_vi_extra": "tiến cử",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "put forward",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "put off a meeting",
+   "put off a decision",
+   "put off until next week"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to delay or postpone an event or task to a later time",
+  "examples": [
+   {
+    "en": "We had to put off our outdoor picnic because of sudden rain.",
+    "target": "put off",
+    "vi": "Chúng tôi phải hoãn buổi dã ngoại ngoài trời vì cơn mưa bất chợt."
+   },
+   {
+    "en": "Management decided to put off the software upgrade until after the quarterly audit.",
+    "target": "put off",
+    "vi": "Ban quản lý quyết định hoãn việc nâng cấp phần mềm cho đến sau kỳ kiểm toán quý."
+   }
+  ],
+  "id": "c1-put-off",
+  "image_query": "calendar page rescheduled meeting office",
+  "ipa": "/ˌpʊt ˈɔːf/",
+  "meaning_vi": "trì hoãn, hoãn lại",
+  "meaning_vi_extra": "làm nản lòng",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "put off",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "ramp up production",
+   "ramp up efforts",
+   "ramp up hiring"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to increase the level, speed, or amount of production or activity",
+  "examples": [
+   {
+    "en": "The bakery is ramping up production to meet strong weekend demand.",
+    "target": "ramping up",
+    "vi": "Tiệm bánh đang tăng cường sản lượng để đáp ứng nhu cầu lớn vào cuối tuần."
+   },
+   {
+    "en": "Our marketing team will ramp up social media ads before the summer sale.",
+    "target": "ramp up",
+    "vi": "Đội ngũ tiếp thị của chúng tôi sẽ đẩy mạnh quảng cáo mạng xã hội trước đợt giảm giá mùa hè."
+   }
+  ],
+  "id": "c1-ramp-up",
+  "image_query": "busy factory assembly line workers",
+  "ipa": "/ˌræmp ˈʌp/",
+  "meaning_vi": "tăng cường, đẩy mạnh",
+  "meaning_vi_extra": "mở rộng quy mô",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "ramp up",
+  "word_family": [
+   "ramp-up (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "reach out to customers",
+   "reach out for support",
+   "reach out via email"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to contact someone for help, information, or business communication",
+  "examples": [
+   {
+    "en": "Please reach out to our front desk if you need extra towels.",
+    "target": "reach out",
+    "vi": "Vui lòng liên hệ quầy lễ tân nếu bạn cần thêm khăn tắm."
+   },
+   {
+    "en": "Our recruiters will reach out to qualified candidates regarding second-round interviews.",
+    "target": "reach out",
+    "vi": "Bộ phận tuyển dụng của chúng tôi sẽ liên hệ với các ứng viên đạt yêu cầu về vòng phỏng vấn thứ hai."
+   }
+  ],
+  "id": "c1-reach-out",
+  "image_query": "customer support representative talking phone headset",
+  "ipa": "/ˌriːtʃ ˈaʊt/",
+  "meaning_vi": "liên hệ, chủ động kết nối",
+  "meaning_vi_extra": "giúp đỡ",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "reach out",
+  "word_family": [
+   "outreach (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "resort to legal action",
+   "resort to drastic measures",
+   "resort to discounts"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to use a difficult or unpleasant solution because no other option exists",
+  "examples": [
+   {
+    "en": "When the elevator broke, visitors had to resort to taking the stairs.",
+    "target": "resort to",
+    "vi": "Khi thang máy bị hỏng, khách tham quan đành phải dùng cầu thang bộ."
+   },
+   {
+    "en": "The company may resort to temporary pay cuts to avoid closing regional stores.",
+    "target": "resort to",
+    "vi": "Công ty có thể phải dùng đến biện pháp cắt giảm lương tạm thời để tránh đóng cửa các cửa hàng khu vực."
+   }
+  ],
+  "id": "c1-resort-to",
+  "image_query": "stressed manager thinking late night office",
+  "ipa": "/rɪˈzɔːrt tuː/",
+  "meaning_vi": "phải dùng đến",
+  "meaning_vi_extra": "đành phải nhờ đến",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "resort to",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "roll out a product",
+   "roll out a program",
+   "roll out nationwide"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to officially launch a new product, service, or system",
+  "examples": [
+   {
+    "en": "The coffee chain will roll out its new mobile ordering app tomorrow.",
+    "target": "roll out",
+    "vi": "Chuỗi cà phê sẽ ra mắt ứng dụng đặt hàng di động mới vào ngày mai."
+   },
+   {
+    "en": "The bank plans to roll out contactless payment cards across all branches nationwide.",
+    "target": "roll out",
+    "vi": "Ngân hàng dự định triển khai thẻ thanh toán không tiếp xúc trên toàn bộ chi nhánh toàn quốc."
+   }
+  ],
+  "id": "c1-roll-out",
+  "image_query": "person using new smartphone app store",
+  "ipa": "/ˌroʊl ˈaʊt/",
+  "meaning_vi": "ra mắt, triển khai",
+  "meaning_vi_extra": "tung ra thị trường",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "roll out",
+  "word_family": [
+   "rollout (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "rule out the possibility",
+   "rule out an option",
+   "cannot rule out"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to decide that something is impossible or not suitable",
+  "examples": [
+   {
+    "en": "We cannot rule out rain tomorrow, so bring an umbrella.",
+    "target": "rule out",
+    "vi": "Chúng ta không thể loại trừ khả năng trời mưa ngày mai, nên hãy mang theo ô."
+   },
+   {
+    "en": "The finance director refused to rule out a small fee increase next year.",
+    "target": "rule out",
+    "vi": "Giám đốc tài chính từ chối loại trừ khả năng tăng nhẹ phí vào năm tới."
+   }
+  ],
+  "id": "c1-rule-out",
+  "image_query": "businessperson crossing out option paper",
+  "ipa": "/ˌruːl ˈaʊt/",
+  "meaning_vi": "loại trừ, bác bỏ",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "rule out",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "scale back operations",
+   "scale back spending",
+   "scale back plans"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to reduce the size, cost, or extent of an activity or plan",
+  "examples": [
+   {
+    "en": "Our office decided to scale back paper printing to save money.",
+    "target": "scale back",
+    "vi": "Văn phòng chúng tôi quyết định cắt giảm việc in ấn giấy để tiết kiệm chi phí."
+   },
+   {
+    "en": "Due to rising construction costs, the developer will scale back the shopping center project.",
+    "target": "scale back",
+    "vi": "Do chi phí xây dựng tăng cao, chủ đầu tư sẽ thu hẹp quy mô dự án trung tâm thương mại."
+   }
+  ],
+  "id": "c1-scale-back",
+  "image_query": "accountant reviewing budget reduction spreadsheet",
+  "ipa": "/ˌskeɪl ˈbæk/",
+  "meaning_vi": "thu hẹp, cắt giảm",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "scale back",
+  "word_family": [
+   "scale-back (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "set aside funds",
+   "set aside time",
+   "set aside budget"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to reserve time, money, or space for a specific purpose",
+  "examples": [
+   {
+    "en": "Please set aside twenty minutes this afternoon for a quick phone call.",
+    "target": "set aside",
+    "vi": "Vui lòng dành ra hai mươi phút chiều nay cho một cuộc gọi nhanh."
+   },
+   {
+    "en": "The company sets aside ten percent of annual profits for equipment upgrades.",
+    "target": "sets aside",
+    "vi": "Công ty dành riêng mười phần trăm lợi nhuận hằng năm để nâng cấp thiết bị."
+   }
+  ],
+  "id": "c1-set-aside",
+  "image_query": "person putting money into savings jar",
+  "ipa": "/ˌsɛt əˈsaɪd/",
+  "meaning_vi": "dành riêng, để dành",
+  "meaning_vi_extra": "gác sang một bên",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "set aside",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "shore up finances",
+   "shore up support",
+   "shore up confidence"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to strengthen or support something that is weak or likely to fail",
+  "examples": [
+   {
+    "en": "Workers used wooden beams to shore up the damaged warehouse wall.",
+    "target": "shore up",
+    "vi": "Công nhân đã dùng các thanh dầm gỗ để chống đỡ bức tường nhà kho bị hư hại."
+   },
+   {
+    "en": "The retailer secured a bank loan to shore up its cash reserves.",
+    "target": "shore up",
+    "vi": "Nhà bán lẻ đã vay vốn ngân hàng để củng cố nguồn dự trữ tiền mặt của mình."
+   }
+  ],
+  "id": "c1-shore-up",
+  "image_query": "financial advisor discussing growth chart client",
+  "ipa": "/ˌʃɔːr ˈʌp/",
+  "meaning_vi": "củng cố, hỗ trợ",
+  "meaning_vi_extra": "chống đỡ",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "shore up",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "sign off on a budget",
+   "sign off on a contract",
+   "sign off on expenses"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to give official approval to a document, budget, or plan",
+  "examples": [
+   {
+    "en": "My supervisor needs to sign off on my vacation request form.",
+    "target": "sign off on",
+    "vi": "Người giám sát của tôi cần ký duyệt đơn xin nghỉ phép của tôi."
+   },
+   {
+    "en": "The accounting department cannot release payment until the director signs off on the invoice.",
+    "target": "signs off on",
+    "vi": "Phòng kế toán không thể thanh toán cho đến khi giám đốc phê duyệt hóa đơn."
+   }
+  ],
+  "id": "c1-sign-off-on",
+  "image_query": "manager signing approval document pen desk",
+  "ipa": "/ˌsaɪn ˈɔːf ɑːn/",
+  "meaning_vi": "ký duyệt, phê chuẩn",
+  "meaning_vi_extra": "chấp thuận",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "sign off on",
+  "word_family": [
+   "sign-off (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "single out for praise",
+   "single out an employee",
+   "single out as an example"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "to choose one person or thing from a group for special attention",
+  "examples": [
+   {
+    "en": "The tour guide singled out three historic buildings along the main street.",
+    "target": "singled out",
+    "vi": "Hướng dẫn viên du lịch đã chỉ riêng ra ba tòa nhà lịch sử dọc theo con phố chính."
+   },
+   {
+    "en": "During the annual ceremony, the president singled out Ms. Rivera for top sales.",
+    "target": "singled out",
+    "vi": "Trong buổi lễ thường niên, chủ tịch đã tuyên dương đích danh cô Rivera vì doanh số cao nhất."
+   }
+  ],
+  "id": "c1-single-out",
+  "image_query": "award ceremony manager recognizing standout employee",
+  "ipa": "/ˌsɪŋɡəl ˈaʊt/",
+  "meaning_vi": "chọn riêng ra",
+  "meaning_vi_extra": "nêu đích danh; tách riêng",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "single out",
+  "word_family": []
+ }
+]

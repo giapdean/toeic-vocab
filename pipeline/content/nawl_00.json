@@ -1,0 +1,1303 @@
+[
+ {
+  "collocations": [
+   "semantic search",
+   "semantic meaning",
+   "semantic analysis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the meaning of words and sentences.",
+  "examples": [
+   {
+    "en": "The dictionary helps students understand small semantic differences between similar words.",
+    "target": "semantic",
+    "vi": "Từ điển giúp học sinh hiểu những khác biệt nhỏ về ngữ nghĩa giữa các từ tương tự."
+   },
+   {
+    "en": "Our software team added semantic search to improve customer product discovery.",
+    "target": "semantic",
+    "vi": "Nhóm phần mềm của chúng tôi đã thêm tìm kiếm ngữ nghĩa để cải thiện việc tìm sản phẩm của khách hàng."
+   }
+  ],
+  "id": "nawl-semantic",
+  "image_query": "person reading dictionary magnifying glass",
+  "ipa": "/səˈmæntɪk/",
+  "meaning_vi": "thuộc ngữ nghĩa",
+  "meaning_vi_extra": "về mặt ý nghĩa",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "semantic",
+  "word_family": [
+   "semantically (adv)",
+   "semantics (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "lithium ion",
+   "negative ion",
+   "positive ion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An atom or molecule with a positive or negative electric charge.",
+  "examples": [
+   {
+    "en": "Air purifiers release negative ions to help clean dust in the room.",
+    "target": "ions",
+    "vi": "Máy lọc không khí giải phóng các ion âm để giúp làm sạch bụi trong phòng."
+   },
+   {
+    "en": "The new laptop uses a lightweight lithium ion battery for longer travel.",
+    "target": "ion",
+    "vi": "Chiếc máy tính xách tay mới sử dụng pin lithium ion nhẹ cho những chuyến đi dài hơn."
+   }
+  ],
+  "id": "nawl-ion",
+  "image_query": "chemistry laboratory molecular model glowing",
+  "ipa": "/ˈaɪən/",
+  "meaning_vi": "ion",
+  "meaning_vi_extra": "hạt mang điện",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "ion",
+  "word_family": [
+   "ionic (adj)",
+   "ionize (v)",
+   "ionization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "linguistic skills",
+   "linguistic diversity",
+   "linguistic background"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to language or the scientific study of languages.",
+  "examples": [
+   {
+    "en": "Working abroad helped Maria develop strong linguistic skills in three languages.",
+    "target": "linguistic",
+    "vi": "Làm việc ở nước ngoài đã giúp Maria phát triển kỹ năng ngôn ngữ vững vàng bằng ba thứ tiếng."
+   },
+   {
+    "en": "The hiring committee valued his linguistic background for the international sales role.",
+    "target": "linguistic",
+    "vi": "Hội đồng tuyển dụng đánh giá cao nền tảng ngôn ngữ của anh ấy cho vị trí bán hàng quốc tế."
+   }
+  ],
+  "id": "nawl-linguistic",
+  "image_query": "diverse colleagues talking office meeting",
+  "ipa": "/lɪŋˈɡwɪstɪk/",
+  "meaning_vi": "thuộc ngôn ngữ học",
+  "meaning_vi_extra": "thuộc về ngôn ngữ",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "linguistic",
+  "word_family": [
+   "linguistics (n)",
+   "linguist (n)",
+   "linguistically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "wind velocity",
+   "high velocity",
+   "velocity measurement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The speed of something moving in a particular direction.",
+  "examples": [
+   {
+    "en": "Engineers measured the wind velocity before opening the outdoor bridge today.",
+    "target": "velocity",
+    "vi": "Các kỹ sư đã đo vận tốc gió trước khi mở cây cầu ngoài trời hôm nay."
+   },
+   {
+    "en": "Faster sorting machines increased package velocity across the main distribution center.",
+    "target": "velocity",
+    "vi": "Máy phân loại nhanh hơn đã tăng tốc độ luân chuyển kiện hàng tại trung tâm phân phối chính."
+   }
+  ],
+  "id": "nawl-velocity",
+  "image_query": "high speed train motion blur",
+  "ipa": "/vəˈlɑːsəti/",
+  "meaning_vi": "vận tốc",
+  "meaning_vi_extra": "tốc độ",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "velocity",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "public discourse",
+   "open discourse",
+   "academic discourse"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Written or spoken communication or serious discussion about a subject.",
+  "examples": [
+   {
+    "en": "The workshop encouraged open discourse among employees from different departments.",
+    "target": "discourse",
+    "vi": "Hội thảo khuyến khích sự trao đổi cởi mở giữa nhân viên từ các phòng ban khác nhau."
+   },
+   {
+    "en": "Public discourse around data privacy has shaped new corporate compliance policies.",
+    "target": "discourse",
+    "vi": "Cuộc thảo luận công khai về quyền riêng tư dữ liệu đã định hình các chính sách tuân thủ mới của doanh nghiệp."
+   }
+  ],
+  "id": "nawl-discourse",
+  "image_query": "business people panel discussion stage",
+  "ipa": "/ˈdɪskɔːrs/",
+  "meaning_vi": "cuộc thảo luận",
+  "meaning_vi_extra": "diễn ngôn; bài nói chuyện",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "discourse",
+  "word_family": [
+   "discursive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "finite resources",
+   "finite amount",
+   "finite time"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Having limits in size, amount, or duration; not endless.",
+  "examples": [
+   {
+    "en": "Every small business must manage its finite time and budget carefully.",
+    "target": "finite",
+    "vi": "Mọi doanh nghiệp nhỏ đều phải quản lý cẩn thận thời gian và ngân sách có hạn của mình."
+   },
+   {
+    "en": "Because natural oil reserves are finite, the airline invests in cleaner fuel.",
+    "target": "finite",
+    "vi": "Vì trữ lượng dầu tự nhiên là hữu hạn, hãng hàng không đầu tư vào nhiên liệu sạch hơn."
+   }
+  ],
+  "id": "nawl-finite",
+  "image_query": "hourglass sand running out desk",
+  "ipa": "/ˈfaɪnaɪt/",
+  "meaning_vi": "hữu hạn",
+  "meaning_vi_extra": "có giới hạn",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "finite",
+  "word_family": [
+   "finitely (adv)",
+   "infinite (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "electron microscope",
+   "electron beam",
+   "free electron"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A very small particle in an atom with a negative electric charge.",
+  "examples": [
+   {
+    "en": "Science students learned how electrons flow through copper wires in class.",
+    "target": "electrons",
+    "vi": "Học sinh khoa học đã học cách các electron chạy qua dây đồng trong lớp."
+   },
+   {
+    "en": "The lab purchased an electron microscope to inspect tiny microchip defects.",
+    "target": "electron",
+    "vi": "Phòng thí nghiệm đã mua kính hiển vi điện tử để kiểm tra các lỗi vi mạch siêu nhỏ."
+   }
+  ],
+  "id": "nawl-electron",
+  "image_query": "scientist looking through laboratory microscope",
+  "ipa": "/ɪˈlektrɑːn/",
+  "meaning_vi": "electron",
+  "meaning_vi_extra": "hạt mang điện âm",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "electron",
+  "word_family": [
+   "electronic (adj)",
+   "electronics (n)",
+   "electronically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "pain receptor",
+   "cell receptor",
+   "sensory receptor"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A cell or nerve ending that receives signals and triggers a response.",
+  "examples": [
+   {
+    "en": "Taste receptors on the tongue help diners enjoy sweet and salty dishes.",
+    "target": "receptors",
+    "vi": "Các thụ thể vị giác trên lưỡi giúp thực khách thưởng thức các món ngọt và mặn."
+   },
+   {
+    "en": "Clinical trials tested how the new drug blocks pain receptors safely.",
+    "target": "receptors",
+    "vi": "Các thử nghiệm lâm sàng đã kiểm tra cách loại thuốc mới ngăn chặn thụ thể đau một cách an toàn."
+   }
+  ],
+  "id": "nawl-receptor",
+  "image_query": "medical researcher lab glassware microscope",
+  "ipa": "/rɪˈseptər/",
+  "meaning_vi": "thụ thể",
+  "meaning_vi_extra": "bộ phận tiếp nhận",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "receptor",
+  "word_family": [
+   "receive (v)",
+   "reception (n)",
+   "receptive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "mathematical theorem",
+   "prove a theorem",
+   "apply a theorem"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A mathematical or scientific statement that can be proved using logic.",
+  "examples": [
+   {
+    "en": "Our math instructor explained the famous theorem on the classroom whiteboard.",
+    "target": "theorem",
+    "vi": "Giảng viên toán của chúng tôi đã giải thích định lý nổi tiếng trên bảng trắng lớp học."
+   },
+   {
+    "en": "Data analysts applied Bayes' theorem to improve fraud detection accuracy.",
+    "target": "theorem",
+    "vi": "Các nhà phân tích dữ liệu đã áp dụng định lý Bayes để cải thiện độ chính xác phát hiện gian lận."
+   }
+  ],
+  "id": "nawl-theorem",
+  "image_query": "math equations written on chalkboard",
+  "ipa": "/ˈθiːərəm/",
+  "meaning_vi": "định lý",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "theorem",
+  "word_family": [
+   "theoretical (adj)",
+   "theory (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "brake fluid",
+   "cleaning fluid",
+   "fluid level"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A substance, such as a liquid or gas, that flows easily.",
+  "examples": [
+   {
+    "en": "The mechanic checked the brake fluid before our long road trip.",
+    "target": "fluid",
+    "vi": "Thợ máy đã kiểm tra dầu phanh trước chuyến đi đường dài của chúng tôi."
+   },
+   {
+    "en": "Factory technicians must handle industrial cleaning fluids with protective gloves.",
+    "target": "fluids",
+    "vi": "Kỹ thuật viên nhà máy phải xử lý chất lỏng tẩy rửa công nghiệp bằng găng tay bảo hộ."
+   }
+  ],
+  "id": "nawl-fluid",
+  "image_query": "pouring clear water into glass",
+  "ipa": "/ˈfluːɪd/",
+  "meaning_vi": "chất lỏng",
+  "meaning_vi_extra": "linh hoạt; trôi chảy",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "fluid",
+  "word_family": [
+   "fluidity (n)",
+   "fluidly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "developmental stage",
+   "developmental program",
+   "developmental milestone"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the process of growing, improving, or becoming more advanced.",
+  "examples": [
+   {
+    "en": "Parents attended a local seminar on early childhood developmental milestones.",
+    "target": "developmental",
+    "vi": "Phụ huynh đã tham dự một hội thảo địa phương về các cột mốc phát triển đầu đời của trẻ."
+   },
+   {
+    "en": "The HR department offers developmental workshops to prepare junior staff for leadership.",
+    "target": "developmental",
+    "vi": "Phòng nhân sự cung cấp các buổi đào tạo phát triển để chuẩn bị cho nhân viên trẻ lên vị trí lãnh đạo."
+   }
+  ],
+  "id": "nawl-developmental",
+  "image_query": "business mentor coaching young employee",
+  "ipa": "/dɪˌveləpˈmentl/",
+  "meaning_vi": "thuộc sự phát triển",
+  "meaning_vi_extra": "mang tính phát triển",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "developmental",
+  "word_family": [
+   "develop (v)",
+   "development (n)",
+   "developer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "molecular biology",
+   "molecular structure",
+   "molecular research"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to or consisting of molecules, the smallest units of a substance.",
+  "examples": [
+   {
+    "en": "The museum display shows a colorful molecular model of common water.",
+    "target": "molecular",
+    "vi": "Khu trưng bày bảo tàng cho thấy một mô hình phân tử đầy màu sắc của nước thông thường."
+   },
+   {
+    "en": "Our pharmaceutical lab expanded its molecular research division this quarter.",
+    "target": "molecular",
+    "vi": "Phòng thí nghiệm dược phẩm của chúng tôi đã mở rộng bộ phận nghiên cứu phân tử trong quý này."
+   }
+  ],
+  "id": "nawl-molecular",
+  "image_query": "molecular structure model science laboratory",
+  "ipa": "/məˈlekjələr/",
+  "meaning_vi": "thuộc phân tử",
+  "meaning_vi_extra": "",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "molecular",
+  "word_family": [
+   "molecule (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "spatial layout",
+   "spatial planning",
+   "spatial awareness"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the size, shape, and position of things in space.",
+  "examples": [
+   {
+    "en": "Good spatial planning makes even a small studio apartment feel comfortable.",
+    "target": "spatial",
+    "vi": "Việc bố trí không gian hợp lý giúp ngay cả một căn hộ studio nhỏ cũng có cảm giác thoải mái."
+   },
+   {
+    "en": "Architects reviewed the spatial layout of the new headquarters before construction.",
+    "target": "spatial",
+    "vi": "Các kiến trúc sư đã xem xét bố cục không gian của trụ sở mới trước khi xây dựng."
+   }
+  ],
+  "id": "nawl-spatial",
+  "image_query": "architect reviewing building floor plan",
+  "ipa": "/ˈspeɪʃl/",
+  "meaning_vi": "thuộc không gian",
+  "meaning_vi_extra": "về mặt không gian",
+  "pos": "adjective",
+  "topic": "Housing & Property",
+  "word": "spatial",
+  "word_family": [
+   "space (n)",
+   "spatially (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "cell membrane",
+   "filter membrane",
+   "waterproof membrane"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A very thin sheet of tissue or material that covers or separates things.",
+  "examples": [
+   {
+    "en": "A waterproof membrane inside the jacket keeps hikers dry during heavy rain.",
+    "target": "membrane",
+    "vi": "Lớp màng chống thấm bên trong áo khoác giúp người leo núi khô ráo trong mưa lớn."
+   },
+   {
+    "en": "The water treatment plant installed new filter membranes to remove tiny impurities.",
+    "target": "membranes",
+    "vi": "Nhà máy xử lý nước đã lắp đặt các màng lọc mới để loại bỏ tạp chất nhỏ."
+   }
+  ],
+  "id": "nawl-membrane",
+  "image_query": "water droplets on waterproof fabric",
+  "ipa": "/ˈmembreɪn/",
+  "meaning_vi": "màng mỏng",
+  "meaning_vi_extra": "màng tế bào",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "membrane",
+  "word_family": [
+   "membranous (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "brain neuron",
+   "motor neuron",
+   "sensory neuron"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A nerve cell that carries electrical signals throughout the brain and body.",
+  "examples": [
+   {
+    "en": "Regular sleep helps brain neurons recover and keeps your memory sharp.",
+    "target": "neurons",
+    "vi": "Ngủ đều đặn giúp các tế bào thần kinh não phục hồi và giữ trí nhớ của bạn minh mẫn."
+   },
+   {
+    "en": "Dr. Chen presented new imaging data showing how neurons communicate rapidly.",
+    "target": "neurons",
+    "vi": "Tiến sĩ Chen đã trình bày dữ liệu hình ảnh mới cho thấy các tế bào thần kinh giao tiếp nhanh chóng như thế nào."
+   }
+  ],
+  "id": "nawl-neuron",
+  "image_query": "doctor examining brain scan monitor",
+  "ipa": "/ˈnʊrɑːn/",
+  "meaning_vi": "tế bào thần kinh",
+  "meaning_vi_extra": "nơ-ron",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "neuron",
+  "word_family": [
+   "neural (adj)",
+   "neurology (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "lexical database",
+   "lexical item",
+   "lexical choice"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the words or vocabulary of a language.",
+  "examples": [
+   {
+    "en": "Reading business newspapers daily builds a strong lexical base for learners.",
+    "target": "lexical",
+    "vi": "Đọc báo kinh doanh hằng ngày xây dựng nền tảng từ vựng vững chắc cho người học."
+   },
+   {
+    "en": "The translation app updated its lexical database with modern industry terms.",
+    "target": "lexical",
+    "vi": "Ứng dụng dịch thuật đã cập nhật cơ sở dữ liệu từ vựng với các thuật ngữ ngành hiện đại."
+   }
+  ],
+  "id": "nawl-lexical",
+  "image_query": "open dictionary pages on wooden desk",
+  "ipa": "/ˈleksɪkl/",
+  "meaning_vi": "thuộc từ vựng",
+  "meaning_vi_extra": "về mặt từ ngữ",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "lexical",
+  "word_family": [
+   "lexicon (n)",
+   "lexically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "reliable marker",
+   "mile marker",
+   "key marker"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A sign, object, or feature used to identify or show something.",
+  "examples": [
+   {
+    "en": "Green trail markers helped hikers follow the path back to the lodge.",
+    "target": "markers",
+    "vi": "Các biển đánh dấu đường mòn màu xanh đã giúp người đi bộ tìm đường quay lại nhà nghỉ."
+   },
+   {
+    "en": "Rising customer retention is a reliable marker of strong service quality.",
+    "target": "marker",
+    "vi": "Tỷ lệ giữ chân khách hàng tăng là một dấu hiệu đáng tin cậy của chất lượng dịch vụ tốt."
+   }
+  ],
+  "id": "nawl-marker",
+  "image_query": "hiking trail wooden sign marker",
+  "ipa": "/ˈmɑːrkər/",
+  "meaning_vi": "dấu hiệu nhận biết",
+  "meaning_vi_extra": "vật đánh dấu; bút lông",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "marker",
+  "word_family": [
+   "mark (v)",
+   "mark (n)",
+   "markedly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "vowel sound",
+   "long vowel",
+   "short vowel"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A speech sound made with an open mouth, like a, e, i, o, u.",
+  "examples": [
+   {
+    "en": "Children practiced writing every vowel clearly on their spelling worksheets today.",
+    "target": "vowel",
+    "vi": "Hôm nay trẻ em đã tập viết rõ từng nguyên âm trên phiếu bài tập chính tả."
+   },
+   {
+    "en": "Voice coaches trained the call center staff on clear vowel pronunciation.",
+    "target": "vowel",
+    "vi": "Các chuyên gia luyện giọng đã đào tạo nhân viên tổng đài cách phát âm nguyên âm rõ ràng."
+   }
+  ],
+  "id": "nawl-vowel",
+  "image_query": "alphabet wooden letters on desk",
+  "ipa": "/ˈvaʊəl/",
+  "meaning_vi": "nguyên âm",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "vowel",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "early diagnosis",
+   "accurate diagnosis",
+   "make a diagnosis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A doctor's judgment identifying an illness, or an analysis of a problem.",
+  "examples": [
+   {
+    "en": "The doctor gave a quick diagnosis after checking the patient's test results.",
+    "target": "diagnosis",
+    "vi": "Bác sĩ đã đưa ra chẩn đoán nhanh chóng sau khi kiểm tra kết quả xét nghiệm của bệnh nhân."
+   },
+   {
+    "en": "Early diagnosis of equipment faults helps the factory avoid expensive repairs.",
+    "target": "diagnosis",
+    "vi": "Việc chẩn đoán sớm lỗi thiết bị giúp nhà máy tránh được những sửa chữa tốn kém."
+   }
+  ],
+  "id": "nawl-diagnosis",
+  "image_query": "doctor discussing medical chart patient",
+  "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+  "meaning_vi": "sự chẩn đoán",
+  "meaning_vi_extra": "kết quả chẩn đoán",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "diagnosis",
+  "word_family": [
+   "diagnose (v)",
+   "diagnostic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "mortality rate",
+   "infant mortality",
+   "mortality table"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The number of deaths in a population, or the state of eventually dying.",
+  "examples": [
+   {
+    "en": "Better hospital care has steadily lowered infant mortality across the region.",
+    "target": "mortality",
+    "vi": "Chăm sóc bệnh viện tốt hơn đã giúp giảm đều đặn tỷ lệ tử vong ở trẻ sơ sinh trong khu vực."
+   },
+   {
+    "en": "Insurance analysts review national mortality tables before setting life policy rates.",
+    "target": "mortality",
+    "vi": "Các chuyên viên phân tích bảo hiểm xem xét bảng tỷ lệ tử vong quốc gia trước khi định giá hợp đồng bảo hiểm nhân thọ."
+   }
+  ],
+  "id": "nawl-mortality",
+  "image_query": "hospital medical statistics chart doctor",
+  "ipa": "/mɔːrˈtæləti/",
+  "meaning_vi": "tỷ lệ tử vong",
+  "meaning_vi_extra": "tính hữu tử",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "mortality",
+  "word_family": [
+   "mortal (adj)",
+   "immortal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "antibody test",
+   "produce antibodies",
+   "antibody level"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A protein made by the body's immune system to fight harmful substances.",
+  "examples": [
+   {
+    "en": "Vaccines help the human body produce antibodies to fight seasonal flu.",
+    "target": "antibodies",
+    "vi": "Vắc-xin giúp cơ thể người tạo ra kháng thể để chống lại bệnh cúm theo mùa."
+   },
+   {
+    "en": "The medical clinic now offers rapid antibody testing for corporate employees.",
+    "target": "antibody",
+    "vi": "Phòng khám y tế hiện cung cấp xét nghiệm kháng thể nhanh cho nhân viên doanh nghiệp."
+   }
+  ],
+  "id": "nawl-antibody",
+  "image_query": "nurse holding medical test vial",
+  "ipa": "/ˈæntibɑːdi/",
+  "meaning_vi": "kháng thể",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "antibody",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "temporal order",
+   "temporal pattern",
+   "temporal data"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to time, or lasting only for a limited period.",
+  "examples": [
+   {
+    "en": "The history timeline shows the temporal order of major inventions clearly.",
+    "target": "temporal",
+    "vi": "Dòng thời gian lịch sử thể hiện rõ trình tự thời gian của các phát minh lớn."
+   },
+   {
+    "en": "Data analysts studied temporal patterns in website traffic over twelve months.",
+    "target": "temporal",
+    "vi": "Các nhà phân tích dữ liệu đã nghiên cứu các xu hướng theo thời gian của lưu lượng truy cập trang web trong mười hai tháng."
+   }
+  ],
+  "id": "nawl-temporal",
+  "image_query": "wall clock calendar planning desk",
+  "ipa": "/ˈtempərəl/",
+  "meaning_vi": "thuộc về thời gian",
+  "meaning_vi_extra": "tạm thời; trần thế",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "temporal",
+  "word_family": [
+   "temporally (adv)",
+   "temporary (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "bilingual staff",
+   "bilingual sign",
+   "bilingual education"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Able to speak two languages fluently, or written in two languages.",
+  "examples": [
+   {
+    "en": "The airport put up bilingual signs to help international travelers easily.",
+    "target": "bilingual",
+    "vi": "Sân bay đã lắp đặt các biển báo song ngữ để giúp du khách quốc tế dễ dàng di chuyển."
+   },
+   {
+    "en": "Our customer support desk seeks a bilingual representative for Canadian clients.",
+    "target": "bilingual",
+    "vi": "Bộ phận hỗ trợ khách hàng của chúng tôi đang tìm kiếm một nhân viên song ngữ cho khách hàng Canada."
+   }
+  ],
+  "id": "nawl-bilingual",
+  "image_query": "airport direction sign two languages",
+  "ipa": "/ˌbaɪˈlɪŋɡwəl/",
+  "meaning_vi": "song ngữ",
+  "meaning_vi_extra": "nói được hai thứ tiếng",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "bilingual",
+  "word_family": [
+   "bilingually (adv)",
+   "bilingualism (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "genetic mutation",
+   "cell mutation",
+   "detect a mutation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A change in the genetic structure of a living organism or cell.",
+  "examples": [
+   {
+    "en": "Scientists studied a rare plant mutation that produced bright blue flowers.",
+    "target": "mutation",
+    "vi": "Các nhà khoa học đã nghiên cứu một đột biến thực vật hiếm gặp tạo ra hoa màu xanh lam rực rỡ."
+   },
+   {
+    "en": "Updated medical tests can now detect specific genetic mutations much faster.",
+    "target": "mutations",
+    "vi": "Các xét nghiệm y tế cập nhật hiện có thể phát hiện các đột biến di truyền cụ thể nhanh hơn nhiều."
+   }
+  ],
+  "id": "nawl-mutation",
+  "image_query": "dna strand medical research laboratory",
+  "ipa": "/mjuːˈteɪʃn/",
+  "meaning_vi": "sự đột biến",
+  "meaning_vi_extra": "sự biến đổi",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "mutation",
+  "word_family": [
+   "mutate (v)",
+   "mutant (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "phonological awareness",
+   "phonological model",
+   "phonological rule"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the system of speech sounds in a particular language.",
+  "examples": [
+   {
+    "en": "Language teachers use audio drills to improve students' phonological awareness.",
+    "target": "phonological",
+    "vi": "Giáo viên ngôn ngữ sử dụng bài tập nghe để cải thiện nhận thức âm vị học của học viên."
+   },
+   {
+    "en": "Voice recognition software relies on accurate phonological models for clear transcription.",
+    "target": "phonological",
+    "vi": "Phần mềm nhận dạng giọng nói dựa vào các mô hình âm vị học chính xác để chuyển âm rõ ràng."
+   }
+  ],
+  "id": "nawl-phonological",
+  "image_query": "person wearing headphones speaking microphone",
+  "ipa": "/ˌfɑːnəˈlɑːdʒɪkl/",
+  "meaning_vi": "thuộc âm vị học",
+  "meaning_vi_extra": "về hệ thống âm thanh",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "phonological",
+  "word_family": [
+   "phonology (n)",
+   "phonologically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "cell nucleus",
+   "atomic nucleus",
+   "form the nucleus"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The central part of a cell or atom, or core of a group.",
+  "examples": [
+   {
+    "en": "Students drew the nucleus at the center of the plant cell.",
+    "target": "nucleus",
+    "vi": "Học sinh đã vẽ nhân tế bào ở trung tâm của tế bào thực vật."
+   },
+   {
+    "en": "These five senior engineers formed the nucleus of our new design team.",
+    "target": "nucleus",
+    "vi": "Năm kỹ sư cấp cao này đã tạo thành hạt nhân cho nhóm thiết kế mới của chúng tôi."
+   }
+  ],
+  "id": "nawl-nucleus",
+  "image_query": "biology student looking into microscope",
+  "ipa": "/ˈnuːkliəs/",
+  "meaning_vi": "hạt nhân",
+  "meaning_vi_extra": "nhân tế bào; trung tâm",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "nucleus",
+  "word_family": [
+   "nuclear (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "early onset",
+   "onset of symptoms",
+   "onset of winter"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The beginning of something, especially something unpleasant such as winter or illness.",
+  "examples": [
+   {
+    "en": "The town prepared extra shelters before the onset of winter storms.",
+    "target": "onset",
+    "vi": "Thị trấn đã chuẩn bị thêm nơi trú ẩn trước khi những cơn bão mùa đông bắt đầu."
+   },
+   {
+    "en": "Early treatment at the onset of flu symptoms reduces employee sick leave.",
+    "target": "onset",
+    "vi": "Điều trị sớm ngay khi khởi phát triệu chứng cúm giúp giảm ngày nghỉ ốm của nhân viên."
+   }
+  ],
+  "id": "nawl-onset",
+  "image_query": "person sneezing holding tissue office",
+  "ipa": "/ˈɑːnset/",
+  "meaning_vi": "sự khởi đầu",
+  "meaning_vi_extra": "sự bắt đầu; lúc mới phát",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "onset",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "career pathway",
+   "stone pathway",
+   "clear pathway"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A narrow track for walking, or a route toward achieving a goal.",
+  "examples": [
+   {
+    "en": "Hotel guests enjoyed walking along the stone pathway beside the garden.",
+    "target": "pathway",
+    "vi": "Khách lưu trú khách sạn thích thú đi dạo dọc theo lối đi lát đá bên cạnh khu vườn."
+   },
+   {
+    "en": "Our mentoring program offers a clear pathway to senior management roles.",
+    "target": "pathway",
+    "vi": "Chương trình cố vấn của chúng tôi mang đến một lộ trình rõ ràng tới các vị trí quản lý cấp cao."
+   }
+  ],
+  "id": "nawl-pathway",
+  "image_query": "stone garden pathway green trees",
+  "ipa": "/ˈpæθweɪ/",
+  "meaning_vi": "lối đi",
+  "meaning_vi_extra": "con đường; lộ trình",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "pathway",
+  "word_family": [
+   "path (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "small subset",
+   "specific subset",
+   "subset of data"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A smaller group of items or people within a larger group.",
+  "examples": [
+   {
+    "en": "Only a small subset of survey guests preferred the spicy menu.",
+    "target": "subset",
+    "vi": "Chỉ một nhóm nhỏ khách tham gia khảo sát thích thực đơn cay."
+   },
+   {
+    "en": "Marketing tested the new ad with a specific subset of loyal buyers.",
+    "target": "subset",
+    "vi": "Bộ phận tiếp thị đã thử nghiệm quảng cáo mới với một nhóm nhỏ cụ thể gồm các khách hàng trung thành."
+   }
+  ],
+  "id": "nawl-subset",
+  "image_query": "marketing chart pie graph meeting",
+  "ipa": "/ˈsʌbset/",
+  "meaning_vi": "tập hợp con",
+  "meaning_vi_extra": "nhóm nhỏ hơn",
+  "pos": "noun",
+  "topic": "Marketing & Sales",
+  "word": "subset",
+  "word_family": [
+   "set (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "syntactic error",
+   "syntactic structure",
+   "syntactic rule"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the rules for arranging words into grammatical sentences.",
+  "examples": [
+   {
+    "en": "The proofreader corrected several minor syntactic errors in the draft brochure.",
+    "target": "syntactic",
+    "vi": "Người hiệu đính đã sửa một số lỗi cú pháp nhỏ trong bản thảo tờ rơi."
+   },
+   {
+    "en": "Modern grammar tools run fast syntactic checks on business emails automatically.",
+    "target": "syntactic",
+    "vi": "Các công cụ ngữ pháp hiện đại tự động thực hiện kiểm tra cú pháp nhanh trên email công việc."
+   }
+  ],
+  "id": "nawl-syntactic",
+  "image_query": "person editing text document laptop",
+  "ipa": "/sɪnˈtæktɪk/",
+  "meaning_vi": "thuộc cú pháp",
+  "meaning_vi_extra": "về mặt ngữ pháp",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "syntactic",
+  "word_family": [
+   "syntax (n)",
+   "syntactically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "growing prevalence",
+   "high prevalence",
+   "prevalence rate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The fact of being very common or widespread in a place or group.",
+  "examples": [
+   {
+    "en": "The growing prevalence of smartphones has changed how tourists book hotels.",
+    "target": "prevalence",
+    "vi": "Sự phổ biến ngày càng tăng của điện thoại thông minh đã thay đổi cách du khách đặt phòng khách sạn."
+   },
+   {
+    "en": "An industry report examined the prevalence of remote work across tech firms.",
+    "target": "prevalence",
+    "vi": "Một báo cáo ngành đã xem xét mức độ phổ biến của làm việc từ xa tại các công ty công nghệ."
+   }
+  ],
+  "id": "nawl-prevalence",
+  "image_query": "commuters using smartphones on train",
+  "ipa": "/ˈprevələns/",
+  "meaning_vi": "sự phổ biến",
+  "meaning_vi_extra": "mức độ phổ biến; sự thịnh hành",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "prevalence",
+  "word_family": [
+   "prevalent (adj)",
+   "prevail (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "check a pulse",
+   "steady pulse",
+   "pulse rate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The regular beat of blood felt when the heart pumps.",
+  "examples": [
+   {
+    "en": "The fitness watch tracks your pulse while you jog around the park.",
+    "target": "pulse",
+    "vi": "Đồng hồ thể thao theo dõi nhịp mạch của bạn trong khi bạn chạy bộ quanh công viên."
+   },
+   {
+    "en": "A nurse checked the runner's pulse before clearing him for the marathon.",
+    "target": "pulse",
+    "vi": "Một y tá đã kiểm tra mạch của vận động viên trước khi cho phép anh tham gia cuộc thi marathon."
+   }
+  ],
+  "id": "nawl-pulse",
+  "image_query": "doctor checking patient wrist pulse",
+  "ipa": "/pʌls/",
+  "meaning_vi": "nhịp mạch",
+  "meaning_vi_extra": "mạch đập; xung nhịp",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "pulse",
+  "word_family": [
+   "pulsate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "stressed syllable",
+   "single syllable",
+   "count syllables"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A single unit of pronunciation in a word, containing one vowel sound.",
+  "examples": [
+   {
+    "en": "The English word \"coffee\" has two clear syllables when spoken aloud.",
+    "target": "syllables",
+    "vi": "Từ tiếng Anh \"coffee\" có hai âm tiết rõ ràng khi được phát âm thành tiếng."
+   },
+   {
+    "en": "Training materials remind speakers to stress the correct syllable in brand names.",
+    "target": "syllable",
+    "vi": "Tài liệu đào tạo nhắc người nói nhấn trọng âm đúng âm tiết trong tên thương hiệu."
+   }
+  ],
+  "id": "nawl-syllable",
+  "image_query": "teacher explaining pronunciation in classroom",
+  "ipa": "/ˈsɪləbl/",
+  "meaning_vi": "âm tiết",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "syllable",
+  "word_family": [
+   "syllabic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "chromosome analysis",
+   "human chromosome",
+   "chromosome structure"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A tiny thread-like structure inside cells that carries genetic information.",
+  "examples": [
+   {
+    "en": "Biology students viewed dyed chromosomes under a lab microscope this morning.",
+    "target": "chromosomes",
+    "vi": "Sáng nay sinh viên sinh học đã quan sát các nhiễm sắc thể được nhuộm màu dưới kính hiển vi phòng thí nghiệm."
+   },
+   {
+    "en": "The medical laboratory upgraded its scanner for faster chromosome analysis.",
+    "target": "chromosome",
+    "vi": "Phòng xét nghiệm y khoa đã nâng cấp máy quét để phân tích nhiễm sắc thể nhanh hơn."
+   }
+  ],
+  "id": "nawl-chromosome",
+  "image_query": "scientist viewing samples in laboratory",
+  "ipa": "/ˈkroʊməsoʊm/",
+  "meaning_vi": "nhiễm sắc thể",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "chromosome",
+  "word_family": [
+   "chromosomal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "maternal health",
+   "maternal care",
+   "maternal grandparents"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to a mother or typical of a mother's care.",
+  "examples": [
+   {
+    "en": "Lisa visited her maternal grandparents at their cozy lakeside house last weekend.",
+    "target": "maternal",
+    "vi": "Cuối tuần trước Lisa đã đến thăm ông bà ngoại tại ngôi nhà ấm cúng bên hồ của họ."
+   },
+   {
+    "en": "The company expanded its maternal health benefits for all full-time employees.",
+    "target": "maternal",
+    "vi": "Công ty đã mở rộng các phúc lợi chăm sóc sức khỏe bà mẹ cho toàn bộ nhân viên toàn thời gian."
+   }
+  ],
+  "id": "nawl-maternal",
+  "image_query": "mother holding smiling baby outdoors",
+  "ipa": "/məˈtɜːrnl/",
+  "meaning_vi": "thuộc về người mẹ",
+  "meaning_vi_extra": "bên ngoại; tình mẫu tử",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "maternal",
+  "word_family": [
+   "maternity (n)",
+   "maternally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "locus of control",
+   "central locus",
+   "main locus"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The exact place, point, or center where something occurs or is located.",
+  "examples": [
+   {
+    "en": "The historic train station remains the main locus of downtown commuter traffic.",
+    "target": "locus",
+    "vi": "Nhà ga xe lửa lịch sử vẫn là điểm tập trung chính của giao thông đi lại ở trung tâm thành phố."
+   },
+   {
+    "en": "Singapore has become a major locus for regional banking and technology investment.",
+    "target": "locus",
+    "vi": "Singapore đã trở thành một trung tâm lớn cho hoạt động ngân hàng khu vực và đầu tư công nghệ."
+   }
+  ],
+  "id": "nawl-locus",
+  "image_query": "busy city intersection aerial view",
+  "ipa": "/ˈloʊkəs/",
+  "meaning_vi": "vị trí trung tâm",
+  "meaning_vi_extra": "địa điểm; quỹ tích",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "locus",
+  "word_family": [
+   "local (adj)",
+   "locate (v)",
+   "location (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "master's thesis",
+   "investment thesis",
+   "thesis statement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A long research paper for a degree, or the main idea argued.",
+  "examples": [
+   {
+    "en": "David spent six months writing his master's thesis on renewable energy.",
+    "target": "thesis",
+    "vi": "David đã dành sáu tháng để viết luận văn thạc sĩ về năng lượng tái tạo."
+   },
+   {
+    "en": "The venture partner presented her investment thesis to the board this morning.",
+    "target": "thesis",
+    "vi": "Đối tác quỹ đầu tư đã trình bày luận điểm đầu tư của mình trước hội đồng quản trị sáng nay."
+   }
+  ],
+  "id": "nawl-thesis",
+  "image_query": "university student typing thesis laptop",
+  "ipa": "/ˈθiːsɪs/",
+  "meaning_vi": "luận văn",
+  "meaning_vi_extra": "luận điểm; giả thuyết",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "thesis",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "deadly sin",
+   "commit a sin",
+   "forgive a sin"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An immoral act considered wrong by religious or moral standards.",
+  "examples": [
+   {
+    "en": "The old novel explores themes of honesty, forgiveness, and human sin.",
+    "target": "sin",
+    "vi": "Cuốn tiểu thuyết cũ khám phá các chủ đề về sự trung thực, lòng vị tha và tội lỗi của con người."
+   },
+   {
+    "en": "Many restaurant critics say wasting fresh food is an unforgivable culinary sin.",
+    "target": "sin",
+    "vi": "Nhiều nhà phê bình ẩm thực nói rằng lãng phí thực phẩm tươi sống là một sai lầm ẩm thực khó tha thứ."
+   }
+  ],
+  "id": "nawl-sin",
+  "image_query": "person reading classic book library",
+  "ipa": "/sɪn/",
+  "meaning_vi": "tội lỗi",
+  "meaning_vi_extra": "hành vi sai trái; phạm tội",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "sin",
+  "word_family": [
+   "sin (v)",
+   "sinful (adj)",
+   "sinner (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "carpal tunnel syndrome",
+   "burnout syndrome",
+   "imposter syndrome"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A group of symptoms or behaviors that regularly occur together.",
+  "examples": [
+   {
+    "en": "Sitting at a computer all day can cause painful wrist syndrome.",
+    "target": "syndrome",
+    "vi": "Ngồi bên máy tính cả ngày có thể gây ra hội chứng đau cổ tay."
+   },
+   {
+    "en": "Ergonomic keyboards help office workers prevent carpal tunnel syndrome effectively.",
+    "target": "syndrome",
+    "vi": "Bàn phím công thái học giúp nhân viên văn phòng phòng tránh hiệu quả hội chứng ống cổ tay."
+   }
+  ],
+  "id": "nawl-syndrome",
+  "image_query": "office worker rubbing sore wrist",
+  "ipa": "/ˈsɪndroʊm/",
+  "meaning_vi": "hội chứng",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "syndrome",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "young adolescent",
+   "adolescent health",
+   "adolescent development"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A young person who is developing from a child into an adult.",
+  "examples": [
+   {
+    "en": "The community center offers sports classes for every local adolescent after school.",
+    "target": "adolescent",
+    "vi": "Trung tâm cộng đồng tổ chức các lớp thể thao cho mọi thanh thiếu niên địa phương sau giờ học."
+   },
+   {
+    "en": "Retail brands use short social videos to reach adolescents and young adults.",
+    "target": "adolescents",
+    "vi": "Các thương hiệu bán lẻ sử dụng video ngắn trên mạng xã hội để tiếp cận thanh thiếu niên và người trẻ."
+   }
+  ],
+  "id": "nawl-adolescent",
+  "image_query": "smiling teenagers walking outdoors park",
+  "ipa": "/ˌædəˈlesnt/",
+  "meaning_vi": "thanh thiếu niên",
+  "meaning_vi_extra": "người vị thành niên",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "adolescent",
+  "word_family": [
+   "adolescent (adj)",
+   "adolescence (n)"
+  ]
+ }
+]

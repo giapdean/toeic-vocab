@@ -7,7 +7,7 @@ export const PLACEMENT_POOL: PoolWord[] = rawPool as PoolWord[]
 
 export const WORD_BY_ID: Map<string, Word> = new Map(WORDS.map((w) => [w.id, w]))
 
-const BAND_ORDER: Record<string, number> = { B4: 0, B5: 1, B6: 2, B7: 3 }
+const BAND_ORDER: Record<string, number> = { B4: 0, B5: 1, B6: 2, B7: 3, B8: 4, B9: 5 }
 
 /** Learnable deck ordered by band (B4 -> B5 -> B6), then TOEIC frequency rank. */
 export const ORDERED_DECK: Word[] = [...WORDS].sort((a, b) => {

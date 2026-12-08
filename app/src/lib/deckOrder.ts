@@ -1,12 +1,12 @@
 import type { Band, PlacementBand, PlacementResult, Word } from './types'
 
-export type LearnMode = 'auto' | 'B4' | 'B5' | 'B6' | 'B7' | 'hardest'
+export type LearnMode = 'auto' | 'B4' | 'B5' | 'B6' | 'B7' | 'B8' | 'B9' | 'hardest'
 
-const LEARN_BANDS: Band[] = ['B4', 'B5', 'B6', 'B7']
-const BAND_NUM: Record<string, number> = { B4: 4, B5: 5, B6: 6, B7: 7 }
+const LEARN_BANDS: Band[] = ['B4', 'B5', 'B6', 'B7', 'B8', 'B9']
+const BAND_NUM: Record<string, number> = { B4: 4, B5: 5, B6: 6, B7: 7, B8: 8, B9: 9 }
 
 function bandRate(placement: PlacementResult | null | undefined, b: Band): number {
-  if (!placement || b === 'B7') return 0
+  if (!placement || b === 'B7' || b === 'B8' || b === 'B9') return 0
   return placement.bandRates[b as PlacementBand] ?? 0
 }
 
@@ -34,7 +34,7 @@ export function selectUnseen(
   placement?: PlacementResult | null,
 ): Word[] {
   const unseen = deck.filter((w) => !cardSet.has(w.id))
-  if (mode === 'B4' || mode === 'B5' || mode === 'B6' || mode === 'B7') {
+  if (mode === 'B4' || mode === 'B5' || mode === 'B6' || mode === 'B7' || mode === 'B8' || mode === 'B9') {
     const list = unseen.filter((w) => w.band === mode)
     if (bandRate(placement, mode) >= 0.6) {
       return [...list].sort((a, b) => b.rank - a.rank)

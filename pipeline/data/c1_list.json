@@ -1,0 +1,2186 @@
+[
+ {
+  "id": "c1-stipulate",
+  "word": "stipulate",
+  "rank": 1,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-indemnify",
+  "word": "indemnify",
+  "rank": 2,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-nullify",
+  "word": "nullify",
+  "rank": 3,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-rescind",
+  "word": "rescind",
+  "rank": 4,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-arbitrate",
+  "word": "arbitrate",
+  "rank": 5,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-litigate",
+  "word": "litigate",
+  "rank": 6,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-adjudicate",
+  "word": "adjudicate",
+  "rank": 7,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-infringe",
+  "word": "infringe",
+  "rank": 8,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-contravene",
+  "word": "contravene",
+  "rank": 9,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-attest",
+  "word": "attest",
+  "rank": 10,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-supersede",
+  "word": "supersede",
+  "rank": 11,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-forfeit",
+  "word": "forfeit",
+  "rank": 12,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-corroborate",
+  "word": "corroborate",
+  "rank": 13,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-substantiate",
+  "word": "substantiate",
+  "rank": 14,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-extrapolate",
+  "word": "extrapolate",
+  "rank": 15,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-ascertain",
+  "word": "ascertain",
+  "rank": 16,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-scrutinize",
+  "word": "scrutinize",
+  "rank": 17,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-discern",
+  "word": "discern",
+  "rank": 18,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-underscore",
+  "word": "underscore",
+  "rank": 19,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-elucidate",
+  "word": "elucidate",
+  "rank": 20,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-encapsulate",
+  "word": "encapsulate",
+  "rank": 21,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-synthesize",
+  "word": "synthesize",
+  "rank": 22,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-plateau",
+  "word": "plateau",
+  "rank": 23,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-plummet",
+  "word": "plummet",
+  "rank": 24,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-exacerbate",
+  "word": "exacerbate",
+  "rank": 25,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-spearhead",
+  "word": "spearhead",
+  "rank": 26,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-commemorate",
+  "word": "commemorate",
+  "rank": 27,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-divest",
+  "word": "divest",
+  "rank": 28,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-incentivize",
+  "word": "incentivize",
+  "rank": 29,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-inaugurate",
+  "word": "inaugurate",
+  "rank": 30,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-convene",
+  "word": "convene",
+  "rank": 31,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-adjourn",
+  "word": "adjourn",
+  "rank": 32,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-promulgate",
+  "word": "promulgate",
+  "rank": 33,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-curtail",
+  "word": "curtail",
+  "rank": 34,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-addendum",
+  "word": "addendum",
+  "rank": 35,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-affidavit",
+  "word": "affidavit",
+  "rank": 36,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-annex",
+  "word": "annex",
+  "rank": 37,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-confidentiality",
+  "word": "confidentiality",
+  "rank": 38,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-escrow",
+  "word": "escrow",
+  "rank": 39,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-injunction",
+  "word": "injunction",
+  "rank": 40,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-lien",
+  "word": "lien",
+  "rank": 41,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-restitution",
+  "word": "restitution",
+  "rank": 42,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-anomaly",
+  "word": "anomaly",
+  "rank": 43,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-disbursement",
+  "word": "disbursement",
+  "rank": 44,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-solvency",
+  "word": "solvency",
+  "rank": 45,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-feasibility",
+  "word": "feasibility",
+  "rank": 46,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-viability",
+  "word": "viability",
+  "rank": 47,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-attrition",
+  "word": "attrition",
+  "rank": 48,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bottleneck",
+  "word": "bottleneck",
+  "rank": 49,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-realignment",
+  "word": "realignment",
+  "rank": 50,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-quorum",
+  "word": "quorum",
+  "rank": 51,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-remuneration",
+  "word": "remuneration",
+  "rank": 52,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-severance",
+  "word": "severance",
+  "rank": 53,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-abundant",
+  "word": "abundant",
+  "rank": 54,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-affluent",
+  "word": "affluent",
+  "rank": 55,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-ambiguous",
+  "word": "ambiguous",
+  "rank": 56,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-arduous",
+  "word": "arduous",
+  "rank": 57,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-compelling",
+  "word": "compelling",
+  "rank": 58,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-concise",
+  "word": "concise",
+  "rank": 59,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-conducive",
+  "word": "conducive",
+  "rank": 60,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-conspicuous",
+  "word": "conspicuous",
+  "rank": 61,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-deficient",
+  "word": "deficient",
+  "rank": 62,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-definitive",
+  "word": "definitive",
+  "rank": 63,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-detrimental",
+  "word": "detrimental",
+  "rank": 64,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-diligent",
+  "word": "diligent",
+  "rank": 65,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-discreet",
+  "word": "discreet",
+  "rank": 66,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-disruptive",
+  "word": "disruptive",
+  "rank": 67,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-eminent",
+  "word": "eminent",
+  "rank": 68,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-equitable",
+  "word": "equitable",
+  "rank": 69,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-erratic",
+  "word": "erratic",
+  "rank": 70,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-exemplary",
+  "word": "exemplary",
+  "rank": 71,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-exhaustive",
+  "word": "exhaustive",
+  "rank": 72,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-formidable",
+  "word": "formidable",
+  "rank": 73,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-meticulous",
+  "word": "meticulous",
+  "rank": 74,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-negligible",
+  "word": "negligible",
+  "rank": 75,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-obsolete",
+  "word": "obsolete",
+  "rank": 76,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-stringent",
+  "word": "stringent",
+  "rank": 77,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-tentative",
+  "word": "tentative",
+  "rank": 78,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-unanimous",
+  "word": "unanimous",
+  "rank": 79,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-abruptly",
+  "word": "abruptly",
+  "rank": 80,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-categorically",
+  "word": "categorically",
+  "rank": 81,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-comparatively",
+  "word": "comparatively",
+  "rank": 82,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-conclusively",
+  "word": "conclusively",
+  "rank": 83,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-concurrently",
+  "word": "concurrently",
+  "rank": 84,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-disproportionately",
+  "word": "disproportionately",
+  "rank": 85,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-distinctly",
+  "word": "distinctly",
+  "rank": 86,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-exceedingly",
+  "word": "exceedingly",
+  "rank": 87,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-exponentially",
+  "word": "exponentially",
+  "rank": 88,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-inadvertently",
+  "word": "inadvertently",
+  "rank": 89,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-intrinsically",
+  "word": "intrinsically",
+  "rank": 90,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-invariably",
+  "word": "invariably",
+  "rank": 91,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-marginally",
+  "word": "marginally",
+  "rank": 92,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-markedly",
+  "word": "markedly",
+  "rank": 93,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-notoriously",
+  "word": "notoriously",
+  "rank": 94,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-ostensibly",
+  "word": "ostensibly",
+  "rank": 95,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-overwhelmingly",
+  "word": "overwhelmingly",
+  "rank": 96,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-perpetually",
+  "word": "perpetually",
+  "rank": 97,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-plausibly",
+  "word": "plausibly",
+  "rank": 98,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-principally",
+  "word": "principally",
+  "rank": 99,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-profoundly",
+  "word": "profoundly",
+  "rank": 100,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-progressively",
+  "word": "progressively",
+  "rank": 101,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-prominently",
+  "word": "prominently",
+  "rank": 102,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-provisionally",
+  "word": "provisionally",
+  "rank": 103,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-purportedly",
+  "word": "purportedly",
+  "rank": 104,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-retroactively",
+  "word": "retroactively",
+  "rank": 105,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-rigorously",
+  "word": "rigorously",
+  "rank": 106,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-scarcely",
+  "word": "scarcely",
+  "rank": 107,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-selectively",
+  "word": "selectively",
+  "rank": 108,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-sporadically",
+  "word": "sporadically",
+  "rank": 109,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-steadfastly",
+  "word": "steadfastly",
+  "rank": 110,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-subtly",
+  "word": "subtly",
+  "rank": 111,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-unconditionally",
+  "word": "unconditionally",
+  "rank": 112,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-unequivocally",
+  "word": "unequivocally",
+  "rank": 113,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-abide-by",
+  "word": "abide by",
+  "rank": 114,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-account-for",
+  "word": "account for",
+  "rank": 115,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-adhere-to",
+  "word": "adhere to",
+  "rank": 116,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-amount-to",
+  "word": "amount to",
+  "rank": 117,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-attend-to",
+  "word": "attend to",
+  "rank": 118,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-back-down",
+  "word": "back down",
+  "rank": 119,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-back-out",
+  "word": "back out",
+  "rank": 120,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-back-up",
+  "word": "back up",
+  "rank": 121,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bail-out",
+  "word": "bail out",
+  "rank": 122,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bank-on",
+  "word": "bank on",
+  "rank": 123,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bear-out",
+  "word": "bear out",
+  "rank": 124,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-boil-down-to",
+  "word": "boil down to",
+  "rank": 125,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-branch-out",
+  "word": "branch out",
+  "rank": 126,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bring-about",
+  "word": "bring about",
+  "rank": 127,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bring-forward",
+  "word": "bring forward",
+  "rank": 128,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-brush-up-on",
+  "word": "brush up on",
+  "rank": 129,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-build-up",
+  "word": "build up",
+  "rank": 130,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-buy-out",
+  "word": "buy out",
+  "rank": 131,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-call-for",
+  "word": "call for",
+  "rank": 132,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-call-off",
+  "word": "call off",
+  "rank": 133,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-capitalize-on",
+  "word": "capitalize on",
+  "rank": 134,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-carry-out",
+  "word": "carry out",
+  "rank": 135,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-carry-over",
+  "word": "carry over",
+  "rank": 136,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-catch-up-on",
+  "word": "catch up on",
+  "rank": 137,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-cater-to",
+  "word": "cater to",
+  "rank": 138,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-clear-up",
+  "word": "clear up",
+  "rank": 139,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-close-down",
+  "word": "close down",
+  "rank": 140,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-come-across",
+  "word": "come across",
+  "rank": 141,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-come-up-with",
+  "word": "come up with",
+  "rank": 142,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-comply-with",
+  "word": "comply with",
+  "rank": 143,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-conform-to",
+  "word": "conform to",
+  "rank": 144,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-contend-with",
+  "word": "contend with",
+  "rank": 145,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-crack-down-on",
+  "word": "crack down on",
+  "rank": 146,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-cut-back-on",
+  "word": "cut back on",
+  "rank": 147,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-delve-into",
+  "word": "delve into",
+  "rank": 148,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-derive-from",
+  "word": "derive from",
+  "rank": 149,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-dispose-of",
+  "word": "dispose of",
+  "rank": 150,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-do-away-with",
+  "word": "do away with",
+  "rank": 151,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-double-down-on",
+  "word": "double down on",
+  "rank": 152,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-draw-on",
+  "word": "draw on",
+  "rank": 153,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-draw-up",
+  "word": "draw up",
+  "rank": 154,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-drop-off",
+  "word": "drop off",
+  "rank": 155,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-dwell-on",
+  "word": "dwell on",
+  "rank": 156,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-ease-off",
+  "word": "ease off",
+  "rank": 157,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-embark-on",
+  "word": "embark on",
+  "rank": 158,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-factor-in",
+  "word": "factor in",
+  "rank": 159,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-fall-behind",
+  "word": "fall behind",
+  "rank": 160,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-fall-through",
+  "word": "fall through",
+  "rank": 161,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-fend-off",
+  "word": "fend off",
+  "rank": 162,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-fill-in-for",
+  "word": "fill in for",
+  "rank": 163,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-follow-through",
+  "word": "follow through",
+  "rank": 164,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-follow-up",
+  "word": "follow up",
+  "rank": 165,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-gear-up-for",
+  "word": "gear up for",
+  "rank": 166,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-hand-over",
+  "word": "hand over",
+  "rank": 167,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-head-up",
+  "word": "head up",
+  "rank": 168,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-hold-off",
+  "word": "hold off",
+  "rank": 169,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-hold-up",
+  "word": "hold up",
+  "rank": 170,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-iron-out",
+  "word": "iron out",
+  "rank": 171,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-keep-up-with",
+  "word": "keep up with",
+  "rank": 172,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-kick-off",
+  "word": "kick off",
+  "rank": 173,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-lay-off",
+  "word": "lay off",
+  "rank": 174,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-level-off",
+  "word": "level off",
+  "rank": 175,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-line-up",
+  "word": "line up",
+  "rank": 176,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-live-up-to",
+  "word": "live up to",
+  "rank": 177,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-look-into",
+  "word": "look into",
+  "rank": 178,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-map-out",
+  "word": "map out",
+  "rank": 179,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-narrow-down",
+  "word": "narrow down",
+  "rank": 180,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-opt-out",
+  "word": "opt out",
+  "rank": 181,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pan-out",
+  "word": "pan out",
+  "rank": 182,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pay-off",
+  "word": "pay off",
+  "rank": 183,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-phase-in",
+  "word": "phase in",
+  "rank": 184,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-phase-out",
+  "word": "phase out",
+  "rank": 185,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pin-down",
+  "word": "pin down",
+  "rank": 186,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pull-off",
+  "word": "pull off",
+  "rank": 187,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pull-out",
+  "word": "pull out",
+  "rank": 188,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-put-forward",
+  "word": "put forward",
+  "rank": 189,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-put-off",
+  "word": "put off",
+  "rank": 190,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-ramp-up",
+  "word": "ramp up",
+  "rank": 191,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-reach-out",
+  "word": "reach out",
+  "rank": 192,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-resort-to",
+  "word": "resort to",
+  "rank": 193,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-roll-out",
+  "word": "roll out",
+  "rank": 194,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-rule-out",
+  "word": "rule out",
+  "rank": 195,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-scale-back",
+  "word": "scale back",
+  "rank": 196,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-set-aside",
+  "word": "set aside",
+  "rank": 197,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-shore-up",
+  "word": "shore up",
+  "rank": 198,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-sign-off-on",
+  "word": "sign off on",
+  "rank": 199,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-single-out",
+  "word": "single out",
+  "rank": 200,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-sort-out",
+  "word": "sort out",
+  "rank": 201,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-spell-out",
+  "word": "spell out",
+  "rank": 202,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-spin-off",
+  "word": "spin off",
+  "rank": 203,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-stem-from",
+  "word": "stem from",
+  "rank": 204,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-step-down",
+  "word": "step down",
+  "rank": 205,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-step-up",
+  "word": "step up",
+  "rank": 206,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-take-over",
+  "word": "take over",
+  "rank": 207,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-turn-down",
+  "word": "turn down",
+  "rank": 208,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-vouch-for",
+  "word": "vouch for",
+  "rank": 209,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-weigh-in",
+  "word": "weigh in",
+  "rank": 210,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-wind-down",
+  "word": "wind down",
+  "rank": 211,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-write-off",
+  "word": "write off",
+  "rank": 212,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-zero-in-on",
+  "word": "zero in on",
+  "rank": 213,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-accordance-with",
+  "word": "in accordance with",
+  "rank": 214,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-behalf-of",
+  "word": "on behalf of",
+  "rank": 215,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-lieu-of",
+  "word": "in lieu of",
+  "rank": 216,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-subject-to",
+  "word": "subject to",
+  "rank": 217,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-with-a-view-to",
+  "word": "with a view to",
+  "rank": 218,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pursuant-to",
+  "word": "pursuant to",
+  "rank": 219,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-compliance-with",
+  "word": "in compliance with",
+  "rank": 220,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-regardless-of",
+  "word": "regardless of",
+  "rank": 221,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-notwithstanding",
+  "word": "notwithstanding",
+  "rank": 222,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-prior-to",
+  "word": "prior to",
+  "rank": 223,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-subsequent-to",
+  "word": "subsequent to",
+  "rank": 224,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-light-of",
+  "word": "in light of",
+  "rank": 225,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-event-of",
+  "word": "in the event of",
+  "rank": 226,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-account-of",
+  "word": "on account of",
+  "rank": 227,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-by-virtue-of",
+  "word": "by virtue of",
+  "rank": 228,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-excess-of",
+  "word": "in excess of",
+  "rank": 229,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-at-the-discretion-of",
+  "word": "at the discretion of",
+  "rank": 230,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-at-the-expense-of",
+  "word": "at the expense of",
+  "rank": 231,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-the-grounds-of",
+  "word": "on the grounds of",
+  "rank": 232,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-with-respect-to",
+  "word": "with respect to",
+  "rank": 233,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-interest-of",
+  "word": "in the interest of",
+  "rank": 234,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pertaining-to",
+  "word": "pertaining to",
+  "rank": 235,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-by-means-of",
+  "word": "by means of",
+  "rank": 236,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-conjunction-with",
+  "word": "in conjunction with",
+  "rank": 237,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-wake-of",
+  "word": "in the wake of",
+  "rank": 238,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-anticipation-of",
+  "word": "in anticipation of",
+  "rank": 239,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-barring-unforeseen-circumstances",
+  "word": "barring unforeseen circumstances",
+  "rank": 240,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-irrespective-of",
+  "word": "irrespective of",
+  "rank": 241,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-deference-to",
+  "word": "in deference to",
+  "rank": 242,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-at-the-behest-of",
+  "word": "at the behest of",
+  "rank": 243,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-the-verge-of",
+  "word": "on the verge of",
+  "rank": 244,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-midst-of",
+  "word": "in the midst of",
+  "rank": 245,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-for-the-sake-of",
+  "word": "for the sake of",
+  "rank": 246,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-by-way-of",
+  "word": "by way of",
+  "rank": 247,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-as-opposed-to",
+  "word": "as opposed to",
+  "rank": 248,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-contrary-to",
+  "word": "contrary to",
+  "rank": 249,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-keeping-with",
+  "word": "in keeping with",
+  "rank": 250,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-at-variance-with",
+  "word": "at variance with",
+  "rank": 251,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-proportion-to",
+  "word": "in proportion to",
+  "rank": 252,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-tandem-with",
+  "word": "in tandem with",
+  "rank": 253,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-null-and-void",
+  "word": "null and void",
+  "rank": 254,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-terms-and-conditions",
+  "word": "terms and conditions",
+  "rank": 255,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-binding-upon",
+  "word": "binding upon",
+  "rank": 256,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-contingent-upon",
+  "word": "contingent upon",
+  "rank": 257,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-without-prejudice-to",
+  "word": "without prejudice to",
+  "rank": 258,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-take-precedence-over",
+  "word": "take precedence over",
+  "rank": 259,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-interim",
+  "word": "in the interim",
+  "rank": 260,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-enclosed-herewith",
+  "word": "enclosed herewith",
+  "rank": 261,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-due-course",
+  "word": "in due course",
+  "rank": 262,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-until-further-notice",
+  "word": "until further notice",
+  "rank": 263,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-effective-immediately",
+  "word": "effective immediately",
+  "rank": 264,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-retroactive-to",
+  "word": "retroactive to",
+  "rank": 265,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-good-faith",
+  "word": "in good faith",
+  "rank": 266,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-under-no-circumstances",
+  "word": "under no circumstances",
+  "rank": 267,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-a-provisional-basis",
+  "word": "on a provisional basis",
+  "rank": 268,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-as-a-last-resort",
+  "word": "as a last resort",
+  "rank": 269,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-foreseeable-future",
+  "word": "in the foreseeable future",
+  "rank": 270,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-for-the-time-being",
+  "word": "for the time being",
+  "rank": 271,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-as-a-matter-of-course",
+  "word": "as a matter of course",
+  "rank": 272,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-by-and-large",
+  "word": "by and large",
+  "rank": 273,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-to-no-avail",
+  "word": "to no avail",
+  "rank": 274,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-beyond-the-scope-of",
+  "word": "beyond the scope of",
+  "rank": 275,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-within-the-purview-of",
+  "word": "within the purview of",
+  "rank": 276,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-at-odds-with",
+  "word": "at odds with",
+  "rank": 277,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-arrears",
+  "word": "in arrears",
+  "rank": 278,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-jeopardy",
+  "word": "in jeopardy",
+  "rank": 279,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-par-with",
+  "word": "on par with",
+  "rank": 280,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-rule-of-thumb",
+  "word": "rule of thumb",
+  "rank": 281,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-second-to-none",
+  "word": "second to none",
+  "rank": 282,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-by-leaps-and-bounds",
+  "word": "by leaps and bounds",
+  "rank": 283,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-across-the-board",
+  "word": "across the board",
+  "rank": 284,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-ahead-of-schedule",
+  "word": "ahead of schedule",
+  "rank": 285,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-behind-the-scenes",
+  "word": "behind the scenes",
+  "rank": 286,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bite-the-bullet",
+  "word": "bite the bullet",
+  "rank": 287,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bottom-line",
+  "word": "bottom line",
+  "rank": 288,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-break-even",
+  "word": "break even",
+  "rank": 289,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-bring-to-fruition",
+  "word": "bring to fruition",
+  "rank": 290,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-call-it-a-day",
+  "word": "call it a day",
+  "rank": 291,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-cut-corners",
+  "word": "cut corners",
+  "rank": 292,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-down-the-line",
+  "word": "down the line",
+  "rank": 293,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-draw-the-line-at",
+  "word": "draw the line at",
+  "rank": 294,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-fall-short-of",
+  "word": "fall short of",
+  "rank": 295,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-follow-suit",
+  "word": "follow suit",
+  "rank": 296,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-foot-the-bill",
+  "word": "foot the bill",
+  "rank": 297,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-from-scratch",
+  "word": "from scratch",
+  "rank": 298,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-gain-traction",
+  "word": "gain traction",
+  "rank": 299,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-go-the-extra-mile",
+  "word": "go the extra mile",
+  "rank": 300,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-hit-a-snag",
+  "word": "hit a snag",
+  "rank": 301,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-pipeline",
+  "word": "in the pipeline",
+  "rank": 302,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-red",
+  "word": "in the red",
+  "rank": 303,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-in-the-black",
+  "word": "in the black",
+  "rank": 304,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-keep-abreast-of",
+  "word": "keep abreast of",
+  "rank": 305,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-lay-the-groundwork-for",
+  "word": "lay the groundwork for",
+  "rank": 306,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-leave-no-stone-unturned",
+  "word": "leave no stone unturned",
+  "rank": 307,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-level-playing-field",
+  "word": "level playing field",
+  "rank": 308,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-move-the-needle",
+  "word": "move the needle",
+  "rank": 309,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-on-the-same-page",
+  "word": "on the same page",
+  "rank": 310,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-pave-the-way-for",
+  "word": "pave the way for",
+  "rank": 311,
+  "band": "B9",
+  "def_seed": ""
+ },
+ {
+  "id": "c1-weather-the-storm",
+  "word": "weather the storm",
+  "rank": 312,
+  "band": "B9",
+  "def_seed": ""
+ }
+]

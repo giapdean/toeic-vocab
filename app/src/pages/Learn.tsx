@@ -215,7 +215,9 @@ export default function Learn() {
 
   const remainingToday = Math.max(1, dailyTarget - todayNew)
   const activeBand: Band | null =
-    learnMode === 'B4' || learnMode === 'B5' || learnMode === 'B6' || learnMode === 'B7' ? learnMode : null
+    learnMode === 'B4' || learnMode === 'B5' || learnMode === 'B6' || learnMode === 'B7' || learnMode === 'B8' || learnMode === 'B9'
+      ? learnMode
+      : null
 
   async function markBandKnown(b: Band) {
     const targets = allUnseen.filter((w) => w.band === b)
@@ -264,7 +266,9 @@ export default function Learn() {
                 ['B4', 'B4 Cốt lõi'],
                 ['B5', 'B5 Trung cấp'],
                 ['B6', 'B6 Nâng cao'],
-                ['B7', 'B7 Chuyên sâu 800+'],
+                ['B7', 'B7 Kinh doanh 800+'],
+                ['B8', 'B8 Học thuật Part 7'],
+                ['B9', 'B9 C1 & Phrasal 900+'],
                 ['hardest', '🔥 Khó → dễ'],
               ] as const
             ).map(([m, label]) => (

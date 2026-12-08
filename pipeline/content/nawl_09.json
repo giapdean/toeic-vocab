@@ -1,0 +1,1115 @@
+[
+ {
+  "collocations": [
+   "factorial design",
+   "factorial analysis",
+   "factorial calculation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to factors or the mathematical product of descending integers.",
+  "examples": [
+   {
+    "en": "The software calculates factorial values in just a few seconds.",
+    "target": "factorial",
+    "vi": "Phần mềm tính các giá trị giai thừa chỉ trong vài giây."
+   },
+   {
+    "en": "Our marketing team ran a factorial experiment to test three new ad designs.",
+    "target": "factorial",
+    "vi": "Nhóm tiếp thị của chúng tôi đã chạy một thử nghiệm đa yếu tố để kiểm tra ba mẫu quảng cáo mới."
+   }
+  ],
+  "id": "nawl-factorial",
+  "image_query": "engineer analyzing math formulas whiteboard",
+  "ipa": "/fækˈtɔːriəl/",
+  "meaning_vi": "thuộc giai thừa",
+  "meaning_vi_extra": "theo nhiều yếu tố",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "factorial",
+  "word_family": [
+   "factor (n)",
+   "factor (v)",
+   "factorization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "pull a lever",
+   "control lever",
+   "release lever"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A bar or handle moved to operate a machine or lift weight.",
+  "examples": [
+   {
+    "en": "Pull the red lever down to stop the machine immediately.",
+    "target": "lever",
+    "vi": "Kéo cần gạt màu đỏ xuống để dừng máy ngay lập tức."
+   },
+   {
+    "en": "The technician adjusted the control lever before restarting the factory assembly line.",
+    "target": "lever",
+    "vi": "Kỹ thuật viên đã điều chỉnh cần điều khiển trước khi khởi động lại dây chuyền lắp ráp của nhà máy."
+   }
+  ],
+  "id": "nawl-lever",
+  "image_query": "industrial machine metal control lever",
+  "ipa": "/ˈlevər/",
+  "meaning_vi": "cần gạt",
+  "meaning_vi_extra": "đòn bẩy",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "lever",
+  "word_family": [
+   "leverage (n)",
+   "leverage (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "product descriptor",
+   "file descriptor",
+   "clear descriptor"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A word, label, or code used to describe or identify something.",
+  "examples": [
+   {
+    "en": "Add a short descriptor to each photo so we can find it easily.",
+    "target": "descriptor",
+    "vi": "Thêm một nhãn mô tả ngắn cho mỗi bức ảnh để chúng ta dễ tìm thấy nó."
+   },
+   {
+    "en": "The database requires a clear product descriptor for every item in the inventory.",
+    "target": "descriptor",
+    "vi": "Cơ sở dữ liệu yêu cầu một từ mô tả sản phẩm rõ ràng cho mọi mặt hàng trong kho."
+   }
+  ],
+  "id": "nawl-descriptor",
+  "image_query": "worker labeling storage boxes warehouse",
+  "ipa": "/dɪˈskrɪptər/",
+  "meaning_vi": "từ mô tả",
+  "meaning_vi_extra": "nhãn mô tả",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "descriptor",
+  "word_family": [
+   "describe (v)",
+   "description (n)",
+   "descriptive (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "right underneath",
+   "underneath the desk",
+   "underneath the surface"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Directly below or covered by another object.",
+  "examples": [
+   {
+    "en": "Please put the extra boxes underneath the main reception desk.",
+    "target": "underneath",
+    "vi": "Vui lòng đặt những chiếc hộp dự phòng ở bên dưới bàn lễ tân chính."
+   },
+   {
+    "en": "The maintenance team checked the cables running underneath the conference room floor.",
+    "target": "underneath",
+    "vi": "Đội bảo trì đã kiểm tra các dây cáp chạy bên dưới sàn phòng họp."
+   }
+  ],
+  "id": "nawl-underneath",
+  "image_query": "cat sleeping underneath wooden table",
+  "ipa": "/ˌʌndərˈniːθ/",
+  "meaning_vi": "ở bên dưới",
+  "meaning_vi_extra": "phía dưới",
+  "pos": "preposition",
+  "topic": "Office",
+  "word": "underneath",
+  "word_family": [
+   "under (prep)"
+  ]
+ },
+ {
+  "collocations": [
+   "spray herbicide",
+   "organic herbicide",
+   "herbicide application"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A chemical substance used to kill unwanted plants or weeds.",
+  "examples": [
+   {
+    "en": "The gardener sprayed a mild herbicide along the stone walkway.",
+    "target": "herbicide",
+    "vi": "Người làm vườn đã phun một loại thuốc diệt cỏ nhẹ dọc theo lối đi lát đá."
+   },
+   {
+    "en": "Our agricultural supply company launched a safer organic herbicide for commercial farms.",
+    "target": "herbicide",
+    "vi": "Công ty vật tư nông nghiệp của chúng tôi đã ra mắt loại thuốc diệt cỏ hữu cơ an toàn hơn cho các trang trại thương mại."
+   }
+  ],
+  "id": "nawl-herbicide",
+  "image_query": "farmer spraying crops green field",
+  "ipa": "/ˈhɜːrbɪsaɪd/",
+  "meaning_vi": "thuốc diệt cỏ",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "herbicide",
+  "word_family": [
+   "herb (n)",
+   "herbal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "rub gently",
+   "rub off",
+   "rub against"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To press and move your hand or an object back and forth over a surface.",
+  "examples": [
+   {
+    "en": "Gently rub the glass surface with a soft, clean cloth.",
+    "target": "rub",
+    "vi": "Nhẹ nhàng lau bề mặt kính bằng một miếng vải mềm và sạch."
+   },
+   {
+    "en": "Workers should not rub the protective coating off the new metal panels.",
+    "target": "rub",
+    "vi": "Công nhân không nên chà xát làm bong lớp phủ bảo vệ trên các tấm kim loại mới."
+   }
+  ],
+  "id": "nawl-rub",
+  "image_query": "person cleaning wooden table cloth",
+  "ipa": "/rʌb/",
+  "meaning_vi": "chà xát",
+  "meaning_vi_extra": "lau chùi; xoa",
+  "pos": "verb",
+  "topic": "Everyday Life",
+  "word": "rub",
+  "word_family": [
+   "rub (n)",
+   "rubber (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "radar system",
+   "on the radar",
+   "weather radar"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A system using radio waves to detect the position and speed of objects.",
+  "examples": [
+   {
+    "en": "The small fishing boat showed up clearly on the ship's radar.",
+    "target": "radar",
+    "vi": "Chiếc thuyền đánh cá nhỏ hiện lên rõ ràng trên ra-đa của con tàu."
+   },
+   {
+    "en": "Air traffic controllers rely on radar systems to guide incoming commercial flights safely.",
+    "target": "radar",
+    "vi": "Kiểm soát viên không lưu dựa vào hệ thống ra-đa để hướng dẫn các chuyến bay thương mại đến hạ cánh an toàn."
+   }
+  ],
+  "id": "nawl-radar",
+  "image_query": "airport radar dish sky",
+  "ipa": "/ˈreɪdɑːr/",
+  "meaning_vi": "hệ thống ra-đa",
+  "meaning_vi_extra": "thiết bị dò sóng",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "radar",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "holy scripture",
+   "read scripture",
+   "ancient scripture"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "The sacred writings or holy books of a religion.",
+  "examples": [
+   {
+    "en": "The museum displayed ancient scripture written on thin pieces of parchment.",
+    "target": "scripture",
+    "vi": "Bảo tàng trưng bày kinh thánh cổ được viết trên những mảnh giấy da mỏng."
+   },
+   {
+    "en": "The publishing house specializes in printing historical texts and religious scripture.",
+    "target": "scripture",
+    "vi": "Nhà xuất bản này chuyên in ấn các văn bản lịch sử và kinh sách tôn giáo."
+   }
+  ],
+  "id": "nawl-scripture",
+  "image_query": "old open religious book library",
+  "ipa": "/ˈskrɪptʃər/",
+  "meaning_vi": "kinh thánh",
+  "meaning_vi_extra": "kinh sách tôn giáo",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "scripture",
+  "word_family": [
+   "scriptural (adj)",
+   "script (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "whichever option",
+   "whichever comes first",
+   "choose whichever"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Any one out of a limited number of choices.",
+  "examples": [
+   {
+    "en": "You can take whichever seat is closest to the window.",
+    "target": "whichever",
+    "vi": "Bạn có thể chọn bất kỳ chỗ ngồi nào gần cửa sổ nhất."
+   },
+   {
+    "en": "Clients may choose whichever payment plan best fits their annual company budget.",
+    "target": "whichever",
+    "vi": "Khách hàng có thể chọn bất kỳ gói thanh toán nào phù hợp nhất với ngân sách hằng năm của công ty."
+   }
+  ],
+  "id": "nawl-whichever",
+  "image_query": "customer choosing product store shelf",
+  "ipa": "/wɪtʃˈevər/",
+  "meaning_vi": "bất kỳ cái nào",
+  "meaning_vi_extra": "dù cái nào",
+  "pos": "pronoun",
+  "topic": "Shopping & Retail",
+  "word": "whichever",
+  "word_family": [
+   "which (pron)"
+  ]
+ },
+ {
+  "collocations": [
+   "punch a bag",
+   "punch in",
+   "punch a hole"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To hit someone or something hard with a closed fist, or press a button.",
+  "examples": [
+   {
+    "en": "Boxers learn how to punch a heavy bag without hurting their wrists.",
+    "target": "punch",
+    "vi": "Các võ sĩ học cách đấm bao cát nặng mà không làm đau cổ tay."
+   },
+   {
+    "en": "Please punch your employee identification number into the keypad at the main entrance.",
+    "target": "punch",
+    "vi": "Vui lòng bấm mã số nhân viên của bạn vào bàn phím ở lối vào chính."
+   }
+  ],
+  "id": "nawl-punch",
+  "image_query": "athlete punching boxing bag gym",
+  "ipa": "/pʌntʃ/",
+  "meaning_vi": "đấm",
+  "meaning_vi_extra": "bấm lỗ; dập",
+  "pos": "verb",
+  "topic": "Health & Fitness",
+  "word": "punch",
+  "word_family": [
+   "punch (n)",
+   "puncher (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "postgraduate degree",
+   "postgraduate student",
+   "postgraduate program"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A student studying for an advanced degree after finishing a bachelor's degree.",
+  "examples": [
+   {
+    "en": "She is a postgraduate studying international business in London.",
+    "target": "postgraduate",
+    "vi": "Cô ấy là học viên sau đại học chuyên ngành kinh doanh quốc tế tại Luân Đôn."
+   },
+   {
+    "en": "Our research department recruits postgraduates with strong backgrounds in data science.",
+    "target": "postgraduates",
+    "vi": "Phòng nghiên cứu của chúng tôi tuyển dụng các học viên sau đại học có nền tảng vững chắc về khoa học dữ liệu."
+   }
+  ],
+  "id": "nawl-postgraduate",
+  "image_query": "university graduate student library laptop",
+  "ipa": "/ˌpoʊstˈɡrædʒuət/",
+  "meaning_vi": "học viên sau đại học",
+  "meaning_vi_extra": "thuộc sau đại học",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "postgraduate",
+  "word_family": [
+   "graduate (n)",
+   "graduate (v)",
+   "undergraduate (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "original artwork",
+   "final artwork",
+   "display artwork"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "Paintings, drawings, or photographs created for display or publication.",
+  "examples": [
+   {
+    "en": "Colorful artwork hangs along the walls of the hotel lobby.",
+    "target": "artwork",
+    "vi": "Những tác phẩm nghệ thuật đầy màu sắc được treo dọc theo các bức tường ở sảnh khách sạn."
+   },
+   {
+    "en": "The design agency submitted the final brochure artwork to the printer this morning.",
+    "target": "artwork",
+    "vi": "Công ty thiết kế đã gửi bản vẽ minh họa cuối cùng của tờ rơi cho nhà in vào sáng nay."
+   }
+  ],
+  "id": "nawl-artwork",
+  "image_query": "framed paintings art gallery wall",
+  "ipa": "/ˈɑːrtwɜːrk/",
+  "meaning_vi": "tác phẩm nghệ thuật",
+  "meaning_vi_extra": "hình minh họa",
+  "pos": "noun",
+  "topic": "Marketing & Sales",
+  "word": "artwork",
+  "word_family": [
+   "art (n)",
+   "artist (n)",
+   "artistic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "pardon the delay",
+   "pardon the interruption",
+   "pardon me"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To forgive or excuse someone for a mistake, fault, or offense.",
+  "examples": [
+   {
+    "en": "Please pardon the noise while we repair the front steps.",
+    "target": "pardon",
+    "vi": "Xin vui lòng thông cảm cho tiếng ồn trong lúc chúng tôi sửa bậc thang phía trước."
+   },
+   {
+    "en": "The manager asked clients to pardon the slight delay in shipping their orders.",
+    "target": "pardon",
+    "vi": "Người quản lý đã đề nghị khách hàng lượng thứ cho sự chậm trễ nhỏ trong việc giao đơn hàng."
+   }
+  ],
+  "id": "nawl-pardon",
+  "image_query": "colleagues apologizing shaking hands office",
+  "ipa": "/ˈpɑːrdn/",
+  "meaning_vi": "tha thứ",
+  "meaning_vi_extra": "xin lỗi; ân xá",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "pardon",
+  "word_family": [
+   "pardon (n)",
+   "pardonable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "to the millimeter",
+   "millimeters thick",
+   "several millimeters"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A metric unit of length equal to one thousandth of a meter.",
+  "examples": [
+   {
+    "en": "This thin sheet of metal is only two millimeters thick.",
+    "target": "millimeters",
+    "vi": "Tấm kim loại mỏng này chỉ dày hai mi-li-mét."
+   },
+   {
+    "en": "Every machine part must be cut accurately to within half a millimeter.",
+    "target": "millimeter",
+    "vi": "Mỗi bộ phận máy móc phải được cắt chính xác trong phạm vi nửa mi-li-mét."
+   }
+  ],
+  "id": "nawl-millimeter",
+  "image_query": "metal ruler measuring close up",
+  "ipa": "/ˈmɪlɪmiːtər/",
+  "meaning_vi": "mi-li-mét",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Manufacturing & Logistics",
+  "word": "millimeter",
+  "word_family": [
+   "meter (n)",
+   "centimeter (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "incredible growth",
+   "incredible performance",
+   "incredible opportunity"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Extremely good, impressive, or very difficult to believe.",
+  "examples": [
+   {
+    "en": "The view from the rooftop restaurant was simply incredible.",
+    "target": "incredible",
+    "vi": "Khung cảnh từ nhà hàng trên sân thượng thật sự đáng kinh ngạc."
+   },
+   {
+    "en": "Our sales team achieved incredible growth during the fourth quarter of the year.",
+    "target": "incredible",
+    "vi": "Đội ngũ bán hàng của chúng tôi đã đạt được mức tăng trưởng đáng kinh ngạc trong quý tư của năm."
+   }
+  ],
+  "id": "nawl-incredible",
+  "image_query": "amazed business team celebrating success",
+  "ipa": "/ɪnˈkredəbl/",
+  "meaning_vi": "đáng kinh ngạc",
+  "meaning_vi_extra": "khó tin; tuyệt vời",
+  "pos": "adjective",
+  "topic": "Entertainment & Events",
+  "word": "incredible",
+  "word_family": [
+   "incredibly (adv)",
+   "credible (adj)",
+   "credibility (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "halfway through",
+   "halfway between",
+   "meet halfway"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "At or to a point equidistant between two places or times.",
+  "examples": [
+   {
+    "en": "We stopped for coffee halfway between the airport and downtown.",
+    "target": "halfway",
+    "vi": "Chúng tôi dừng lại uống cà phê ở nửa đường giữa sân bay và trung tâm thành phố."
+   },
+   {
+    "en": "The construction project is now halfway through its scheduled six-month timeline.",
+    "target": "halfway",
+    "vi": "Dự án xây dựng hiện đã đi được nửa chặng đường trong lộ trình sáu tháng dự kiến."
+   }
+  ],
+  "id": "nawl-halfway",
+  "image_query": "long straight road desert horizon",
+  "ipa": "/ˌhæfˈweɪ/",
+  "meaning_vi": "nửa đường",
+  "meaning_vi_extra": "ở giữa chừng",
+  "pos": "adverb",
+  "topic": "Travel & Transportation",
+  "word": "halfway",
+  "word_family": [
+   "half (n)",
+   "way (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "bang the door",
+   "bang against",
+   "loud bang"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To hit something hard, making a sudden loud noise.",
+  "examples": [
+   {
+    "en": "Please do not bang the office door when you leave.",
+    "target": "bang",
+    "vi": "Vui lòng đừng đóng sầm cửa văn phòng khi bạn rời đi."
+   },
+   {
+    "en": "Loose cargo boxes began to bang against the truck walls during the trip.",
+    "target": "bang",
+    "vi": "Các thùng hàng lỏng lẻo bắt đầu va đập mạnh vào thành xe tải trong suốt chuyến đi."
+   }
+  ],
+  "id": "nawl-bang",
+  "image_query": "person knocking loudly wooden door",
+  "ipa": "/bæŋ/",
+  "meaning_vi": "đập mạnh",
+  "meaning_vi_extra": "tiếng nổ lớn; va mạnh",
+  "pos": "verb",
+  "topic": "Everyday Life",
+  "word": "bang",
+  "word_family": [
+   "bang (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "completely ridiculous",
+   "ridiculous price",
+   "look ridiculous"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very silly, unreasonable, or deserving to be laughed at.",
+  "examples": [
+   {
+    "en": "Paying fifty dollars for a small bottle of water seems ridiculous.",
+    "target": "ridiculous",
+    "vi": "Trả năm mươi đô la cho một chai nước nhỏ nghe thật vô lý."
+   },
+   {
+    "en": "The committee rejected the proposal because the cost estimate was completely ridiculous.",
+    "target": "ridiculous",
+    "vi": "Ủy ban đã bác bỏ đề xuất vì bảng dự toán chi phí hoàn toàn vô lý."
+   }
+  ],
+  "id": "nawl-ridiculous",
+  "image_query": "shocked customer looking at receipt",
+  "ipa": "/rɪˈdɪkjələs/",
+  "meaning_vi": "vô lý",
+  "meaning_vi_extra": "nực cười; lố bịch",
+  "pos": "adjective",
+  "topic": "Everyday Life",
+  "word": "ridiculous",
+  "word_family": [
+   "ridiculously (adv)",
+   "ridicule (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "of one's own volition",
+   "free volition",
+   "act of volition"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The power or ability to make your own free choices.",
+  "examples": [
+   {
+    "en": "She joined the weekend volunteer clean-up of her own volition.",
+    "target": "volition",
+    "vi": "Cô ấy tham gia buổi dọn dẹp tình nguyện cuối tuần hoàn toàn theo ý muốn tự nguyện của mình."
+   },
+   {
+    "en": "Mr. Park resigned from the board of his own volition to pursue consulting.",
+    "target": "volition",
+    "vi": "Ông Park đã tự nguyện từ chức khỏi hội đồng quản trị để theo đuổi công việc tư vấn."
+   }
+  ],
+  "id": "nawl-volition",
+  "image_query": "person choosing path signpost outdoors",
+  "ipa": "/vəˈlɪʃn/",
+  "meaning_vi": "ý chí tự nguyện",
+  "meaning_vi_extra": "sự tự quyết",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "volition",
+  "word_family": [
+   "volitional (adj)",
+   "voluntary (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "aerosol can",
+   "aerosol spray",
+   "aerosol container"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A pressurized metal container that sprays liquid as a fine mist.",
+  "examples": [
+   {
+    "en": "Passengers cannot pack large aerosol cans in their carry-on luggage.",
+    "target": "aerosol",
+    "vi": "Hành khách không được để các bình xịt cỡ lớn trong hành lý xách tay."
+   },
+   {
+    "en": "Keep all aerosol cleaning sprays away from heat sources in the warehouse.",
+    "target": "aerosol",
+    "vi": "Hãy để tất cả bình xịt tẩy rửa tránh xa các nguồn nhiệt trong nhà kho."
+   }
+  ],
+  "id": "nawl-aerosol",
+  "image_query": "spray bottle aerosol can cleaning",
+  "ipa": "/ˈerəsɔːl/",
+  "meaning_vi": "bình xịt",
+  "meaning_vi_extra": "khí dung",
+  "pos": "noun",
+  "topic": "Shopping & Retail",
+  "word": "aerosol",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "play chess",
+   "chess tournament",
+   "chess board"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A strategy board game for two players using sixteen pieces each.",
+  "examples": [
+   {
+    "en": "Two colleagues often play chess together during their lunch break.",
+    "target": "chess",
+    "vi": "Hai đồng nghiệp thường chơi cờ vua cùng nhau trong giờ nghỉ trưa."
+   },
+   {
+    "en": "The community center will host a regional chess tournament this Saturday morning.",
+    "target": "chess",
+    "vi": "Trung tâm cộng đồng sẽ tổ chức giải đấu cờ vua cấp khu vực vào sáng thứ Bảy này."
+   }
+  ],
+  "id": "nawl-chess",
+  "image_query": "wooden chess board pieces game",
+  "ipa": "/tʃes/",
+  "meaning_vi": "cờ vua",
+  "meaning_vi_extra": "",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "chess",
+  "word_family": [
+   "chessboard (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "terribly sorry",
+   "terribly wrong",
+   "terribly expensive"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Very badly, or to an extreme degree.",
+  "examples": [
+   {
+    "en": "I am terribly sorry for spilling coffee near your laptop.",
+    "target": "terribly",
+    "vi": "Tôi vô cùng xin lỗi vì đã làm đổ cà phê gần máy tính xách tay của bạn."
+   },
+   {
+    "en": "Our hotel occupancy rate did not drop terribly despite the winter storm.",
+    "target": "terribly",
+    "vi": "Tỷ lệ lấp đầy phòng khách sạn của chúng tôi không giảm quá tệ bất chấp cơn bão mùa đông."
+   }
+  ],
+  "id": "nawl-terribly",
+  "image_query": "stressed office worker holding head",
+  "ipa": "/ˈterəbli/",
+  "meaning_vi": "rất tệ",
+  "meaning_vi_extra": "cực kỳ; vô cùng",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "terribly",
+  "word_family": [
+   "terrible (adj)",
+   "terror (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "completely unintelligible",
+   "unintelligible speech",
+   "unintelligible handwriting"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Impossible to hear clearly or understand.",
+  "examples": [
+   {
+    "en": "Static noise on the radio made the message completely unintelligible.",
+    "target": "unintelligible",
+    "vi": "Tiếng nhiễu trên radio khiến thông điệp trở nên hoàn toàn không thể nghe hiểu được."
+   },
+   {
+    "en": "Poor audio connections can make a speaker's voice unintelligible during online meetings.",
+    "target": "unintelligible",
+    "vi": "Kết nối âm thanh kém có thể làm giọng nói của diễn giả trở nên khó hiểu trong các cuộc họp trực tuyến."
+   }
+  ],
+  "id": "nawl-unintelligible",
+  "image_query": "messy unreadable handwriting paper",
+  "ipa": "/ˌʌnɪnˈtelɪdʒəbl/",
+  "meaning_vi": "không thể hiểu được",
+  "meaning_vi_extra": "khó hiểu; không rõ ràng",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "unintelligible",
+  "word_family": [
+   "intelligible (adj)",
+   "intelligibly (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "circa 1900",
+   "built circa",
+   "dated circa"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Approximately, usually used before a historical year or date.",
+  "examples": [
+   {
+    "en": "This stone bridge was originally built circa 1890.",
+    "target": "circa",
+    "vi": "Cây cầu đá này ban đầu được xây dựng vào khoảng năm 1890."
+   },
+   {
+    "en": "The museum gallery features rare business ledgers dating from circa 1920.",
+    "target": "circa",
+    "vi": "Phòng trưng bày của bảo tàng giới thiệu các sổ cái kinh doanh quý hiếm có niên đại từ khoảng năm 1920."
+   }
+  ],
+  "id": "nawl-circa",
+  "image_query": "historic building vintage clock tower",
+  "ipa": "/ˈsɜːrkə/",
+  "meaning_vi": "vào khoảng",
+  "meaning_vi_extra": "ước chừng",
+  "pos": "preposition",
+  "topic": "Entertainment & Events",
+  "word": "circa",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "scroll down",
+   "scroll up",
+   "scroll through"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To move text or images up and down on a screen.",
+  "examples": [
+   {
+    "en": "Scroll down to the bottom of the page to click submit.",
+    "target": "Scroll",
+    "vi": "Hãy cuộn xuống cuối trang để nhấp vào nút gửi."
+   },
+   {
+    "en": "Users can easily scroll through the entire product catalog on their mobile phones.",
+    "target": "scroll",
+    "vi": "Người dùng có thể dễ dàng cuộn xem toàn bộ danh mục sản phẩm trên điện thoại di động."
+   }
+  ],
+  "id": "nawl-scroll",
+  "image_query": "person scrolling smartphone screen",
+  "ipa": "/skroʊl/",
+  "meaning_vi": "cuộn trang",
+  "meaning_vi_extra": "cuộn giấy cổ",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "scroll",
+  "word_family": [
+   "scroll (n)",
+   "scrollable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "power connector",
+   "cable connector",
+   "USB connector"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A device or part that joins two cables, pipes, or pieces together.",
+  "examples": [
+   {
+    "en": "Check if the power connector is plugged firmly into the wall.",
+    "target": "connector",
+    "vi": "Hãy kiểm tra xem đầu nối nguồn đã được cắm chắc vào tường chưa."
+   },
+   {
+    "en": "The IT team ordered replacement USB connectors for all conference room projectors.",
+    "target": "connectors",
+    "vi": "Đội ngũ CNTT đã đặt mua các đầu nối USB thay thế cho tất cả máy chiếu phòng họp."
+   }
+  ],
+  "id": "nawl-connector",
+  "image_query": "close up electronic cable connector",
+  "ipa": "/kəˈnektər/",
+  "meaning_vi": "đầu nối",
+  "meaning_vi_extra": "bộ kết nối",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "connector",
+  "word_family": [
+   "connect (v)",
+   "connection (n)",
+   "connected (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "incredibly helpful",
+   "incredibly important",
+   "incredibly fast"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To a very great degree, or in a way that is hard to believe.",
+  "examples": [
+   {
+    "en": "The hotel staff were incredibly helpful throughout our entire stay.",
+    "target": "incredibly",
+    "vi": "Nhân viên khách sạn đã cực kỳ nhiệt tình hỗ trợ trong suốt kỳ nghỉ của chúng tôi."
+   },
+   {
+    "en": "Launching a software product globally is an incredibly complex process for small firms.",
+    "target": "incredibly",
+    "vi": "Việc ra mắt sản phẩm phần mềm trên toàn cầu là một quy trình cực kỳ phức tạp đối với các công ty nhỏ."
+   }
+  ],
+  "id": "nawl-incredibly",
+  "image_query": "happy hotel receptionist smiling guest",
+  "ipa": "/ɪnˈkredəbli/",
+  "meaning_vi": "cực kỳ",
+  "meaning_vi_extra": "đáng kinh ngạc",
+  "pos": "adverb",
+  "topic": "General Business",
+  "word": "incredibly",
+  "word_family": [
+   "incredible (adj)",
+   "credible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "red-tailed hawk",
+   "watch like a hawk",
+   "inflation hawk"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A large bird of prey with sharp claws and curved beak.",
+  "examples": [
+   {
+    "en": "We saw a large hawk flying high above the park trees.",
+    "target": "hawk",
+    "vi": "Chúng tôi thấy một con diều hâu lớn bay cao phía trên những tán cây công viên."
+   },
+   {
+    "en": "Several nature photographers visited the valley to capture images of the rare hawk.",
+    "target": "hawk",
+    "vi": "Nhiều nhiếp ảnh gia thiên nhiên đã đến thung lũng để chụp ảnh loài diều hâu quý hiếm."
+   }
+  ],
+  "id": "nawl-hawk",
+  "image_query": "hawk bird perched wooden branch",
+  "ipa": "/hɔːk/",
+  "meaning_vi": "chim diều hâu",
+  "meaning_vi_extra": "người có lập trường cứng rắn",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "hawk",
+  "word_family": [
+   "hawkish (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "printed handout",
+   "distribute handouts",
+   "meeting handout"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A printed sheet of information given to people at a meeting or class.",
+  "examples": [
+   {
+    "en": "The trainer gave each guest a printed handout before the workshop.",
+    "target": "handout",
+    "vi": "Giảng viên đã phát cho mỗi khách mời một tờ tài liệu phát tay trước buổi hội thảo."
+   },
+   {
+    "en": "Please distribute these budget handouts to all department heads before the meeting starts.",
+    "target": "handouts",
+    "vi": "Vui lòng phát các tài liệu ngân sách này cho tất cả trưởng phòng trước khi cuộc họp bắt đầu."
+   }
+  ],
+  "id": "nawl-handout",
+  "image_query": "presenter giving paper handouts meeting",
+  "ipa": "/ˈhændaʊt/",
+  "meaning_vi": "tài liệu phát tay",
+  "meaning_vi_extra": "tờ thông tin",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "handout",
+  "word_family": [
+   "hand out (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "round of applause",
+   "loud applause",
+   "greet with applause"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The sound of people clapping their hands to show approval or enjoyment.",
+  "examples": [
+   {
+    "en": "The audience gave the speaker a warm round of applause.",
+    "target": "applause",
+    "vi": "Khán giả đã dành cho diễn giả một tràng pháo tay nồng nhiệt."
+   },
+   {
+    "en": "The CEO's announcement of annual bonuses was met with loud applause from staff.",
+    "target": "applause",
+    "vi": "Thông báo về tiền thưởng hằng năm của giám đốc điều hành đã nhận được tràng pháo tay lớn từ nhân viên."
+   }
+  ],
+  "id": "nawl-applause",
+  "image_query": "audience clapping hands conference hall",
+  "ipa": "/əˈplɔːz/",
+  "meaning_vi": "tiếng vỗ tay",
+  "meaning_vi_extra": "sự tán thưởng",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "applause",
+  "word_family": [
+   "applaud (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "product demonstrator",
+   "sales demonstrator",
+   "trained demonstrator"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person who shows how a product works, or joins a public protest.",
+  "examples": [
+   {
+    "en": "A friendly demonstrator showed customers how to use the new blender.",
+    "target": "demonstrator",
+    "vi": "Một nhân viên giới thiệu sản phẩm thân thiện đã hướng dẫn khách hàng cách sử dụng máy xay sinh tố mới."
+   },
+   {
+    "en": "Our booth demonstrator answered technical questions about the printer at the trade show.",
+    "target": "demonstrator",
+    "vi": "Người giới thiệu sản phẩm tại gian hàng của chúng tôi đã trả lời các câu hỏi kỹ thuật về máy in tại hội chợ thương mại."
+   }
+  ],
+  "id": "nawl-demonstrator",
+  "image_query": "salesperson demonstrating product trade show",
+  "ipa": "/ˈdemənstreɪtər/",
+  "meaning_vi": "người giới thiệu sản phẩm",
+  "meaning_vi_extra": "người biểu tình",
+  "pos": "noun",
+  "topic": "Marketing & Sales",
+  "word": "demonstrator",
+  "word_family": [
+   "demonstrate (v)",
+   "demonstration (n)",
+   "demonstrative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "cough and sneeze",
+   "start to sneeze",
+   "make someone sneeze"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To suddenly blow air out through your nose and mouth.",
+  "examples": [
+   {
+    "en": "Dust in the old storage room often makes people sneeze.",
+    "target": "sneeze",
+    "vi": "Bụi trong phòng kho cũ thường khiến mọi người bị hắt hơi."
+   },
+   {
+    "en": "Employees are reminded to cover their mouths when they cough or sneeze at work.",
+    "target": "sneeze",
+    "vi": "Nhân viên được nhắc nhở che miệng khi ho hoặc hắt hơi tại nơi làm việc."
+   }
+  ],
+  "id": "nawl-sneeze",
+  "image_query": "person sneezing tissue office",
+  "ipa": "/sniːz/",
+  "meaning_vi": "hắt hơi",
+  "meaning_vi_extra": "cái hắt hơi",
+  "pos": "verb",
+  "topic": "Health & Fitness",
+  "word": "sneeze",
+  "word_family": [
+   "sneeze (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "sniff out",
+   "sniff the air",
+   "take a sniff"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To draw air in through the nose to smell something or clear it.",
+  "examples": [
+   {
+    "en": "The chef paused to sniff the fresh herbs before cooking.",
+    "target": "sniff",
+    "vi": "Đầu bếp dừng lại để ngửi mùi rau thơm tươi trước khi nấu."
+   },
+   {
+    "en": "Security dogs are trained to sniff out restricted food items in airport luggage.",
+    "target": "sniff",
+    "vi": "Chó nghiệp vụ an ninh được huấn luyện để đánh hơi các mặt hàng thực phẩm bị hạn chế trong hành lý tại sân bay."
+   }
+  ],
+  "id": "nawl-sniff",
+  "image_query": "woman smelling fresh coffee cup",
+  "ipa": "/snɪf/",
+  "meaning_vi": "hít hà",
+  "meaning_vi_extra": "ngửi; khụt khịt",
+  "pos": "verb",
+  "topic": "Dining & Food",
+  "word": "sniff",
+  "word_family": [
+   "sniff (n)",
+   "sniffer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "direct descendent",
+   "descendent of",
+   "modern descendent"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person or system that comes from an earlier ancestor or version.",
+  "examples": [
+   {
+    "en": "She is a direct descendent of the town's original founder.",
+    "target": "descendent",
+    "vi": "Cô ấy là hậu duệ trực tiếp của người sáng lập ban đầu của thị trấn."
+   },
+   {
+    "en": "This modern software is a direct descendent of our company's first accounting program.",
+    "target": "descendent",
+    "vi": "Phần mềm hiện đại này là phiên bản kế thừa trực tiếp từ chương trình kế toán đầu tiên của công ty chúng tôi."
+   }
+  ],
+  "id": "nawl-descendent",
+  "image_query": "family generations looking photo album",
+  "ipa": "/dɪˈsendənt/",
+  "meaning_vi": "hậu duệ",
+  "meaning_vi_extra": "dòng dõi; phiên bản kế thừa",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "descendent",
+  "word_family": [
+   "descend (v)",
+   "descent (n)",
+   "descending (adj)"
+  ]
+ }
+]

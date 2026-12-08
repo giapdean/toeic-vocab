@@ -1,0 +1,1291 @@
+[
+ {
+  "collocations": [
+   "stipulate in a contract",
+   "stipulate a condition",
+   "clearly stipulate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To state clearly as a formal requirement in an agreement or rule.",
+  "examples": [
+   {
+    "en": "The lease stipulates that tenants must pay rent by Friday.",
+    "target": "stipulates",
+    "vi": "Hợp đồng thuê quy định rõ rằng người thuê phải trả tiền thuê trước thứ Sáu."
+   },
+   {
+    "en": "Our vendor contract stipulates strict quality standards for every monthly shipment.",
+    "target": "stipulates",
+    "vi": "Hợp đồng nhà cung cấp của chúng tôi quy định rõ các tiêu chuẩn chất lượng nghiêm ngặt cho mỗi lô hàng hằng tháng."
+   }
+  ],
+  "id": "c1-stipulate",
+  "image_query": "business people pointing at contract terms",
+  "ipa": "/ˈstɪpjəleɪt/",
+  "meaning_vi": "quy định rõ",
+  "meaning_vi_extra": "đặt điều kiện",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "stipulate",
+  "word_family": [
+   "stipulation (n)",
+   "stipulated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "indemnify against loss",
+   "indemnify a client",
+   "agree to indemnify"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To promise to pay someone for loss, damage, or legal liability.",
+  "examples": [
+   {
+    "en": "This insurance policy will indemnify you against fire damage.",
+    "target": "indemnify",
+    "vi": "Hợp đồng bảo hiểm này sẽ bồi thường cho bạn trước thiệt hại do hỏa hoạn."
+   },
+   {
+    "en": "The supplier agreed to indemnify the client for any product defect claims.",
+    "target": "indemnify",
+    "vi": "Nhà cung cấp đã đồng ý bồi thường thiệt hại cho khách hàng đối với mọi khiếu nại về lỗi sản phẩm."
+   }
+  ],
+  "id": "c1-indemnify",
+  "image_query": "insurance agent reviewing damage claim paperwork",
+  "ipa": "/ɪnˈdɛmnɪfaɪ/",
+  "meaning_vi": "bồi thường thiệt hại",
+  "meaning_vi_extra": "bảo đảm bồi hoàn",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "indemnify",
+  "word_family": [
+   "indemnification (n)",
+   "indemnity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "nullify a contract",
+   "nullify an agreement",
+   "nullify the results"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make an agreement, decision, or rule legally invalid.",
+  "examples": [
+   {
+    "en": "Missed payments can quickly nullify your warranty coverage.",
+    "target": "nullify",
+    "vi": "Việc chậm thanh toán có thể nhanh chóng làm mất hiệu lực bảo hành của bạn."
+   },
+   {
+    "en": "The board voted to nullify the outdated merger agreement immediately.",
+    "target": "nullify",
+    "vi": "Hội đồng quản trị đã bỏ phiếu hủy bỏ hiệu lực thỏa thuận sáp nhập lỗi thời ngay lập tức."
+   }
+  ],
+  "id": "c1-nullify",
+  "image_query": "hands crossing out signed paper contract",
+  "ipa": "/ˈnʌlɪfaɪ/",
+  "meaning_vi": "hủy bỏ hiệu lực",
+  "meaning_vi_extra": "vô hiệu hóa",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "nullify",
+  "word_family": [
+   "nullification (n)",
+   "null (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "rescind an offer",
+   "rescind a policy",
+   "rescind a contract"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To officially cancel a law, order, offer, or agreement.",
+  "examples": [
+   {
+    "en": "The manager decided to rescind the new parking policy.",
+    "target": "rescind",
+    "vi": "Người quản lý đã quyết định hủy bỏ chính sách đỗ xe mới."
+   },
+   {
+    "en": "The company had to rescind its job offer after failed background checks.",
+    "target": "rescind",
+    "vi": "Công ty đã phải thu hồi lời mời làm việc sau khi kiểm tra lý lịch không đạt."
+   }
+  ],
+  "id": "c1-rescind",
+  "image_query": "manager tearing up official paper contract",
+  "ipa": "/rɪˈsɪnd/",
+  "meaning_vi": "thu hồi, hủy bỏ",
+  "meaning_vi_extra": "bãi bỏ",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "rescind",
+  "word_family": [
+   "rescission (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "arbitrate a dispute",
+   "arbitrate a settlement",
+   "agree to arbitrate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To officially judge and settle a dispute between two sides.",
+  "examples": [
+   {
+    "en": "An outside expert was hired to arbitrate the dispute.",
+    "target": "arbitrate",
+    "vi": "Một chuyên gia bên ngoài đã được thuê để phân xử vụ tranh chấp."
+   },
+   {
+    "en": "A neutral panel will arbitrate any disagreements between management and the union.",
+    "target": "arbitrate",
+    "vi": "Một hội đồng trung lập sẽ phân xử mọi bất đồng giữa ban quản lý và công đoàn."
+   }
+  ],
+  "id": "c1-arbitrate",
+  "image_query": "mediator talking to two business professionals",
+  "ipa": "/ˈɑːrbɪtreɪt/",
+  "meaning_vi": "phân xử, làm trọng tài",
+  "meaning_vi_extra": "hòa giải tranh chấp",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "arbitrate",
+  "word_family": [
+   "arbitration (n)",
+   "arbitrator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "litigate a dispute",
+   "litigate a claim",
+   "refuse to litigate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To take a dispute or claim to a court of law.",
+  "examples": [
+   {
+    "en": "Both companies preferred to settle rather than litigate in court.",
+    "target": "litigate",
+    "vi": "Cả hai công ty đều muốn dàn xếp hơn là kiện tụng tại tòa án."
+   },
+   {
+    "en": "Our legal department advises against litigating minor vendor billing disputes.",
+    "target": "litigating",
+    "vi": "Bộ phận pháp lý của chúng tôi khuyên không nên kiện tụng các tranh chấp hóa đơn nhỏ với nhà cung cấp."
+   }
+  ],
+  "id": "c1-litigate",
+  "image_query": "lawyers standing in modern courtroom",
+  "ipa": "/ˈlɪtɪɡeɪt/",
+  "meaning_vi": "kiện tụng",
+  "meaning_vi_extra": "tranh tụng tại tòa",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "litigate",
+  "word_family": [
+   "litigation (n)",
+   "litigant (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "adjudicate a claim",
+   "adjudicate a dispute",
+   "adjudicate fairly"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make a formal official decision about a dispute or contest.",
+  "examples": [
+   {
+    "en": "A panel of three judges will adjudicate the design competition.",
+    "target": "adjudicate",
+    "vi": "Một hội đồng gồm ba giám khảo sẽ phân xử cuộc thi thiết kế."
+   },
+   {
+    "en": "The committee was formed to adjudicate employee grievances and compensation claims.",
+    "target": "adjudicate",
+    "vi": "Ủy ban được thành lập để xét xử các khiếu nại của nhân viên và yêu cầu bồi thường."
+   }
+  ],
+  "id": "c1-adjudicate",
+  "image_query": "judge holding wooden gavel in courtroom",
+  "ipa": "/əˈdʒuːdɪkeɪt/",
+  "meaning_vi": "xét xử, phân xử",
+  "meaning_vi_extra": "đưa ra phán quyết",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "adjudicate",
+  "word_family": [
+   "adjudication (n)",
+   "adjudicator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "infringe on copyright",
+   "infringe a patent",
+   "infringe someone's rights"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To break a law, rule, or someone's legal rights.",
+  "examples": [
+   {
+    "en": "Using that logo without permission may infringe our copyright.",
+    "target": "infringe",
+    "vi": "Việc sử dụng biểu trưng đó mà không xin phép có thể xâm phạm bản quyền của chúng tôi."
+   },
+   {
+    "en": "The rival firm was sued for infringing several patented software features.",
+    "target": "infringing",
+    "vi": "Công ty đối thủ đã bị kiện vì xâm phạm một số tính năng phần mềm đã được cấp bằng sáng chế."
+   }
+  ],
+  "id": "c1-infringe",
+  "image_query": "two people comparing identical product designs",
+  "ipa": "/ɪnˈfrɪndʒ/",
+  "meaning_vi": "xâm phạm, vi phạm",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "infringe",
+  "word_family": [
+   "infringement (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "contravene regulations",
+   "contravene the law",
+   "contravene a policy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To act against a law, rule, or official agreement.",
+  "examples": [
+   {
+    "en": "Parking in the loading zone directly contravenes building safety rules.",
+    "target": "contravenes",
+    "vi": "Việc đỗ xe trong khu vực bốc dỡ hàng trực tiếp vi phạm quy định an toàn tòa nhà."
+   },
+   {
+    "en": "Dumping untreated waste would contravene strict environmental regulations in this region.",
+    "target": "contravene",
+    "vi": "Việc xả chất thải chưa qua xử lý sẽ vi phạm các quy định môi trường nghiêm ngặt tại khu vực này."
+   }
+  ],
+  "id": "c1-contravene",
+  "image_query": "worker stepping past safety barrier line",
+  "ipa": "/ˌkɑːntrəˈviːn/",
+  "meaning_vi": "vi phạm, làm trái",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "contravene",
+  "word_family": [
+   "contravention (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "attest to the accuracy",
+   "attest to the truth",
+   "officially attest"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To state or prove formally that something is true.",
+  "examples": [
+   {
+    "en": "Her former manager can attest to her strong leadership skills.",
+    "target": "attest",
+    "vi": "Người quản lý cũ của cô ấy có thể xác nhận kỹ năng lãnh đạo vững vàng của cô ấy."
+   },
+   {
+    "en": "A notary public must attest to the authenticity of the signed documents.",
+    "target": "attest",
+    "vi": "Công chứng viên phải chứng thực tính xác thực của các tài liệu đã ký."
+   }
+  ],
+  "id": "c1-attest",
+  "image_query": "person signing and stamping official certificate",
+  "ipa": "/əˈtɛst/",
+  "meaning_vi": "chứng thực, xác nhận",
+  "meaning_vi_extra": "làm chứng",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "attest",
+  "word_family": [
+   "attestation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "supersede an agreement",
+   "supersede previous versions",
+   "supersede old rules"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To take the place of something older or less effective.",
+  "examples": [
+   {
+    "en": "This updated handbook will supersede last year's employee guide.",
+    "target": "supersede",
+    "vi": "Cuốn sổ tay cập nhật này sẽ thay thế hướng dẫn nhân viên năm ngoái."
+   },
+   {
+    "en": "All earlier price quotes are superseded by the revised contract signed today.",
+    "target": "superseded",
+    "vi": "Tất cả các báo giá trước đây đều được thay thế bởi hợp đồng sửa đổi đã ký hôm nay."
+   }
+  ],
+  "id": "c1-supersede",
+  "image_query": "new tablet replacing stack of paper files",
+  "ipa": "/ˌsuːpərˈsiːd/",
+  "meaning_vi": "thay thế",
+  "meaning_vi_extra": "thế chỗ (cái cũ)",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "supersede",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "forfeit a deposit",
+   "forfeit the right",
+   "forfeit a bonus"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To lose money, property, or a right as a penalty.",
+  "examples": [
+   {
+    "en": "If you cancel late, you will forfeit your hotel deposit.",
+    "target": "forfeit",
+    "vi": "Nếu bạn hủy muộn, bạn sẽ bị mất tiền đặt cọc khách sạn."
+   },
+   {
+    "en": "Employees who miss the deadline forfeit their eligibility for the annual bonus.",
+    "target": "forfeit",
+    "vi": "Nhân viên bỏ lỡ hạn chót sẽ mất quyền được nhận tiền thưởng hằng năm."
+   }
+  ],
+  "id": "c1-forfeit",
+  "image_query": "traveler canceling hotel booking at desk",
+  "ipa": "/ˈfɔːrfɪt/",
+  "meaning_vi": "bị tước, mất quyền",
+  "meaning_vi_extra": "mất (tiền đặt cọc)",
+  "pos": "verb",
+  "topic": "Travel & Transportation",
+  "word": "forfeit",
+  "word_family": [
+   "forfeiture (n)",
+   "forfeit (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "corroborate evidence",
+   "corroborate a claim",
+   "corroborate findings"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To confirm a statement or theory with new evidence.",
+  "examples": [
+   {
+    "en": "Security footage helped corroborate the guard's report about the break-in.",
+    "target": "corroborate",
+    "vi": "Đoạn phim an ninh đã giúp xác minh thêm báo cáo của bảo vệ về vụ đột nhập."
+   },
+   {
+    "en": "Independent audit findings corroborate our internal sales records for the third quarter.",
+    "target": "corroborate",
+    "vi": "Các kết quả kiểm toán độc lập củng cố thêm hồ sơ bán hàng nội bộ của chúng tôi trong quý ba."
+   }
+  ],
+  "id": "c1-corroborate",
+  "image_query": "auditor comparing two financial reports carefully",
+  "ipa": "/kəˈrɑːbəreɪt/",
+  "meaning_vi": "củng cố, xác minh thêm",
+  "meaning_vi_extra": "chứng thực bằng bằng chứng",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "corroborate",
+  "word_family": [
+   "corroboration (n)",
+   "corroborative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "substantiate a claim",
+   "substantiate expenses",
+   "fail to substantiate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To provide solid facts or evidence to prove something true.",
+  "examples": [
+   {
+    "en": "Please attach receipts to substantiate all your travel expenses.",
+    "target": "substantiate",
+    "vi": "Vui lòng đính kèm hóa đơn để chứng minh cho toàn bộ chi phí đi lại của bạn."
+   },
+   {
+    "en": "The marketing team presented survey data to substantiate its budget increase request.",
+    "target": "substantiate",
+    "vi": "Đội ngũ tiếp thị đã trình bày dữ liệu khảo sát để chứng minh cho đề xuất tăng ngân sách."
+   }
+  ],
+  "id": "c1-substantiate",
+  "image_query": "accountant checking paper receipts and spreadsheets",
+  "ipa": "/səbˈstænʃieɪt/",
+  "meaning_vi": "chứng minh bằng chứng cứ",
+  "meaning_vi_extra": "xác minh",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "substantiate",
+  "word_family": [
+   "substantiation (n)",
+   "unsubstantiated (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "extrapolate from data",
+   "extrapolate trends",
+   "extrapolate future results"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To estimate future trends using known data from the past.",
+  "examples": [
+   {
+    "en": "Analysts can extrapolate next year's demand from recent store sales.",
+    "target": "extrapolate",
+    "vi": "Các nhà phân tích có thể ước đoán nhu cầu năm tới từ doanh số cửa hàng gần đây."
+   },
+   {
+    "en": "Our finance team extrapolated annual revenue growth based on first-quarter performance figures.",
+    "target": "extrapolated",
+    "vi": "Đội ngũ tài chính của chúng tôi đã ngoại suy tăng trưởng doanh thu hằng năm dựa trên số liệu quý một."
+   }
+  ],
+  "id": "c1-extrapolate",
+  "image_query": "business analyst looking at upward growth chart",
+  "ipa": "/ɪkˈstræpəleɪt/",
+  "meaning_vi": "ngoại suy, ước đoán",
+  "meaning_vi_extra": "suy rộng từ dữ liệu",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "extrapolate",
+  "word_family": [
+   "extrapolation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "ascertain the facts",
+   "ascertain the cause",
+   "difficult to ascertain"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To find out the exact truth or facts about something.",
+  "examples": [
+   {
+    "en": "Please call the courier to ascertain our package delivery time.",
+    "target": "ascertain",
+    "vi": "Vui lòng gọi cho đơn vị chuyển phát để xác định chắc chắn thời gian giao kiện hàng của chúng ta."
+   },
+   {
+    "en": "Inspectors visited the factory to ascertain whether safety equipment met legal standards.",
+    "target": "ascertain",
+    "vi": "Các thanh tra viên đã đến nhà máy để xác minh xem thiết bị an toàn có đạt tiêu chuẩn pháp lý hay không."
+   }
+  ],
+  "id": "c1-ascertain",
+  "image_query": "inspector checking clipboard in manufacturing plant",
+  "ipa": "/ˌæsərˈteɪn/",
+  "meaning_vi": "xác định chắc chắn",
+  "meaning_vi_extra": "tìm hiểu rõ",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "ascertain",
+  "word_family": [
+   "ascertainable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "scrutinize documents",
+   "scrutinize closely",
+   "scrutinize financial records"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To examine something very carefully to find errors or details.",
+  "examples": [
+   {
+    "en": "Always scrutinize your bank statement for any unexpected charges.",
+    "target": "scrutinize",
+    "vi": "Luôn xem xét kỹ lưỡng sao kê ngân hàng của bạn để phát hiện các khoản phí bất ngờ."
+   },
+   {
+    "en": "External auditors will scrutinize every expense voucher before approving the annual report.",
+    "target": "scrutinize",
+    "vi": "Các kiểm toán viên bên ngoài sẽ kiểm tra tỉ mỉ từng chứng từ chi phí trước khi phê duyệt báo cáo thường niên."
+   }
+  ],
+  "id": "c1-scrutinize",
+  "image_query": "person examining document with magnifying glass",
+  "ipa": "/ˈskruːtənaɪz/",
+  "meaning_vi": "xem xét kỹ lưỡng",
+  "meaning_vi_extra": "kiểm tra tỉ mỉ",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "scrutinize",
+  "word_family": [
+   "scrutiny (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "discern a difference",
+   "discern a pattern",
+   "difficult to discern"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To notice, recognize, or understand something that is not obvious.",
+  "examples": [
+   {
+    "en": "It was hard to discern any difference between the two samples.",
+    "target": "discern",
+    "vi": "Rất khó để phân biệt bất kỳ sự khác biệt nào giữa hai mẫu thử."
+   },
+   {
+    "en": "Experienced managers can quickly discern shifting consumer preferences from regional sales reports.",
+    "target": "discern",
+    "vi": "Các nhà quản lý giàu kinh nghiệm có thể nhanh chóng nhận biết thị hiếu người tiêu dùng đang thay đổi từ báo cáo bán hàng khu vực."
+   }
+  ],
+  "id": "c1-discern",
+  "image_query": "businesswoman analyzing market data on screen",
+  "ipa": "/dɪˈsɜːrn/",
+  "meaning_vi": "nhận biết rõ",
+  "meaning_vi_extra": "phân biệt được",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "discern",
+  "word_family": [
+   "discernment (n)",
+   "discernible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "underscore the importance",
+   "underscore the need",
+   "strongly underscore"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To emphasize the importance or seriousness of something.",
+  "examples": [
+   {
+    "en": "Recent delays underscore the need for better warehouse scheduling.",
+    "target": "underscore",
+    "vi": "Những sự chậm trễ gần đây nhấn mạnh nhu cầu lập lịch kho bãi tốt hơn."
+   },
+   {
+    "en": "The CEO's speech underscored our long-term commitment to sustainable packaging initiatives.",
+    "target": "underscored",
+    "vi": "Bài phát biểu của giám đốc điều hành đã nhấn mạnh cam kết dài hạn của chúng tôi đối với các sáng kiến bao bì bền vững."
+   }
+  ],
+  "id": "c1-underscore",
+  "image_query": "speaker gesturing on stage at business conference",
+  "ipa": "/ˌʌndərˈskɔːr/",
+  "meaning_vi": "nhấn mạnh",
+  "meaning_vi_extra": "làm nổi bật",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "underscore",
+  "word_family": [
+   "underscore (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "elucidate a point",
+   "elucidate the details",
+   "help elucidate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To explain something clearly so that it is easy to understand.",
+  "examples": [
+   {
+    "en": "The presenter used simple charts to elucidate the new workflow.",
+    "target": "elucidate",
+    "vi": "Người thuyết trình đã dùng các biểu đồ đơn giản để giải thích rõ quy trình làm việc mới."
+   },
+   {
+    "en": "A detailed memo was circulated to elucidate the revised tax deduction procedures.",
+    "target": "elucidate",
+    "vi": "Một bản ghi nhớ chi tiết đã được gửi đi để làm sáng tỏ các thủ tục khấu trừ thuế sửa đổi."
+   }
+  ],
+  "id": "c1-elucidate",
+  "image_query": "presenter explaining chart on office whiteboard",
+  "ipa": "/ɪˈluːsɪdeɪt/",
+  "meaning_vi": "làm sáng tỏ",
+  "meaning_vi_extra": "giải thích rõ",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "elucidate",
+  "word_family": [
+   "elucidation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "encapsulate an idea",
+   "encapsulate the essence",
+   "neatly encapsulate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To express the main idea of something in a brief way.",
+  "examples": [
+   {
+    "en": "This short slogan encapsulates our brand's promise to every customer.",
+    "target": "encapsulates",
+    "vi": "Khẩu hiệu ngắn này gói gọn lời hứa của thương hiệu chúng tôi với mọi khách hàng."
+   },
+   {
+    "en": "The executive summary neatly encapsulates the key findings of our annual market study.",
+    "target": "encapsulates",
+    "vi": "Phần tóm tắt điều hành gói gọn một cách mạch lạc những phát hiện chính trong nghiên cứu thị trường hằng năm của chúng tôi."
+   }
+  ],
+  "id": "c1-encapsulate",
+  "image_query": "marketing team writing brief summary notes",
+  "ipa": "/ɪnˈkæpsəleɪt/",
+  "meaning_vi": "tóm gọn, gói gọn",
+  "meaning_vi_extra": "thể hiện ngắn gọn",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "encapsulate",
+  "word_family": [
+   "encapsulation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "synthesize data",
+   "synthesize information",
+   "synthesize findings"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To combine separate pieces of information or ideas into a whole.",
+  "examples": [
+   {
+    "en": "The software can synthesize customer feedback into one clear report.",
+    "target": "synthesize",
+    "vi": "Phần mềm có thể tổng hợp phản hồi của khách hàng thành một báo cáo rõ ràng."
+   },
+   {
+    "en": "Our research lead synthesized data from five regional offices for the board meeting.",
+    "target": "synthesized",
+    "vi": "Trưởng nhóm nghiên cứu của chúng tôi đã tổng hợp dữ liệu từ năm văn phòng khu vực cho cuộc họp hội đồng quản trị."
+   }
+  ],
+  "id": "c1-synthesize",
+  "image_query": "researcher organizing colorful sticky notes into board",
+  "ipa": "/ˈsɪnθəsaɪz/",
+  "meaning_vi": "tổng hợp",
+  "meaning_vi_extra": "kết hợp thành một",
+  "pos": "verb",
+  "topic": "Technology",
+  "word": "synthesize",
+  "word_family": [
+   "synthesis (n)",
+   "synthetic (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "begin to plateau",
+   "plateau at a level",
+   "sales plateaued"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To stop growing or changing and stay at a steady level.",
+  "examples": [
+   {
+    "en": "Online ticket sales began to plateau after the holiday rush.",
+    "target": "plateau",
+    "vi": "Doanh số bán vé trực tuyến bắt đầu chững lại sau đợt cao điểm kỳ nghỉ."
+   },
+   {
+    "en": "Membership sign-ups plateaued in the third quarter despite our new promotional discount.",
+    "target": "plateaued",
+    "vi": "Số lượt đăng ký thành viên đã đi ngang trong quý ba bất chấp chương trình giảm giá khuyến mãi mới."
+   }
+  ],
+  "id": "c1-plateau",
+  "image_query": "business line graph flattening out on screen",
+  "ipa": "/plæˈtoʊ/",
+  "meaning_vi": "chững lại, đi ngang",
+  "meaning_vi_extra": "giữ mức ổn định",
+  "pos": "verb",
+  "topic": "Marketing & Sales",
+  "word": "plateau",
+  "word_family": [
+   "plateau (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "plummet sharply",
+   "prices plummet",
+   "profits plummeted"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To fall or drop very quickly in amount, value, or level.",
+  "examples": [
+   {
+    "en": "Hotel bookings tend to plummet during the rainy off-season.",
+    "target": "plummet",
+    "vi": "Lượt đặt phòng khách sạn thường giảm mạnh vào mùa mưa thấp điểm."
+   },
+   {
+    "en": "Tech stock prices plummeted sharply following the unexpected earnings shortfall announcement.",
+    "target": "plummeted",
+    "vi": "Giá cổ phiếu công nghệ đã lao dốc mạnh sau thông báo hụt lợi nhuận bất ngờ."
+   }
+  ],
+  "id": "c1-plummet",
+  "image_query": "downward red stock market chart on screen",
+  "ipa": "/ˈplʌmɪt/",
+  "meaning_vi": "giảm mạnh, lao dốc",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "plummet",
+  "word_family": [
+   "plummet (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "exacerbate a problem",
+   "exacerbate delays",
+   "exacerbate shortages"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To make an existing problem or bad situation much worse.",
+  "examples": [
+   {
+    "en": "Heavy snow will only exacerbate traffic delays near the airport.",
+    "target": "exacerbate",
+    "vi": "Tuyết rơi dày sẽ chỉ làm trầm trọng thêm tình trạng chậm trễ giao thông gần sân bay."
+   },
+   {
+    "en": "Port congestion has exacerbated supply shortages across all our European retail branches.",
+    "target": "exacerbated",
+    "vi": "Tình trạng tắc nghẽn cảng đã làm trầm trọng thêm sự thiếu hụt nguồn cung tại tất cả các chi nhánh bán lẻ ở châu Âu."
+   }
+  ],
+  "id": "c1-exacerbate",
+  "image_query": "highway traffic jam with delivery trucks",
+  "ipa": "/ɪɡˈzæsərbeɪt/",
+  "meaning_vi": "làm trầm trọng thêm",
+  "meaning_vi_extra": "làm tệ hơn",
+  "pos": "verb",
+  "topic": "Manufacturing & Logistics",
+  "word": "exacerbate",
+  "word_family": [
+   "exacerbation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "spearhead a campaign",
+   "spearhead an initiative",
+   "spearhead a project"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To lead and organize an important new project or campaign.",
+  "examples": [
+   {
+    "en": "Ms. Tran will spearhead our company's new recycling program.",
+    "target": "spearhead",
+    "vi": "Cô Trần sẽ dẫn đầu chương trình tái chế mới của công ty chúng ta."
+   },
+   {
+    "en": "The regional director was appointed to spearhead the Southeast Asian market expansion.",
+    "target": "spearhead",
+    "vi": "Giám đốc khu vực đã được bổ nhiệm để chủ trì kế hoạch mở rộng thị trường Đông Nam Á."
+   }
+  ],
+  "id": "c1-spearhead",
+  "image_query": "team leader guiding colleagues in office meeting",
+  "ipa": "/ˈspɪrhɛd/",
+  "meaning_vi": "dẫn đầu, tiên phong",
+  "meaning_vi_extra": "chủ trì",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "spearhead",
+  "word_family": [
+   "spearhead (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "commemorate an anniversary",
+   "commemorate a milestone",
+   "commemorate an event"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To honor and remember an important past event or anniversary.",
+  "examples": [
+   {
+    "en": "We are hosting a dinner to commemorate the store's tenth anniversary.",
+    "target": "commemorate",
+    "vi": "Chúng tôi sẽ tổ chức một bữa tối để kỷ niệm mười năm thành lập cửa hàng."
+   },
+   {
+    "en": "A special plaque was unveiled in the lobby to commemorate the founder's legacy.",
+    "target": "commemorate",
+    "vi": "Một tấm bảng kỷ niệm đặc biệt đã được khánh thành tại sảnh để tưởng nhớ di sản của nhà sáng lập."
+   }
+  ],
+  "id": "c1-commemorate",
+  "image_query": "corporate anniversary celebration with ribbon cutting",
+  "ipa": "/kəˈmɛməreɪt/",
+  "meaning_vi": "kỷ niệm, tưởng niệm",
+  "meaning_vi_extra": "",
+  "pos": "verb",
+  "topic": "Entertainment & Events",
+  "word": "commemorate",
+  "word_family": [
+   "commemoration (n)",
+   "commemorative (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "divest assets",
+   "divest a division",
+   "divest from a company"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To sell off a business unit, asset, or investment.",
+  "examples": [
+   {
+    "en": "The firm plans to divest its unprofitable printing division.",
+    "target": "divest",
+    "vi": "Công ty dự định thoái vốn khỏi bộ phận in ấn không sinh lời."
+   },
+   {
+    "en": "To reduce debt, the conglomerate decided to divest several overseas property holdings.",
+    "target": "divest",
+    "vi": "Để giảm nợ, tập đoàn đã quyết định bán bớt một số tài sản bất động sản ở nước ngoài."
+   }
+  ],
+  "id": "c1-divest",
+  "image_query": "business executives reviewing company portfolio charts",
+  "ipa": "/daɪˈvɛst/",
+  "meaning_vi": "thoái vốn, bán bớt",
+  "meaning_vi_extra": "từ bỏ (tài sản)",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "divest",
+  "word_family": [
+   "divestment (n)",
+   "divestiture (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "incentivize employees",
+   "incentivize customers",
+   "financially incentivize"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To encourage someone to act by offering rewards or benefits.",
+  "examples": [
+   {
+    "en": "Free coffee helps incentivize staff to arrive early for meetings.",
+    "target": "incentivize",
+    "vi": "Cà phê miễn phí giúp khuyến khích nhân viên đến sớm cho các cuộc họp."
+   },
+   {
+    "en": "The company introduced performance bonuses to incentivize higher quarterly sales targets.",
+    "target": "incentivize",
+    "vi": "Công ty đã áp dụng tiền thưởng hiệu suất để thúc đẩy mục tiêu doanh số hằng quý cao hơn."
+   }
+  ],
+  "id": "c1-incentivize",
+  "image_query": "happy employee receiving award from manager",
+  "ipa": "/ɪnˈsɛntɪvaɪz/",
+  "meaning_vi": "khuyến khích, tạo động lực",
+  "meaning_vi_extra": "thúc đẩy",
+  "pos": "verb",
+  "topic": "Personnel & HR",
+  "word": "incentivize",
+  "word_family": [
+   "incentive (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "inaugurate a facility",
+   "inaugurate a service",
+   "officially inaugurate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To officially open a new building, service, or system.",
+  "examples": [
+   {
+    "en": "The city will inaugurate its new subway line next Monday.",
+    "target": "inaugurate",
+    "vi": "Thành phố sẽ khánh thành tuyến tàu điện ngầm mới vào thứ Hai tới."
+   },
+   {
+    "en": "Senior executives attended a ceremony to inaugurate the automated distribution center.",
+    "target": "inaugurate",
+    "vi": "Các giám đốc cấp cao đã tham dự buổi lễ khánh thành trung tâm phân phối tự động."
+   }
+  ],
+  "id": "c1-inaugurate",
+  "image_query": "ribbon cutting ceremony outside new building",
+  "ipa": "/ɪˈnɔːɡjəreɪt/",
+  "meaning_vi": "khánh thành, khai trương",
+  "meaning_vi_extra": "mở đầu",
+  "pos": "verb",
+  "topic": "Travel & Transportation",
+  "word": "inaugurate",
+  "word_family": [
+   "inauguration (n)",
+   "inaugural (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "convene a meeting",
+   "convene a committee",
+   "convene annually"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To come together or call people together for an official meeting.",
+  "examples": [
+   {
+    "en": "The safety committee will convene at nine in room B.",
+    "target": "convene",
+    "vi": "Ủy ban an toàn sẽ nhóm họp lúc chín giờ tại phòng B."
+   },
+   {
+    "en": "Shareholders will convene next month to vote on the proposed leadership changes.",
+    "target": "convene",
+    "vi": "Các cổ đông sẽ nhóm họp vào tháng tới để bỏ phiếu về những thay đổi lãnh đạo được đề xuất."
+   }
+  ],
+  "id": "c1-convene",
+  "image_query": "business people gathering in conference room",
+  "ipa": "/kənˈviːn/",
+  "meaning_vi": "triệu tập, nhóm họp",
+  "meaning_vi_extra": "tập hợp",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "convene",
+  "word_family": [
+   "convention (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "adjourn a meeting",
+   "adjourn for lunch",
+   "adjourn until tomorrow"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To pause or end an official meeting until a later time.",
+  "examples": [
+   {
+    "en": "Let us adjourn for lunch and resume at one o'clock.",
+    "target": "adjourn",
+    "vi": "Hãy tạm nghỉ ăn trưa và tiếp tục vào lúc một giờ."
+   },
+   {
+    "en": "The chairperson adjourned the annual board meeting after all items were approved.",
+    "target": "adjourned",
+    "vi": "Chủ tọa đã bế mạc cuộc họp hội đồng quản trị thường niên sau khi tất cả các mục đều được thông qua."
+   }
+  ],
+  "id": "c1-adjourn",
+  "image_query": "professionals packing laptops leaving meeting room",
+  "ipa": "/əˈdʒɜːrn/",
+  "meaning_vi": "tạm nghỉ, bế mạc",
+  "meaning_vi_extra": "hoãn lại cuộc họp",
+  "pos": "verb",
+  "topic": "Office",
+  "word": "adjourn",
+  "word_family": [
+   "adjournment (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "promulgate regulations",
+   "promulgate guidelines",
+   "promulgate a policy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To officially announce and put a new rule or law into effect.",
+  "examples": [
+   {
+    "en": "The agency plans to promulgate stricter food labeling rules soon.",
+    "target": "promulgate",
+    "vi": "Cơ quan này dự kiến sẽ sớm ban hành các quy định ghi nhãn thực phẩm chặt chẽ hơn."
+   },
+   {
+    "en": "Updated workplace privacy guidelines were promulgated across all international branch offices.",
+    "target": "promulgated",
+    "vi": "Các hướng dẫn quyền riêng tư nơi làm việc cập nhật đã được ban hành trên tất cả các văn phòng chi nhánh quốc tế."
+   }
+  ],
+  "id": "c1-promulgate",
+  "image_query": "official government building with printed policy binder",
+  "ipa": "/ˈprɑːməlɡeɪt/",
+  "meaning_vi": "ban hành, công bố",
+  "meaning_vi_extra": "phổ biến rộng rãi",
+  "pos": "verb",
+  "topic": "General Business",
+  "word": "promulgate",
+  "word_family": [
+   "promulgation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "curtail spending",
+   "curtail hours",
+   "curtail travel"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "To reduce, limit, or cut back something such as spending or hours.",
+  "examples": [
+   {
+    "en": "The cafe had to curtail its evening hours during winter.",
+    "target": "curtail",
+    "vi": "Quán cà phê đã phải cắt giảm giờ mở cửa buổi tối trong mùa đông."
+   },
+   {
+    "en": "Management curtailed unnecessary business travel to keep operating expenses within budget.",
+    "target": "curtailed",
+    "vi": "Ban quản lý đã cắt giảm các chuyến công tác không cần thiết để giữ chi phí vận hành trong ngân sách."
+   }
+  ],
+  "id": "c1-curtail",
+  "image_query": "cafe employee locking front glass door",
+  "ipa": "/kɜːrˈteɪl/",
+  "meaning_vi": "cắt giảm, hạn chế",
+  "meaning_vi_extra": "rút ngắn",
+  "pos": "verb",
+  "topic": "Finance & Banking",
+  "word": "curtail",
+  "word_family": [
+   "curtailment (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "contract addendum",
+   "attach an addendum",
+   "sign an addendum"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An extra section or document added to the end of a contract.",
+  "examples": [
+   {
+    "en": "We attached a short addendum about pet rules to the lease.",
+    "target": "addendum",
+    "vi": "Chúng tôi đã đính kèm một phụ lục bổ sung ngắn về quy định nuôi thú cưng vào hợp đồng thuê."
+   },
+   {
+    "en": "Both parties must sign the contract addendum before the updated pricing takes effect.",
+    "target": "addendum",
+    "vi": "Cả hai bên phải ký vào phụ lục bổ sung hợp đồng trước khi mức giá cập nhật có hiệu lực."
+   }
+  ],
+  "id": "c1-addendum",
+  "image_query": "person stapling extra page to contract",
+  "ipa": "/əˈdɛndəm/",
+  "meaning_vi": "phụ lục bổ sung",
+  "meaning_vi_extra": "phần thêm vào",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "addendum",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "sign an affidavit",
+   "notarized affidavit",
+   "submit an affidavit"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A formal written statement signed under oath for legal use.",
+  "examples": [
+   {
+    "en": "She signed an affidavit confirming that her passport had been lost.",
+    "target": "affidavit",
+    "vi": "Cô ấy đã ký một bản khai có tuyên thệ xác nhận rằng hộ chiếu của mình đã bị mất."
+   },
+   {
+    "en": "Applicants must submit a notarized affidavit verifying their previous business ownership.",
+    "target": "affidavit",
+    "vi": "Ứng viên phải nộp bản khai có tuyên thệ được công chứng xác minh quyền sở hữu doanh nghiệp trước đây."
+   }
+  ],
+  "id": "c1-affidavit",
+  "image_query": "person signing notarized legal document at desk",
+  "ipa": "/ˌæfɪˈdeɪvɪt/",
+  "meaning_vi": "bản khai có tuyên thệ",
+  "meaning_vi_extra": "bản cam kết pháp lý",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "affidavit",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "office annex",
+   "new annex",
+   "building annex"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "An extra building added near or connected to a main building.",
+  "examples": [
+   {
+    "en": "The training rooms are located in the east office annex.",
+    "target": "annex",
+    "vi": "Các phòng đào tạo nằm ở tòa nhà phụ phía đông của văn phòng."
+   },
+   {
+    "en": "Our design department will relocate to the newly renovated annex next Monday.",
+    "target": "annex",
+    "vi": "Bộ phận thiết kế của chúng tôi sẽ chuyển sang tòa nhà phụ mới được cải tạo vào thứ Hai tới."
+   }
+  ],
+  "id": "c1-annex",
+  "image_query": "modern glass office building side wing",
+  "ipa": "/ˈænɛks/",
+  "meaning_vi": "tòa nhà phụ",
+  "meaning_vi_extra": "phần phụ lục",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "annex",
+  "word_family": [
+   "annex (v)",
+   "annexation (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "confidentiality agreement",
+   "strict confidentiality",
+   "maintain confidentiality"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The state of keeping sensitive information private and secure.",
+  "examples": [
+   {
+    "en": "All job applicants are promised strict confidentiality during the review.",
+    "target": "confidentiality",
+    "vi": "Tất cả ứng viên xin việc đều được bảo đảm tính bảo mật nghiêm ngặt trong quá trình xét duyệt."
+   },
+   {
+    "en": "Consultants must sign a confidentiality agreement before accessing any client financial files.",
+    "target": "confidentiality",
+    "vi": "Các chuyên gia tư vấn phải ký thỏa thuận bảo mật trước khi truy cập bất kỳ hồ sơ tài chính nào của khách hàng."
+   }
+  ],
+  "id": "c1-confidentiality",
+  "image_query": "employee locking sensitive files in cabinet",
+  "ipa": "/ˌkɑːnfɪˌdɛnʃiˈæləti/",
+  "meaning_vi": "tính bảo mật",
+  "meaning_vi_extra": "sự giữ bí mật",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "confidentiality",
+  "word_family": [
+   "confidential (adj)",
+   "confidentially (adv)",
+   "confide (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "held in escrow",
+   "escrow account",
+   "escrow agent"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Money or property held by a neutral third party until conditions are met.",
+  "examples": [
+   {
+    "en": "The buyer's deposit is safely held in escrow until closing.",
+    "target": "escrow",
+    "vi": "Tiền đặt cọc của người mua được giữ an toàn trong tài khoản ký quỹ cho đến khi hoàn tất giao dịch."
+   },
+   {
+    "en": "Once the property inspection passes, the escrow agent will release the funds.",
+    "target": "escrow",
+    "vi": "Sau khi việc kiểm tra bất động sản đạt yêu cầu, bên giữ ký quỹ sẽ giải ngân số tiền này."
+   }
+  ],
+  "id": "c1-escrow",
+  "image_query": "real estate agent handing house keys to buyer",
+  "ipa": "/ˈɛskroʊ/",
+  "meaning_vi": "tài khoản ký quỹ",
+  "meaning_vi_extra": "việc giữ tiền trung gian",
+  "pos": "noun",
+  "topic": "Housing & Property",
+  "word": "escrow",
+  "word_family": [
+   "escrow (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "issue an injunction",
+   "temporary injunction",
+   "seek an injunction"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A court order telling someone to stop doing something.",
+  "examples": [
+   {
+    "en": "The court issued an injunction to stop the loud construction.",
+    "target": "injunction",
+    "vi": "Tòa án đã ban hành lệnh cấm để dừng hoạt động xây dựng ồn ào."
+   },
+   {
+    "en": "The software company sought a temporary injunction against sales of the copied product.",
+    "target": "injunction",
+    "vi": "Công ty phần mềm đã xin lệnh cấm tạm thời đối với việc bán sản phẩm bị sao chép."
+   }
+  ],
+  "id": "c1-injunction",
+  "image_query": "judge gavel beside court order folder",
+  "ipa": "/ɪnˈdʒʌŋkʃən/",
+  "meaning_vi": "lệnh cấm của tòa",
+  "meaning_vi_extra": "án lệnh ngăn chặn",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "injunction",
+  "word_family": []
+ }
+]

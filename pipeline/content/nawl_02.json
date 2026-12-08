@@ -1,0 +1,1327 @@
+[
+ {
+  "collocations": [
+   "consonant sound",
+   "initial consonant",
+   "double consonant"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A speech sound or alphabet letter other than a vowel.",
+  "examples": [
+   {
+    "en": "English learners often practice pronouncing difficult consonant sounds at the end of words.",
+    "target": "consonant",
+    "vi": "Người học tiếng Anh thường luyện phát âm các âm phụ âm khó ở cuối từ."
+   },
+   {
+    "en": "Our new voice recognition software clearly distinguishes every consonant during noisy office calls.",
+    "target": "consonant",
+    "vi": "Phần mềm nhận diện giọng nói mới của chúng tôi phân biệt rõ từng phụ âm trong các cuộc gọi văn phòng ồn ào."
+   }
+  ],
+  "id": "nawl-consonant",
+  "image_query": "person speaking microphone pronunciation lesson",
+  "ipa": "/ˈkɑːnsənənt/",
+  "meaning_vi": "phụ âm",
+  "meaning_vi_extra": "phù hợp; hài hòa",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "consonant",
+  "word_family": [
+   "consonantal (adj)",
+   "consonance (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "morphological analysis",
+   "morphological structure",
+   "morphological feature"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the form and structure of words or living organisms.",
+  "examples": [
+   {
+    "en": "Students examined morphological differences between two closely related plant species in the lab.",
+    "target": "morphological",
+    "vi": "Sinh viên đã kiểm tra sự khác biệt về hình thái giữa hai loài thực vật có quan hệ gần trong phòng thí nghiệm."
+   },
+   {
+    "en": "The translation team updated its morphological analyzer to improve automated document processing.",
+    "target": "morphological",
+    "vi": "Nhóm dịch thuật đã cập nhật bộ phân tích hình thái học để cải thiện việc xử lý tài liệu tự động."
+   }
+  ],
+  "id": "nawl-morphological",
+  "image_query": "scientist examining leaf microscope laboratory",
+  "ipa": "/ˌmɔːrfəˈlɑːdʒɪkəl/",
+  "meaning_vi": "thuộc hình thái học",
+  "meaning_vi_extra": "về cấu trúc từ",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "morphological",
+  "word_family": [
+   "morphology (n)",
+   "morphologically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "lateral move",
+   "lateral transfer",
+   "lateral thinking"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the side, or moving sideways at the same level.",
+  "examples": [
+   {
+    "en": "The athlete practiced quick lateral movements across the gym floor every morning.",
+    "target": "lateral",
+    "vi": "Vận động viên đã tập các động tác di chuyển ngang nhanh trên sàn phòng tập mỗi sáng."
+   },
+   {
+    "en": "Ms. Tran accepted a lateral transfer to the marketing department for broader experience.",
+    "target": "lateral",
+    "vi": "Cô Trần đã nhận lời chuyển công tác ngang cấp sang bộ phận tiếp thị để có thêm kinh nghiệm."
+   }
+  ],
+  "id": "nawl-lateral",
+  "image_query": "arrows pointing sideways office corridor",
+  "ipa": "/ˈlætərəl/",
+  "meaning_vi": "theo chiều ngang",
+  "meaning_vi_extra": "ngang cấp; ở bên cạnh",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "lateral",
+  "word_family": [
+   "laterally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "insect repellent",
+   "harmful insect",
+   "insect control"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A small six-legged creature, such as an ant, bee, or beetle.",
+  "examples": [
+   {
+    "en": "We put screens on the windows to keep insects out of the kitchen.",
+    "target": "insects",
+    "vi": "Chúng tôi lắp lưới trên cửa sổ để ngăn côn trùng bay vào bếp."
+   },
+   {
+    "en": "The agricultural supplier developed an eco-friendly spray to protect crops from harmful insects.",
+    "target": "insects",
+    "vi": "Nhà cung cấp nông nghiệp đã phát triển loại thuốc xịt thân thiện với môi trường để bảo vệ mùa màng khỏi côn trùng gây hại."
+   }
+  ],
+  "id": "nawl-insect",
+  "image_query": "close up bee on flower",
+  "ipa": "/ˈɪnsekt/",
+  "meaning_vi": "côn trùng",
+  "meaning_vi_extra": "sâu bọ",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "insect",
+  "word_family": [
+   "insecticide (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "differential calculus",
+   "integral calculus",
+   "calculus course"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "An advanced branch of mathematics dealing with rates of change and slopes.",
+  "examples": [
+   {
+    "en": "First-year engineering students must pass a calculus course before taking advanced design classes.",
+    "target": "calculus",
+    "vi": "Sinh viên kỹ thuật năm nhất phải vượt qua môn giải tích trước khi học các lớp thiết kế nâng cao."
+   },
+   {
+    "en": "Our financial modeling team applies calculus principles to estimate complex investment risk curves.",
+    "target": "calculus",
+    "vi": "Nhóm mô hình tài chính của chúng tôi áp dụng các nguyên lý giải tích để ước tính các đường cong rủi ro đầu tư phức tạp."
+   }
+  ],
+  "id": "nawl-calculus",
+  "image_query": "student writing math equations chalkboard",
+  "ipa": "/ˈkælkjələs/",
+  "meaning_vi": "giải tích",
+  "meaning_vi_extra": "phép tính vi tích phân",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "calculus",
+  "word_family": [
+   "calculate (v)",
+   "calculation (n)",
+   "calculator (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "longitudinal study",
+   "longitudinal data",
+   "longitudinal axis"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Running lengthwise from end to end, or conducted over a long period.",
+  "examples": [
+   {
+    "en": "The bridge engineers inspected the main longitudinal beams before reopening the highway.",
+    "target": "longitudinal",
+    "vi": "Các kỹ sư cầu đường đã kiểm tra các dầm dọc chính trước khi mở lại đường cao tốc."
+   },
+   {
+    "en": "Our research division published a five-year longitudinal study on changing consumer shopping habits.",
+    "target": "longitudinal",
+    "vi": "Bộ phận nghiên cứu của chúng tôi đã công bố một nghiên cứu theo dõi dài hạn kéo dài năm năm về sự thay đổi thói quen mua sắm của người tiêu dùng."
+   }
+  ],
+  "id": "nawl-longitudinal",
+  "image_query": "long straight highway perspective view",
+  "ipa": "/ˌlɑːndʒəˈtuːdənəl/",
+  "meaning_vi": "theo chiều dọc",
+  "meaning_vi_extra": "kéo dài nhiều năm",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "longitudinal",
+  "word_family": [
+   "longitude (n)",
+   "longitudinally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "accurate characterization",
+   "characterization of",
+   "character characterization"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The way a person, thing, or story character is described or portrayed.",
+  "examples": [
+   {
+    "en": "Critics praised the director for her realistic characterization of small-town family life.",
+    "target": "characterization",
+    "vi": "Các nhà phê bình khen ngợi đạo diễn vì cách khắc họa chân thực đời sống gia đình ở thị trấn nhỏ."
+   },
+   {
+    "en": "The analyst disagreed with the report's characterization of the recent merger as risky.",
+    "target": "characterization",
+    "vi": "Nhà phân tích không đồng tình với cách báo cáo mô tả thương vụ sáp nhập gần đây là đầy rủi ro."
+   }
+  ],
+  "id": "nawl-characterization",
+  "image_query": "theater actors performing on stage",
+  "ipa": "/ˌkærəktərəˈzeɪʃən/",
+  "meaning_vi": "sự mô tả đặc điểm",
+  "meaning_vi_extra": "sự xây dựng nhân vật",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "characterization",
+  "word_family": [
+   "characterize (v)",
+   "characteristic (n)",
+   "character (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "classical composer",
+   "film composer",
+   "renowned composer"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A person who writes music, especially classical, film, or stage music.",
+  "examples": [
+   {
+    "en": "A famous composer wrote the soundtrack for the new animated movie.",
+    "target": "composer",
+    "vi": "Một nhà soạn nhạc nổi tiếng đã viết nhạc nền cho bộ phim hoạt hình mới."
+   },
+   {
+    "en": "The symphony hall invited a guest composer to lead Friday night's charity concert.",
+    "target": "composer",
+    "vi": "Nhà hát giao hưởng đã mời một nhà soạn nhạc khách mời chỉ huy buổi hòa nhạc từ thiện tối thứ Sáu."
+   }
+  ],
+  "id": "nawl-composer",
+  "image_query": "musician writing sheet music piano",
+  "ipa": "/kəmˈpoʊzər/",
+  "meaning_vi": "nhà soạn nhạc",
+  "meaning_vi_extra": "người sáng tác",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "composer",
+  "word_family": [
+   "compose (v)",
+   "composition (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "singular form",
+   "singular focus",
+   "singular achievement"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Referring to just one person or thing, or unusually remarkable.",
+  "examples": [
+   {
+    "en": "Remember to use a singular verb when the sentence has only one subject.",
+    "target": "singular",
+    "vi": "Hãy nhớ dùng động từ số ít khi câu chỉ có một chủ ngữ."
+   },
+   {
+    "en": "The new director showed singular dedication while guiding the company through restructuring.",
+    "target": "singular",
+    "vi": "Giám đốc mới đã thể hiện sự tận tâm đặc biệt khi dẫn dắt công ty vượt qua quá trình tái cơ cấu."
+   }
+  ],
+  "id": "nawl-singular",
+  "image_query": "single red apple on table",
+  "ipa": "/ˈsɪŋɡjələr/",
+  "meaning_vi": "số ít",
+  "meaning_vi_extra": "đặc biệt; duy nhất",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "singular",
+  "word_family": [
+   "singularly (adv)",
+   "singularity (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "fetal development",
+   "fetal monitor",
+   "fetal heart rate"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to an unborn baby developing inside the womb.",
+  "examples": [
+   {
+    "en": "Regular ultrasound scans help doctors check fetal growth during pregnancy.",
+    "target": "fetal",
+    "vi": "Siêu âm định kỳ giúp bác sĩ kiểm tra sự phát triển của thai nhi trong thai kỳ."
+   },
+   {
+    "en": "The medical equipment firm launched a portable monitor for tracking fetal heart rates.",
+    "target": "fetal",
+    "vi": "Công ty thiết bị y tế đã ra mắt máy theo dõi di động để đo nhịp tim thai nhi."
+   }
+  ],
+  "id": "nawl-fetal",
+  "image_query": "doctor performing prenatal ultrasound clinic",
+  "ipa": "/ˈfiːtəl/",
+  "meaning_vi": "thuộc thai nhi",
+  "meaning_vi_extra": "thuộc bào thai",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "fetal",
+  "word_family": [
+   "fetus (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "reading comprehension",
+   "listening comprehension",
+   "beyond comprehension"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The ability to understand spoken or written information clearly.",
+  "examples": [
+   {
+    "en": "Reading comprehension exercises help students understand longer business articles more quickly.",
+    "target": "comprehension",
+    "vi": "Các bài tập đọc hiểu giúp học viên nắm bắt các bài báo kinh doanh dài nhanh hơn."
+   },
+   {
+    "en": "All customer service applicants must complete a brief listening comprehension assessment online.",
+    "target": "comprehension",
+    "vi": "Tất cả ứng viên chăm sóc khách hàng phải hoàn thành bài đánh giá nghe hiểu ngắn trực tuyến."
+   }
+  ],
+  "id": "nawl-comprehension",
+  "image_query": "person reading book smiling library",
+  "ipa": "/ˌkɑːmprɪˈhenʃən/",
+  "meaning_vi": "khả năng hiểu",
+  "meaning_vi_extra": "sự nhận thức; khả năng đọc hiểu",
+  "pos": "noun",
+  "topic": "Personnel & HR",
+  "word": "comprehension",
+  "word_family": [
+   "comprehend (v)",
+   "comprehensive (adj)",
+   "comprehensible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "oxygen tank",
+   "oxygen level",
+   "oxygen mask"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A colorless, odorless gas in the air needed for breathing and burning.",
+  "examples": [
+   {
+    "en": "Green plants release fresh oxygen into the air during the daytime.",
+    "target": "oxygen",
+    "vi": "Cây xanh thải khí oxy tươi vào không khí vào ban ngày."
+   },
+   {
+    "en": "The mountain resort keeps emergency oxygen tanks ready for guests with altitude sickness.",
+    "target": "oxygen",
+    "vi": "Khu nghỉ dưỡng trên núi luôn chuẩn bị sẵn bình oxy khẩn cấp cho khách bị say độ cao."
+   }
+  ],
+  "id": "nawl-oxygen",
+  "image_query": "green forest trees sunlight nature",
+  "ipa": "/ˈɑːksɪdʒən/",
+  "meaning_vi": "khí oxy",
+  "meaning_vi_extra": "dưỡng khí",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "oxygen",
+  "word_family": [
+   "oxygenate (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "local dialect",
+   "regional dialect",
+   "speak a dialect"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A regional form of a language with distinct words and pronunciation.",
+  "examples": [
+   {
+    "en": "Tourists sometimes struggle to understand the local dialect in rural coastal villages.",
+    "target": "dialect",
+    "vi": "Du khách đôi khi gặp khó khăn khi nghe hiểu tiếng địa phương ở các làng ven biển nông thôn."
+   },
+   {
+    "en": "Our hospitality training includes common greetings from the regional dialect to welcome visitors.",
+    "target": "dialect",
+    "vi": "Chương trình đào tạo ngành dịch vụ của chúng tôi bao gồm các câu chào phổ biến bằng phương ngữ địa phương để đón khách."
+   }
+  ],
+  "id": "nawl-dialect",
+  "image_query": "two people talking street cafe",
+  "ipa": "/ˈdaɪəlekt/",
+  "meaning_vi": "tiếng địa phương",
+  "meaning_vi_extra": "phương ngữ",
+  "pos": "noun",
+  "topic": "Travel & Transportation",
+  "word": "dialect",
+  "word_family": [
+   "dialectal (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "former colony",
+   "ant colony",
+   "artist colony"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A territory ruled by another country, or a group of animals living together.",
+  "examples": [
+   {
+    "en": "A large colony of honeybees lives inside the wooden hives behind the farm.",
+    "target": "colony",
+    "vi": "Một đàn ong mật lớn sống bên trong các thùng gỗ phía sau trang trại."
+   },
+   {
+    "en": "The museum opened an exhibition about historic trade routes through former coastal colonies.",
+    "target": "colonies",
+    "vi": "Bảo tàng đã mở triển lãm về các tuyến đường thương mại lịch sử qua các thuộc địa ven biển trước đây."
+   }
+  ],
+  "id": "nawl-colony",
+  "image_query": "ants working together on wood",
+  "ipa": "/ˈkɑːləni/",
+  "meaning_vi": "thuộc địa",
+  "meaning_vi_extra": "bầy đàn côn trùng",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "colony",
+  "word_family": [
+   "colonial (adj)",
+   "colonize (v)",
+   "colonization (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "linear algebra",
+   "basic algebra",
+   "algebra equation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A branch of mathematics that uses letters and symbols to represent numbers.",
+  "examples": [
+   {
+    "en": "Most high school students learn basic algebra before studying geometry or statistics.",
+    "target": "algebra",
+    "vi": "Hầu hết học sinh trung học học đại số cơ bản trước khi học hình học hoặc thống kê."
+   },
+   {
+    "en": "Software developers often use linear algebra when building three-dimensional graphics engines.",
+    "target": "algebra",
+    "vi": "Các lập trình viên phần mềm thường sử dụng đại số tuyến tính khi xây dựng công cụ đồ họa ba chiều."
+   }
+  ],
+  "id": "nawl-algebra",
+  "image_query": "notebook math formulas pencil desk",
+  "ipa": "/ˈældʒɪbrə/",
+  "meaning_vi": "đại số học",
+  "meaning_vi_extra": "môn đại số",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "algebra",
+  "word_family": [
+   "algebraic (adj)",
+   "algebraically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "light diffusion",
+   "technology diffusion",
+   "diffusion process"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The spreading of light, heat, gases, or ideas widely in many directions.",
+  "examples": [
+   {
+    "en": "Frosted glass panels create soft light diffusion across the entire studio room.",
+    "target": "diffusion",
+    "vi": "Các tấm kính mờ tạo ra sự khuếch tán ánh sáng dịu nhẹ khắp căn phòng thu."
+   },
+   {
+    "en": "Rapid technology diffusion has helped small retailers adopt mobile payment systems faster.",
+    "target": "diffusion",
+    "vi": "Sự lan tỏa công nghệ nhanh chóng đã giúp các nhà bán lẻ nhỏ áp dụng hệ thống thanh toán di động nhanh hơn."
+   }
+  ],
+  "id": "nawl-diffusion",
+  "image_query": "sunlight shining through frosted window",
+  "ipa": "/dɪˈfjuːʒən/",
+  "meaning_vi": "sự khuếch tán",
+  "meaning_vi_extra": "sự lan tỏa; sự phổ biến",
+  "pos": "noun",
+  "topic": "Technology",
+  "word": "diffusion",
+  "word_family": [
+   "diffuse (v)",
+   "diffuser (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "blood specimen",
+   "plant specimen",
+   "collect a specimen"
+  ],
+  "concreteness": "concrete",
+  "definition_en": "A single sample of a plant, animal, mineral, or medical fluid for study.",
+  "examples": [
+   {
+    "en": "The biology museum displays rare butterfly specimens in glass cases.",
+    "target": "specimens",
+    "vi": "Bảo tàng sinh học trưng bày các mẫu vật bướm quý hiếm trong tủ kính."
+   },
+   {
+    "en": "Please label each blood specimen carefully before sending it to the main laboratory.",
+    "target": "specimen",
+    "vi": "Vui lòng dán nhãn cẩn thận cho từng mẫu máu xét nghiệm trước khi gửi đến phòng thí nghiệm chính."
+   }
+  ],
+  "id": "nawl-specimen",
+  "image_query": "scientist holding glass test tube",
+  "ipa": "/ˈspesɪmən/",
+  "meaning_vi": "mẫu vật",
+  "meaning_vi_extra": "mẫu xét nghiệm",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "specimen",
+  "word_family": []
+ },
+ {
+  "collocations": [
+   "fusion cuisine",
+   "nuclear fusion",
+   "cultural fusion"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A combination of different styles or elements, or joining atoms for energy.",
+  "examples": [
+   {
+    "en": "That downtown restaurant is famous for its delicious fusion of Asian and French cooking.",
+    "target": "fusion",
+    "vi": "Nhà hàng ở trung tâm đó nổi tiếng với sự kết hợp tuyệt vời giữa ẩm thực châu Á và Pháp."
+   },
+   {
+    "en": "Our design team created a successful fusion of classic branding and modern digital layouts.",
+    "target": "fusion",
+    "vi": "Nhóm thiết kế của chúng tôi đã tạo ra sự kết hợp thành công giữa thương hiệu cổ điển và bố cục kỹ thuật số hiện đại."
+   }
+  ],
+  "id": "nawl-fusion",
+  "image_query": "chef plating modern fusion dish",
+  "ipa": "/ˈfjuːʒən/",
+  "meaning_vi": "sự kết hợp",
+  "meaning_vi_extra": "phản ứng nhiệt hạch; sự hòa trộn",
+  "pos": "noun",
+  "topic": "Dining & Food",
+  "word": "fusion",
+  "word_family": [
+   "fuse (v)",
+   "fusible (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "amino acid",
+   "essential amino acid",
+   "amino group"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to chemical groups containing nitrogen that combine to form proteins.",
+  "examples": [
+   {
+    "en": "Eggs, fish, and beans provide essential amino acids that help muscles recover.",
+    "target": "amino",
+    "vi": "Trứng, cá và các loại đậu cung cấp các axit amin thiết yếu giúp cơ bắp phục hồi."
+   },
+   {
+    "en": "The nutrition company added extra amino acid supplements to its new fitness drink.",
+    "target": "amino",
+    "vi": "Công ty dinh dưỡng đã bổ sung thêm các dưỡng chất axit amin vào thức uống thể thao mới."
+   }
+  ],
+  "id": "nawl-amino",
+  "image_query": "healthy protein food salmon eggs",
+  "ipa": "/əˈmiːnoʊ/",
+  "meaning_vi": "chứa nhóm amin",
+  "meaning_vi_extra": "axit amin",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "amino",
+  "word_family": [
+   "amine (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "philosophical question",
+   "philosophical view",
+   "philosophical approach"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the study of life's big questions, or calm in hard times.",
+  "examples": [
+   {
+    "en": "They had a long philosophical discussion about happiness over coffee after work.",
+    "target": "philosophical",
+    "vi": "Họ đã có một cuộc thảo luận triết học kéo dài về hạnh phúc bên ly cà phê sau giờ làm."
+   },
+   {
+    "en": "The founder remained philosophical about the delayed product launch and focused on solutions.",
+    "target": "philosophical",
+    "vi": "Người sáng lập vẫn giữ thái độ bình thản trước việc ra mắt sản phẩm bị trì hoãn và tập trung vào các giải pháp."
+   }
+  ],
+  "id": "nawl-philosophical",
+  "image_query": "people discussing ideas coffee shop",
+  "ipa": "/ˌfɪləˈsɑːfɪkəl/",
+  "meaning_vi": "thuộc triết học",
+  "meaning_vi_extra": "điềm tĩnh; bình thản",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "philosophical",
+  "word_family": [
+   "philosophy (n)",
+   "philosopher (n)",
+   "philosophically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "indigenous people",
+   "indigenous species",
+   "indigenous culture"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Originating or living naturally in a particular region rather than arriving later.",
+  "examples": [
+   {
+    "en": "The botanical garden protects several indigenous trees that only grow on this island.",
+    "target": "indigenous",
+    "vi": "Vườn bách thảo bảo vệ nhiều loài cây bản địa chỉ mọc trên hòn đảo này."
+   },
+   {
+    "en": "Our eco-tour company partners with indigenous communities to offer authentic cultural experiences.",
+    "target": "indigenous",
+    "vi": "Công ty du lịch sinh thái của chúng tôi hợp tác với các cộng đồng bản địa để mang đến trải nghiệm văn hóa chân thực."
+   }
+  ],
+  "id": "nawl-indigenous",
+  "image_query": "native tropical plants forest nature",
+  "ipa": "/ɪnˈdɪdʒənəs/",
+  "meaning_vi": "bản địa",
+  "meaning_vi_extra": "bản xứ; tự nhiên tại chỗ",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "indigenous",
+  "word_family": [
+   "indigenously (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "symbolic gesture",
+   "symbolic meaning",
+   "symbolic value"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Serving as a sign or representation of a deeper idea or quality.",
+  "examples": [
+   {
+    "en": "Giving a gold watch at retirement is a symbolic gesture of appreciation.",
+    "target": "symbolic",
+    "vi": "Tặng đồng hồ vàng khi nghỉ hưu là một cử chỉ mang tính biểu tượng của sự trân trọng."
+   },
+   {
+    "en": "Both executives held a symbolic ribbon-cutting ceremony to open the new regional headquarters.",
+    "target": "symbolic",
+    "vi": "Hai giám đốc điều hành đã tổ chức lễ cắt băng khánh thành mang tính biểu tượng để khai trương trụ sở khu vực mới."
+   }
+  ],
+  "id": "nawl-symbolic",
+  "image_query": "ribbon cutting ceremony grand opening",
+  "ipa": "/sɪmˈbɑːlɪk/",
+  "meaning_vi": "mang tính biểu tượng",
+  "meaning_vi_extra": "tượng trưng",
+  "pos": "adjective",
+  "topic": "General Business",
+  "word": "symbolic",
+  "word_family": [
+   "symbol (n)",
+   "symbolize (v)",
+   "symbolically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "physiological response",
+   "physiological effect",
+   "physiological need"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the normal physical functions of a living body.",
+  "examples": [
+   {
+    "en": "Lack of sleep can cause serious physiological stress, such as high blood pressure.",
+    "target": "physiological",
+    "vi": "Thiếu ngủ có thể gây ra căng thẳng sinh lý nghiêm trọng, chẳng hạn như huyết áp cao."
+   },
+   {
+    "en": "Our wearable fitness tracker measures key physiological signals during intense daily workouts.",
+    "target": "physiological",
+    "vi": "Thiết bị theo dõi thể dục đeo tay của chúng tôi đo các tín hiệu sinh lý quan trọng trong các buổi tập cường độ cao hằng ngày."
+   }
+  ],
+  "id": "nawl-physiological",
+  "image_query": "athlete checking smartwatch heart rate",
+  "ipa": "/ˌfɪziəˈlɑːdʒɪkəl/",
+  "meaning_vi": "thuộc sinh lý học",
+  "meaning_vi_extra": "thuộc chức năng cơ thể",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "physiological",
+  "word_family": [
+   "physiology (n)",
+   "physiologist (n)",
+   "physiologically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "calcium supplement",
+   "rich in calcium",
+   "calcium intake"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A mineral essential for strong bones, teeth, and healthy body function.",
+  "examples": [
+   {
+    "en": "Dairy products like milk and yogurt are rich sources of daily calcium.",
+    "target": "calcium",
+    "vi": "Các sản phẩm từ sữa như sữa tươi và sữa chua là nguồn cung cấp canxi dồi dào hằng ngày."
+   },
+   {
+    "en": "The beverage label highlights added calcium to attract health-conscious supermarket shoppers.",
+    "target": "calcium",
+    "vi": "Nhãn đồ uống nhấn mạnh thành phần bổ sung canxi để thu hút khách mua sắm quan tâm đến sức khỏe tại siêu thị."
+   }
+  ],
+  "id": "nawl-calcium",
+  "image_query": "glass of milk yogurt almonds",
+  "ipa": "/ˈkælsiəm/",
+  "meaning_vi": "canxi",
+  "meaning_vi_extra": "chất vôi",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "calcium",
+  "word_family": [
+   "calcify (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "psychiatric care",
+   "psychiatric hospital",
+   "psychiatric evaluation"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the study and medical treatment of mental illness.",
+  "examples": [
+   {
+    "en": "The community clinic opened a new psychiatric care wing for local patients.",
+    "target": "psychiatric",
+    "vi": "Phòng khám cộng đồng đã mở thêm khu chăm sóc tâm thần mới cho bệnh nhân địa phương."
+   },
+   {
+    "en": "Employee health insurance now covers outpatient psychiatric consultations without extra paperwork.",
+    "target": "psychiatric",
+    "vi": "Bảo hiểm y tế cho nhân viên hiện đã chi trả cho các buổi tư vấn tâm thần ngoại trú mà không cần thêm giấy tờ."
+   }
+  ],
+  "id": "nawl-psychiatric",
+  "image_query": "therapist talking with patient office",
+  "ipa": "/ˌsaɪkiˈætrɪk/",
+  "meaning_vi": "thuộc tâm thần học",
+  "meaning_vi_extra": "về sức khỏe tâm thần",
+  "pos": "adjective",
+  "topic": "Health & Fitness",
+  "word": "psychiatric",
+  "word_family": [
+   "psychiatry (n)",
+   "psychiatrist (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "constructive critique",
+   "detailed critique",
+   "literary critique"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A detailed written or spoken evaluation of a work, plan, or performance.",
+  "examples": [
+   {
+    "en": "Our art teacher gave each student a helpful critique of their painting.",
+    "target": "critique",
+    "vi": "Giáo viên mỹ thuật đã đưa ra lời nhận xét phê bình hữu ích cho bức tranh của từng học sinh."
+   },
+   {
+    "en": "The board appreciated your constructive critique of the proposed annual marketing budget.",
+    "target": "critique",
+    "vi": "Hội đồng quản trị đánh giá cao bài đánh giá mang tính xây dựng của bạn về ngân sách tiếp thị hằng năm được đề xuất."
+   }
+  ],
+  "id": "nawl-critique",
+  "image_query": "designers reviewing layout feedback office",
+  "ipa": "/krɪˈtiːk/",
+  "meaning_vi": "bài phê bình",
+  "meaning_vi_extra": "sự đánh giá chi tiết; phê bình",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "critique",
+  "word_family": [
+   "critic (n)",
+   "critical (adj)",
+   "criticize (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "visual cue",
+   "take a cue",
+   "on cue"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A signal or reminder that tells someone when to act or speak.",
+  "examples": [
+   {
+    "en": "The stage manager gave the lighting crew a clear cue to dim the lights.",
+    "target": "cue",
+    "vi": "Quản lý sân khấu đã ra tín hiệu rõ ràng cho đội ánh sáng giảm đèn."
+   },
+   {
+    "en": "During the live product demo, a chime served as the cue for slide changes.",
+    "target": "cue",
+    "vi": "Trong buổi giới thiệu sản phẩm trực tiếp, tiếng chuông đóng vai trò là tín hiệu để chuyển trang trình chiếu."
+   }
+  ],
+  "id": "nawl-cue",
+  "image_query": "stage director signaling lighting crew",
+  "ipa": "/kjuː/",
+  "meaning_vi": "tín hiệu nhắc nhở",
+  "meaning_vi_extra": "gợi ý; cơ bi-a",
+  "pos": "noun",
+  "topic": "Entertainment & Events",
+  "word": "cue",
+  "word_family": [
+   "cue (v)"
+  ]
+ },
+ {
+  "collocations": [
+   "parental leave",
+   "parental consent",
+   "parental guidance"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to or provided by a mother or father.",
+  "examples": [
+   {
+    "en": "Students under eighteen need signed parental permission before joining the field trip.",
+    "target": "parental",
+    "vi": "Học sinh dưới mười tám tuổi cần có sự đồng ý có chữ ký của phụ huynh trước khi tham gia chuyến dã ngoại."
+   },
+   {
+    "en": "Our updated company policy offers sixteen weeks of paid parental leave to new parents.",
+    "target": "parental",
+    "vi": "Chính sách công ty cập nhật của chúng tôi cung cấp mười sáu tuần nghỉ phép có lương cho cha mẹ mới sinh con."
+   }
+  ],
+  "id": "nawl-parental",
+  "image_query": "parents walking with child park",
+  "ipa": "/pəˈrentəl/",
+  "meaning_vi": "thuộc cha mẹ",
+  "meaning_vi_extra": "của phụ huynh",
+  "pos": "adjective",
+  "topic": "Personnel & HR",
+  "word": "parental",
+  "word_family": [
+   "parent (n)",
+   "parenting (n)",
+   "parentally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "daily ritual",
+   "morning ritual",
+   "traditional ritual"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A formal ceremony or regular habit performed in a set way.",
+  "examples": [
+   {
+    "en": "Drinking green tea every morning has become a relaxing daily ritual for me.",
+    "target": "ritual",
+    "vi": "Uống trà xanh mỗi sáng đã trở thành một thói quen thư giãn hằng ngày đối với tôi."
+   },
+   {
+    "en": "The traditional tea ritual impressed our overseas clients before the afternoon contract signing.",
+    "target": "ritual",
+    "vi": "Nghi thức trà đạo truyền thống đã gây ấn tượng với các khách hàng nước ngoài trước buổi ký kết hợp đồng buổi chiều."
+   }
+  ],
+  "id": "nawl-ritual",
+  "image_query": "traditional japanese tea ceremony pouring",
+  "ipa": "/ˈrɪtʃuəl/",
+  "meaning_vi": "nghi lễ",
+  "meaning_vi_extra": "thói quen thường nhật",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "ritual",
+  "word_family": [
+   "ritual (adj)",
+   "ritualize (v)",
+   "ritually (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "soil fertility",
+   "fertility rate",
+   "fertility clinic"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The natural ability to produce offspring, or richness of soil for growing plants.",
+  "examples": [
+   {
+    "en": "Organic compost helps improve soil fertility in small backyard vegetable gardens.",
+    "target": "fertility",
+    "vi": "Phân hữu cơ giúp cải thiện độ màu mỡ của đất trong các vườn rau nhỏ sau nhà."
+   },
+   {
+    "en": "The hospital expanded its fertility clinic to serve more families across the region.",
+    "target": "fertility",
+    "vi": "Bệnh viện đã mở rộng phòng khám hỗ trợ sinh sản để phục vụ thêm nhiều gia đình trong khu vực."
+   }
+  ],
+  "id": "nawl-fertility",
+  "image_query": "rich dark soil sprouting plant",
+  "ipa": "/fərˈtɪləti/",
+  "meaning_vi": "khả năng sinh sản",
+  "meaning_vi_extra": "độ màu mỡ của đất",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "fertility",
+  "word_family": [
+   "fertile (adj)",
+   "fertilize (v)",
+   "fertilizer (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "overcome inhibition",
+   "enzyme inhibition",
+   "without inhibition"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A feeling that prevents natural action, or the slowing of a biological process.",
+  "examples": [
+   {
+    "en": "Warm applause helped the shy speaker overcome his initial inhibition on stage.",
+    "target": "inhibition",
+    "vi": "Những tràng pháo tay ấm áp đã giúp diễn giả rụt rè vượt qua sự e ngại ban đầu trên sân khấu."
+   },
+   {
+    "en": "Laboratory tests measure the inhibition of bacterial growth after applying the new cleanser.",
+    "target": "inhibition",
+    "vi": "Các xét nghiệm phòng thí nghiệm đo mức độ ức chế sự phát triển của vi khuẩn sau khi sử dụng dung dịch tẩy rửa mới."
+   }
+  ],
+  "id": "nawl-inhibition",
+  "image_query": "nervous speaker standing behind podium",
+  "ipa": "/ˌɪnhɪˈbɪʃən/",
+  "meaning_vi": "sự ức chế",
+  "meaning_vi_extra": "sự kiềm chế; sự ngăn trở",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "inhibition",
+  "word_family": [
+   "inhibit (v)",
+   "inhibitor (n)",
+   "inhibited (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "sweeping generalization",
+   "broad generalization",
+   "make a generalization"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A broad statement about a whole group based on only a few examples.",
+  "examples": [
+   {
+    "en": "Saying all teenagers dislike reading is an unfair generalization based on few examples.",
+    "target": "generalization",
+    "vi": "Nói rằng tất cả thanh thiếu niên đều không thích đọc sách là một sự quy chụp chung chung thiếu công bằng dựa trên vài ví dụ."
+   },
+   {
+    "en": "Please avoid sweeping generalizations in your market survey report and cite exact figures.",
+    "target": "generalizations",
+    "vi": "Vui lòng tránh đưa ra các nhận định khái quát vội vàng trong báo cáo khảo sát thị trường và hãy trích dẫn số liệu chính xác."
+   }
+  ],
+  "id": "nawl-generalization",
+  "image_query": "business analyst reviewing survey charts",
+  "ipa": "/ˌdʒenrələˈzeɪʃən/",
+  "meaning_vi": "sự khái quát hóa",
+  "meaning_vi_extra": "nhận định chung chung",
+  "pos": "noun",
+  "topic": "General Business",
+  "word": "generalization",
+  "word_family": [
+   "generalize (v)",
+   "general (adj)",
+   "generally (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "tense atmosphere",
+   "tense situation",
+   "feel tense"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Nervous and unable to relax, or stretched tight and stiff.",
+  "examples": [
+   {
+    "en": "My shoulders feel very tense after sitting at the computer all afternoon.",
+    "target": "tense",
+    "vi": "Vai tôi cảm thấy rất căng cứng sau khi ngồi trước máy tính suốt cả buổi chiều."
+   },
+   {
+    "en": "Negotiations grew tense when both suppliers disagreed on the final shipping deadline.",
+    "target": "tense",
+    "vi": "Các cuộc đàm phán trở nên căng thẳng khi cả hai nhà cung cấp bất đồng về thời hạn giao hàng cuối cùng."
+   }
+  ],
+  "id": "nawl-tense",
+  "image_query": "stressed office worker rubbing neck",
+  "ipa": "/tens/",
+  "meaning_vi": "căng thẳng",
+  "meaning_vi_extra": "căng cứng; thì ngữ pháp",
+  "pos": "adjective",
+  "topic": "Office",
+  "word": "tense",
+  "word_family": [
+   "tensely (adv)",
+   "tension (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "audio transcription",
+   "transcription service",
+   "verbatim transcription"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A written or typed copy of spoken words, music, or recorded audio.",
+  "examples": [
+   {
+    "en": "The assistant typed a complete transcription of the morning interview before lunch.",
+    "target": "transcription",
+    "vi": "Trợ lý đã gõ xong bản chép lời đầy đủ của cuộc phỏng vấn buổi sáng trước giờ ăn trưa."
+   },
+   {
+    "en": "Our cloud software provides fast, accurate audio transcription for international conference calls.",
+    "target": "transcription",
+    "vi": "Phần mềm đám mây của chúng tôi cung cấp dịch vụ chép lời âm thanh nhanh và chính xác cho các cuộc gọi hội nghị quốc tế."
+   }
+  ],
+  "id": "nawl-transcription",
+  "image_query": "person typing headphones laptop office",
+  "ipa": "/trænˈskrɪpʃən/",
+  "meaning_vi": "bản chép lời",
+  "meaning_vi_extra": "sự phiên âm; bản sao chép",
+  "pos": "noun",
+  "topic": "Office",
+  "word": "transcription",
+  "word_family": [
+   "transcribe (v)",
+   "transcript (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "essential nutrient",
+   "nutrient deficiency",
+   "rich in nutrients"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "A substance in food or soil that living things need to grow.",
+  "examples": [
+   {
+    "en": "Fresh vegetables contain essential nutrients that help keep your body strong.",
+    "target": "nutrients",
+    "vi": "Rau tươi chứa các chất dinh dưỡng thiết yếu giúp cơ thể bạn khỏe mạnh."
+   },
+   {
+    "en": "The organic food brand lists key nutrients clearly on the front of every package.",
+    "target": "nutrients",
+    "vi": "Thương hiệu thực phẩm hữu cơ ghi rõ các dưỡng chất chính ở mặt trước của mỗi bao bì."
+   }
+  ],
+  "id": "nawl-nutrient",
+  "image_query": "fresh colorful vegetables healthy food",
+  "ipa": "/ˈnuːtriənt/",
+  "meaning_vi": "chất dinh dưỡng",
+  "meaning_vi_extra": "dưỡng chất",
+  "pos": "noun",
+  "topic": "Health & Fitness",
+  "word": "nutrient",
+  "word_family": [
+   "nutrition (n)",
+   "nutritious (adj)",
+   "nutritional (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "dense fog",
+   "dense traffic",
+   "densely populated"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Packed closely together, thick, or difficult to see or move through.",
+  "examples": [
+   {
+    "en": "Dense morning fog delayed several early trains near the coastal station.",
+    "target": "Dense",
+    "vi": "Sương mù dày đặc buổi sáng đã làm chậm nhiều chuyến tàu sớm gần ga ven biển."
+   },
+   {
+    "en": "Our delivery drivers avoid dense downtown traffic by using the northern bypass road.",
+    "target": "dense",
+    "vi": "Các tài xế giao hàng của chúng tôi tránh giao thông dày đặc ở trung tâm bằng cách đi đường tránh phía bắc."
+   }
+  ],
+  "id": "nawl-dense",
+  "image_query": "dense fog covering city road",
+  "ipa": "/dens/",
+  "meaning_vi": "dày đặc",
+  "meaning_vi_extra": "rậm rạp; đông đúc",
+  "pos": "adjective",
+  "topic": "Travel & Transportation",
+  "word": "dense",
+  "word_family": [
+   "densely (adv)",
+   "density (n)"
+  ]
+ },
+ {
+  "collocations": [
+   "marine ecology",
+   "forest ecology",
+   "protect the ecology"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "The scientific study of how living things interact with their natural environment.",
+  "examples": [
+   {
+    "en": "Local volunteers study river ecology to protect native fish and water plants.",
+    "target": "ecology",
+    "vi": "Các tình nguyện viên địa phương nghiên cứu sinh thái học sông ngòi để bảo vệ các loài cá và thực vật thủy sinh bản địa."
+   },
+   {
+    "en": "The packaging factory hired an advisor to minimize negative impacts on marine ecology.",
+    "target": "ecology",
+    "vi": "Nhà máy bao bì đã thuê cố vấn để giảm thiểu tác động tiêu cực đến hệ sinh thái biển."
+   }
+  ],
+  "id": "nawl-ecology",
+  "image_query": "green forest river ecosystem nature",
+  "ipa": "/ɪˈkɑːlədʒi/",
+  "meaning_vi": "sinh thái học",
+  "meaning_vi_extra": "hệ sinh thái",
+  "pos": "noun",
+  "topic": "Everyday Life",
+  "word": "ecology",
+  "word_family": [
+   "ecological (adj)",
+   "ecologist (n)",
+   "ecologically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "adaptive learning",
+   "adaptive system",
+   "adaptive strategy"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Able to change or adjust smoothly to suit new conditions or needs.",
+  "examples": [
+   {
+    "en": "Adaptive lighting in modern cars adjusts automatically when driving around dark corners.",
+    "target": "Adaptive",
+    "vi": "Hệ thống chiếu sáng thích ứng trên ô tô hiện đại tự động điều chỉnh khi lái qua các khúc cua tối."
+   },
+   {
+    "en": "Our software uses adaptive learning tools to personalize employee training modules.",
+    "target": "adaptive",
+    "vi": "Phần mềm của chúng tôi sử dụng các công cụ học tập thích ứng để cá nhân hóa các học phần đào tạo nhân viên."
+   }
+  ],
+  "id": "nawl-adaptive",
+  "image_query": "person adjusting smart home tablet",
+  "ipa": "/əˈdæptɪv/",
+  "meaning_vi": "có khả năng thích nghi",
+  "meaning_vi_extra": "linh hoạt điều chỉnh",
+  "pos": "adjective",
+  "topic": "Technology",
+  "word": "adaptive",
+  "word_family": [
+   "adapt (v)",
+   "adaptation (n)",
+   "adaptable (adj)"
+  ]
+ },
+ {
+  "collocations": [
+   "ecological balance",
+   "ecological footprint",
+   "ecological impact"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to the environment and the relationships among plants, animals, and people.",
+  "examples": [
+   {
+    "en": "Tourists are asked to respect the island's delicate ecological balance.",
+    "target": "ecological",
+    "vi": "Du khách được đề nghị tôn trọng sự cân bằng sinh thái mong manh của hòn đảo."
+   },
+   {
+    "en": "The shipping firm invested in electric trucks to reduce its ecological footprint.",
+    "target": "ecological",
+    "vi": "Công ty vận tải đã đầu tư vào xe tải điện để giảm dấu chân sinh thái của mình."
+   }
+  ],
+  "id": "nawl-ecological",
+  "image_query": "electric delivery truck green trees",
+  "ipa": "/ˌiːkəˈlɑːdʒɪkəl/",
+  "meaning_vi": "thuộc sinh thái",
+  "meaning_vi_extra": "thân thiện với môi trường",
+  "pos": "adjective",
+  "topic": "Manufacturing & Logistics",
+  "word": "ecological",
+  "word_family": [
+   "ecology (n)",
+   "ecologist (n)",
+   "ecologically (adv)"
+  ]
+ },
+ {
+  "collocations": [
+   "aesthetic appeal",
+   "aesthetic value",
+   "aesthetic design"
+  ],
+  "concreteness": "abstract",
+  "definition_en": "Relating to artistic beauty, visual appeal, and good taste in design.",
+  "examples": [
+   {
+    "en": "Customers love the clean, aesthetic design of the new ceramic coffee mugs.",
+    "target": "aesthetic",
+    "vi": "Khách hàng rất thích thiết kế tinh tế, giàu tính thẩm mỹ của những chiếc cốc cà phê gốm mới."
+   },
+   {
+    "en": "Our retail team balanced aesthetic appeal with practical shelving inside the flagship store.",
+    "target": "aesthetic",
+    "vi": "Nhóm bán lẻ của chúng tôi đã cân bằng giữa tính thẩm mỹ và hệ thống kệ thực dụng bên trong cửa hàng chủ lực."
+   }
+  ],
+  "id": "nawl-aesthetic",
+  "image_query": "minimalist modern interior design cafe",
+  "ipa": "/esˈθetɪk/",
+  "meaning_vi": "thuộc thẩm mỹ",
+  "meaning_vi_extra": "có tính nghệ thuật; đẹp mắt",
+  "pos": "adjective",
+  "topic": "Marketing & Sales",
+  "word": "aesthetic",
+  "word_family": [
+   "aesthetics (n)",
+   "aesthetically (adv)"
+  ]
+ }
+]
