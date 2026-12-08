@@ -94,7 +94,11 @@ export default function Reader() {
   const [pageImageUrl, setPageImageUrl] = useState<string | null>(null)
   const [pageSize, setPageSize] = useState<{ w: number; h: number }>({ w: 0, h: 0 })
   const [wordBoxes, setWordBoxes] = useState<WordBox[]>([])
-  const [selectedBoxIdx, setSelectedBoxIdx] = useState<number | null>(null)
+  const [selectedBoxes, setSelectedBoxes] = useState<Set<number>>(new Set())
+  const pageWrapRef = useRef<HTMLDivElement | null>(null)
+  const dragOrigin = useRef<{ xPct: number; yPct: number; pxX: number; pxY: number } | null>(null)
+  const [dragRect, setDragRect] = useState<{ left: number; top: number; width: number; height: number } | null>(null)
+  const justDragged = useRef(false)
 
   // Lookup state
   const [lookup, setLookup] = useState<LookupResult | null>(null)
@@ -134,7 +138,7 @@ export default function Reader() {
       const ocr = await recognizeImage(imageUrl, w, h, (pct) => setOcrProgress(pct))
       setText(ocr.text || '(Không nhận diện được chữ nào trên trang này.)')
       setWordBoxes(ocr.boxes)
-      setSelectedBoxIdx(null)
+      setSelectedBoxes(new Set())
     } finally {
       setOcrProgress(null)
     }
@@ -144,7 +148,7 @@ export default function Reader() {
     const target = Math.max(1, Math.min(pageNum, doc.numPages))
     setPdfLoading(true)
     setOcrProgress(null)
-    setSelectedBoxIdx(null)
+    setSelectedBoxes(new Set())
     try {
       const page = await doc.getPage(target)
       const viewport = page.getViewport({ scale: 2.0 })
@@ -312,7 +316,7 @@ export default function Reader() {
             <input
               className="input"
               style={{ width: 180, padding: '6px 10px' }}
-              placeholder="Tra nhanh 1 từ..."
+              placeholder="Tra nhanh từ / cụm từ..."
               value={quickQuery}
               onChange={(e) => setQuickQuery(e.target.value)}
             />
@@ -418,19 +422,70 @@ export default function Reader() {
             <div className="stack">
               <div className="muted small">
                 {wordBoxes.length > 0
-                  ? `Bấm trực tiếp lên bất kỳ chữ nào trên trang đề (${wordBoxes.length} từ đã sẵn sàng tra):`
+                  ? `Bấm vào 1 từ hoặc kéo bôi đen chọn cụm từ ngay trên trang đề (${wordBoxes.length} từ):`
                   : ocrProgress !== null
                     ? 'Đang định vị từng từ trên trang để bạn bấm trực tiếp...'
                     : 'Chưa phát hiện chữ — thử bấm "Quét lại OCR".'}
               </div>
-              <div className="pdf-page-wrap">
-                <img src={pageImageUrl} alt="Trang PDF" />
+              <div
+                ref={pageWrapRef}
+                className="pdf-page-wrap"
+                onMouseDown={(e) => {
+                  if (e.button !== 0 || !pageWrapRef.current) return
+                  const r = pageWrapRef.current.getBoundingClientRect()
+                  const xPct = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100))
+                  const yPct = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100))
+                  dragOrigin.current = { xPct, yPct, pxX: e.clientX, pxY: e.clientY }
+                  setDragRect(null)
+                }}
+                onMouseMove={(e) => {
+                  if (!dragOrigin.current || !pageWrapRef.current) return
+                  const dist = Math.hypot(e.clientX - dragOrigin.current.pxX, e.clientY - dragOrigin.current.pxY)
+                  if (dist < 8) return
+                  const r = pageWrapRef.current.getBoundingClientRect()
+                  const xPct = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100))
+                  const yPct = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100))
+                  setDragRect({
+                    left: Math.min(dragOrigin.current.xPct, xPct),
+                    top: Math.min(dragOrigin.current.yPct, yPct),
+                    width: Math.abs(xPct - dragOrigin.current.xPct),
+                    height: Math.abs(yPct - dragOrigin.current.yPct),
+                  })
+                }}
+                onMouseUp={(e) => {
+                  if (!dragOrigin.current) return
+                  const dist = Math.hypot(e.clientX - dragOrigin.current.pxX, e.clientY - dragOrigin.current.pxY)
+                  const rect = dragRect
+                  dragOrigin.current = null
+                  setDragRect(null)
+                  if (dist < 8 || !rect) return
+                  justDragged.current = true
+                  setTimeout(() => {
+                    justDragged.current = false
+                  }, 50)
+                  const rx2 = rect.left + rect.width
+                  const ry2 = rect.top + rect.height
+                  const hits = wordBoxes
+                    .map((b, idx) => ({ b, idx }))
+                    .filter(({ b }) => b.leftPct < rx2 && b.leftPct + b.widthPct > rect.left && b.topPct < ry2 && b.topPct + b.heightPct > rect.top)
+                  if (hits.length === 0) return
+                  hits.sort((a, c) => {
+                    const rowDiff = Math.round(a.b.topPct / 1.5) - Math.round(c.b.topPct / 1.5)
+                    return rowDiff !== 0 ? rowDiff : a.b.leftPct - c.b.leftPct
+                  })
+                  const phrase = hits.map((h) => h.b.text.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '')).filter(Boolean).join(' ')
+                  if (!phrase) return
+                  setSelectedBoxes(new Set(hits.map((h) => h.idx)))
+                  void openLookup(phrase, hits[0].b.context)
+                }}
+              >
+                <img src={pageImageUrl} alt="Trang PDF" draggable={false} />
                 {wordBoxes.map((b, i) => (
                   <button
                     key={i}
                     type="button"
                     title={b.text}
-                    className={`pdf-word-box ${selectedBoxIdx === i ? 'selected' : ''}`}
+                    className={`pdf-word-box ${selectedBoxes.has(i) ? 'selected' : ''}`}
                     style={{
                       left: `${b.leftPct}%`,
                       top: `${b.topPct}%`,
@@ -438,11 +493,23 @@ export default function Reader() {
                       height: `${b.heightPct}%`,
                     }}
                     onClick={() => {
-                      setSelectedBoxIdx(i)
+                      if (justDragged.current) return
+                      setSelectedBoxes(new Set([i]))
                       void openLookup(b.text, b.context)
                     }}
                   />
                 ))}
+                {dragRect && (
+                  <div
+                    className="pdf-select-rect"
+                    style={{
+                      left: `${dragRect.left}%`,
+                      top: `${dragRect.top}%`,
+                      width: `${dragRect.width}%`,
+                      height: `${dragRect.height}%`,
+                    }}
+                  />
+                )}
               </div>
             </div>
           ) : editingText ? (
@@ -454,9 +521,20 @@ export default function Reader() {
               placeholder="Dán đoạn văn đề TOEIC (Part 5, 6, 7) hoặc bài báo tiếng Anh vào đây..."
             />
           ) : (
-            <div className="reader-text">
+            <div
+              className="reader-text"
+              onMouseUp={() => {
+                const sel = window.getSelection()?.toString().trim() ?? ''
+                const words = sel.split(/\s+/).filter(Boolean)
+                if (words.length >= 2 && words.length <= 12 && sel.length <= 120 && /[a-zA-Z]/.test(sel)) {
+                  const pos = text.indexOf(sel)
+                  const ctx = pos >= 0 ? extractSentence(text, pos) : sel
+                  void openLookup(sel, ctx)
+                }
+              }}
+            >
               <div className="muted small" style={{ marginBottom: 10 }}>
-                Chạm vào bất kỳ từ nào để xem nghĩa, đồng nghĩa, word family và thêm vào Ôn tập (từ gạch chân là từ trong kho chưa học):
+                Chạm vào 1 từ hoặc bôi đen cả cụm từ để tra nghĩa, đồng nghĩa, word family và thêm vào Ôn tập (từ gạch chân là từ trong kho chưa học):
               </div>
               {tokens.map((tok, i) => {
                 if (!tok.isWord) return <span key={i}>{tok.text}</span>

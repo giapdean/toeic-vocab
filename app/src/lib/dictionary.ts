@@ -23,6 +23,7 @@ export function normalizeToken(raw: string): string {
   return raw
     .trim()
     .replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '')
+    .replace(/\s+/g, ' ')
     .toLowerCase()
 }
 
@@ -30,6 +31,14 @@ export function candidateLemmas(word: string): string[] {
   const w = normalizeToken(word)
   if (!w) return []
   const cands = new Set<string>([w])
+  const parts = w.split(' ')
+  if (parts.length >= 2) {
+    const rest = parts.slice(1).join(' ')
+    for (const first of candidateLemmas(parts[0])) {
+      cands.add(`${first} ${rest}`)
+    }
+    return [...cands]
+  }
   if (w.endsWith('ies') && w.length > 4) cands.add(w.slice(0, -3) + 'y')
   if (w.endsWith('es') && w.length > 3) {
     cands.add(w.slice(0, -2))
@@ -196,8 +205,9 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
   const cached = apiCache.get(clean)
   if (cached) return { ...cached, example_en: sentence || cached.example_en }
 
-  const fd = await fetchFreeDict(clean)
-  const pos = fd?.pos || 'noun'
+  const isPhrase = clean.includes(' ')
+  const fd = isPhrase ? null : await fetchFreeDict(clean)
+  const pos = fd?.pos || (isPhrase ? 'phrase' : 'noun')
   const ipa = fd?.ipa || ''
   const definition_en = fd?.definition_en || ''
   const synonyms = fd?.synonyms || []

@@ -28,6 +28,7 @@ describe('dictionary', () => {
     expect(normalizeToken('"Complies,"')).toBe('complies')
     expect(candidateLemmas('complies')).toContain('comply')
     expect(candidateLemmas('revising')).toContain('revise')
+    expect(candidateLemmas('abides by')).toContain('abide by')
     expect(findLocalWord('complied', sample)?.id).toBe('tsl-comply')
   })
 
