@@ -2,6 +2,7 @@ import { WORD_BY_ID } from './data'
 import { db } from './db'
 import { newCard } from './srs'
 import type { Word } from './types'
+import { appendReadingContext, captureContext, decodeReaderContexts, READER_CONTEXTS_KEY, type ContextCapture } from './readerContexts'
 
 export interface LookupResult {
   word: string
@@ -89,7 +90,7 @@ function findStemFamily(word: string, allWords: Word[]): string[] {
 export function findLocalWord(raw: string, allWords: Word[]): Word | undefined {
   const lemmas = candidateLemmas(raw)
   if (lemmas.length === 0) return undefined
-  const byLower = new Map(allWords.map((w) => [w.word.toLowerCase(), w]))
+  const byLower = new Map(allWords.map((w) => [normalizeToken(w.word), w]))
   for (const l of lemmas) {
     const hit = byLower.get(l)
     if (hit) return hit
@@ -244,7 +245,8 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
     audio_url,
     source: definition_en || meaning_vi ? 'api' : 'manual',
   }
-  apiCache.set(clean, out)
+  // Cache dictionary evidence only, never a previous reader's selected sentence.
+  apiCache.set(clean, { ...out, example_en: fd?.example_en || '' })
   return out
 }
 
@@ -252,64 +254,63 @@ export async function saveToReview(
   entry: LookupResult,
   meaningVi: string,
   sentence: string,
+  context?: ContextCapture,
 ): Promise<string> {
   const now = Date.now()
+  const clean = normalizeToken(entry.word)
+  if (!clean) throw new Error('Từ cần lưu không hợp lệ')
   const finalMeaning = meaningVi.trim() || entry.meaning_vi || entry.definition_en || entry.word
-  let wordId = entry.existingWord?.id
+  const captured = context ?? captureContext(entry.word, sentence, { kind: 'manual', name: 'Tra nhanh' })
 
-  if (!wordId) {
-    const slug = entry.word.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
-    wordId = `custom-${slug || now}`
-    const exText = sentence.trim() || entry.example_en || `We should review "${entry.word}" in context.`
-    const match = exText.match(new RegExp(entry.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'))
-    const target = match ? match[0] : ''
-    const newWord: Word = {
-      id: wordId,
-      word: entry.word,
-      rank: 9999,
-      band: 'B9',
-      pos: entry.pos || 'noun',
-      ipa: entry.ipa || '',
-      meaning_vi: finalMeaning,
-      meaning_vi_extra: entry.synonyms.length ? `Đồng nghĩa: ${entry.synonyms.slice(0, 3).join(', ')}` : '',
-      definition_en: entry.definition_en || finalMeaning,
-      topic: 'Từ tự thêm',
-      examples: [{ en: exText, vi: finalMeaning, target }],
-      collocations: entry.synonyms.slice(0, 3),
-      word_family: entry.word_family,
-      image_query: entry.word,
-      concreteness: 'abstract',
-      images: [],
-      audio: entry.audio_url ? { word_f: entry.audio_url } : {},
+  return db.transaction('rw', db.customWords, db.cards, db.overrides, db.kv, async () => {
+    // Re-resolve inside the transaction: lookup results and allWords may predate a concurrent save.
+    const customWords = await db.customWords.toArray()
+    const builtin = [...WORD_BY_ID.values()].find((w) => normalizeToken(w.word) === clean)
+    const existing = builtin ?? customWords.find((w) => normalizeToken(w.word) === clean)
+      ?? (entry.existingWord ? WORD_BY_ID.get(entry.existingWord.id) ?? customWords.find((w) => w.id === entry.existingWord?.id) : undefined)
+    let wordId = existing?.id
+    if (!wordId) {
+      const slug = clean.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+      wordId = `custom-${slug || now}`
+      // Distinct punctuation can produce the same slug. Never overwrite another word.
+      if (WORD_BY_ID.has(wordId) || customWords.some((w) => w.id === wordId)) wordId += `-${crypto.randomUUID()}`
+      const exText = sentence.trim() || entry.example_en || `We should review "${entry.word}" in context.`
+      const match = exText.match(new RegExp(entry.word.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'))
+      const newWord: Word = {
+        id: wordId,
+        word: clean,
+        rank: 9999,
+        band: 'B9',
+        pos: entry.pos || 'noun',
+        ipa: entry.ipa || '',
+        meaning_vi: finalMeaning,
+        meaning_vi_extra: entry.synonyms.length ? `Đồng nghĩa: ${entry.synonyms.slice(0, 3).join(', ')}` : '',
+        definition_en: entry.definition_en || finalMeaning,
+        topic: 'Từ tự thêm',
+        examples: [{ en: exText, vi: finalMeaning, target: match?.[0] ?? '' }],
+        collocations: entry.synonyms.slice(0, 3),
+        word_family: entry.word_family,
+        image_query: clean,
+        concreteness: 'abstract',
+        images: [],
+        audio: entry.audio_url ? { word_f: entry.audio_url } : {},
+      }
+      await db.customWords.add(newWord)
+    } else if (meaningVi.trim() && meaningVi.trim() !== existing?.meaning_vi) {
+      const ov = await db.overrides.get(wordId)
+      await db.overrides.put({ ...ov, wordId, meaning_vi: meaningVi.trim() })
     }
-    if (!WORD_BY_ID.has(wordId)) {
-      await db.customWords.put(newWord)
-    }
-  } else if (meaningVi.trim() && meaningVi.trim() !== entry.existingWord?.meaning_vi) {
-    const ov = await db.overrides.get(wordId)
-    await db.overrides.put({ ...ov, wordId, meaning_vi: meaningVi.trim() })
-  }
 
-  const existingCard = await db.cards.get(wordId)
-  if (!existingCard || existingCard.status === 'known') {
-    const card = newCard(new Date(now))
-    await db.cards.put({
-      wordId,
-      status: 'learning',
-      fsrs: card,
-      due: now, // due immediately so user can review it right away
-      firstLearnedAt: now,
-      lastReviewedAt: now,
-      correct: 0,
-      wrong: 0,
-      source: 'learn',
-    })
-  } else {
-    await db.cards.put({
-      ...existingCard,
-      due: now,
-      lastReviewedAt: now,
-    })
-  }
-  return wordId
+    // Context capture is not a review or explicit reactivation: preserve every existing card field.
+    if (!(await db.cards.get(wordId))) {
+      await db.cards.add({
+        wordId, status: 'learning', fsrs: newCard(new Date(now)), due: now,
+        firstLearnedAt: now, lastReviewedAt: now, correct: 0, wrong: 0, source: 'learn',
+      })
+    }
+    const row = await db.kv.get(READER_CONTEXTS_KEY)
+    const contexts = appendReadingContext(decodeReaderContexts(row?.value), wordId, captured, sentence, finalMeaning)
+    await db.kv.put({ key: READER_CONTEXTS_KEY, value: contexts })
+    return wordId
+  })
 }

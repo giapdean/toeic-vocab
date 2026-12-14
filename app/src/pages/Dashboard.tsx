@@ -9,6 +9,7 @@ import {
   FileSearch,
   Flame,
   Repeat,
+  ShieldCheck,
   Target,
 } from 'lucide-react'
 import { db, getDueCards, getGoal, getPlacement, getStreak, getTodayNewCount } from '../lib/db'
@@ -196,6 +197,19 @@ export default function Dashboard() {
           </p>
         </Link>
       </div>
+
+      <Link to="/settings" className="card card-hover between" style={{ color: 'inherit' }}>
+        <div className="row">
+          <ShieldCheck size={20} color="var(--primary)" />
+          <div>
+            <strong>Bảo vệ tiến độ học</strong>
+            <div className="muted small">
+              Tiến độ chỉ lưu trong trình duyệt này, chưa đồng bộ đám mây. Xuất bản sao lưu trước khi đổi máy hoặc xóa dữ liệu.
+            </div>
+          </div>
+        </div>
+        <ArrowRight size={18} color="var(--muted)" />
+      </Link>
 
       <Link to="/library" className="card card-hover between" style={{ color: 'inherit' }}>
         <div className="row">

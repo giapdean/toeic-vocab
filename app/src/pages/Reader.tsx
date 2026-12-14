@@ -16,6 +16,7 @@ import {
 import { playAudio } from '../lib/media'
 import { recognizeImage, type WordBox } from '../lib/ocr'
 import { useAllWords } from '../lib/useAllWords'
+import { captureContext, getReadingContexts, readingSourceLabel, type ContextCapture, type ReadingContext, type ReadingSource } from '../lib/readerContexts'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl
 
@@ -83,6 +84,13 @@ export default function Reader() {
   const [viewMode, setViewMode] = useState<'page' | 'text'>('text')
   const [editingText, setEditingText] = useState(false)
   const [quickQuery, setQuickQuery] = useState('')
+  const [documentTitle, setDocumentTitle] = useState('Văn bản đọc')
+  const [readingSource, setReadingSource] = useState<ReadingSource>({ kind: 'text', name: 'Văn bản mẫu' })
+  const [lookupContext, setLookupContext] = useState<ContextCapture | null>(null)
+  const [returnContext, setReturnContext] = useState<ReadingContext | null>(null)
+  const lookupRequest = useRef(0)
+  const savingRef = useRef(false)
+  const handledLink = useRef('')
 
   // PDF & OCR state
   const pdfDocRef = useRef<pdfjsLib.PDFDocumentProxy | null>(null)
@@ -112,25 +120,65 @@ export default function Reader() {
 
   const cardMap = useMemo(() => new Map(cards.map((c) => [c.wordId, c])), [cards])
 
-  // Deep-link support: #/reader?add=word&sentence=...
+  // Links contain IDs only; the local context stays in IndexedDB/backups, not the URL.
   useEffect(() => {
+    const linkKey = searchParams.toString()
+    if (!linkKey || handledLink.current === linkKey || !allWords.length) return
+    handledLink.current = linkKey
+    const wordId = searchParams.get('wordId')
+    const contextId = searchParams.get('contextId')
     const addWord = searchParams.get('add')
     const sent = searchParams.get('sentence') ?? ''
-    if (addWord && allWords.length > 0) {
-      void openLookup(addWord, sent)
+    if (wordId && contextId) {
+      void getReadingContexts(wordId).then(async (contexts) => {
+        const context = contexts.find((c) => c.id === contextId)
+        const word = allWords.find((w) => w.id === wordId) ?? await db.customWords.get(wordId)
+        if (!context || !word) {
+          setSaveErr('Không tìm thấy ngữ cảnh đã lưu trong trình duyệt này.')
+          return
+        }
+        setReturnContext(context)
+        if (context.source.kind === 'text' || context.source.kind === 'manual') {
+          setText(context.sentence || context.originalSentence)
+          setReadingSource(context.source)
+          setDocumentTitle(context.source.name)
+        }
+        void openLookup(word.word, context.sentence, context)
+      }).catch(() => setSaveErr('Không đọc được ngữ cảnh đã lưu. Hãy thử tải lại trang.'))
+      setSearchParams({}, { replace: true })
+    } else if (addWord) {
+      void openLookup(addWord, sent, captureContext(addWord, sent, { kind: 'manual', name: 'Tra nhanh' }))
       setSearchParams({}, { replace: true })
     }
   }, [searchParams, allWords.length])
 
-  async function openLookup(rawWord: string, sentence = '') {
+  useEffect(() => () => { lookupRequest.current++ }, [])
+
+  async function openLookup(rawWord: string, sentence = '', snapshot?: ContextCapture) {
+    if (savingRef.current || pdfLoading || ocrProgress !== null) return
+    const request = ++lookupRequest.current
+    const captured = snapshot ?? captureContext(rawWord, sentence, readingSource)
     setLookupLoading(true)
+    setLookup(null)
+    setLookupContext(captured)
+    setMeaningDraft('')
+    setSentenceDraft('')
     setSavedMsg(null)
     setSaveErr(null)
-    const res = await lookupWord(rawWord, allWords, sentence)
-    setLookup(res)
-    setMeaningDraft(res.meaning_vi)
-    setSentenceDraft(res.example_en || sentence)
-    setLookupLoading(false)
+    try {
+      const latestCustomWords = await db.customWords.toArray()
+      if (request !== lookupRequest.current) return
+      const res = await lookupWord(rawWord, [...allWords, ...latestCustomWords], sentence)
+      const override = res.existingWord ? await db.overrides.get(res.existingWord.id) : undefined
+      if (request !== lookupRequest.current) return
+      setLookup(res)
+      setMeaningDraft('meaningVi' in captured && typeof captured.meaningVi === 'string' ? captured.meaningVi : override?.meaning_vi ?? res.meaning_vi)
+      setSentenceDraft(sentence || res.example_en)
+    } catch {
+      if (request === lookupRequest.current) setSaveErr('Không tra được từ. Hãy thử lại.')
+    } finally {
+      if (request === lookupRequest.current) setLookupLoading(false)
+    }
   }
 
   async function runOcrOnImage(imageUrl: string, w: number, h: number) {
@@ -140,12 +188,16 @@ export default function Reader() {
       setText(ocr.text || '(Không nhận diện được chữ nào trên trang này.)')
       setWordBoxes(ocr.boxes)
       setSelectedBoxes(new Set())
+    } catch {
+      setWordBoxes([])
+      setText('')
+      setSaveErr('Không nhận diện được ảnh. Hãy thử quét lại OCR hoặc dán văn bản.')
     } finally {
       setOcrProgress(null)
     }
   }
 
-  async function renderPdfPage(doc: pdfjsLib.PDFDocumentProxy, pageNum: number, forceOcr = false) {
+  async function renderPdfPage(doc: pdfjsLib.PDFDocumentProxy, pageNum: number, forceOcr = false, sourceName = pdfName ?? 'PDF') {
     const target = Math.max(1, Math.min(pageNum, doc.numPages))
     setPdfLoading(true)
     setOcrProgress(null)
@@ -172,6 +224,7 @@ export default function Reader() {
       setPageImageUrl(dataUrl)
       setPageSize({ w: viewport.width, h: viewport.height })
       setPdfPage(target)
+      setReadingSource({ kind: 'pdf', name: sourceName, page: target })
       setPageInput(String(target))
       setViewMode('page')
       setEditingText(false)
@@ -200,7 +253,14 @@ export default function Reader() {
       pdfDocRef.current = doc
       setPdfName(file.name)
       setPdfPages(doc.numPages)
-      await renderPdfPage(doc, 1)
+      const requestedPage = returnContext?.source.kind === 'pdf' && returnContext.source.name === file.name
+        ? returnContext.source.page ?? 1 : 1
+      await renderPdfPage(doc, requestedPage, false, file.name)
+      if (returnContext?.source.kind === 'pdf' && returnContext.source.name !== file.name) {
+        setSaveErr(`Bạn đã mở "${file.name}"; nguồn đã lưu là "${returnContext.source.name}". Không tự chuyển trang của tài liệu khác.`)
+      } else if (requestedPage > doc.numPages) {
+        setSaveErr('Trang đã lưu vượt số trang của PDF vừa chọn. Hãy kiểm tra đúng tài liệu.')
+      }
     } catch {
       alert('Không đọc được file PDF này. Hãy thử chụp ảnh trang đề rồi bấm "Mở ảnh đề (OCR)".')
       setPdfLoading(false)
@@ -213,39 +273,41 @@ export default function Reader() {
     const url = URL.createObjectURL(file)
     pdfDocRef.current = null
     setPdfName(file.name)
+    setReadingSource({ kind: 'image', name: file.name })
     setPdfPages(0)
     setPageImageUrl(url)
     setViewMode('page')
     setEditingText(false)
     setWordBoxes([])
+    setOcrProgress(0)
 
     const img = new Image()
     img.onload = () => {
       setPageSize({ w: img.naturalWidth, h: img.naturalHeight })
       void runOcrOnImage(url, img.naturalWidth, img.naturalHeight)
     }
+    img.onerror = () => {
+      setOcrProgress(null)
+      setSaveErr('Không đọc được ảnh. Hãy chọn ảnh khác.')
+    }
     img.src = url
   }
 
   async function handleSaveToReview() {
-    if (!lookup || saving) return
+    if (!lookup || lookupLoading || savingRef.current || !lookupContext) return
+    savingRef.current = true
     setSaving(true)
     setSavedMsg(null)
     setSaveErr(null)
     try {
-      const timeout = new Promise<never>((_, reject) =>
-        setTimeout(() => reject(new Error('DB_BLOCKED')), 4000),
-      )
-      await Promise.race([saveToReview(lookup, meaningDraft, sentenceDraft), timeout])
-      setSavedMsg(`Đã thêm "${lookup.word}" vào danh sách Ôn tập FSRS!`)
+      const wordId = await saveToReview(lookup, meaningDraft, sentenceDraft, lookupContext)
+      const card = await db.cards.get(wordId)
+      const status = card?.status === 'known' ? 'đã biết' : card?.status === 'suspended' ? 'tạm dừng' : 'đang học'
+      setSavedMsg(`Đã lưu ngữ cảnh cho "${lookup.word}" (${status}). Lịch và tiến độ ôn đã có được giữ nguyên; từ mới được thêm vào FSRS.`)
     } catch (err) {
-      const isBlocked = err instanceof Error && err.message === 'DB_BLOCKED'
-      setSaveErr(
-        isBlocked
-          ? 'Cơ sở dữ liệu đang bị khóa bởi 1 tab TOEIC Vocab cũ đang mở. Hãy đóng các tab TOEIC Vocab khác rồi tải lại trang (F5) và bấm lại.'
-          : `Không lưu được từ: ${err instanceof Error ? err.message : 'Lỗi không xác định'}`,
-      )
+      setSaveErr(`Không lưu được từ: ${err instanceof Error ? err.message : 'Lỗi không xác định'}. Hãy thử lại; thao tác lỗi không ghi dở dữ liệu.`)
     } finally {
+      savingRef.current = false
       setSaving(false)
     }
   }
@@ -283,6 +345,18 @@ export default function Reader() {
   return (
     <div className="stack">
       <h1>Đọc đề PDF / Ảnh / Báo &amp; Tra từ nhanh</h1>
+      <p className="small muted">PDF/ảnh được đọc trên thiết bị. Chỉ từ/cụm từ tra cứu được gửi tới từ điển; file và câu ngữ cảnh không được tải lên. Bản sao lưu có chứa câu và tên tài liệu đã lưu.</p>
+      {returnContext && (
+        <div className="alert small">
+          <strong>Quay lại nguồn: {readingSourceLabel(returnContext.source)}</strong>
+          <p>{returnContext.sentence}</p>
+          {returnContext.source.kind === 'pdf' || returnContext.source.kind === 'image' ? (
+            <p>Hãy chọn lại file trên máy bằng nút mở PDF/ảnh. Ứng dụng không lưu file gốc và không thể tự mở file trên máy.
+              {returnContext.source.kind === 'pdf' && ' PDF trùng tên sẽ mở ở trang đã lưu; hãy kiểm tra nội dung vì tên file không xác minh được tài liệu.'}
+            </p>
+          ) : <p>Chỉ câu đã lưu được khôi phục, không phải toàn bộ văn bản.</p>}
+        </div>
+      )}
 
       <div className="card stack">
         <div className="between">
@@ -290,18 +364,26 @@ export default function Reader() {
             <label className="btn btn-primary btn-sm" style={{ cursor: 'pointer' }}>
               <FileText size={15} />
               <span>Mở file PDF đề thi</span>
-              <input type="file" accept="application/pdf,.pdf" style={{ display: 'none' }} onChange={handlePdfUpload} />
+              <input type="file" accept="application/pdf,.pdf" disabled={pdfLoading || ocrProgress !== null} style={{ display: 'none' }} onChange={handlePdfUpload} />
             </label>
             <label className="btn btn-sm" style={{ cursor: 'pointer' }}>
               <ImageIcon size={15} />
               <span>Mở ảnh đề (OCR)</span>
-              <input type="file" accept="image/*" style={{ display: 'none' }} onChange={handleImageUpload} />
+              <input type="file" accept="image/*" disabled={pdfLoading || ocrProgress !== null} style={{ display: 'none' }} onChange={handleImageUpload} />
             </label>
             <button
               type="button"
               className="btn btn-sm"
+              disabled={pdfLoading || ocrProgress !== null}
               onClick={() => {
                 setViewMode('text')
+                if (!editingText) {
+                  setReadingSource({ kind: 'text', name: documentTitle.trim() || 'Văn bản đọc' })
+                  setPdfName(null)
+                  setPdfPages(0)
+                  setPageImageUrl(null)
+                  pdfDocRef.current = null
+                }
                 setEditingText((v) => !v)
               }}
             >
@@ -314,7 +396,7 @@ export default function Reader() {
             className="row"
             onSubmit={(e) => {
               e.preventDefault()
-              if (quickQuery.trim()) void openLookup(quickQuery.trim())
+              if (quickQuery.trim()) void openLookup(quickQuery.trim(), '', captureContext(quickQuery.trim(), '', { kind: 'manual', name: 'Tra nhanh' }))
             }}
           >
             <input
@@ -330,6 +412,15 @@ export default function Reader() {
           </form>
         </div>
 
+        {readingSource.kind === 'text' && (
+          <label className="stack small" style={{ gap: 4 }}>
+            Tên bài / nguồn văn bản (lưu cùng câu)
+            <input className="input" value={readingSource.name} onChange={(e) => {
+              setDocumentTitle(e.target.value)
+              setReadingSource({ kind: 'text', name: e.target.value })
+            }} placeholder="Ví dụ: ETS Test 1 · Part 7" />
+          </label>
+        )}
         {(pdfName || pageImageUrl) && (
           <div className="between small" style={{ background: '#f8fafc', padding: '8px 12px', borderRadius: 10 }}>
             <div className="row">
@@ -341,7 +432,7 @@ export default function Reader() {
                   onSubmit={(e) => {
                     e.preventDefault()
                     const n = Number(pageInput)
-                    if (pdfDocRef.current && n >= 1 && n <= pdfPages) {
+                    if (pdfDocRef.current && !pdfLoading && ocrProgress === null && n >= 1 && n <= pdfPages) {
                       void renderPdfPage(pdfDocRef.current, n)
                     }
                   }}
@@ -536,10 +627,16 @@ export default function Reader() {
             <div
               className="reader-text"
               onMouseUp={() => {
-                const sel = window.getSelection()?.toString().trim() ?? ''
+                const selection = window.getSelection()
+                const sel = selection?.toString().trim() ?? ''
                 const words = sel.split(/\s+/).filter(Boolean)
                 if (words.length >= 2 && words.length <= 12 && sel.length <= 120 && /[a-zA-Z]/.test(sel)) {
-                  const pos = text.indexOf(sel)
+                  const range = selection?.rangeCount ? selection.getRangeAt(0) : undefined
+                  const startElement = range?.startContainer.nodeType === Node.TEXT_NODE
+                    ? range.startContainer.parentElement : range?.startContainer as Element | undefined
+                  const tokenOffset = startElement?.closest('[data-reader-offset]')?.getAttribute('data-reader-offset')
+                  // Using the selection's position avoids attaching the first occurrence of a repeated phrase.
+                  const pos = tokenOffset != null ? Number(tokenOffset) + (range?.startOffset ?? 0) : text.indexOf(sel)
                   const ctx = pos >= 0 ? extractSentence(text, pos) : sel
                   void openLookup(sel, ctx)
                 }
@@ -549,7 +646,7 @@ export default function Reader() {
                 Chạm vào 1 từ hoặc bôi đen cả cụm từ để tra nghĩa, đồng nghĩa, word family và thêm vào Ôn tập (từ gạch chân là từ trong kho chưa học):
               </div>
               {tokens.map((tok, i) => {
-                if (!tok.isWord) return <span key={i}>{tok.text}</span>
+                if (!tok.isWord) return <span key={i} data-reader-offset={tok.offset}>{tok.text}</span>
                 const clean = normalizeToken(tok.text)
                 const local = clean.length >= 3 ? findLocalWord(clean, allWords) : undefined
                 const isUnlearned = local && !cardMap.has(local.id)
@@ -557,6 +654,7 @@ export default function Reader() {
                 return (
                   <span
                     key={i}
+                    data-reader-offset={tok.offset}
                     className={`reader-word ${isUnlearned ? 'unlearned' : ''} ${isActive ? 'selected' : ''}`}
                     onClick={() => void openLookup(tok.text, extractSentence(text, tok.offset))}
                   >
@@ -622,7 +720,7 @@ export default function Reader() {
                   </span>
                   <div className="row">
                     {lookup.synonyms.map((s) => (
-                      <button key={s} type="button" className="chip" onClick={() => void openLookup(s, sentenceDraft)}>
+                      <button key={s} type="button" className="chip" onClick={() => void openLookup(s, sentenceDraft, lookupContext ? { ...lookupContext, selectedText: s } : undefined)}>
                         {s}
                       </button>
                     ))}
@@ -637,8 +735,14 @@ export default function Reader() {
                 </div>
               )}
 
+              {lookupContext && (
+                <div className="small muted">
+                  <strong>{readingSourceLabel(lookupContext.source)}</strong>
+                  {lookupContext.originalSentence && <details><summary>Câu gốc đã chọn (giữ nguyên)</summary><p>{lookupContext.originalSentence}</p></details>}
+                </div>
+              )}
               <label className="stack" style={{ gap: 4 }}>
-                <span className="small muted">Câu ngữ cảnh lưu kèm (dùng cho bài tập điền chỗ trống):</span>
+                <span className="small muted">Câu ngữ cảnh lưu kèm (có thể sửa lỗi OCR, không thay câu gốc):</span>
                 <textarea
                   className="input small"
                   rows={2}
@@ -652,9 +756,9 @@ export default function Reader() {
                 <span>
                   {saving
                     ? 'Đang lưu...'
-                    : existingCard?.status === 'learning'
-                      ? 'Đã có trong Ôn tập (Cập nhật)'
-                      : 'Thêm vào Ôn Tập (FSRS)'}
+                    : existingCard
+                      ? 'Lưu ngữ cảnh (giữ nguyên lịch ôn)'
+                      : 'Lưu từ + ngữ cảnh vào FSRS'}
                 </span>
               </button>
 
@@ -666,9 +770,9 @@ export default function Reader() {
                   </Link>
                 </div>
               )}
-              {saveErr && <div className="alert alert-warn small">{saveErr}</div>}
             </div>
           )}
+          {saveErr && <div className="alert alert-warn small" role="alert">{saveErr}</div>}
         </div>
       </div>
     </div>

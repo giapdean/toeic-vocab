@@ -3,6 +3,9 @@ import { Check, Image as ImageIcon, Pencil, Volume2, X } from 'lucide-react'
 import type { Word } from '../lib/types'
 import { db, type OverrideRow } from '../lib/db'
 import { hiResImage, playAudio } from '../lib/media'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { Link } from 'react-router-dom'
+import { getReadingContexts, readerContextLink, readingSourceLabel } from '../lib/readerContexts'
 
 export function AudioBtn({
   src,
@@ -133,6 +136,7 @@ export function WordDetailCard({
   actions?: React.ReactNode
 }) {
   const [pickImg, setPickImg] = useState(false)
+  const contexts = useLiveQuery(() => getReadingContexts(word.id), [word.id]) ?? []
   const [editingMeaning, setEditingMeaning] = useState(false)
   const [meaningDraft, setMeaningDraft] = useState(override?.meaning_vi ?? word.meaning_vi)
 
@@ -227,6 +231,23 @@ export function WordDetailCard({
           {word.definition_en}
         </div>
       </div>
+
+      {contexts.length > 0 && (
+        <section className="stack" aria-label="Ngữ cảnh đã lưu" style={{ gap: 8 }}>
+          <h3 style={{ margin: 0 }}>Câu bạn đã gặp ({contexts.length})</h3>
+          {contexts.map((context) => (
+            <div key={context.id} className="ex-box stack" style={{ gap: 6 }}>
+              <strong className="small">{readingSourceLabel(context.source)}</strong>
+              <div><HighlightedSentence en={context.sentence || context.originalSentence} target={context.selectedText} /></div>
+              {context.meaningVi && <div className="muted small">Nghĩa trong ngữ cảnh: {context.meaningVi}</div>}
+              {context.originalSentence && context.originalSentence !== context.sentence && (
+                <details className="small muted"><summary>Câu gốc trước khi sửa</summary><p>{context.originalSentence}</p></details>
+              )}
+              <Link to={readerContextLink(word.id, context.id)} className="small">Quay lại nguồn{context.source.kind === 'pdf' || context.source.kind === 'image' ? ' (chọn lại file)' : ''} →</Link>
+            </div>
+          ))}
+        </section>
+      )}
 
       <div className="stack" style={{ gap: 8 }}>
         {word.examples.map((ex, i) => (

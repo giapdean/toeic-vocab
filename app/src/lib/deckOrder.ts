@@ -32,6 +32,7 @@ export function selectUnseen(
   cardSet: Set<string>,
   mode: LearnMode,
   placement?: PlacementResult | null,
+  adaptiveBand?: Band | null,
 ): Word[] {
   const unseen = deck.filter((w) => !cardSet.has(w.id))
   if (mode === 'B4' || mode === 'B5' || mode === 'B6' || mode === 'B7' || mode === 'B8' || mode === 'B9') {
@@ -49,7 +50,7 @@ export function selectUnseen(
   }
   // 'auto': start from recommendedBand upward, then wrap to any earlier bands
   const avail = new Set(unseen.map((w) => w.band))
-  const start = recommendedBand(placement, avail)
+  const start = adaptiveBand && avail.has(adaptiveBand) ? adaptiveBand : recommendedBand(placement, avail)
   const startIdx = LEARN_BANDS.indexOf(start)
   const bandOrder = [...LEARN_BANDS.slice(startIdx), ...LEARN_BANDS.slice(0, startIdx)]
   const rankMap = new Map(bandOrder.map((b, i) => [b, i]))

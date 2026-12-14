@@ -1,6 +1,14 @@
 import Dexie, { type Table } from 'dexie'
 import type { CardRow, Goal, LogRow, PlacementResult, Settings, Word } from './types'
 import { startOfDay, toYmd } from './roadmap'
+import { validateBackup } from './backupValidation'
+export { validateBackup } from './backupValidation'
+
+export interface RecoveryRow {
+  id: 'previous'
+  savedAt: string
+  payload: BackupPayload
+}
 
 export interface KvRow {
   key: string
@@ -20,6 +28,8 @@ export class ToeicVocabDB extends Dexie {
   kv!: Table<KvRow, string>
   overrides!: Table<OverrideRow, string>
   customWords!: Table<Word, string>
+  // Internal, one-level recovery only. Never part of an exported backup.
+  recovery!: Table<RecoveryRow, string>
 
   constructor(name = 'toeic-vocab-db') {
     super(name)
@@ -36,6 +46,7 @@ export class ToeicVocabDB extends Dexie {
       overrides: 'wordId',
       customWords: 'id, word',
     })
+    this.version(3).stores({ recovery: 'id' })
     this.on('versionchange', () => {
       this.close()
     })
@@ -124,39 +135,67 @@ export interface BackupPayload {
   customWords?: Word[]
 }
 
-export async function exportBackup(): Promise<BackupPayload> {
+const dataTables = () => [db.cards, db.logs, db.kv, db.overrides, db.customWords]
+
+/** Caller supplies a transaction to ensure all tables represent one point in time. */
+async function readSnapshot(): Promise<BackupPayload> {
   const [cards, logs, kv, overrides, customWords] = await Promise.all([
-    db.cards.toArray(),
-    db.logs.toArray(),
-    db.kv.toArray(),
-    db.overrides.toArray(),
-    db.customWords.toArray(),
+    db.cards.toArray(), db.logs.toArray(), db.kv.toArray(), db.overrides.toArray(), db.customWords.toArray(),
   ])
-  return {
-    version: 1,
-    exportedAt: new Date().toISOString(),
-    cards,
-    logs,
-    kv,
-    overrides,
-    customWords,
-  }
+  return { version: 1, exportedAt: new Date().toISOString(), cards, logs, kv, overrides, customWords }
 }
 
-export async function importBackup(data: BackupPayload): Promise<void> {
-  if (!data || data.version !== 1 || !Array.isArray(data.cards)) {
-    throw new Error('File sao lưu không hợp lệ')
-  }
-  await db.transaction('rw', db.cards, db.logs, db.kv, db.overrides, db.customWords, async () => {
-    await Promise.all([db.cards.clear(), db.logs.clear(), db.kv.clear(), db.overrides.clear(), db.customWords.clear()])
-    if (data.cards.length) await db.cards.bulkPut(data.cards)
-    if (data.logs?.length) await db.logs.bulkPut(data.logs)
-    if (data.kv?.length) await db.kv.bulkPut(data.kv)
-    if (data.overrides?.length) await db.overrides.bulkPut(data.overrides)
-    if (data.customWords?.length) await db.customWords.bulkPut(data.customWords)
+export async function exportBackup(): Promise<BackupPayload> {
+  const snapshot = await db.transaction('r', dataTables(), readSnapshot)
+  // Only the downloaded copy is redacted; local settings and recovery remain intact.
+  snapshot.kv = snapshot.kv.map((row) => {
+    if (row.key !== 'settings' || !row.value || typeof row.value !== 'object') return row
+    const value = { ...(row.value as Record<string, unknown>) }
+    delete value.pexelsKey
+    return { ...row, value }
+  })
+  return snapshot
+}
+
+async function replaceSnapshot(data: BackupPayload): Promise<void> {
+  await Promise.all(dataTables().map((table) => table.clear()))
+  if (data.cards.length) await db.cards.bulkAdd(data.cards)
+  if (data.logs.length) await db.logs.bulkAdd(data.logs)
+  if (data.kv.length) await db.kv.bulkAdd(data.kv)
+  if (data.overrides.length) await db.overrides.bulkAdd(data.overrides)
+  if (data.customWords?.length) await db.customWords.bulkAdd(data.customWords)
+}
+
+export async function importBackup(input: unknown): Promise<void> {
+  const data = validateBackup(input)
+  // Snapshot creation and replacement commit together; quota/write failures abort both.
+  await db.transaction('rw', [...dataTables(), db.recovery], async () => {
+    const previous = await readSnapshot()
+    await db.recovery.put({ id: 'previous', savedAt: new Date().toISOString(), payload: previous })
+    await replaceSnapshot(data)
   })
 }
 
+export async function getRecoveryInfo(): Promise<{ savedAt: string } | null> {
+  const row = await db.recovery.get('previous')
+  return row ? { savedAt: row.savedAt } : null
+}
+
+export async function restorePreviousBackup(): Promise<void> {
+  await db.transaction('rw', [...dataTables(), db.recovery], async () => {
+    const previous = await db.recovery.get('previous')
+    if (!previous) throw new Error('Chưa có bản phục hồi trước lần nhập gần nhất.')
+    const data = validateBackup(previous.payload)
+    await replaceSnapshot(data)
+    // Keep the recovery point, including across reset/reloads; never recursively snapshot it.
+  })
+}
+
+export async function resetAllData(): Promise<void> {
+  await db.transaction('rw', dataTables(), async () => {
+    await Promise.all(dataTables().map((table) => table.clear()))
+  })
+}
 export async function requestPersistence(): Promise<boolean> {
   if (typeof navigator !== 'undefined' && navigator.storage?.persist) {
     try {

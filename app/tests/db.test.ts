@@ -1,6 +1,7 @@
 import 'fake-indexeddb/auto'
 import { describe, it, expect, beforeEach } from 'vitest'
 import { db, exportBackup, importBackup, getDueCards, getStreak } from '../src/lib/db'
+import { newCard } from '../src/lib/srs'
 
 describe('db', () => {
   beforeEach(async () => {
@@ -12,7 +13,7 @@ describe('db', () => {
     await db.cards.put({
       wordId: 'tsl-invoice',
       status: 'learning',
-      fsrs: { lapses: 0 },
+      fsrs: newCard(now),
       due: now.getTime() - 1000,
       firstLearnedAt: now.getTime() - 86_400_000,
       lastReviewedAt: now.getTime() - 86_400_000,
