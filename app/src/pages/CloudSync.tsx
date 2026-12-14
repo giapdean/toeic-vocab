@@ -70,7 +70,7 @@ export default function CloudSync() {
       signal.throwIfAborted()
       setInspection(null)
       if (result.status === 'conflict') { setError('Có thay đổi mới hoặc xung đột. Hãy kiểm tra lại và chọn rõ bản muốn giữ; chưa ghi đè dữ liệu.'); return }
-      setMessage(result.status === 'uploaded' ? 'GitHub đã xác nhận lưu tiến độ.' : result.status === 'downloaded' ? 'Đã tải và áp dụng tiến độ từ GitHub.' : 'Hai bản không thay đổi; không có dữ liệu mới cần ghi.')
+      setMessage(result.status === 'uploaded' ? 'GitHub đã xác nhận lưu tiến độ.' : result.status === 'uploaded-pending' ? 'GitHub đã lưu bản vừa gửi, nhưng trạng thái trên máy đã thay đổi. Hãy kiểm tra lại trước khi đồng bộ tiếp.' : result.status === 'downloaded' ? 'Đã tải và áp dụng tiến độ từ GitHub.' : 'Hai bản không thay đổi; không có dữ liệu mới cần ghi.')
       const report = await inspectSync(token, signal); signal.throwIfAborted(); setInspection(report)
     })
   }

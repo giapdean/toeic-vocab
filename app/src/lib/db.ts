@@ -8,6 +8,7 @@ export interface RecoveryRow {
   id: 'previous'
   savedAt: string
   payload: BackupPayload
+  datasetOwner?: number
 }
 
 export interface KvRow {
@@ -175,7 +176,8 @@ export async function importBackup(input: unknown): Promise<void> {
   await db.transaction('rw', [...dataTables(), db.recovery, db.syncMeta], async () => {
     await db.syncMeta.put({ key: 'manualSyncRequired', value: crypto.randomUUID() })
     const previous = await readSnapshot()
-    await db.recovery.put({ id: 'previous', savedAt: new Date().toISOString(), payload: previous })
+    const owner = (await db.syncMeta.get('datasetOwner'))?.value
+    await db.recovery.put({ id: 'previous', savedAt: new Date().toISOString(), payload: previous, datasetOwner: typeof owner === 'number' ? owner : undefined })
     await replaceSnapshot(data)
   })
 }
@@ -190,6 +192,13 @@ export async function restorePreviousBackup(): Promise<void> {
     await db.syncMeta.put({ key: 'manualSyncRequired', value: crypto.randomUUID() })
     const previous = await db.recovery.get('previous')
     if (!previous) throw new Error('Chưa có bản phục hồi trước lần nhập gần nhất.')
+    const owner = (await db.syncMeta.get('datasetOwner'))?.value
+    if (previous.datasetOwner !== undefined && owner !== undefined && owner !== previous.datasetOwner) {
+      throw new Error('Bản phục hồi thuộc tài khoản GitHub khác. Hãy ngắt kết nối và đặt lại dữ liệu trước khi chuyển tài khoản.')
+    }
+    if (previous.datasetOwner !== undefined) {
+      await db.syncMeta.put({ key: 'datasetOwner', value: previous.datasetOwner })
+    }
     const data = validateBackup(previous.payload)
     await replaceSnapshot(data)
     // Keep the recovery point, including across reset/reloads; never recursively snapshot it.

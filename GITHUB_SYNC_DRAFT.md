@@ -8,8 +8,8 @@ This branch checkpoints work interrupted by agent quota exhaustion. Do not merge
 - IndexedDB version4 adds internal syncMeta; secrets and sync metadata are excluded from backups.
 
 ## Before release
-- Finish tests for sync initialization, two-device conflicts, atomic downloads, upload races, account switching, backup/reset gates, remote deletion and cancellation. Existing githubSync tests cover serialization only.
-- Review success reporting when local state changes or disconnects while a remote upload is in flight. Uploaded snapshot must not imply all current local state is synchronized.
+- Mocked sync regression coverage includes initial explicit choice, stale previews, simultaneous edits, remote-only restore, edits/reset during upload and cross-account recovery. Still verify remote deletion, cancellation across browser sessions and cross-tab behavior end to end.
+- When an upload completes after local changes, report that the uploaded snapshot is saved but local work may still be pending.
 - Verify background auto-sync lifecycle; do not call manual sync UI automatic synchronization.
 - Audit session logout/expiry, pending PDF cancellation and sensitive logging.
 - Run all app tests, Worker tests, TypeScript, lint, production build and browser tests. Browser testing was previously quota-blocked; no real OAuth flow or live upload has passed yet.

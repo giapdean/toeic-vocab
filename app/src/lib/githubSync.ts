@@ -3,7 +3,7 @@ import { GitHubApi, GitHubError, type VerifiedRepository } from './githubApi'
 export interface SyncBinding { repository: VerifiedRepository; checkpoint?: { localFingerprint: string; remoteSha: string|null }; bindingId: string }
 export interface SyncInspection { status:'unchanged'|'conflict'|'local-only'|'remote-only'|'initial'; remoteSha:string|null; localFingerprint:string; remoteFingerprint:string|null; manualSyncRequired:boolean }
 export interface SyncOptions { mode:'auto'|'upload'|'download'; expectedRemoteSha?:string|null; expectedLocalFingerprint?:string; signal?:AbortSignal }
-export interface SyncResult { status:'unchanged'|'conflict'|'uploaded'|'downloaded' }
+export interface SyncResult { status:'unchanged'|'conflict'|'uploaded'|'uploaded-pending'|'downloaded' }
 const tables = () => [db.cards,db.logs,db.kv,db.overrides,db.customWords,db.recovery,db.syncMeta]
 const secretKey = /(?:token|secret|password|authorization|apikey|api_key|pexelsKey)/i
 function stripSecrets(value: unknown): unknown {
@@ -104,13 +104,17 @@ export async function syncProgress(token:string,options:SyncOptions):Promise<Syn
     // Final local preflight: no reset/import since the inspected snapshot.
     if (!(await db.transaction('r',tables(),unchanged))) return {status:'conflict'}
     const sha = await api.writeProgress(binding.repository,local,i.remoteSha,options.signal)
-    await db.transaction('rw',tables(),async()=>{
-      // A reset/disconnect during the request must never be marked safely synchronized.
-      if ((await getSyncBinding())?.bindingId !== binding.bindingId || (await db.syncMeta.get('manualSyncRequired'))?.value !== gate) return
+    return await db.transaction('rw',tables(),async():Promise<SyncResult>=>{
+      const current = await getSyncBinding()
+      // The commit may already exist, but never clear a reset/import gate or update a new binding.
+      if (options.signal?.aborted || current?.bindingId !== binding.bindingId ||
+          current.checkpoint?.remoteSha !== binding.checkpoint?.remoteSha ||
+          (await db.syncMeta.get('manualSyncRequired'))?.value !== gate) return {status:'uploaded-pending'}
+      const localStillMatches = canonicalBackup(await exportBackup()) === canonical
       await db.syncMeta.put({key:'binding',value:{...binding,checkpoint:{localFingerprint:i.localFingerprint,remoteSha:sha}}})
       await db.syncMeta.delete('manualSyncRequired')
+      return {status:localStillMatches ? 'uploaded' : 'uploaded-pending'}
     })
-    return {status:'uploaded'}
   } catch (error) {
     if (error instanceof GitHubError && (error.status === 409 || error.status === 422)) return {status:'conflict'}
     throw error
