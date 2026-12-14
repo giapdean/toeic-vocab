@@ -30,6 +30,8 @@ export class ToeicVocabDB extends Dexie {
   customWords!: Table<Word, string>
   // Internal, one-level recovery only. Never part of an exported backup.
   recovery!: Table<RecoveryRow, string>
+  // Connection metadata only; never include in exported/restored learning data.
+  syncMeta!: Table<KvRow, string>
 
   constructor(name = 'toeic-vocab-db') {
     super(name)
@@ -47,6 +49,7 @@ export class ToeicVocabDB extends Dexie {
       customWords: 'id, word',
     })
     this.version(3).stores({ recovery: 'id' })
+    this.version(4).stores({ syncMeta: 'key' })
     this.on('versionchange', () => {
       this.close()
     })
@@ -169,7 +172,8 @@ async function replaceSnapshot(data: BackupPayload): Promise<void> {
 export async function importBackup(input: unknown): Promise<void> {
   const data = validateBackup(input)
   // Snapshot creation and replacement commit together; quota/write failures abort both.
-  await db.transaction('rw', [...dataTables(), db.recovery], async () => {
+  await db.transaction('rw', [...dataTables(), db.recovery, db.syncMeta], async () => {
+    await db.syncMeta.put({ key: 'manualSyncRequired', value: crypto.randomUUID() })
     const previous = await readSnapshot()
     await db.recovery.put({ id: 'previous', savedAt: new Date().toISOString(), payload: previous })
     await replaceSnapshot(data)
@@ -182,7 +186,8 @@ export async function getRecoveryInfo(): Promise<{ savedAt: string } | null> {
 }
 
 export async function restorePreviousBackup(): Promise<void> {
-  await db.transaction('rw', [...dataTables(), db.recovery], async () => {
+  await db.transaction('rw', [...dataTables(), db.recovery, db.syncMeta], async () => {
+    await db.syncMeta.put({ key: 'manualSyncRequired', value: crypto.randomUUID() })
     const previous = await db.recovery.get('previous')
     if (!previous) throw new Error('Chưa có bản phục hồi trước lần nhập gần nhất.')
     const data = validateBackup(previous.payload)
@@ -192,7 +197,10 @@ export async function restorePreviousBackup(): Promise<void> {
 }
 
 export async function resetAllData(): Promise<void> {
-  await db.transaction('rw', dataTables(), async () => {
+  await db.transaction('rw', [...dataTables(), db.syncMeta], async () => {
+    await db.syncMeta.put({ key: 'manualSyncRequired', value: crypto.randomUUID() })
+    // Only an explicit reset while disconnected permits a new dataset owner.
+    if (!(await db.syncMeta.get('binding'))) await db.syncMeta.delete('datasetOwner')
     await Promise.all(dataTables().map((table) => table.clear()))
   })
 }

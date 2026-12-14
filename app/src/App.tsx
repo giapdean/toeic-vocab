@@ -5,6 +5,7 @@ import {
   BarChart3,
   BookMarked,
   BookOpen,
+  CloudUpload,
   FileSearch,
   Home,
   Repeat,
@@ -22,6 +23,7 @@ import Library from './pages/Library'
 import Reader from './pages/Reader'
 import Stats from './pages/Stats'
 import Settings from './pages/Settings'
+import CloudSync from './pages/CloudSync'
 
 const NAV_ITEMS = [
   { to: '/', label: 'Tổng quan', Icon: Home },
@@ -32,6 +34,7 @@ const NAV_ITEMS = [
   { to: '/goal', label: 'Mục tiêu', Icon: Rocket },
   { to: '/library', label: 'Thư viện', Icon: BookMarked },
   { to: '/stats', label: 'Thống kê', Icon: BarChart3 },
+  { to: '/sync', label: 'Đồng bộ GitHub', Icon: CloudUpload },
   { to: '/settings', label: 'Cài đặt', Icon: SettingsIcon },
 ]
 
@@ -89,6 +92,7 @@ export default function App() {
           <Route path="/library" element={<Library />} />
           <Route path="/reader" element={<Reader />} />
           <Route path="/stats" element={<Stats />} />
+          <Route path="/sync" element={<CloudSync />} />
           <Route path="/settings" element={<Settings />} />
         </Routes>
       </main>

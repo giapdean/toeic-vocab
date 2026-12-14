@@ -1,5 +1,6 @@
 import { useRef, useState, type ChangeEvent } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
+import { Link } from 'react-router-dom'
 import { Download, Trash2, Upload } from 'lucide-react'
 import {
   DEFAULT_SETTINGS, exportBackup, getRecoveryInfo, getSettings, importBackup,
@@ -91,6 +92,7 @@ export default function Settings() {
   return (
     <div className="stack" aria-busy={busy}>
       <h1>Cài đặt & Sao lưu</h1>
+      <Link to="/sync" className="btn">Kết nối GitHub & quản lý PDF riêng</Link>
       <div role="status" aria-live="polite">{busy ? 'Đang xử lý dữ liệu, vui lòng đợi…' : msg}</div>
       {error && <div role="alert" className="alert alert-info">Lỗi: {error} Dữ liệu chỉ được thay thế khi thao tác hoàn tất thành công.</div>}
 
@@ -116,7 +118,7 @@ export default function Settings() {
       <div className="card stack">
         <h2>Sao lưu & Khôi phục dữ liệu</h2>
         <p className="muted small" style={{ margin: 0 }}>
-          Dữ liệu chỉ được lưu trên trình duyệt này (IndexedDB), chưa đồng bộ đám mây. Hãy xuất file định kỳ.
+          Dữ liệu có bản cục bộ trên trình duyệt này (IndexedDB). Hãy xuất file dự phòng định kỳ, kể cả khi đã kết nối GitHub.
           File sao lưu gồm tiến độ, từ tự thêm và ngữ cảnh đọc; không chứa khóa API Pexels.
         </p>
         <div className="row">

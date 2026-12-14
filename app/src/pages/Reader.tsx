@@ -16,6 +16,7 @@ import {
 import { playAudio } from '../lib/media'
 import { recognizeImage, type WordBox } from '../lib/ocr'
 import { useAllWords } from '../lib/useAllWords'
+import { takeCloudDocument } from '../lib/cloudDocument'
 import { captureContext, getReadingContexts, readingSourceLabel, type ContextCapture, type ReadingContext, type ReadingSource } from '../lib/readerContexts'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl
@@ -243,9 +244,21 @@ export default function Reader() {
     }
   }
 
+  // The downloaded private PDF is passed in memory, not through a public URL.
+  useEffect(() => {
+    const file = takeCloudDocument()
+    if (file) void openPdfFile(file)
+    // One-shot route handoff; do not rerun when reader state changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
   async function handlePdfUpload(e: ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0]
-    if (!file) return
+    e.target.value = ''
+    if (file) await openPdfFile(file)
+  }
+
+  async function openPdfFile(file: File) {
     setPdfLoading(true)
     try {
       const buf = await file.arrayBuffer()

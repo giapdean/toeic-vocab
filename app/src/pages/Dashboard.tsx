@@ -198,13 +198,21 @@ export default function Dashboard() {
         </Link>
       </div>
 
+      <Link to="/sync" className="card card-hover between" style={{ color: 'inherit' }}>
+        <div>
+          <strong>Đồng bộ GitHub & tài liệu riêng</strong>
+          <div className="muted small">Kết nối repo riêng tư để chuyển tiến độ và PDF giữa các thiết bị. Chỉ đồng bộ sau khi bạn thiết lập.</div>
+        </div>
+        <ArrowRight size={18} color="var(--muted)" />
+      </Link>
+
       <Link to="/settings" className="card card-hover between" style={{ color: 'inherit' }}>
         <div className="row">
           <ShieldCheck size={20} color="var(--primary)" />
           <div>
             <strong>Bảo vệ tiến độ học</strong>
             <div className="muted small">
-              Tiến độ chỉ lưu trong trình duyệt này, chưa đồng bộ đám mây. Xuất bản sao lưu trước khi đổi máy hoặc xóa dữ liệu.
+              Tiến độ luôn có bản trên trình duyệt. Xuất file dự phòng trước khi đổi máy, khôi phục hoặc xóa dữ liệu.
             </div>
           </div>
         </div>
