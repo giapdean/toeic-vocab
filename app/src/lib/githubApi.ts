@@ -41,6 +41,36 @@ export class GitHubApi {
     if (repo.owner.id !== user.id || repo.private !== true || repo.permissions?.push !== true) throw new GitHubError(403, 'Chỉ dùng repository riêng tư do chính tài khoản của bạn sở hữu và có quyền ghi.')
     return {id:repo.id,owner:repo.owner.login,name:repo.name,defaultBranch:repo.default_branch,userId:user.id,userLogin:user.login}
   }
+  async listAccessibleRepositories(signal?: AbortSignal): Promise<{ viewer: { id: number; login: string }; repositories: VerifiedRepository[] }> {
+    const viewer = await this.request<{ id: number; login: string }>('/user', { signal })
+    const found = new Map<number, VerifiedRepository>()
+    let installations: { id: number }[] = []
+    try {
+      const res = await this.request<{ installations?: { id: number }[] }>('/user/installations?per_page=100', { signal })
+      installations = Array.isArray(res.installations) ? res.installations : []
+    } catch (err) {
+      if (signal?.aborted) throw err
+    }
+    for (const inst of installations) {
+      if (!Number.isSafeInteger(inst?.id) || inst.id <= 0) continue
+      try {
+        const res = await this.request<{ repositories?: { id: number; name: string; private: boolean; owner?: { id: number; login: string }; permissions?: { push?: boolean }; default_branch: string }[] }>(`/user/installations/${inst.id}/repositories?per_page=100`, { signal })
+        for (const r of res.repositories ?? []) {
+          if (r.private === true && r.owner?.id === viewer.id && r.permissions?.push === true && !found.has(r.id)) {
+            found.set(r.id, { id: r.id, owner: r.owner.login, name: r.name, defaultBranch: r.default_branch, userId: viewer.id, userLogin: viewer.login })
+          }
+        }
+      } catch (err) {
+        if (signal?.aborted) throw err
+      }
+    }
+    const repositories = [...found.values()].sort((a, b) => {
+      if (a.name === 'az-english-data') return -1
+      if (b.name === 'az-english-data') return 1
+      return a.name.localeCompare(b.name)
+    })
+    return { viewer, repositories }
+  }
   async assertRepository(repo: VerifiedRepository, signal?: AbortSignal) {
     const actual = await this.validateRepository(repo.owner, repo.name, signal)
     if (actual.id !== repo.id || actual.userId !== repo.userId) throw new GitHubError(403, 'Tài khoản/repository không khớp kết nối đã lưu. Xuất bản sao lưu, ngắt kết nối và xóa dữ liệu trước khi đổi tài khoản.')

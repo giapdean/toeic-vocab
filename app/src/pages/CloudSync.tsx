@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Cloud, Download, KeyRound, LogOut, RefreshCw, Upload, X } from 'lucide-react'
+import { Cloud, Download, ExternalLink, FolderGit2, KeyRound, LogOut, Plus, RefreshCw, Upload, X } from 'lucide-react'
 import { getGithubAccessToken, getGithubBrokerUrl, getGithubSessionSignal, githubLogin, githubLogout, useGithubSession } from '../lib/githubAuth'
-import { GitHubApi, type GitHubDocument } from '../lib/githubApi'
+import { GitHubApi, type GitHubDocument, type VerifiedRepository } from '../lib/githubApi'
 import { connectRepository, disconnectRepository, getSyncBinding, inspectSync, syncProgress } from '../lib/githubSync'
 import { queueCloudDocument } from '../lib/cloudDocument'
+
+const CREATE_PRIVATE_REPO_URL = 'https://github.com/new?name=az-english-data&visibility=private'
 
 type Binding = NonNullable<Awaited<ReturnType<typeof getSyncBinding>>>
 type Inspection = Awaited<ReturnType<typeof inspectSync>>
@@ -14,6 +16,9 @@ export default function CloudSync() {
   const [binding, setBinding] = useState<Binding | null>(null)
   const [owner, setOwner] = useState('')
   const [repo, setRepo] = useState('')
+  const [viewerLogin, setViewerLogin] = useState('')
+  const [accessibleRepos, setAccessibleRepos] = useState<VerifiedRepository[]>([])
+  const [loadingRepos, setLoadingRepos] = useState(false)
   const [inspection, setInspection] = useState<Inspection | null>(null)
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
@@ -30,13 +35,25 @@ export default function CloudSync() {
   try { getGithubBrokerUrl() } catch (err) { configurationError = (err as Error).message }
 
   useEffect(() => {
-    setBinding(null); setInspection(null); setDocuments([]); setFile(null); setMessage(''); setError(''); setPdfError(''); setPdfStage('')
+    setBinding(null); setViewerLogin(''); setAccessibleRepos([]); setLoadingRepos(false); setOwner(''); setRepo(''); setInspection(null); setDocuments([]); setFile(null); setMessage(''); setError(''); setPdfError(''); setPdfStage('')
     return () => active.current?.abort()
   }, [session.revision])
   useEffect(() => {
     if (session.status !== 'signed-in') return
     let cancelled = false
+    const signal = getGithubSessionSignal()
     void Promise.resolve(getSyncBinding()).then(saved => { if (!cancelled) setBinding(saved) }).catch(() => { if (!cancelled) setError('Không đọc được liên kết kho. Hãy thử lại.') })
+    setLoadingRepos(true)
+    void getGithubAccessToken()
+      .then(token => new GitHubApi(token).listAccessibleRepositories(signal))
+      .then(({ viewer, repositories }) => {
+        if (cancelled || signal.aborted) return
+        setViewerLogin(viewer.login)
+        setOwner(prev => prev || viewer.login)
+        setAccessibleRepos(repositories)
+      })
+      .catch(() => { /* Keep manual owner/repo form usable even if repository listing fails. */ })
+      .finally(() => { if (!cancelled) setLoadingRepos(false) })
     return () => { cancelled = true }
   }, [session.status, session.revision])
   useEffect(() => () => active.current?.abort(), [])
@@ -49,10 +66,28 @@ export default function CloudSync() {
     catch (err) { if (!signal.aborted) setError(err instanceof Error ? err.message : 'Không thể đồng bộ. Hãy thử lại.') }
     finally { locked.current = false; setBusy(false) }
   }
-  async function connect() {
+  async function refreshRepos() {
+    if (loadingRepos) return
+    setLoadingRepos(true)
+    const signal = getGithubSessionSignal()
+    try {
+      const token = await getGithubAccessToken()
+      signal.throwIfAborted()
+      const { viewer, repositories } = await new GitHubApi(token).listAccessibleRepositories(signal)
+      signal.throwIfAborted()
+      setViewerLogin(viewer.login)
+      setOwner(prev => prev || viewer.login)
+      setAccessibleRepos(repositories)
+    } catch (err) {
+      if (!signal.aborted) setError(err instanceof Error ? err.message : 'Không tải được danh sách kho.')
+    } finally {
+      if (!signal.aborted) setLoadingRepos(false)
+    }
+  }
+  async function connect(targetOwner = owner.trim(), targetRepo = repo.trim()) {
     await run(async (token, signal) => {
-      const next = await connectRepository(token, owner.trim(), repo.trim(), signal)
-      signal.throwIfAborted(); setBinding(next); setInspection(null); setDocuments([])
+      const next = await connectRepository(token, targetOwner, targetRepo, signal)
+      signal.throwIfAborted(); setOwner(next.repository.owner); setRepo(next.repository.name); setBinding(next); setInspection(null); setDocuments([])
       const report = await inspectSync(token, signal)
       signal.throwIfAborted(); setInspection(report)
       setMessage('Đã kiểm tra kho riêng tư. Chưa tự động thay đổi dữ liệu; hãy chọn chiều đồng bộ.')
@@ -123,12 +158,55 @@ export default function CloudSync() {
     </div>
     {session.status === 'signed-in' && <>
       <section className="card stack">
-        <h2>1. Cấp quyền và chọn kho</h2>
-        {session.installationUrl && <a href={session.installationUrl} target="_blank" rel="noopener noreferrer">Cài GitHub App / chọn các kho được cấp quyền ↗</a>}
-        <p>Chỉ chọn kho riêng tư. Nếu chưa có, tạo một private repository trên GitHub rồi cấp quyền cho App. Khi đổi tài khoản, ngắt liên kết kho cũ trước.</p>
+        <div className="between">
+          <h2>1. Cấp quyền và chọn kho</h2>
+          {viewerLogin && <span className="chip">GitHub: @{viewerLogin}</span>}
+        </div>
+        <p className="muted small" style={{ margin: 0 }}>
+          Chỉ chọn kho <strong>riêng tư (Private)</strong>. Nếu chưa có kho, bấm tạo kho <code>az-english-data</code> (nhớ tick <em>Add a README file</em>), sau đó cấp quyền cho App rồi bấm <strong>Làm mới danh sách kho</strong>.
+        </p>
+        <div className="row">
+          <a className="btn" href={CREATE_PRIVATE_REPO_URL} target="_blank" rel="noopener noreferrer">
+            <Plus size={16} /> <span>Tạo kho riêng tư az-english-data</span> <ExternalLink size={14} />
+          </a>
+          {session.installationUrl && (
+            <a className="btn" href={session.installationUrl} target="_blank" rel="noopener noreferrer">
+              <FolderGit2 size={16} /> <span>Cài GitHub App / cấp quyền kho</span> <ExternalLink size={14} />
+            </a>
+          )}
+          <button type="button" className="btn btn-ghost" disabled={loadingRepos || busy || pdfBusy} onClick={() => void refreshRepos()}>
+            <RefreshCw size={16} /> <span>{loadingRepos ? 'Đang tìm kho…' : 'Làm mới danh sách kho'}</span>
+          </button>
+        </div>
+
+        {!binding && accessibleRepos.length > 0 && (
+          <div className="stack" style={{ gap: 8 }}>
+            <div className="small muted">Kho riêng tư đã cấp quyền (bấm để liên kết ngay):</div>
+            <div className="row">
+              {accessibleRepos.map(r => (
+                <button
+                  key={r.id}
+                  type="button"
+                  className="btn btn-primary"
+                  disabled={busy || pdfBusy}
+                  onClick={() => void connect(r.owner, r.name)}
+                >
+                  <FolderGit2 size={16} /> <span>{r.owner}/{r.name}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {!binding && !loadingRepos && accessibleRepos.length === 0 && (
+          <div className="alert alert-info small">
+            Chưa thấy kho riêng tư nào được cấp quyền cho App. Hãy tạo kho (tick thêm README) → bấm <strong>Cài GitHub App</strong> chọn kho đó → bấm <strong>Làm mới danh sách kho</strong>, hoặc nhập tên kho bên dưới.
+          </div>
+        )}
+
         <form className="stack" onSubmit={event => { event.preventDefault(); void connect() }}>
           <label>Chủ kho (owner)<input className="input" autoComplete="off" required value={owner} onChange={event => setOwner(event.target.value)} disabled={busy || pdfBusy} placeholder="ten-github" /></label>
-          <label>Tên kho<input className="input" autoComplete="off" required value={repo} onChange={event => setRepo(event.target.value)} disabled={busy || pdfBusy} placeholder="toeic-private" /></label>
+          <label>Tên kho<input className="input" autoComplete="off" required value={repo} onChange={event => setRepo(event.target.value)} disabled={busy || pdfBusy} placeholder="az-english-data" /></label>
           <button className="btn btn-primary" disabled={busy || pdfBusy}>Kiểm tra & liên kết kho riêng tư</button>
         </form>
         {binding && <><p>Đang dùng: <strong>{binding.repository.owner}/{binding.repository.name}</strong> · {binding.repository.userLogin}</p><button className="btn" disabled={busy || pdfBusy} onClick={() => void disconnect()}>Ngắt liên kết kho</button></>}

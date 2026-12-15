@@ -72,4 +72,23 @@ describe('GitHub direct API security',()=>{
    await expect(new GitHubApi('secret').uploadDocument(repo,new File(['%PDF-1.7'],'test.pdf'),{signal:c.signal,onProgress:s=>{if(s==='Tải PDF lên GitHub')c.abort()}})).rejects.toMatchObject({name:'AbortError'})
    expect(fetchMock.mock.calls.some(([,o])=>o.method==='PATCH')).toBe(false)
  })
+ it('lists only own private writable repos across installations and prioritizes az-english-data',async()=>{
+   const dataRepo = {id:9,name:'az-english-data',owner:user,private:true,permissions:{push:true},default_branch:'main'}
+   const publicRepo = {id:3,name:'public-notes',owner:user,private:false,permissions:{push:true},default_branch:'main'}
+   const foreignRepo = {id:4,name:'org-private',owner:{id:99,login:'org'},private:true,permissions:{push:true},default_branch:'main'}
+   const readOnlyRepo = {id:5,name:'readonly-private',owner:user,private:true,permissions:{push:false},default_branch:'main'}
+   fetchMock
+     .mockResolvedValueOnce(json(user))
+     .mockResolvedValueOnce(json({installations:[{id:101},{id:102}]}))
+     .mockResolvedValueOnce(json({repositories:[remote,publicRepo,foreignRepo,readOnlyRepo]}))
+     .mockResolvedValueOnce(json({repositories:[dataRepo,remote]}))
+   const res = await new GitHubApi('secret').listAccessibleRepositories()
+   expect(res.viewer).toEqual(user)
+   expect(res.repositories.map(r=>r.name)).toEqual(['az-english-data','private'])
+ })
+ it('still returns viewer login when installations list is empty or unavailable',async()=>{
+   fetchMock.mockResolvedValueOnce(json(user)).mockResolvedValueOnce(json({message:'forbidden'},403))
+   const res = await new GitHubApi('secret').listAccessibleRepositories()
+   expect(res).toEqual({viewer:user,repositories:[]})
+ })
 })
