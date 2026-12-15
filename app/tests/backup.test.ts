@@ -153,8 +153,9 @@ describe('atomic backup replacement and recovery', () => {
     const upgraded = new ToeicVocabDB(name)
     try {
       await upgraded.open()
-      expect(upgraded.verno).toBe(4)
+      expect(upgraded.verno).toBe(5)
       expect(await upgraded.syncMeta.count()).toBe(0)
+      expect(await upgraded.localDocs.count()).toBe(0)
       expect(await upgraded.cards.get('incoming')).toEqual(payload.cards[0])
       expect(await upgraded.logs.get(1)).toEqual(payload.logs[0])
       expect(await upgraded.kv.get('settings')).toEqual(payload.kv[0])

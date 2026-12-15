@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Check, ChevronLeft, ChevronRight, FileText, Image as ImageIcon, Languages, Pencil, Plus, ScanText, Search, Volume2 } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight, Cloud, CloudUpload, FileText, Image as ImageIcon, Languages, Pencil, Plus, ScanText, Search, Trash2, Volume2, X } from 'lucide-react'
 import * as pdfjsLib from 'pdfjs-dist'
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { db } from '../lib/db'
@@ -19,6 +19,10 @@ import { playAudio } from '../lib/media'
 import { recognizeImage, type WordBox } from '../lib/ocr'
 import { useAllWords } from '../lib/useAllWords'
 import { takeCloudDocument } from '../lib/cloudDocument'
+import { deleteLocalPdf, listLocalPdfs, openLocalPdf, saveLocalPdf, updateLocalPdfPage } from '../lib/localDocuments'
+import { getGithubAccessToken, getGithubSessionSignal, useGithubSession } from '../lib/githubAuth'
+import { GitHubApi, type GitHubDocument } from '../lib/githubApi'
+import { getSyncBinding } from '../lib/githubSync'
 import { captureContext, getReadingContexts, readingSourceLabel, type ContextCapture, type ReadingContext, type ReadingSource } from '../lib/readerContexts'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl
@@ -83,6 +87,9 @@ function extractPdfWordBoxes(items: PdfTextItem[], viewport: pdfjsLib.PageViewpo
 export default function Reader() {
   const { allWords } = useAllWords()
   const cards = useLiveQuery(() => db.cards.toArray(), []) ?? []
+  const localDocs = useLiveQuery(() => listLocalPdfs(), []) ?? []
+  const syncBinding = useLiveQuery(() => getSyncBinding(), [])
+  const githubSession = useGithubSession()
   const [searchParams, setSearchParams] = useSearchParams()
 
   const [text, setText] = useState(SAMPLE_TEXT)
@@ -99,6 +106,15 @@ export default function Reader() {
 
   // PDF & OCR state
   const pdfDocRef = useRef<pdfjsLib.PDFDocumentProxy | null>(null)
+  const currentPdfFileRef = useRef<File | null>(null)
+  const currentLocalDocIdRef = useRef<string | null>(null)
+  const [hasCurrentPdf, setHasCurrentPdf] = useState(false)
+  const [cloudDocs, setCloudDocs] = useState<GitHubDocument[]>([])
+  const [showCloudDocs, setShowCloudDocs] = useState(false)
+  const [cloudBusy, setCloudBusy] = useState(false)
+  const [cloudStatus, setCloudStatus] = useState('')
+  const [cloudErr, setCloudErr] = useState('')
+  const cloudAbortRef = useRef<AbortController | null>(null)
   const [pdfName, setPdfName] = useState<string | null>(null)
   const [pdfPage, setPdfPage] = useState(1)
   const [pageInput, setPageInput] = useState('1')
@@ -234,6 +250,7 @@ export default function Reader() {
       setPageSize({ w: viewport.width, h: viewport.height })
       setPdfPage(target)
       setReadingSource({ kind: 'pdf', name: sourceName, page: target })
+      if (currentLocalDocIdRef.current) void updateLocalPdfPage(currentLocalDocIdRef.current, target)
       setPageInput(String(target))
       setViewMode('page')
       setEditingText(false)
@@ -266,16 +283,22 @@ export default function Reader() {
     if (file) await openPdfFile(file)
   }
 
-  async function openPdfFile(file: File) {
+  async function openPdfFile(file: File, initialPage?: number, existingLocalId?: string | null) {
     setPdfLoading(true)
+    setCloudErr('')
     try {
       const buf = await file.arrayBuffer()
       const doc = await pdfjsLib.getDocument({ data: buf }).promise
       pdfDocRef.current = doc
+      currentPdfFileRef.current = file
+      setHasCurrentPdf(true)
       setPdfName(file.name)
       setPdfPages(doc.numPages)
       const requestedPage = returnContext?.source.kind === 'pdf' && returnContext.source.name === file.name
-        ? returnContext.source.page ?? 1 : 1
+        ? returnContext.source.page ?? 1
+        : Math.max(1, Math.min(initialPage ?? 1, doc.numPages))
+      const savedId = existingLocalId ?? await saveLocalPdf(file, doc.numPages, requestedPage)
+      currentLocalDocIdRef.current = savedId
       await renderPdfPage(doc, requestedPage, false, file.name)
       if (returnContext?.source.kind === 'pdf' && returnContext.source.name !== file.name) {
         setSaveErr(`Bạn đã mở "${file.name}"; nguồn đã lưu là "${returnContext.source.name}". Không tự chuyển trang của tài liệu khác.`)
@@ -286,6 +309,77 @@ export default function Reader() {
       alert('Không đọc được file PDF này. Hãy thử chụp ảnh trang đề rồi bấm "Mở ảnh đề (OCR)".')
       setPdfLoading(false)
     }
+  }
+
+  async function handleReopenLocal(id: string) {
+    if (pdfLoading || ocrProgress !== null) return
+    const loaded = await openLocalPdf(id)
+    if (!loaded) {
+      setSaveErr('Không tìm thấy file PDF đã lưu cục bộ này.')
+      return
+    }
+    await openPdfFile(loaded.file, loaded.lastPage, loaded.id)
+  }
+
+  async function runCloudPdf(action: (api: GitHubApi, signal: AbortSignal) => Promise<void>) {
+    if (cloudBusy || !syncBinding || githubSession.status !== 'signed-in') return
+    setCloudBusy(true)
+    setCloudErr('')
+    const op = new AbortController()
+    cloudAbortRef.current = op
+    const signal = AbortSignal.any([op.signal, getGithubSessionSignal()])
+    try {
+      const token = await getGithubAccessToken()
+      signal.throwIfAborted()
+      await action(new GitHubApi(token), signal)
+    } catch (err) {
+      setCloudStatus('')
+      setCloudErr(signal.aborted ? 'Đã hủy thao tác PDF.' : err instanceof Error ? err.message : 'Không xử lý được PDF trên GitHub.')
+    } finally {
+      setCloudBusy(false)
+      cloudAbortRef.current = null
+    }
+  }
+
+  async function handleUploadCurrentPdf() {
+    const file = currentPdfFileRef.current
+    if (!file || !syncBinding) return
+    await runCloudPdf(async (api, signal) => {
+      setCloudStatus('Đang tải PDF lên GitHub…')
+      await api.uploadDocument(syncBinding.repository, file, {
+        signal,
+        onProgress: (stage) => { if (!signal.aborted) setCloudStatus(stage) },
+      })
+      signal.throwIfAborted()
+      setCloudStatus(`Đã lưu "${file.name}" lên GitHub!`)
+      const docs = await api.listDocuments(syncBinding.repository, signal)
+      if (!signal.aborted) setCloudDocs(docs)
+    })
+  }
+
+  async function handleListCloudPdfs() {
+    if (!syncBinding) return
+    setShowCloudDocs(true)
+    await runCloudPdf(async (api, signal) => {
+      setCloudStatus('Đang lấy danh sách PDF trên GitHub…')
+      const docs = await api.listDocuments(syncBinding.repository, signal)
+      signal.throwIfAborted()
+      setCloudDocs(docs)
+      setCloudStatus(docs.length ? `Có ${docs.length} PDF trên GitHub.` : 'Chưa có PDF nào trên GitHub.')
+    })
+  }
+
+  async function handleOpenCloudPdf(doc: GitHubDocument) {
+    if (!syncBinding) return
+    await runCloudPdf(async (api, signal) => {
+      setCloudStatus(`Đang tải "${doc.name}" từ GitHub…`)
+      const bytes = await api.downloadDocument(syncBinding.repository, doc, signal)
+      signal.throwIfAborted()
+      const file = new File([new Uint8Array(bytes)], doc.name, { type: 'application/pdf' })
+      setCloudStatus('')
+      setShowCloudDocs(false)
+      await openPdfFile(file)
+    })
   }
 
   async function handleImageUpload(e: ChangeEvent<HTMLInputElement>) {
@@ -404,6 +498,9 @@ export default function Reader() {
                   setPdfPages(0)
                   setPageImageUrl(null)
                   pdfDocRef.current = null
+                  currentPdfFileRef.current = null
+                  currentLocalDocIdRef.current = null
+                  setHasCurrentPdf(false)
                 }
                 setEditingText((v) => !v)
               }}
@@ -411,6 +508,40 @@ export default function Reader() {
               {editingText ? <Check size={15} /> : <Pencil size={15} />}
               <span>{editingText ? 'Xong (bấm để tra từ)' : 'Dán văn bản'}</span>
             </button>
+            {githubSession.status === 'signed-in' && syncBinding ? (
+              <>
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  disabled={cloudBusy || pdfLoading || ocrProgress !== null}
+                  onClick={() => void handleListCloudPdfs()}
+                >
+                  <Cloud size={15} />
+                  <span>Mở PDF từ GitHub</span>
+                </button>
+                {hasCurrentPdf && (
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    disabled={cloudBusy}
+                    onClick={() => void handleUploadCurrentPdf()}
+                  >
+                    <CloudUpload size={15} />
+                    <span>Lưu PDF này lên GitHub</span>
+                  </button>
+                )}
+                {cloudBusy && (
+                  <button type="button" className="btn btn-sm btn-ghost" onClick={() => cloudAbortRef.current?.abort()}>
+                    <X size={14} /> <span>Hủy</span>
+                  </button>
+                )}
+              </>
+            ) : (
+              <Link to="/sync" className="btn btn-sm btn-ghost">
+                <Cloud size={15} />
+                <span>Đồng bộ PDF qua GitHub</span>
+              </Link>
+            )}
           </div>
 
           <form
@@ -432,6 +563,74 @@ export default function Reader() {
             </button>
           </form>
         </div>
+
+        {(cloudStatus || cloudErr) && (
+          <div className={`alert ${cloudErr ? 'alert-warn' : 'alert-info'} small`}>
+            {cloudErr || cloudStatus}
+          </div>
+        )}
+
+        {showCloudDocs && (
+          <div className="ex-box stack" style={{ gap: 8 }}>
+            <div className="between">
+              <strong className="small">PDF trên GitHub ({syncBinding?.repository.owner}/{syncBinding?.repository.name})</strong>
+              <button type="button" className="btn btn-sm btn-ghost" onClick={() => setShowCloudDocs(false)}>
+                <X size={14} />
+              </button>
+            </div>
+            {cloudDocs.length === 0 ? (
+              <div className="muted small">{cloudBusy ? 'Đang tải danh sách…' : 'Chưa có PDF nào trên GitHub.'}</div>
+            ) : (
+              <div className="row">
+                {cloudDocs.map((doc) => (
+                  <button
+                    key={doc.path}
+                    type="button"
+                    className="btn btn-sm"
+                    disabled={cloudBusy || pdfLoading}
+                    onClick={() => void handleOpenCloudPdf(doc)}
+                  >
+                    <FileText size={14} />
+                    <span>{doc.name} ({(doc.size / 1024 / 1024).toFixed(1)} MB)</span>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {localDocs.length > 0 && (
+          <div className="stack" style={{ gap: 6 }}>
+            <div className="small muted">Tài liệu PDF đã mở gần đây trên máy này (bấm để mở tiếp đúng trang cũ):</div>
+            <div className="row">
+              {localDocs.map((doc) => (
+                <div key={doc.id} className="row" style={{ gap: 4 }}>
+                  <button
+                    type="button"
+                    className={`chip ${pdfName === doc.name ? 'active' : ''}`}
+                    disabled={pdfLoading || ocrProgress !== null}
+                    onClick={() => void handleReopenLocal(doc.id)}
+                  >
+                    <FileText size={13} />
+                    <span>{doc.name} · Tr.{doc.lastPage}/{doc.numPages}</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-ghost"
+                    style={{ padding: '4px 6px' }}
+                    title="Xóa khỏi danh sách gần đây"
+                    onClick={() => {
+                      if (currentLocalDocIdRef.current === doc.id) currentLocalDocIdRef.current = null
+                      void deleteLocalPdf(doc.id)
+                    }}
+                  >
+                    <Trash2 size={13} />
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {readingSource.kind === 'text' && (
           <label className="stack small" style={{ gap: 4 }}>

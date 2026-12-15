@@ -23,6 +23,16 @@ export interface OverrideRow {
   note?: string
 }
 
+export interface LocalDocRow {
+  id: string
+  name: string
+  size: number
+  numPages: number
+  lastPage: number
+  lastOpenedAt: number
+  data: ArrayBuffer
+}
+
 export class ToeicVocabDB extends Dexie {
   cards!: Table<CardRow, string>
   logs!: Table<LogRow, number>
@@ -33,6 +43,8 @@ export class ToeicVocabDB extends Dexie {
   recovery!: Table<RecoveryRow, string>
   // Connection metadata only; never include in exported/restored learning data.
   syncMeta!: Table<KvRow, string>
+  // Cached local PDFs for quick reopen; never exported in JSON progress backups.
+  localDocs!: Table<LocalDocRow, string>
 
   constructor(name = 'toeic-vocab-db') {
     super(name)
@@ -51,6 +63,7 @@ export class ToeicVocabDB extends Dexie {
     })
     this.version(3).stores({ recovery: 'id' })
     this.version(4).stores({ syncMeta: 'key' })
+    this.version(5).stores({ localDocs: 'id, name, lastOpenedAt' })
     this.on('versionchange', () => {
       this.close()
     })
