@@ -1,13 +1,52 @@
 import { useSyncExternalStore } from 'react'
 
 export type GithubSession = { status: 'signed-out' | 'loading' | 'signed-in'; error: string | null; installationUrl: string | null; revision: number }
+type StoredCredentials = { access: string; refresh: string; expires: number; refreshExpires: number }
+const STORAGE_KEY = 'az_github_session_v1'
 let snapshot: GithubSession = { status: 'signed-out', error: null, installationUrl: null, revision: 0 }
 const listeners = new Set<() => void>()
-let credentials: { access: string; refresh: string; expires: number; refreshExpires: number } | null = null
+let credentials: StoredCredentials | null = null
+let rememberDevice = false
 let controller = new AbortController()
 let cleanupLogin: (() => void) | null = null
 let refreshing: Promise<string> | null = null
 const emit = (patch: Partial<GithubSession>) => { snapshot = { ...snapshot, ...patch }; listeners.forEach(fn => fn()) }
+
+function getStorage(persistent: boolean): Storage | null {
+  try {
+    const store = persistent ? globalThis.localStorage : globalThis.sessionStorage
+    return store && typeof store.getItem === 'function' && typeof store.setItem === 'function' ? store : null
+  } catch { return null }
+}
+function clearStoredSession() {
+  for (const persistent of [false, true]) {
+    try { getStorage(persistent)?.removeItem(STORAGE_KEY) } catch { /* ignore storage errors */ }
+  }
+}
+function saveStoredSession(creds: StoredCredentials, installationUrl: string | null, persistent: boolean) {
+  clearStoredSession()
+  try {
+    getStorage(persistent)?.setItem(STORAGE_KEY, JSON.stringify({ ...creds, installationUrl, remember: persistent }))
+  } catch { /* ignore quota or private mode errors */ }
+}
+export function hydrateGithubSession(): boolean {
+  for (const persistent of [false, true]) {
+    try {
+      const raw = getStorage(persistent)?.getItem(STORAGE_KEY)
+      if (!raw) continue
+      const d = JSON.parse(raw) as Record<string, unknown>
+      if (typeof d.access === 'string' && d.access && typeof d.refresh === 'string' && d.refresh && typeof d.expires === 'number' && Number.isFinite(d.expires) && typeof d.refreshExpires === 'number' && Number.isFinite(d.refreshExpires) && d.refreshExpires > Date.now()) {
+        credentials = { access: d.access, refresh: d.refresh, expires: d.expires, refreshExpires: d.refreshExpires }
+        rememberDevice = persistent
+        emit({ status: 'signed-in', error: null, installationUrl: typeof d.installationUrl === 'string' ? d.installationUrl : null, revision: snapshot.revision + 1 })
+        return true
+      }
+      getStorage(persistent)?.removeItem(STORAGE_KEY)
+    } catch { /* ignore corrupt storage */ }
+  }
+  return false
+}
+hydrateGithubSession()
 export function subscribeGithubSession(fn: () => void) { listeners.add(fn); return () => { listeners.delete(fn) } }
 export function getGithubSession() { return snapshot }
 export function useGithubSession() { return useSyncExternalStore(subscribeGithubSession, getGithubSession) }
@@ -40,7 +79,8 @@ export function parseTokenResponse(data: unknown, now = Date.now()) {
 export function githubLogout() {
   cleanupLogin?.(); cleanupLogin = null
   controller.abort(); controller = new AbortController()
-  credentials = null; refreshing = null
+  credentials = null; refreshing = null; rememberDevice = false
+  clearStoredSession()
   emit({ status: 'signed-out', error: null, installationUrl: null, revision: snapshot.revision + 1 })
 }
 async function requestJson(url: URL, path: string, signal: AbortSignal, body?: object) {
@@ -58,7 +98,9 @@ export async function getGithubAccessToken(): Promise<string> {
   refreshing = (async () => {
     try {
       const next = parseTokenResponse(await requestJson(getGithubBrokerUrl(), '/refresh', signal, { refresh_token: refresh }))
-      signal.throwIfAborted(); credentials = next; return next.access
+      signal.throwIfAborted(); credentials = next
+      saveStoredSession(next, snapshot.installationUrl, rememberDevice)
+      return next.access
     } catch (error) {
       if (!signal.aborted) { githubLogout(); emit({ error: 'Không thể gia hạn phiên. Hãy đăng nhập lại.' }) }
       throw error
@@ -67,8 +109,9 @@ export async function getGithubAccessToken(): Promise<string> {
   return refreshing
 }
 // Call directly in a click handler: the blank popup is created before any await.
-export async function githubLogin(): Promise<void> {
+export async function githubLogin(options: { remember?: boolean } = {}): Promise<void> {
   githubLogout()
+  rememberDevice = options.remember === true
   let broker: URL
   try { broker = getGithubBrokerUrl() } catch (error) { emit({ error: (error as Error).message }); return }
   const popup = window.open('about:blank', 'az-github-login', 'popup,width=620,height=760')
@@ -96,7 +139,9 @@ export async function githubLogin(): Promise<void> {
           const next = parseTokenResponse(await requestJson(broker, '/exchange', signal, { code: event.data.code, code_verifier: pkce.verifier }))
           signal.throwIfAborted()
           if (settled) return
-          credentials = next; emit({ status: 'signed-in', error: null }); finish()
+          credentials = next
+          saveStoredSession(next, installation.href, rememberDevice)
+          emit({ status: 'signed-in', error: null }); finish()
         } catch { finish(new Error('Không thể hoàn tất đăng nhập. Vui lòng thử lại.')) }
       }
       const timeout = setTimeout(() => finish(new Error('Đăng nhập quá thời gian. Hãy thử lại.')), 180_000)

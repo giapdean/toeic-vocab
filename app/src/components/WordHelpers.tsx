@@ -29,7 +29,7 @@ export function AudioBtn({
   )
 }
 
-function HighlightedSentence({ en, target }: { en: string; target?: string }) {
+export function HighlightedSentence({ en, target }: { en: string; target?: string }) {
   if (!target || !en.includes(target)) return <>{en}</>
   const idx = en.indexOf(target)
   return (

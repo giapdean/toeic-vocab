@@ -28,6 +28,7 @@ export default function CloudSync() {
   const [pdfStage, setPdfStage] = useState('')
   const [documents, setDocuments] = useState<GitHubDocument[]>([])
   const [file, setFile] = useState<File | null>(null)
+  const [remember, setRemember] = useState(true)
   const [busy, setBusy] = useState(false)
   const [pdfBusy, setPdfBusy] = useState(false)
   const active = useRef<AbortController | null>(null)
@@ -154,10 +155,16 @@ export default function CloudSync() {
     <h1><Cloud size={28} /> Đồng bộ GitHub</h1>
     <div className="card stack">
       <p>Tiến độ học và PDF được lưu vào kho GitHub <strong>riêng tư</strong> do bạn chọn. PDF truyền trực tiếp giữa trình duyệt và GitHub, không đi qua máy chủ đăng nhập.</p>
-      <p className="muted">Phiên đăng nhập chỉ ở bộ nhớ. Tải lại hoặc đóng trang cần đăng nhập lại. Không nhập Personal Access Token; không lưu khóa vào sao lưu.</p>
+      <p className="muted small">Tải lại trang (F5) không bị mất đăng nhập. Không nhập Personal Access Token; phiên đăng nhập không bao giờ bị xuất vào file sao lưu.</p>
       {configurationError && <div className="alert alert-info" role="alert"><strong>Cần thiết lập đăng nhập:</strong> {configurationError} Bạn vẫn có thể học và sao lưu JSON trên máy.</div>}
       {session.error && <p role="alert">{session.error}</p>}
-      {session.status !== 'signed-in' ? <button className="btn btn-primary" disabled={!!configurationError || session.status === 'loading'} onClick={() => void githubLogin()}><KeyRound size={18} /> {session.status === 'loading' ? 'Đang chờ GitHub…' : 'Đăng nhập bằng GitHub'}</button> : <button className="btn btn-ghost" onClick={() => { active.current?.abort(); githubLogout() }}><LogOut size={18} /> Đăng xuất & xóa phiên</button>}
+      {session.status !== 'signed-in' ? <>
+        <label className="row small" style={{ cursor: 'pointer' }}>
+          <input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} disabled={session.status === 'loading'} />
+          <span>Ghi nhớ đăng nhập trên thiết bị này (kể cả khi đóng trình duyệt — không chọn nếu dùng máy công cộng)</span>
+        </label>
+        <button className="btn btn-primary" disabled={!!configurationError || session.status === 'loading'} onClick={() => void githubLogin({ remember })}><KeyRound size={18} /> {session.status === 'loading' ? 'Đang chờ GitHub…' : 'Đăng nhập bằng GitHub'}</button>
+      </> : <button className="btn btn-ghost" onClick={() => { active.current?.abort(); githubLogout() }}><LogOut size={18} /> Đăng xuất & xóa phiên</button>}
       {session.status === 'loading' && <button className="btn" onClick={githubLogout}>Hủy đăng nhập</button>}
     </div>
     {session.status === 'signed-in' && <>

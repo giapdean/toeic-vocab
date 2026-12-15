@@ -1,5 +1,17 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { createPkce, getGithubAccessToken, getGithubSessionSignal, githubLogin, githubLogout, isValidOAuthMessage, parseTokenResponse, validateBrokerUrl } from '../src/lib/githubAuth'
+import { createPkce, getGithubAccessToken, getGithubSessionSignal, githubLogin, githubLogout, hydrateGithubSession, isValidOAuthMessage, parseTokenResponse, validateBrokerUrl } from '../src/lib/githubAuth'
+
+function makeMemoryStorage(): Storage {
+  const map = new Map<string, string>()
+  return {
+    get length() { return map.size },
+    clear: () => map.clear(),
+    getItem: (k: string) => map.get(k) ?? null,
+    key: (i: number) => [...map.keys()][i] ?? null,
+    removeItem: (k: string) => { map.delete(k) },
+    setItem: (k: string, v: string) => { map.set(k, v) },
+  }
+}
 
 afterEach(() => { githubLogout(); vi.unstubAllGlobals(); vi.unstubAllEnvs(); vi.restoreAllMocks() })
 describe('GitHub auth boundary', () => {
@@ -52,14 +64,16 @@ describe('GitHub auth boundary', () => {
     expect(fetchMock).not.toHaveBeenCalled()
     await expect(getGithubAccessToken()).rejects.toThrow()
   })
-  it('completes mocked OAuth only after verified callback and clears secrets on logout', async () => {
+  it('completes mocked OAuth only after verified callback, survives reload via sessionStorage, and clears secrets on logout', async () => {
     vi.stubEnv('VITE_GITHUB_AUTH_URL', 'https://auth.example')
     let listener: ((event: MessageEvent) => void) | undefined
     const popup = { closed: false, close: vi.fn(), location: { href: '' } }
     vi.stubGlobal('window', { open: vi.fn(() => popup), addEventListener: vi.fn((_name, fn) => { listener = fn }), removeEventListener: vi.fn() })
-    const persist = vi.fn(() => { throw new Error('Never persist secrets') })
-    vi.stubGlobal('localStorage', { setItem: persist }); vi.stubGlobal('sessionStorage', { setItem: persist }); vi.stubGlobal('indexedDB', { open: persist })
-    const fetchMock = vi.fn(async (url: URL) => ({ ok: true, json: async () => url.pathname === '/config' ? { configured: true, clientId: 'app', installationUrl: 'https://github.com/apps/test/installations/new' } : { access_token: 'secret-only-in-memory', refresh_token: 'secret-refresh', expires_in: 3600, refresh_token_expires_in: 7200 } }))
+    const sessionStore = makeMemoryStorage()
+    const localStore = makeMemoryStorage()
+    const idbOpen = vi.fn(() => { throw new Error('Never persist to IndexedDB') })
+    vi.stubGlobal('localStorage', localStore); vi.stubGlobal('sessionStorage', sessionStore); vi.stubGlobal('indexedDB', { open: idbOpen })
+    const fetchMock = vi.fn(async (url: URL) => ({ ok: true, json: async () => url.pathname === '/config' ? { configured: true, clientId: 'app', installationUrl: 'https://github.com/apps/test/installations/new' } : { access_token: 'secret-session-token', refresh_token: 'secret-refresh', expires_in: 3600, refresh_token_expires_in: 7200 } }))
     vi.stubGlobal('fetch', fetchMock)
     const login = githubLogin()
     await vi.waitFor(() => expect(popup.location.href).toContain('/authorize?'))
@@ -69,8 +83,15 @@ describe('GitHub auth boundary', () => {
     expect(fetchMock).toHaveBeenCalledTimes(1)
     listener?.(callback)
     await login
-    expect(await getGithubAccessToken()).toBe('secret-only-in-memory')
-    expect(persist).not.toHaveBeenCalled()
+    expect(await getGithubAccessToken()).toBe('secret-session-token')
+    expect(sessionStore.length).toBe(1)
+    expect(localStore.length).toBe(0)
+    expect(idbOpen).not.toHaveBeenCalled()
+
+    // Simulate reload hydration from sessionStorage
+    expect(hydrateGithubSession()).toBe(true)
+    expect(await getGithubAccessToken()).toBe('secret-session-token')
+
     const now = Date.now()
     vi.spyOn(Date, 'now').mockReturnValue(now + 3_600_000)
     fetchMock.mockRejectedValueOnce(new Error('refresh failed'))
@@ -78,8 +99,29 @@ describe('GitHub auth boundary', () => {
     await expect(getGithubAccessToken()).rejects.toThrow('refresh failed')
     expect(signal.aborted).toBe(true)
     await expect(getGithubAccessToken()).rejects.toThrow('đăng nhập')
-    expect(persist).not.toHaveBeenCalled()
+    expect(sessionStore.length).toBe(0)
+    expect(localStore.length).toBe(0)
     githubLogout()
     await expect(getGithubAccessToken()).rejects.toThrow()
+  })
+  it('stores session in localStorage when remember=true and clears it on logout', async () => {
+    vi.stubEnv('VITE_GITHUB_AUTH_URL', 'https://auth.example')
+    let listener: ((event: MessageEvent) => void) | undefined
+    const popup = { closed: false, close: vi.fn(), location: { href: '' } }
+    vi.stubGlobal('window', { open: vi.fn(() => popup), addEventListener: vi.fn((_name, fn) => { listener = fn }), removeEventListener: vi.fn() })
+    const sessionStore = makeMemoryStorage()
+    const localStore = makeMemoryStorage()
+    vi.stubGlobal('localStorage', localStore); vi.stubGlobal('sessionStorage', sessionStore)
+    const fetchMock = vi.fn(async (url: URL) => ({ ok: true, json: async () => url.pathname === '/config' ? { configured: true, clientId: 'app', installationUrl: 'https://github.com/apps/test/installations/new' } : { access_token: 'remembered-token', refresh_token: 'remembered-refresh', expires_in: 3600, refresh_token_expires_in: 7200 } }))
+    vi.stubGlobal('fetch', fetchMock)
+    const login = githubLogin({ remember: true })
+    await vi.waitFor(() => expect(popup.location.href).toContain('/authorize?'))
+    const state = new URL(popup.location.href).searchParams.get('state')
+    listener?.({ origin: 'https://auth.example', source: popup, data: { type: 'az-github-code', code: 'code', state } } as unknown as MessageEvent)
+    await login
+    expect(localStore.length).toBe(1)
+    expect(sessionStore.length).toBe(0)
+    githubLogout()
+    expect(localStore.length).toBe(0)
   })
 })

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Check, ChevronLeft, ChevronRight, FileText, Image as ImageIcon, Pencil, Plus, ScanText, Search, Volume2 } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight, FileText, Image as ImageIcon, Languages, Pencil, Plus, ScanText, Search, Volume2 } from 'lucide-react'
 import * as pdfjsLib from 'pdfjs-dist'
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { db } from '../lib/db'
@@ -11,8 +11,10 @@ import {
   lookupWord,
   normalizeToken,
   saveToReview,
+  translateEnToVi,
   type LookupResult,
 } from '../lib/dictionary'
+import { HighlightedSentence } from '../components/WordHelpers'
 import { playAudio } from '../lib/media'
 import { recognizeImage, type WordBox } from '../lib/ocr'
 import { useAllWords } from '../lib/useAllWords'
@@ -49,12 +51,12 @@ function extractPdfWordBoxes(items: PdfTextItem[], viewport: pdfjsLib.PageViewpo
     const itemWidth = it.width * viewport.scale
     const itemHeight = fontHeight * 1.25
 
-    const lineCtx = items
-      .slice(Math.max(0, idx - 6), Math.min(items.length, idx + 8))
+    const winStart = Math.max(0, idx - 8)
+    const beforeStr = items.slice(winStart, idx).map((x) => x.str || '').join(' ')
+    const winStr = items
+      .slice(winStart, Math.min(items.length, idx + 10))
       .map((x) => x.str || '')
       .join(' ')
-      .replace(/\s+/g, ' ')
-      .trim()
 
     const totalLen = it.str.length || 1
     const re = /[A-Za-z]+(?:[-'][A-Za-z]+)*/g
@@ -63,13 +65,15 @@ function extractPdfWordBoxes(items: PdfTextItem[], viewport: pdfjsLib.PageViewpo
       if (m[0].length < 2) continue
       const leftPx = itemLeft + (m.index / totalLen) * itemWidth
       const widthPx = (m[0].length / totalLen) * itemWidth
+      const wordOffset = beforeStr.length + (beforeStr ? 1 : 0) + m.index
+      const sentenceCtx = extractSentence(winStr, wordOffset)
       boxes.push({
         text: m[0],
         leftPct: (leftPx / vw) * 100,
         topPct: (itemTop / vh) * 100,
         widthPct: (widthPx / vw) * 100,
         heightPct: (itemHeight / vh) * 100,
-        context: lineCtx,
+        context: sentenceCtx || winStr.replace(/\s+/g, ' ').trim(),
       })
     }
   }
@@ -105,6 +109,7 @@ export default function Reader() {
   const [pageSize, setPageSize] = useState<{ w: number; h: number }>({ w: 0, h: 0 })
   const [wordBoxes, setWordBoxes] = useState<WordBox[]>([])
   const [selectedBoxes, setSelectedBoxes] = useState<Set<number>>(new Set())
+  const [selectedRange, setSelectedRange] = useState<[number, number] | null>(null)
   const pageWrapRef = useRef<HTMLDivElement | null>(null)
   const dragOrigin = useRef<{ xPct: number; yPct: number; pxX: number; pxY: number } | null>(null)
   const [dragRect, setDragRect] = useState<{ left: number; top: number; width: number; height: number } | null>(null)
@@ -115,6 +120,8 @@ export default function Reader() {
   const [lookupLoading, setLookupLoading] = useState(false)
   const [meaningDraft, setMeaningDraft] = useState('')
   const [sentenceDraft, setSentenceDraft] = useState('')
+  const [sentenceVi, setSentenceVi] = useState('')
+  const [translatingSentence, setTranslatingSentence] = useState(false)
   const [saving, setSaving] = useState(false)
   const [savedMsg, setSavedMsg] = useState<string | null>(null)
   const [saveErr, setSaveErr] = useState<string | null>(null)
@@ -164,6 +171,7 @@ export default function Reader() {
     setLookupContext(captured)
     setMeaningDraft('')
     setSentenceDraft('')
+    setSentenceVi('')
     setSavedMsg(null)
     setSaveErr(null)
     try {
@@ -591,7 +599,9 @@ export default function Reader() {
                   })
                   const phrase = hits.map((h) => h.b.text.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '')).filter(Boolean).join(' ')
                   if (!phrase) return
-                  setSelectedBoxes(new Set(hits.map((h) => h.idx)))
+                  const indices = hits.map((h) => h.idx)
+                  setSelectedBoxes(new Set(indices))
+                  setSelectedRange([Math.min(...indices), Math.max(...indices)])
                   void openLookup(phrase, hits[0].b.context)
                 }}
               >
@@ -611,6 +621,7 @@ export default function Reader() {
                     onClick={() => {
                       if (justDragged.current) return
                       setSelectedBoxes(new Set([i]))
+                      setSelectedRange([i, i])
                       void openLookup(b.text, b.context)
                     }}
                   />
@@ -679,7 +690,7 @@ export default function Reader() {
           )}
         </div>
 
-        <div className="card stack" style={{ alignSelf: 'start', position: 'sticky', top: 16 }}>
+        <div className="card stack reader-panel">
           {lookupLoading && <div className="muted">Đang tra từ điển...</div>}
 
           {!lookupLoading && !lookup && (
@@ -710,6 +721,57 @@ export default function Reader() {
                 </button>
               </div>
 
+              {viewMode === 'page' && selectedRange && wordBoxes.length > 0 && (
+                <div className="row">
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-ghost"
+                    disabled={selectedRange[0] <= 0 || selectedRange[1] - selectedRange[0] + 1 >= 6}
+                    onClick={() => {
+                      const nextStart = selectedRange[0] - 1
+                      const end = selectedRange[1]
+                      const nextSet = new Set<number>()
+                      const parts: string[] = []
+                      for (let idx = nextStart; idx <= end; idx++) {
+                        nextSet.add(idx)
+                        const cleaned = wordBoxes[idx]?.text.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '')
+                        if (cleaned) parts.push(cleaned)
+                      }
+                      const phrase = parts.join(' ')
+                      if (!phrase) return
+                      setSelectedBoxes(nextSet)
+                      setSelectedRange([nextStart, end])
+                      void openLookup(phrase, wordBoxes[nextStart]?.context || sentenceDraft)
+                    }}
+                  >
+                    ← Thêm từ trước
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-ghost"
+                    disabled={selectedRange[1] >= wordBoxes.length - 1 || selectedRange[1] - selectedRange[0] + 1 >= 6}
+                    onClick={() => {
+                      const start = selectedRange[0]
+                      const nextEnd = selectedRange[1] + 1
+                      const nextSet = new Set<number>()
+                      const parts: string[] = []
+                      for (let idx = start; idx <= nextEnd; idx++) {
+                        nextSet.add(idx)
+                        const cleaned = wordBoxes[idx]?.text.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '')
+                        if (cleaned) parts.push(cleaned)
+                      }
+                      const phrase = parts.join(' ')
+                      if (!phrase) return
+                      setSelectedBoxes(nextSet)
+                      setSelectedRange([start, nextEnd])
+                      void openLookup(phrase, wordBoxes[start]?.context || sentenceDraft)
+                    }}
+                  >
+                    Thêm từ sau →
+                  </button>
+                </div>
+              )}
+
               <label className="stack" style={{ gap: 4 }}>
                 <span className="small muted">Nghĩa tiếng Việt (có thể sửa lại cho sát ngữ cảnh):</span>
                 <input
@@ -717,50 +779,6 @@ export default function Reader() {
                   value={meaningDraft}
                   onChange={(e) => setMeaningDraft(e.target.value)}
                   placeholder="Nhập nghĩa tiếng Việt..."
-                />
-              </label>
-
-              {lookup.definition_en && (
-                <div className="small">
-                  <strong>Định nghĩa:</strong> <span className="muted">{lookup.definition_en}</span>
-                </div>
-              )}
-
-              {lookup.synonyms.length > 0 && (
-                <div className="stack" style={{ gap: 4 }}>
-                  <span className="small">
-                    <strong>Từ đồng nghĩa (Free Dictionary):</strong>
-                  </span>
-                  <div className="row">
-                    {lookup.synonyms.map((s) => (
-                      <button key={s} type="button" className="chip" onClick={() => void openLookup(s, sentenceDraft, lookupContext ? { ...lookupContext, selectedText: s } : undefined)}>
-                        {s}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {lookup.word_family.length > 0 && (
-                <div className="small">
-                  <strong>Gia đình từ (Word family):</strong>{' '}
-                  <span className="muted">{lookup.word_family.join(' · ')}</span>
-                </div>
-              )}
-
-              {lookupContext && (
-                <div className="small muted">
-                  <strong>{readingSourceLabel(lookupContext.source)}</strong>
-                  {lookupContext.originalSentence && <details><summary>Câu gốc đã chọn (giữ nguyên)</summary><p>{lookupContext.originalSentence}</p></details>}
-                </div>
-              )}
-              <label className="stack" style={{ gap: 4 }}>
-                <span className="small muted">Câu ngữ cảnh lưu kèm (có thể sửa lỗi OCR, không thay câu gốc):</span>
-                <textarea
-                  className="input small"
-                  rows={2}
-                  value={sentenceDraft}
-                  onChange={(e) => setSentenceDraft(e.target.value)}
                 />
               </label>
 
@@ -783,6 +801,94 @@ export default function Reader() {
                   </Link>
                 </div>
               )}
+
+              {lookup.senses && lookup.senses.length > 1 && (
+                <div className="stack" style={{ gap: 4 }}>
+                  <span className="small muted">Chọn nghĩa sát câu đang đọc ({lookup.senses.length} nghĩa):</span>
+                  <div className="row">
+                    {lookup.senses.map((s, idx) => {
+                      const active = lookup.pos === s.pos && lookup.definition_en === s.definition_en
+                      return (
+                        <button
+                          key={`${s.pos}-${idx}`}
+                          type="button"
+                          className={`chip ${active ? 'active' : ''}`}
+                          onClick={() => setLookup({ ...lookup, pos: s.pos, definition_en: s.definition_en })}
+                        >
+                          {s.pos} #{idx + 1}
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+
+              {lookup.definition_en && (
+                <div className="small">
+                  <strong>Định nghĩa ({lookup.pos}):</strong> <span className="muted">{lookup.definition_en}</span>
+                </div>
+              )}
+
+              {lookup.synonyms.length > 0 && (
+                <div className="stack" style={{ gap: 4 }}>
+                  <span className="small">
+                    <strong>Từ đồng nghĩa (Free Dictionary):</strong>
+                  </span>
+                  <div className="row">
+                    {lookup.synonyms.map((s) => (
+                      <button key={s} type="button" className="chip" onClick={() => { setSelectedRange(null); void openLookup(s, sentenceDraft, lookupContext ? { ...lookupContext, selectedText: s } : undefined) }}>
+                        {s}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {lookup.word_family.length > 0 && (
+                <div className="small">
+                  <strong>Gia đình từ (Word family):</strong>{' '}
+                  <span className="muted">{lookup.word_family.join(' · ')}</span>
+                </div>
+              )}
+
+              {lookupContext && (
+                <div className="ex-box stack" style={{ gap: 6 }}>
+                  <div className="between">
+                    <strong className="small">{readingSourceLabel(lookupContext.source)}</strong>
+                    {(sentenceDraft || lookupContext.originalSentence) && (
+                      <button
+                        type="button"
+                        className="btn btn-sm btn-ghost"
+                        disabled={translatingSentence}
+                        onClick={async () => {
+                          setTranslatingSentence(true)
+                          const tr = await translateEnToVi(sentenceDraft || lookupContext.originalSentence)
+                          setSentenceVi(tr || 'Chưa dịch được câu này.')
+                          setTranslatingSentence(false)
+                        }}
+                      >
+                        <Languages size={14} />
+                        <span>{translatingSentence ? 'Đang dịch…' : 'Dịch câu này'}</span>
+                      </button>
+                    )}
+                  </div>
+                  {lookupContext.originalSentence && (
+                    <div className="small">
+                      <HighlightedSentence en={lookupContext.originalSentence} target={lookupContext.selectedText} />
+                    </div>
+                  )}
+                  {sentenceVi && <div className="small muted"><em>{sentenceVi}</em></div>}
+                </div>
+              )}
+              <label className="stack" style={{ gap: 4 }}>
+                <span className="small muted">Câu ngữ cảnh lưu kèm (có thể sửa lỗi OCR, không thay câu gốc):</span>
+                <textarea
+                  className="input small"
+                  rows={2}
+                  value={sentenceDraft}
+                  onChange={(e) => setSentenceDraft(e.target.value)}
+                />
+              </label>
             </div>
           )}
           {saveErr && <div className="alert alert-warn small" role="alert">{saveErr}</div>}

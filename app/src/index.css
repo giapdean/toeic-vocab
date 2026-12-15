@@ -226,8 +226,12 @@ button.chip:hover { background: #e2e8f0; }
   box-shadow: var(--shadow-lg);
 }
 
-.reader-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
-@media (max-width: 768px) { .reader-grid { grid-template-columns: 1fr; } }
+.reader-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; align-items: start; }
+.reader-panel { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
+@media (max-width: 768px) {
+  .reader-grid { grid-template-columns: 1fr; }
+  .reader-panel { position: static; max-height: none; overflow-y: visible; }
+}
 .reader-text { font-size: 1.05rem; line-height: 1.85; white-space: pre-wrap; }
 .reader-word { cursor: pointer; border-radius: 4px; padding: 1px 2px; transition: background 0.12s; }
 .reader-word:hover { background: var(--primary-soft); color: var(--primary); }

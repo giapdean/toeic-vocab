@@ -4,12 +4,19 @@ import { newCard } from './srs'
 import type { Word } from './types'
 import { appendReadingContext, captureContext, decodeReaderContexts, READER_CONTEXTS_KEY, type ContextCapture } from './readerContexts'
 
+export interface WordSense {
+  pos: string
+  definition_en: string
+  example_en?: string
+}
+
 export interface LookupResult {
   word: string
   pos: string
   ipa: string
   meaning_vi: string
   definition_en: string
+  senses?: WordSense[]
   synonyms: string[]
   word_family: string[]
   example_en: string
@@ -66,16 +73,32 @@ export function candidateLemmas(word: string): string[] {
   return [...cands]
 }
 
-/** Extract the sentence surrounding `charIndex` in `text`. */
+const ABBREV_RE = /(?:^|[\s(])(?:Mr|Mrs|Ms|Dr|Prof|Jr|Sr|St|Inc|Co|Ltd|Corp|vs|No|Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Dec|e\.g|i\.e)$/i
+
+function isSentenceBoundary(text: string, dotIndex: number): boolean {
+  const ch = text[dotIndex]
+  if (ch === '\n' || ch === '?' || ch === '!') return true
+  if (ch !== '.') return false
+  // Don't split decimal numbers (e.g. 3.5) or common titles/abbreviations (e.g. Mr. Naidu)
+  if (dotIndex > 0 && /\d/.test(text[dotIndex - 1]) && dotIndex + 1 < text.length && /\d/.test(text[dotIndex + 1])) return false
+  const before = text.slice(Math.max(0, dotIndex - 12), dotIndex)
+  if (ABBREV_RE.test(before)) return false
+  return true
+}
+
+/** Extract the single sentence surrounding `charIndex` in `text`. */
 export function extractSentence(text: string, charIndex: number): string {
   if (!text) return ''
   const idx = Math.max(0, Math.min(charIndex, text.length - 1))
   let start = idx
-  while (start > 0 && !/[.!?\n]/.test(text[start - 1])) start--
+  while (start > 0 && !isSentenceBoundary(text, start - 1)) start--
   let end = idx
-  while (end < text.length && !/[.!?\n]/.test(text[end])) end++
+  while (end < text.length && !isSentenceBoundary(text, end)) end++
   if (end < text.length && /[.!?]/.test(text[end])) end++
-  return text.slice(start, end).replace(/\s+/g, ' ').trim()
+  let sentence = text.slice(start, end).replace(/\s+/g, ' ').trim()
+  // Strip leading TOEIC passage headers / option labels if OCR merged lines
+  sentence = sentence.replace(/^(?:Passage\s+\d+\s+|\([A-D]\)\s+)/i, '').trim()
+  return sentence
 }
 
 function findStemFamily(word: string, allWords: Word[]): string[] {
@@ -103,6 +126,7 @@ interface FreeDictInfo {
   pos: string
   ipa: string
   definition_en: string
+  senses: WordSense[]
   synonyms: string[]
   extraPos: string[]
   example_en: string
@@ -110,6 +134,20 @@ interface FreeDictInfo {
 }
 
 const freeDictCache = new Map<string, FreeDictInfo | null>()
+
+function scoreSense(sense: WordSense, word: string): number {
+  let score = 0
+  const def = sense.definition_en.trim()
+  const lower = def.toLowerCase()
+  const w = word.toLowerCase()
+  // Prefer substantive definitions over stub glosses like "A possible one."
+  if (def.length >= 25) score += 4
+  else if (def.length >= 16) score += 2
+  if (lower === `a ${w} one.` || lower.startsWith(`a ${w} `) || lower.startsWith('someone or something')) score -= 4
+  if (sense.example_en) score += 2
+  if (['adjective', 'verb', 'noun', 'adverb'].includes(sense.pos)) score += 2
+  return score
+}
 
 async function fetchFreeDict(word: string): Promise<FreeDictInfo | null> {
   const k = word.toLowerCase()
@@ -136,27 +174,40 @@ async function fetchFreeDict(word: string): Promise<FreeDictInfo | null> {
       return null
     }
     const resolvedWord = entry.word || k
-    const ipa = entry.phonetic || entry.phonetics?.find((p) => p.text)?.text || ''
-    const audio_url = entry.phonetics?.find((p) => p.audio)?.audio || undefined
-    const firstM = entry.meanings?.[0]
-    const pos = firstM?.partOfSpeech || 'noun'
-    const firstD = firstM?.definitions?.[0]
-    const definition_en = firstD?.definition || ''
-    const example_en = firstD?.example || ''
+    const ipa = data.map((e) => e.phonetic || e.phonetics?.find((p) => p.text)?.text || '').find(Boolean) || ''
+    const audio_url = data.map((e) => e.phonetics?.find((p) => p.audio)?.audio).find(Boolean) || undefined
     const synSet = new Set<string>()
-    const extraPos: string[] = []
-    for (const m of entry.meanings ?? []) {
-      if (m.partOfSpeech && m.partOfSpeech !== pos) extraPos.push(`${resolvedWord} (${m.partOfSpeech})`)
-      for (const s of m.synonyms ?? []) synSet.add(s)
-      for (const d of m.definitions ?? []) {
-        for (const s of d.synonyms ?? []) synSet.add(s)
+    const posSet = new Set<string>()
+    const senses: WordSense[] = []
+    const seenSense = new Set<string>()
+    for (const item of data) {
+      for (const m of item.meanings ?? []) {
+        const p = m.partOfSpeech || 'noun'
+        posSet.add(p)
+        for (const s of m.synonyms ?? []) synSet.add(s)
+        for (const d of m.definitions ?? []) {
+          for (const s of d.synonyms ?? []) synSet.add(s)
+          const def = (d.definition || '').trim()
+          const key = `${p}:${def.toLowerCase()}`
+          if (def && !seenSense.has(key) && senses.length < 8) {
+            seenSense.add(key)
+            senses.push({ pos: p, definition_en: def, example_en: d.example?.trim() || undefined })
+          }
+        }
       }
     }
+    const ranked = [...senses].sort((a, b) => scoreSense(b, resolvedWord) - scoreSense(a, resolvedWord))
+    const best = ranked[0]
+    const pos = best?.pos || 'noun'
+    const definition_en = best?.definition_en || ''
+    const example_en = best?.example_en || ''
+    const extraPos = [...posSet].filter((p) => p !== pos).map((p) => `${resolvedWord} (${p})`)
     const info: FreeDictInfo = {
       resolvedWord,
       pos,
       ipa,
       definition_en,
+      senses: ranked.slice(0, 6),
       synonyms: [...synSet].slice(0, 6),
       extraPos,
       example_en,
@@ -166,6 +217,23 @@ async function fetchFreeDict(word: string): Promise<FreeDictInfo | null> {
     return info
   } catch {
     return null
+  }
+}
+
+export async function translateEnToVi(text: string): Promise<string> {
+  const clean = text.replace(/\s+/g, ' ').trim().slice(0, 450)
+  if (!clean) return ''
+  try {
+    const tr = await fetch(
+      `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean)}&langpair=en|vi`,
+    )
+    if (!tr.ok) return ''
+    const tj = (await tr.json()) as { responseData?: { translatedText?: string } }
+    const txt = (tj.responseData?.translatedText || '').trim()
+    if (!txt || txt.toLowerCase() === clean.toLowerCase()) return ''
+    return txt
+  } catch {
+    return ''
   }
 }
 
@@ -194,6 +262,7 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
       ipa: local.ipa || fd?.ipa || '',
       meaning_vi: local.meaning_vi,
       definition_en: local.definition_en || fd?.definition_en || '',
+      senses: fd?.senses,
       synonyms: fd?.synonyms ?? [],
       word_family: local.word_family,
       example_en: sentence || local.examples[0]?.en || fd?.example_en || '',
@@ -217,21 +286,7 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
   const resolvedWord = fd?.resolvedWord || clean
   const familySet = new Set<string>([...findStemFamily(clean, allWords), ...(fd?.extraPos ?? [])])
 
-  let meaning_vi = ''
-  try {
-    const tr = await fetch(
-      `https://api.mymemory.translated.net/get?q=${encodeURIComponent(resolvedWord)}&langpair=en|vi`,
-    )
-    if (tr.ok) {
-      const tj = (await tr.json()) as { responseData?: { translatedText?: string } }
-      const txt = (tj.responseData?.translatedText || '').trim()
-      if (txt && txt.toLowerCase() !== resolvedWord.toLowerCase()) {
-        meaning_vi = txt.toLowerCase()
-      }
-    }
-  } catch {
-    // Ignore translation error
-  }
+  const meaning_vi = (await translateEnToVi(resolvedWord)).toLowerCase()
 
   const out: LookupResult = {
     word: resolvedWord,
@@ -239,6 +294,7 @@ export async function lookupWord(rawWord: string, allWords: Word[], sentence = '
     ipa,
     meaning_vi,
     definition_en,
+    senses: fd?.senses,
     synonyms,
     word_family: [...familySet].slice(0, 6),
     example_en,
