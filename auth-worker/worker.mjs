@@ -73,8 +73,8 @@ async function tokenRequest(params, config, env, fetcher) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 10000);
   try {
-    const response = await fetcher(TOKEN_URL, { method: 'POST', redirect: 'error', signal: controller.signal,
-      headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded' },
+    const response = await fetcher(TOKEN_URL, { method: 'POST', redirect: 'manual', signal: controller.signal,
+      headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'az-english-auth' },
       body: new URLSearchParams({ client_id: config.clientId, client_secret: env.GITHUB_CLIENT_SECRET, ...params }),
     });
     if (!response.ok) return failure('github_exchange_failed', 502, config.origin);

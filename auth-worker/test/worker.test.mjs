@@ -73,7 +73,7 @@ test('exchange validates verifier and rejects additional fields', async () => {
 test('valid exchange sends server secret and verifier only to GitHub; returns allowlisted fields', async () => {
   const response = await handleRequest(post({ code: 'abc', code_verifier: verifier }), env, async (url, init) => {
     assert.equal(url, 'https://github.com/login/oauth/access_token');
-    assert.equal(init.redirect, 'error');
+    assert.equal(init.redirect, 'manual');
     assert.equal(init.body.get('client_secret'), env.GITHUB_CLIENT_SECRET);
     assert.equal(init.body.get('code_verifier'), verifier);
     return Response.json({ access_token: 'ghu_test', token_type: 'bearer', expires_in: 28800, refresh_token: 'ghr_test', refresh_token_expires_in: 12345, client_secret: env.GITHUB_CLIENT_SECRET });
@@ -118,4 +118,16 @@ test('production exchange preserves the global fetch receiver', async (t) => {
   assert.equal(mock.mock.callCount(), 1);
   assert.equal(result.status, 200);
   assert.deepEqual(await result.json(), { access_token: 'fake-token', token_type: 'bearer' });
+});
+
+test('token exchange uses Workers-compatible manual redirect and rejects 3xx responses', async () => {
+  let capturedInit;
+  const result = await handleRequest(post({ code: 'test-code', code_verifier: verifier }), env, async (_url, init) => {
+    capturedInit = init;
+    return new Response(null, { status: 302, headers: { Location: 'https://evil.example' } });
+  });
+  assert.equal(capturedInit.redirect, 'manual');
+  assert.equal(capturedInit.headers['User-Agent'], 'az-english-auth');
+  assert.equal(result.status, 502);
+  assert.deepEqual(await result.json(), { error: 'github_exchange_failed' });
 });
