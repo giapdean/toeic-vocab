@@ -1,19 +1,23 @@
 import { useEffect, useState } from 'react'
-import { NavLink, Route, Routes } from 'react-router-dom'
+import { Link, NavLink, Route, Routes } from 'react-router-dom'
 import {
   AlertTriangle,
   BarChart3,
   BookMarked,
   BookOpen,
+  CheckCircle2,
   CloudUpload,
   FileSearch,
   Home,
+  RefreshCw,
   Repeat,
   Rocket,
   Settings as SettingsIcon,
   Target,
 } from 'lucide-react'
 import { isDbReady, requestPersistence } from './lib/db'
+import { startAutoSync, useAutoSyncState } from './lib/autoSync'
+import { useGithubSession } from './lib/githubAuth'
 import Dashboard from './pages/Dashboard'
 import Placement from './pages/Placement'
 import Goal from './pages/Goal'
@@ -40,6 +44,8 @@ const NAV_ITEMS = [
 
 export default function App() {
   const [dbBlocked, setDbBlocked] = useState(false)
+  const githubSession = useGithubSession()
+  const autoSync = useAutoSyncState()
 
   useEffect(() => {
     void requestPersistence()
@@ -48,7 +54,19 @@ export default function App() {
     })
   }, [])
 
+  useEffect(() => startAutoSync(), [])
+
   const logoUrl = `${import.meta.env.BASE_URL}logo.png`
+  const syncBadge =
+    githubSession.status !== 'signed-in' || autoSync.status === 'idle'
+      ? null
+      : {
+          syncing: { label: 'Đang đồng bộ…', cls: 'chip active', Icon: RefreshCw },
+          pending: { label: 'Chờ đồng bộ…', cls: 'chip', Icon: RefreshCw },
+          synced: { label: 'Đã đồng bộ', cls: 'chip', Icon: CheckCircle2 },
+          conflict: { label: 'Có xung đột', cls: 'chip warn', Icon: AlertTriangle },
+          error: { label: 'Lỗi đồng bộ', cls: 'chip warn', Icon: AlertTriangle },
+        }[autoSync.status]
 
   return (
     <div className="layout">
@@ -67,11 +85,23 @@ export default function App() {
             <span>{label}</span>
           </NavLink>
         ))}
+        {syncBadge && (
+          <Link to="/sync" className={syncBadge.cls} style={{ marginTop: 8, textDecoration: 'none' }} title={autoSync.message ?? undefined}>
+            <syncBadge.Icon size={14} />
+            <span>{syncBadge.label}</span>
+          </Link>
+        )}
       </aside>
 
       <main className="main">
-        <div className="mobile-brand">
+        <div className="mobile-brand between">
           <img src={logoUrl} alt="AZ English" className="brand-logo" style={{ height: 34 }} />
+          {syncBadge && (
+            <Link to="/sync" className={syncBadge.cls} style={{ textDecoration: 'none' }}>
+              <syncBadge.Icon size={14} />
+              <span>{syncBadge.label}</span>
+            </Link>
+          )}
         </div>
         {dbBlocked && (
           <div className="alert alert-warn" style={{ marginBottom: 14 }}>

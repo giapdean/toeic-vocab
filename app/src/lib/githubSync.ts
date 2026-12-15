@@ -73,6 +73,7 @@ async function inspect(token:string,signal?:AbortSignal) {
 export async function inspectSync(token:string,signal?:AbortSignal):Promise<SyncInspection> { return (await inspect(token,signal)).inspection }
 // Serialize in this tab; cross-tab correctness still relies on SHA CAS and IndexedDB checks.
 let busy = false
+export function isSyncBusy(): boolean { return busy }
 export async function syncProgress(token:string,options:SyncOptions):Promise<SyncResult> {
   if (busy) return {status:'conflict'}
   busy = true

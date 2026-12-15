@@ -8,7 +8,9 @@ let controller = new AbortController()
 let cleanupLogin: (() => void) | null = null
 let refreshing: Promise<string> | null = null
 const emit = (patch: Partial<GithubSession>) => { snapshot = { ...snapshot, ...patch }; listeners.forEach(fn => fn()) }
-export function useGithubSession() { return useSyncExternalStore(fn => { listeners.add(fn); return () => { listeners.delete(fn) } }, () => snapshot) }
+export function subscribeGithubSession(fn: () => void) { listeners.add(fn); return () => { listeners.delete(fn) } }
+export function getGithubSession() { return snapshot }
+export function useGithubSession() { return useSyncExternalStore(subscribeGithubSession, getGithubSession) }
 export function getGithubSessionSignal() { return controller.signal }
 export function validateBrokerUrl(value: unknown): URL {
   if (typeof value !== 'string' || !value) throw new Error('Chưa cấu hình máy chủ đăng nhập GitHub. Quản trị viên cần đặt VITE_GITHUB_AUTH_URL.')

@@ -4,6 +4,7 @@ import { Cloud, Download, ExternalLink, FolderGit2, KeyRound, LogOut, Plus, Refr
 import { getGithubAccessToken, getGithubBrokerUrl, getGithubSessionSignal, githubLogin, githubLogout, useGithubSession } from '../lib/githubAuth'
 import { GitHubApi, type GitHubDocument, type VerifiedRepository } from '../lib/githubApi'
 import { connectRepository, disconnectRepository, getSyncBinding, inspectSync, syncProgress } from '../lib/githubSync'
+import { cancelScheduledAutoSync, notifyManualSyncComplete, resetAutoSyncState, useAutoSyncState } from '../lib/autoSync'
 import { queueCloudDocument } from '../lib/cloudDocument'
 
 const CREATE_PRIVATE_REPO_URL = 'https://github.com/new?name=az-english-data&visibility=private'
@@ -12,6 +13,7 @@ type Binding = NonNullable<Awaited<ReturnType<typeof getSyncBinding>>>
 type Inspection = Awaited<ReturnType<typeof inspectSync>>
 export default function CloudSync() {
   const session = useGithubSession()
+  const autoSync = useAutoSyncState()
   const navigate = useNavigate()
   const [binding, setBinding] = useState<Binding | null>(null)
   const [owner, setOwner] = useState('')
@@ -100,10 +102,12 @@ export default function CloudSync() {
     if (!inspection) return
     if (mode === 'download' && !window.confirm('Thay thế tiến độ trên máy bằng bản GitHub? Không gộp dữ liệu. Bản hiện tại được giữ để khôi phục trong Cài đặt.')) return
     if (mode === 'upload' && !window.confirm('Dùng dữ liệu của trình duyệt này để cập nhật bản GitHub? Hãy chắc rằng đây là hồ sơ bạn muốn tải lên, đặc biệt nếu vừa đổi tài khoản.')) return
+    cancelScheduledAutoSync()
     await run(async (token, signal) => {
       const result = await syncProgress(token, { mode, expectedRemoteSha: inspection.remoteSha, expectedLocalFingerprint: inspection.localFingerprint, signal })
       signal.throwIfAborted()
       setInspection(null)
+      notifyManualSyncComplete(result.status)
       if (result.status === 'conflict') { setError('Có thay đổi mới hoặc xung đột. Hãy kiểm tra lại và chọn rõ bản muốn giữ; chưa ghi đè dữ liệu.'); return }
       setMessage(result.status === 'uploaded' ? 'GitHub đã xác nhận lưu tiến độ.' : result.status === 'uploaded-pending' ? 'GitHub đã lưu bản vừa gửi, nhưng trạng thái trên máy đã thay đổi. Hãy kiểm tra lại trước khi đồng bộ tiếp.' : result.status === 'downloaded' ? 'Đã tải và áp dụng tiến độ từ GitHub.' : 'Hai bản không thay đổi; không có dữ liệu mới cần ghi.')
       const report = await inspectSync(token, signal); signal.throwIfAborted(); setInspection(report)
@@ -111,7 +115,7 @@ export default function CloudSync() {
   }
   async function disconnect() {
     if (!window.confirm('Ngắt liên kết kho này? Dữ liệu trên máy và file trên GitHub không bị xóa.')) return
-    await run(async (_token, signal) => { await disconnectRepository(); signal.throwIfAborted(); setBinding(null); setInspection(null); setDocuments([]); setMessage('Đã ngắt liên kết kho. Chọn lại kho và chiều đồng bộ khi kết nối tài khoản khác.') })
+    await run(async (_token, signal) => { await disconnectRepository(); signal.throwIfAborted(); resetAutoSyncState(); setBinding(null); setInspection(null); setDocuments([]); setMessage('Đã ngắt liên kết kho. Chọn lại kho và chiều đồng bộ khi kết nối tài khoản khác.') })
   }
   async function pdfAction(action: (api: GitHubApi, signal: AbortSignal) => Promise<void>) {
     if (pdfLocked.current || !binding) return
@@ -213,6 +217,15 @@ export default function CloudSync() {
       </section>
       <section className="card stack" aria-busy={busy}>
         <h2>2. Đồng bộ tiến độ</h2>
+        {binding?.checkpoint && (
+          <div className="alert alert-info small">
+            Tự động đồng bộ ngầm đang bật trong phiên này (tự đẩy sau vài giây khi bạn học, ôn hoặc lưu từ mới).
+            {autoSync.status === 'synced' && autoSync.lastSyncedAt ? ` Lần đồng bộ gần nhất: ${new Date(autoSync.lastSyncedAt).toLocaleTimeString('vi-VN')}.` : ''}
+            {autoSync.status === 'syncing' ? ' Đang đồng bộ…' : ''}
+            {autoSync.status === 'pending' ? ' Có thay đổi mới chờ đẩy…' : ''}
+            {(autoSync.status === 'conflict' || autoSync.status === 'error') && autoSync.message ? ` ${autoSync.message}` : ''}
+          </div>
+        )}
         <div role="status" aria-live="polite">{busy ? 'Đang kiểm tra / đồng bộ…' : message}</div>
         {error && <p role="alert">{error}</p>}
         {binding ? <>
