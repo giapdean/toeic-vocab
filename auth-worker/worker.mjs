@@ -93,7 +93,7 @@ async function tokenRequest(params, config, env, fetcher) {
 }
 
 // fetcher injection keeps unit tests offline; production uses the platform fetch API.
-export async function handleRequest(request, env, fetcher = fetch) {
+export async function handleRequest(request, env, fetcher = (...args) => globalThis.fetch(...args)) {
   const config = configuration(env);
   const url = new URL(request.url);
   const suppliedOrigin = request.headers.get('Origin');

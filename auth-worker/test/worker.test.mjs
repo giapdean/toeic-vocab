@@ -107,3 +107,15 @@ test('invalid configured URLs and app slugs fail closed', async () => {
     assert.equal((await (await handleRequest(request('/config'), { ...env, ...changes })).json()).configured, false);
   }
 });
+
+test('production exchange preserves the global fetch receiver', async (t) => {
+  const expected = globalThis;
+  const mock = t.mock.method(globalThis, 'fetch', async function () {
+    assert.equal(this, expected);
+    return Response.json({ access_token: 'fake-token', token_type: 'bearer' });
+  });
+  const result = await handleRequest(post({ code: 'test-code', code_verifier: verifier }), env);
+  assert.equal(mock.mock.callCount(), 1);
+  assert.equal(result.status, 200);
+  assert.deepEqual(await result.json(), { access_token: 'fake-token', token_type: 'bearer' });
+});
