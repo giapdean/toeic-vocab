@@ -35,6 +35,7 @@ jobs:
         working-directory: app
         env:
           VITE_BASE: /toeic-vocab/
+          VITE_GITHUB_AUTH_URL: ${{ vars.VITE_GITHUB_AUTH_URL }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/dist
