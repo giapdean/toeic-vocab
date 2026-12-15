@@ -103,7 +103,13 @@ export async function syncProgress(token:string,options:SyncOptions):Promise<Syn
       })
     }
     // Final local preflight: no reset/import since the inspected snapshot.
-    if (!(await db.transaction('r',tables(),unchanged))) return {status:'conflict'}
+    const preflight = await db.transaction('r', tables(), async () => {
+      const sameMeta = (await getSyncBinding())?.bindingId === binding.bindingId && (await db.syncMeta.get('manualSyncRequired'))?.value === gate
+      if (!sameMeta) return 'conflict' as const
+      return canonicalBackup(await exportBackup()) === canonical ? 'ok' as const : 'local-moved' as const
+    })
+    if (preflight === 'conflict') return {status:'conflict'}
+    if (preflight === 'local-moved') return {status: options.mode === 'auto' ? 'uploaded-pending' : 'conflict'}
     const sha = await api.writeProgress(binding.repository,local,i.remoteSha,options.signal)
     return await db.transaction('rw',tables(),async():Promise<SyncResult>=>{
       const current = await getSyncBinding()

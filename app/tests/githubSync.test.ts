@@ -101,6 +101,18 @@ describe('private repo synchronization', () => {
     expect(await db.kv.count()).toBe(0)
   })
 
+  it('returns uploaded-pending instead of false conflict when local edits occur during auto preflight', async () => {
+    await explicitUpload()
+    await setKv('test', 'edit-1')
+    const origDigest = crypto.subtle.digest.bind(crypto.subtle)
+    vi.spyOn(crypto.subtle, 'digest').mockImplementationOnce(async (alg, data) => {
+      // Simulate user answering another question right after inspect() snapshots local state
+      await setKv('test', 'edit-2')
+      return origDigest(alg, data)
+    })
+    expect((await syncProgress(token, { mode: 'auto' })).status).toBe('uploaded-pending')
+  })
+
   it('blocks recovery data from another account even after disconnect and reset', async () => {
     await importBackup(backup())
     await disconnectRepository()

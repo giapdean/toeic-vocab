@@ -45,7 +45,16 @@ export default function CloudSync() {
     if (session.status !== 'signed-in') return
     let cancelled = false
     const signal = getGithubSessionSignal()
-    void Promise.resolve(getSyncBinding()).then(saved => { if (!cancelled) setBinding(saved) }).catch(() => { if (!cancelled) setError('Không đọc được liên kết kho. Hãy thử lại.') })
+    void Promise.resolve(getSyncBinding()).then(saved => {
+      if (cancelled) return
+      setBinding(saved)
+      if (saved) {
+        void getGithubAccessToken()
+          .then(token => inspectSync(token, signal))
+          .then(report => { if (!cancelled && !signal.aborted) setInspection(report) })
+          .catch(() => { /* User can still click Kiểm tra thay đổi manually. */ })
+      }
+    }).catch(() => { if (!cancelled) setError('Không đọc được liên kết kho. Hãy thử lại.') })
     setLoadingRepos(true)
     void getGithubAccessToken()
       .then(token => new GitHubApi(token).listAccessibleRepositories(signal))
@@ -225,7 +234,7 @@ export default function CloudSync() {
       <section className="card stack" aria-busy={busy}>
         <h2>2. Đồng bộ tiến độ</h2>
         {binding?.checkpoint && (
-          <div className="alert alert-info small">
+          <div className={autoSync.status === 'conflict' || autoSync.status === 'error' ? 'alert alert-warn small' : 'ex-box small muted'}>
             Tự động đồng bộ ngầm đang bật trong phiên này (tự đẩy sau vài giây khi bạn học, ôn hoặc lưu từ mới).
             {autoSync.status === 'synced' && autoSync.lastSyncedAt ? ` Lần đồng bộ gần nhất: ${new Date(autoSync.lastSyncedAt).toLocaleTimeString('vi-VN')}.` : ''}
             {autoSync.status === 'syncing' ? ' Đang đồng bộ…' : ''}
